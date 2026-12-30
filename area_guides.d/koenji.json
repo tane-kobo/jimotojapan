@@ -62,7 +62,12 @@
    "commons_query": "Kosugiyu Koenji",
    "wikipedia_en": "Kōenji",
    "lat": 35.7075,
-   "lon": 139.6505
+   "lon": 139.6505,
+   "walk_min": 5,
+   "walk_src": [
+    "https://www.hokeniryo.metro.tokyo.lg.jp/kensui/kankyo/connect/tsunagari03.pdf",
+    "https://www.timeout.jp/tokyo/ja/things-to-do/kosugiyu"
+   ]
   },
   {
    "id": "awaodori",

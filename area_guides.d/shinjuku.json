@@ -3,7 +3,13 @@
  "tagline_en": "Tokyo's busiest hub: gardens, skyscrapers and tiny bar alleys",
  "intro_ja": "新宿は、巨大な新宿駅を中心に広がる繁華街です。西口には高層ビルと無料で上れる都庁の展望室、東口には百貨店と歌舞伎町の繁華街、少し離れて新宿御苑の広い庭園があります。焼き鳥の路地や小さなバーの集まる一角も駅から歩いて行けます。",
  "intro_en": "Shinjuku spreads out from the vast Shinjuku Station. The west side has skyscrapers and the free observation decks of the Metropolitan Government Building; the east side has department stores and the Kabukicho entertainment district, with the wide lawns of Shinjuku Gyoen a short walk beyond. Yakitori alleys and tiny bars are all within walking distance of the station.",
- "known_for": ["nightlife", "shopping", "views", "nature", "dining"],
+ "known_for": [
+  "nightlife",
+  "shopping",
+  "views",
+  "nature",
+  "dining"
+ ],
  "feel": {
   "price": 2,
   "pace": "very-busy",
@@ -54,7 +60,10 @@
     "Closed on Mondays (the next weekday if Monday is a holiday)",
     "Alcohol is not allowed in the garden"
    ],
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Shinjuku Gyoen garden",
    "wikipedia_en": "Shinjuku Gyo-en",
    "lat": 35.6852,
@@ -83,7 +92,11 @@
    "pitfalls_en": [
     "The south and north decks each close about two days a month, and the north deck closes at 17:30"
    ],
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "都庁前駅（都営大江戸線）から直結。新宿駅西口から徒歩約10分",
    "access_en": "Directly connected to Tochomae Station (Toei Oedo Line); about 10 min on foot from Shinjuku Station West Exit",
    "commons_query": "Tokyo Metropolitan Government Building observatory view",
@@ -186,17 +199,27 @@
    "book": "no",
    "tip_ja": "海外のパスポートを提示すると、免税の手続きができます（購入額の条件あり）。",
    "tip_en": "Tax-free shopping is available with a foreign passport (minimum purchase applies).",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "新宿三丁目駅（丸ノ内線・副都心線・都営新宿線）から直結",
    "access_en": "Directly connected to Shinjuku-sanchome Station (Marunouchi, Fukutoshin and Toei Shinjuku lines)",
    "commons_query": "Isetan Shinjuku main building",
    "wikipedia_en": "Isetan",
    "lat": 35.6917,
    "lon": 139.7046,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://isetan.mistore.jp/shinjuku/"
   }
  ],
- "half_day": [0, 5, 4, 3],
+ "half_day": [
+  0,
+  5,
+  4,
+  3
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -238,10 +261,22 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 2500],
-  "dinner": [3000, 8000],
-  "drink": [600, 1200],
-  "cafe": [600, 1200]
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   8000
+  ],
+  "drink": [
+   600,
+   1200
+  ],
+  "cafe": [
+   600,
+   1200
+  ]
  },
  "access": {
   "airports": [
@@ -249,24 +284,39 @@
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
     "min": 80,
-    "how_ja": "JR 成田エクスプレス（全席指定、乗り換えなし）",
-    "how_en": "JR Narita Express, no change (reserved seats)"
+    "fare": 3330,
+    "how_ja": "JR 成田エクスプレス（全席指定、乗り換えなし。約75〜90分、普通車3,330円）",
+    "how_en": "JR Narita Express, no change (reserved seats; about 75–90 min, ¥3,330 ordinary car)",
+    "src": [
+     "https://www.jreast.co.jp/multi/nex/tickets/index.html",
+     "https://www.airtrip.jp/travel-column/8526"
+    ]
    },
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
     "min": 45,
-    "how_ja": "京急線で品川へ、JR山手線に乗り換え。空港リムジンバスもあります",
-    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line; airport limousine buses also run"
+    "fare": 590,
+    "how_ja": "京急線とJRを乗り継ぐ（約45〜50分）。空港リムジンバスは新宿駅西口まで約35分の目安（道路の混み具合で変わる）",
+    "how_en": "Keikyu Line then JR (about 45–50 min). Airport limousine buses take about 35 min to the west exit, traffic permitting",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-2334",
+     "https://tokyo-haneda.com/text/access/train/index.html",
+     "https://tokyo-haneda.com/text/access/bus/index.html"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
-    "min": 15,
+    "min": 14,
+    "fare": 260,
     "how_ja": "JR中央線快速（乗り換えなし）",
-    "how_en": "JR Chuo Line Rapid, no change"
+    "how_en": "JR Chuo Line Rapid, no change",
+    "src": [
+     "https://ekitan.com/transit/route/sf-2590/st-2334"
+    ]
    }
   ],
   "walk_ja": "西口（高層ビル・都庁）と東口（百貨店・歌舞伎町）は駅をはさんで分かれています。駅の中の通路で行き来できますが、出口の名前を確かめて歩くと迷いません。",

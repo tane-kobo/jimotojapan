@@ -1,0 +1,365 @@
+{
+ "tagline_ja": "百貨店と老舗の名店、歌舞伎座。東京の人が買い物と食事に出かける街",
+ "tagline_en": "Where Tokyo goes to shop, eat well and see kabuki",
+ "intro_ja": "銀座は、東京の人がちょっと良い買い物や食事をしに出かける街です。大通りには百貨店と海外ブランドの旗艦店、1本入ると鮨や天ぷらの老舗が並びます。値段は高めですが、ランチや百貨店の地下の食料品売り場を使えば手ごろに楽しめます。",
+ "intro_en": "Tokyo's premier district for shopping and dining. Department stores and flagship boutiques line the main avenues, with long-established sushi and tempura counters in the side streets. Prices are high, but lunch sets and department-store food halls offer good value.",
+ "known_for": [
+  "shopping",
+  "luxury",
+  "dining",
+  "theatre",
+  "markets"
+ ],
+ "feel": {
+  "price": 3,
+  "pace": "lively",
+  "night": "moderate",
+  "best_time_ja": "土日祝の午後（中央通りが歩行者天国になります）",
+  "best_time_en": "Weekend and holiday afternoons, when Chuo-dori closes to cars"
+ },
+ "stay_if_ja": [
+  "築地場外市場へ朝ごはんを食べに歩いて行きたい（約12分）",
+  "東京駅まで地下鉄で約2分。羽田空港へも乗り換えなしで行けます"
+ ],
+ "stay_if_en": [
+  "Breakfast at Tsukiji Outer Market, about 12 min on foot",
+  "Quick connections: Tokyo Station in 2 min by subway, direct trains to Haneda"
+ ],
+ "skip_if_ja": [
+  "宿代を抑えたい：都内でも宿の価格が高い地区です",
+  "安く夜遅くまで飲みたい：隣の有楽町・新橋の高架下のほうが向いています"
+ ],
+ "skip_if_en": [
+  "Tight budgets: hotel rates are among the highest in Tokyo",
+  "Inexpensive late-night drinking: the railway-arch bars of neighbouring Yurakucho and Shimbashi are better suited"
+ ],
+ "highlights": [
+  {
+   "id": "kabukiza",
+   "name_ja": "歌舞伎座",
+   "name_en": "Kabuki-za Theatre",
+   "type": "culture",
+   "desc_ja": "歌舞伎は、400年以上続く日本の伝統演劇です。豪華な衣装と化粧、様式化された演技が特徴です。歌舞伎座はその専用劇場で、4階の「一幕見席」では演目を1幕だけ見られるため、初めての観劇に向いています。",
+   "desc_en": "Kabuki is Japan's 400-year-old stage drama, known for lavish costumes, bold make-up and highly stylised acting. Kabuki-za is its principal theatre. Fourth-floor single-act tickets allow first-time visitors to watch just one act.",
+   "mins": 90,
+   "cost_ja": "一幕見席は演目ごとの料金（2027年2月は500〜1,500円ほど）",
+   "cost_en": "Single-act seats priced per act (about ¥500–1,500 in February 2027)",
+   "fee": 500,
+   "book": "same-day",
+   "tip_ja": "字幕ガイド（英語あり）は一幕見席でも使えます。",
+   "tip_en": "The subtitle guide (English available) can be used from the single-act seats.",
+   "pitfalls_ja": [
+    "一幕見席は前日正午からの前売りと当日の窓口販売があり、人気の演目は早く売り切れます"
+   ],
+   "pitfalls_en": [
+    "Single-act seats are sold in advance from noon the day before and at the window on the day; popular acts sell out early"
+   ],
+   "tags": [
+    "rainy_day"
+   ],
+   "access_ja": "東銀座駅（日比谷線・都営浅草線）の地下から直結",
+   "access_en": "Connected underground to Higashi-Ginza Station (Hibiya and Toei Asakusa lines)",
+   "commons_query": "Kabuki-za Ginza exterior",
+   "wikipedia_en": "Kabuki-za",
+   "lat": 35.6695,
+   "lon": 139.7678,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "hokoten",
+   "name_ja": "中央通りの歩行者天国",
+   "name_en": "Chuo-dori pedestrian street",
+   "type": "shopping",
+   "desc_ja": "週末の午後、銀座1〜8丁目の中央通りが車両通行止めになり、車道の真ん中を歩いて店を回れます。銀座4丁目交差点の和光の時計台が銀座の目印です。",
+   "desc_en": "On weekend afternoons the main avenue through Ginza 1–8 chome closes to traffic and becomes a promenade between the flagship stores. The Wako clock tower at the 4-chome crossing is the district's landmark.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "when_ja": "土日祝 12:00〜17:00（4〜9月は18:00まで）",
+   "when_en": "Sat, Sun & holidays 12:00–17:00 (to 18:00 Apr–Sep)",
+   "book": "no",
+   "pitfalls_ja": [
+    "悪天候の日と年末年始は中止になることがあります"
+   ],
+   "pitfalls_en": [
+    "Cancelled in bad weather and over the New Year holidays"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Ginza Chuo-dori pedestrian paradise",
+   "wikipedia_en": "Ginza",
+   "lat": 35.6718,
+   "lon": 139.765,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "depachika",
+   "name_ja": "デパ地下（銀座三越・松屋銀座）",
+   "name_en": "Depachika food halls (Mitsukoshi, Matsuya)",
+   "type": "dining",
+   "desc_ja": "「デパ地下」は百貨店の地下の食料品売り場のこと。和菓子・弁当・総菜が並び、試食しながら選べます。お土産選びにも、ホテルでの夕食の調達にも便利です。",
+   "desc_en": "Department-store basement food halls with wagashi sweets, bento and prepared dishes, often with samples. Well suited to buying gifts or a takeaway dinner.",
+   "mins": 45,
+   "cost_ja": "弁当 1,000〜2,500円程度",
+   "cost_en": "Bento roughly ¥1,000–2,500",
+   "book": "no",
+   "tip_ja": "閉店前の1時間ほどは、弁当や総菜に値引きのシールが付くことがあります。",
+   "tip_en": "In the last hour or so before closing, bento and deli items are often marked down.",
+   "pitfalls_ja": [
+    "売り場の中で食べる場所はほとんどありません"
+   ],
+   "pitfalls_en": [
+    "There's almost nowhere to sit and eat inside the food hall"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Ginza Mitsukoshi department store",
+   "wikipedia_en": "Mitsukoshi",
+   "lat": 35.6713,
+   "lon": 139.766,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "tsukiji",
+   "name_ja": "築地場外市場",
+   "name_en": "Tsukiji Outer Market",
+   "type": "dining",
+   "desc_ja": "かつての築地市場の周りに残る商店街で、鮮魚・玉子焼き・乾物の店と食堂が約400軒あります。朝食の海鮮丼や鮨が定番です。",
+   "desc_en": "The market streets that grew up around the old Tsukiji fish market: about 400 stalls selling seafood, tamagoyaki omelette and dried goods. Go for a sushi or seafood-bowl breakfast.",
+   "mins": 90,
+   "when_ja": "7時〜10時。14時ごろには閉まり始めます",
+   "when_en": "Best 7:00–10:00; most shops wind down by 14:00",
+   "book": "no",
+   "tip_ja": "銀座の鮨店より手ごろな値段で、朝から鮨を食べられます。",
+   "tip_en": "Breakfast sushi here costs far less than at Ginza's sushi counters.",
+   "pitfalls_ja": [
+    "日曜・祝日と一部の水曜は休む店が多いです",
+    "通路が狭く、混む時間はベビーカーでは動きにくいです"
+   ],
+   "pitfalls_en": [
+    "Many shops close on Sundays, holidays and some Wednesdays",
+    "Lanes are narrow — hard going with a stroller at busy times"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Tsukiji Outer Market street",
+   "wikipedia_en": "Tsukiji fish market",
+   "lat": 35.6655,
+   "lon": 139.7707,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "hamarikyu",
+   "name_ja": "浜離宮恩賜庭園",
+   "name_en": "Hama-rikyu Gardens",
+   "type": "nature",
+   "desc_ja": "江戸時代の将軍家の庭園で、海の水を引き込んだ池があります。池に浮かぶ茶屋で、抹茶と和菓子をいただきながら一休みできます。",
+   "desc_en": "A former shogun's garden with a pond fed by seawater from Tokyo Bay. Stop at the teahouse on the pond for matcha and a sweet.",
+   "mins": 60,
+   "cost_ja": "入園料 300円",
+   "cost_en": "Admission ¥300",
+   "fee": 300,
+   "book": "no",
+   "tip_ja": "園内に隅田川の水上バスの乗り場があり、浅草まで船で行けます。",
+   "tip_en": "A water-bus pier inside the garden connects to Asakusa via the Sumida River.",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Hama-rikyu Gardens teahouse",
+   "wikipedia_en": "Hama-rikyu Gardens",
+   "lat": 35.66,
+   "lon": 139.7633,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "gadoshita",
+   "name_ja": "有楽町の高架下の飲み屋",
+   "name_en": "Yurakucho railway-arch bars",
+   "type": "nightlife",
+   "desc_ja": "JRの線路の高架下に、焼き鳥やもつ焼きの小さな店が並びます。銀座の高級店とは対照的な、仕事帰りの人が集まる気軽な飲み屋街です。",
+   "desc_en": "Under the JR tracks, small yakitori and offal-grill joints fill the brick arches — a casual after-work scene that's the opposite of Ginza's polished dining.",
+   "mins": 90,
+   "cost_ja": "1人 2,500〜4,000円程度",
+   "cost_en": "About ¥2,500–4,000 per person",
+   "when_ja": "平日の18時以降",
+   "when_en": "Weekday evenings from 18:00",
+   "book": "no",
+   "pitfalls_ja": [
+    "現金のみの店が多く、店内でたばこを吸える店もあります"
+   ],
+   "pitfalls_en": [
+    "Many places are cash only, and some allow smoking inside"
+   ],
+   "commons_query": "Yurakucho gado-shita izakaya",
+   "wikipedia_en": "Yūrakuchō",
+   "lat": 35.674,
+   "lon": 139.7615,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  3,
+  0,
+  2,
+  1
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "鮨",
+   "name_en": "Sushi",
+   "desc_ja": "銀座はカウンターの鮨店が東京で最も集まる街です。夜は高価なので、ランチのセットで楽しむのが賢い選び方です。",
+   "desc_en": "Ginza has Tokyo's densest cluster of sushi counters. Dinner is expensive — the lunch sets are the smart move.",
+   "price_ja": "ランチ 3,000〜8,000円 / 夜 15,000円〜",
+   "price_en": "Lunch ¥3,000–8,000 / dinner from ¥15,000"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "木村家のあんぱん",
+   "name_en": "Anpan at Kimuraya",
+   "desc_ja": "1869年創業、あんぱんを考案したとされるパン店。銀座4丁目の本店で買えます。",
+   "desc_en": "The bakery credited with inventing anpan, the sweet bean bun, in business since 1869; flagship at Ginza 4-chome.",
+   "price_ja": "1個 200〜300円程度",
+   "price_en": "About ¥200–300 each"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "伊東屋の文房具",
+   "name_en": "Stationery at Itoya",
+   "desc_ja": "1904年創業の文房具店。本店には和紙・万年筆・便箋が階ごとにそろい、旅の記念品探しに向いています。",
+   "desc_en": "A stationer since 1904; the flagship has a floor each for washi paper, fountain pens and letter sets — great for souvenirs."
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "デパ地下の手土産",
+   "name_en": "Department-store food gifts",
+   "desc_ja": "老舗の和菓子やせんべいを、個包装の詰め合わせで買えます。日持ちするものが多く、持ち帰りに向いています。",
+   "desc_en": "Boxes of individually wrapped wagashi and rice crackers from long-established makers — most keep well for the trip home.",
+   "price_ja": "1箱 1,000〜3,000円程度",
+   "price_en": "About ¥1,000–3,000 a box"
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1500,
+   5000
+  ],
+  "dinner": [
+   5000,
+   20000
+  ],
+  "drink": [
+   800,
+   2000
+  ],
+  "cafe": [
+   800,
+   1800
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 29,
+    "fare": 590,
+    "how_ja": "京急線・都営浅草線の直通で東銀座へ（乗り換えなし、約29分・590円）",
+    "how_en": "Keikyu through-train on the Toei Asakusa Line to Higashi-Ginza (no change, about 29 min, ¥590)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-2861"
+    ]
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 87,
+    "fare": 1220,
+    "how_ja": "京成線・都営浅草線の直通で東銀座へ（乗り換えなし、約1時間27分・1,220円）。乗り換えありの速い経路は約1時間8分",
+    "how_en": "Keisei through-train on the Toei Asakusa Line to Higashi-Ginza (no change, about 1 h 27 min, ¥1,220); faster routes with a change take about 1 h 8 min",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2692/st-2861"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 2,
+    "fare": 180,
+    "how_ja": "丸ノ内線で1駅（約2分・180円）。歩いても約15分",
+    "how_en": "One stop on the Marunouchi Line (about 2 min, ¥180), or about 15 min on foot",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-1996"
+    ]
+   }
+  ],
+  "walk_ja": "平らで碁盤の目の街なので、歩いて回れます。銀座・東銀座・有楽町の駅は地下通路でつながっています。",
+  "walk_en": "Flat and laid out in a grid, so it's easy on foot. Ginza, Higashi-Ginza and Yurakucho stations are linked underground."
+ },
+ "from_here": [
+  {
+   "to_ja": "東京駅",
+   "to_en": "Tokyo Station",
+   "min": 3,
+   "how_ja": "丸ノ内線",
+   "how_en": "Marunouchi Line",
+   "area": "tokyo-station"
+  },
+  {
+   "to_ja": "六本木",
+   "to_en": "Roppongi",
+   "min": 10,
+   "how_ja": "日比谷線（乗り換えなし）",
+   "how_en": "Hibiya Line, no change",
+   "area": "roppongi"
+  },
+  {
+   "to_ja": "渋谷",
+   "to_en": "Shibuya",
+   "min": 16,
+   "how_ja": "銀座線（乗り換えなし）",
+   "how_en": "Ginza Line, no change",
+   "area": "shibuya"
+  },
+  {
+   "to_ja": "浅草",
+   "to_en": "Asakusa",
+   "min": 18,
+   "how_ja": "銀座線（乗り換えなし）",
+   "how_en": "Ginza Line, no change",
+   "area": "asakusa"
+  }
+ ],
+ "local_take_ja": "地元の人はデパ地下で総菜や手土産を買い、夜は有楽町の高架下で気軽に飲みます。週末は歩行者天国の時間に合わせて出かけます。",
+ "local_take_en": "Locals pick up food and gifts in the depachika, then have a casual drink under the Yurakucho railway arches. On weekends they time their shopping for the car-free hours.",
+ "good_to_know_ja": [
+  "日曜日は休む飲食店があります（特に裏通りの個人店）",
+  "夜の鮨の名店は、多くが予約制です"
+ ],
+ "good_to_know_en": [
+  "Some restaurants, especially small independents, close on Sundays",
+  "Well-known sushi counters usually require dinner reservations"
+ ],
+ "sources": [
+  "https://www.ginza.jp/?p=19921",
+  "https://www.keishicho.metro.tokyo.lg.jp/kotsu/doro/hoko.html",
+  "https://biz.heraldcorp.com/article/10978134",
+  "https://www.gotokyo.org/en/story/guide/tsukijioutermarket/index.html",
+  "https://www.nippon.com/en/guide-to-japan/gu900170/"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

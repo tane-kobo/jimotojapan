@@ -1,8 +1,8 @@
 {
  "tagline_ja": "小倉城と旦過市場の城下町。焼うどん発祥の店、ぬか炊き、練乳パンのシロヤ、7月の小倉祇園太鼓",
  "tagline_en": "Castle-and-market Kitakyushu: Kokura Castle, Tanga Market, the birthplace of yaki-udon, sardines simmered in rice-bran paste, Shiroya's condensed-milk buns and the July Gion drums",
- "intro_ja": "小倉は北九州市の中心、山陽新幹線で博多から約16分の城下町です。小倉城の周りに商店街が広がり、紫川沿いの旦過市場は「北九州の台所」。1945年に鳥町食道街の「だるま堂」で生まれたとされる焼うどん、イワシやサバをぬか床で炊く郷土料理「ぬか炊き」が名物です。",
- "intro_en": "Kokura, the centre of Kitakyushu, is a castle town about 16 min from Hakata by Sanyo Shinkansen. Shopping arcades spread around Kokura Castle, and Tanga Market on the Murasaki River is 'Kitakyushu's kitchen'. Local dishes include yaki-udon, said to have been born at Darumado in the Torimachi food alley in 1945, and nukadaki, sardines or mackerel simmered with rice-bran paste.",
+ "intro_ja": "小倉は北九州市の中心、山陽新幹線で博多から約16分の城下町です。小倉城の周りに商店街が広がり、紫川沿いの旦過市場は「北九州の台所」。1945年に「だるま堂」で生まれたとされる焼うどん、イワシやサバをぬか床で炊く郷土料理「ぬか炊き」が名物です。",
+ "intro_en": "Kokura, the centre of Kitakyushu, is a castle town about 16 min from Hakata by Sanyo Shinkansen. Shopping arcades spread around Kokura Castle, and Tanga Market on the Murasaki River is 'Kitakyushu's kitchen'. Local dishes include yaki-udon, said to have been born at Darumado in 1945, and nukadaki, sardines or mackerel simmered with rice-bran paste.",
  "known_for": [
   "food",
   "heritage",
@@ -17,11 +17,11 @@
  },
  "stay_if_ja": [
   "門司港・下関と組み合わせて北九州を回る場合",
-  "夜の魚町・鳥町の飲食店を使う場合"
+  "夜の魚町の飲食店を使う場合"
  ],
  "stay_if_en": [
   "Basing yourself for Mojiko and Shimonoseki",
-  "Eating out in the Uomachi and Torimachi alleys at night"
+  "Eating out in the Uomachi alleys at night"
  ],
  "skip_if_ja": [
   "古い町並みを歩く目的の場合：中心部は商業地です"
@@ -77,23 +77,28 @@
   },
   {
    "id": "torimachi",
-   "name_ja": "鳥町食道街",
-   "name_en": "Torimachi Shokudogai",
-   "type": "food",
-   "desc_ja": "魚町の路地の飲食店街。焼うどん発祥とされる「だるま堂」があります。",
-   "desc_en": "A food alley in Uomachi, home to Darumado, credited with inventing yaki-udon.",
-   "mins": 45,
-   "cost_ja": "店ごと",
-   "cost_en": "Per shop",
-   "fee": 800,
-   "when_ja": "昼〜夜",
-   "when_en": "Lunch to evening",
+   "name_ja": "旧鳥町食道街（魚町みらい広場）",
+   "name_en": "Former Torimachi Shokudogai (Uomachi Mirai Hiroba)",
+   "type": "sight",
+   "desc_ja": "焼うどん発祥とされる「だるま堂」などがあった路地の飲食店街。2024年1月3日の火災で約35店が焼失し、跡地は2025年5月からイベントの場「魚町みらい広場」として暫定利用されています。だるま堂は2024年4月26日に小倉井筒屋6階で営業を再開しました。",
+   "desc_en": "The food alley that was home to Darumado, credited with inventing yaki-udon. A fire on 3 January 2024 destroyed about 35 shops; since May 2025 the site has been used as an interim event space, Uomachi Mirai Hiroba. Darumado reopened on 26 April 2024 on the 6th floor of the Kokura Izutsuya department store.",
+   "mins": 15,
+   "cost_ja": "無料（催しによる）",
+   "cost_en": "Free (events vary)",
+   "fee": 0,
+   "when_ja": "催しのある日",
+   "when_en": "On event days",
    "book": "no",
    "tags": [],
-   "commons_query": "Uomachi Kokura",
-   "wikipedia_en": "Kokura",
    "lat": 33.8842,
-   "lon": 130.8806
+   "lon": 130.8806,
+   "src": [
+    "https://news.tnc.co.jp/news/articles/NID2024010419996",
+    "https://ssl.city.kitakyushu.lg.jp/files/001220342.pdf",
+    "https://news.tnc.co.jp/news/articles/NID2024020520282",
+    "https://mrs.living.jp/fukuoka/fo_newopen/reporter/5666014",
+    "https://sasatto.jp/article/special/gourmet/entry-6872.html"
+   ]
   }
  ],
  "half_day": [
@@ -119,8 +124,8 @@
    700
   ]
  },
- "local_take_ja": "小倉駅から南へ魚町銀天街を歩くと、鳥町食道街、旦過市場、小倉城がおおむね徒歩15分圏に収まります。シロヤのサニーパンは売り切れ次第終了のため、駅前で先に買う順序が確実です。",
- "local_take_en": "Walking south from Kokura Station along the Uomachi Gintengai arcade, Torimachi, Tanga Market and the castle all fall within about 15 min; Shiroya's Sunny Pan sells out, so buy it at the station first.",
+ "local_take_ja": "小倉駅から南へ魚町銀天街を歩くと、旦過市場、小倉城がおおむね徒歩15分圏に収まります。シロヤのサニーパンは売り切れ次第終了のため、駅前で先に買う順序が確実です。",
+ "local_take_en": "Walking south from Kokura Station along the Uomachi Gintengai arcade, Tanga Market and the castle fall within about 15 min; Shiroya's Sunny Pan sells out, so buy it at the station first.",
  "good_to_know_ja": [
   "旦過市場には北九州モノレール「旦過」駅が隣接",
   "小倉城の開館時間は季節で異なり、掲載にも差があります（公式で確認）"
@@ -137,7 +142,12 @@
   "https://www.walkerplus.com/article/133640",
   "https://www.walkerplus.com/article/118480/",
   "https://www.gltjp.com/ja/directory/item/16673/",
-  "https://www.pref.fukuoka.lg.jp/press-release/kokuragion-2026.html"
+  "https://www.pref.fukuoka.lg.jp/press-release/kokuragion-2026.html",
+  "https://news.tnc.co.jp/news/articles/NID2024010419996",
+  "https://ssl.city.kitakyushu.lg.jp/files/001220342.pdf",
+  "https://news.tnc.co.jp/news/articles/NID2024020520282",
+  "https://mrs.living.jp/fukuoka/fo_newopen/reporter/5666014",
+  "https://sasatto.jp/article/special/gourmet/entry-6872.html"
  ],
  "checked": "2026-12-30",
  "status": "verified"

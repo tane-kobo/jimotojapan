@@ -50,7 +50,12 @@
    "commons_query": "Mameda-machi Hita",
    "wikipedia_en": "Hita, Ōita",
    "lat": 33.3268,
-   "lon": 130.9359
+   "lon": 130.9359,
+   "walk_min": 15,
+   "walk_src": [
+    "https://www.mapple.net/article/14241/",
+    "https://rurubu.jp/andmore/spot/80040689"
+   ]
   },
   {
    "id": "ukai",

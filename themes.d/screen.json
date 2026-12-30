@@ -1,0 +1,337 @@
+{
+ "id": "screen",
+ "group": "screen",
+ "checked": "2026-12-30",
+ "name_ja": "映画・ドラマ・アニメの舞台（ロケ地・聖地巡礼）",
+ "name_en": "Film, TV & anime locations in Japan",
+ "short_en": "Film & Anime Locations",
+ "sub_ja": "『ラスト サムライ』の山寺、『ロスト・イン・トランスレーション』のホテルのバー、『PERFECT DAYS』の渋谷の公共トイレ、『君の名は。』の階段。撮影した場所と、モデルになった場所を分けて載せます",
+ "sub_en": "The mountain temple in The Last Samurai, the hotel bar in Lost in Translation, the Shibuya toilets of Perfect Days and the Your Name. stairs — with filmed-here and inspired-by kept apart",
+ "intro_ja": [
+  "各カードに、作品との関係を「撮影地」（実際にそこで撮った）、「舞台のモデル」（作品の場面のもとになった）、「着想のもと」（参考にされた）のどれかで示します。作品の公式・自治体・観光庁などの資料で確かめられたものだけを載せています。",
+  "日本が舞台でも、日本で撮っていない作品があります。ドラマ『SHOGUN 将軍』（2024年）は主にカナダのブリティッシュコロンビア州で撮影され、映画『ブレット・トレイン』（2022年）は大半がロサンゼルスのソニーのスタジオで撮影されたと報じられています。どちらも日本に「撮影地」はありません。",
+  "このページには作品の場面写真・ポスターは載せていません（著作権のため）。作品名は公開時の題名のままです。"
+ ],
+ "intro_en": [
+  "Each card states the link to the work: filmed here (shot on location), setting model (the place a scene was based on) or inspiration (cited as a reference). Only links confirmed by official, municipal or Japan Tourism Agency material, or major press, are listed.",
+  "Some stories set in Japan were not filmed in Japan. The 2024 series Shōgun was shot mainly in British Columbia, Canada, and most of Bullet Train (2022) was filmed on a Sony soundstage in Los Angeles, according to production accounts. Neither has a filming location in Japan to visit.",
+  "No film stills or posters are reproduced here (copyright). Titles are given as released."
+ ],
+ "rules_ja": [
+  "ロケ地の多くは人が暮らし、働き、祈る場所です。住宅・私道・敷地に入らない、玄関や窓を撮らない、住民や参拝者を断りなく撮らない。",
+  "踏切・車道・線路で立ち止まらない。撮影は歩道の端から、短く。",
+  "寺社では参拝が先です。撮影禁止の掲示に従い、三脚・自撮り棒の禁止の場所もあります。",
+  "ごみは持ち帰ります。混む時間（休日の昼）を避けると、住民の迷惑も待ち時間も減ります。"
+ ],
+ "rules_en": [
+  "Most locations are places where people live, work and pray. Stay out of homes, private lanes and grounds; do not photograph doors or windows, or residents and worshippers without asking.",
+  "Never stop on level crossings, roads or tracks; shoot briefly from the edge of the pavement.",
+  "At temples and shrines, worship comes first. Follow no-photography signs; some ban tripods and selfie sticks.",
+  "Take your rubbish with you. Avoiding weekend middays helps residents and shortens your wait."
+ ],
+ "src": [
+  "https://slashfilm.com/1720534/where-fx-shogun-filmed-locations-explained",
+  "https://readysteadycut.com/2024/02/28/shogun-filming-locations",
+  "https://www.motionpictures.org/2022/08/bullet-train-director-david-leitch-on-his-breathless-brad-pitt-led-action-comedy/",
+  "https://www.postmagazine.com/Publications/Post-Magazine/2022/July-August-2022/Directors-Chair-I-Bullet-Train-I-s-David-Leitch.aspx"
+ ],
+ "spots": [
+  {
+   "id": "engyoji",
+   "name_ja": "書寫山圓教寺（三之堂・十地院）",
+   "name_en": "Engyōji on Mt Shosha (Mitsunodō and Jūjiin)",
+   "pref_ja": "兵庫県姫路市",
+   "pref_en": "Himeji, Hyogo",
+   "kind_ja": "撮影地・山寺",
+   "kind_en": "Filmed here · Mountain temple",
+   "area": "himeji",
+   "works": [
+    {
+     "ja": "ラスト サムライ",
+     "en": "The Last Samurai",
+     "year": 2003,
+     "kind": "film",
+     "rel": "filmed"
+    }
+   ],
+   "what_ja": "966年に性空上人が開いた天台宗の山寺。大講堂・食堂・常行堂の3つの堂がコの字に並ぶ「三之堂」が中心です。",
+   "what_en": "A Tendai mountain temple founded in 966 by the monk Shōkū. Its heart is the Mitsunodō, three halls — the Daikōdō, Jikidō and Jōgyōdō — set around a white-gravel court.",
+   "why_ja": "映画『ラスト サムライ』の多くの場面が三之堂の周りで撮影され、トム・クルーズと渡辺謙があいさつを交わす場面は常行堂で撮られました。塔頭の十地院は撮影の合間の休憩所に使われ、寺の人は「トムの家」と呼んだと、観光庁の多言語解説にあります。",
+   "why_en": "Many scenes of The Last Samurai were shot around the Mitsunodō; the greeting between Tom Cruise and Ken Watanabe was filmed at the Jōgyōdō. The Jūjiin subtemple served as Cruise's rest house between takes, nicknamed 'Tom's house' by the temple, according to the Japan Tourism Agency's multilingual interpretive text.",
+   "how_ja": "姫路駅からバスで書写山ロープウェイの山麓駅へ。ロープウェイで山上へ上がり、山上駅から摩尼殿まで歩いて約15〜20分。三之堂は摩尼殿のさらに奥です。",
+   "how_en": "Bus from Himeji Station to the Mt Shosha Ropeway; ride up, then walk about 15–20 minutes from the top station to the Maniden hall. The Mitsunodō lies beyond it.",
+   "when_ja": "通年。紅葉は11月。ロープウェイと拝観の時間は季節で変わるため公式で確認。",
+   "when_en": "All year; autumn colour in November. Ropeway and temple hours vary by season — check official pages.",
+   "cost_ja": "ロープウェイ（往復）と志納金が必要。金額は公式で確認。",
+   "cost_en": "Ropeway return fare plus temple admission; check current prices officially.",
+   "caution_ja": "山道に段差があり、歩きやすい靴で。堂内は撮影できない所があります。",
+   "caution_en": "Uneven mountain paths — wear good shoes. Photography is not allowed inside some halls.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01599.html",
+    "https://www.mlit.go.jp/tagengo-db/common/001557694.pdf",
+    "https://www.mlit.go.jp/tagengo-db/common/001557687.pdf",
+    "https://livejapan.com/ja/in-kansai/in-pref-hyogo/in-hyogo-suburbs/article-a2000302"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "park-hyatt",
+   "name_ja": "パーク ハイアット 東京のニューヨーク バー",
+   "name_en": "New York Bar, Park Hyatt Tokyo",
+   "pref_ja": "東京都新宿区",
+   "pref_en": "Shinjuku, Tokyo",
+   "kind_ja": "撮影地・ホテルのバー",
+   "kind_en": "Filmed here · Hotel bar",
+   "area": "shinjuku",
+   "works": [
+    {
+     "ja": "ロスト・イン・トランスレーション",
+     "en": "Lost in Translation",
+     "year": 2003,
+     "kind": "film",
+     "rel": "filmed"
+    }
+   ],
+   "what_ja": "西新宿・新宿パークタワーの上層階にあるホテルのバー。ソフィア・コッポラ監督の映画で主人公たちが過ごすホテルとして撮影されました。",
+   "what_en": "The bar high up in the Park Hyatt Tokyo in Nishi-Shinjuku, filmed as the hotel where the two leads of Sofia Coppola's film meet.",
+   "why_ja": "ホテルは2024年5月から約19か月の改装で休業し、2025年12月9日に再開しました。ニューヨーク グリル＆バーは作り替えず、もとの内装を修復したと報じられています。映画の名を付けたカクテルも続いています。",
+   "why_en": "The hotel closed in May 2024 for a roughly 19-month renovation and reopened on 9 December 2025. Reports say the New York Grill & Bar was restored rather than redesigned, and its Lost in Translation cocktail remains on the menu.",
+   "how_ja": "新宿駅西口・南口から西新宿の新宿パークタワーへ。ホテルの入口からエレベーターで上がります。",
+   "how_en": "From Shinjuku Station's west or south side to Shinjuku Park Tower in Nishi-Shinjuku, then up by the hotel lifts.",
+   "when_ja": "夜。営業時間・服装の決まり・チャージは公式で確認。",
+   "when_en": "Evenings; check hours, dress code and cover charge on the official site.",
+   "cost_ja": "ホテルのバーの料金。チャージがかかる時間帯があります（公式で確認）。",
+   "cost_en": "Hotel-bar prices; a cover charge may apply at some hours (check officially).",
+   "caution_ja": "宿泊客が過ごす場所です。客の撮影は控えます。",
+   "caution_en": "A working hotel bar — do not photograph other guests.",
+   "src": [
+    "https://www.hospitalitynet.org/announcement/41013295/park-hyatt-tokyo-reopening-on-december-9-2025-a-timeless-classic-refined",
+    "https://www.hospitalitynet.org/announcement/41013738/park-hyatt-tokyo-reopens-after-landmark-restoration-redefining-luxury-above-shinjuku",
+    "https://www.afar.com/magazine/park-hyatt-tokyo-sets-reopening-date-reservations-now-open"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "tokyo-toilet",
+   "name_ja": "THE TOKYO TOILET（渋谷区の公共トイレ17か所）",
+   "name_en": "The Tokyo Toilet (17 public toilets in Shibuya)",
+   "pref_ja": "東京都渋谷区",
+   "pref_en": "Shibuya, Tokyo",
+   "kind_ja": "撮影地・建築",
+   "kind_en": "Filmed here · Architecture",
+   "area": "shibuya",
+   "works": [
+    {
+     "ja": "PERFECT DAYS",
+     "en": "Perfect Days",
+     "year": 2023,
+     "kind": "film",
+     "rel": "filmed"
+    }
+   ],
+   "what_ja": "日本財団と渋谷区が進めた、16人の建築家・デザイナーによる17か所の公共トイレ。ヴィム・ヴェンダース監督の映画は、役所広司が演じるトイレ清掃員・平山の日々を描きます。",
+   "what_en": "Seventeen public toilets in Shibuya by 16 architects and designers, a project backed by the Nippon Foundation and Shibuya Ward. Wim Wenders' film follows Hirayama, a toilet cleaner played by Kōji Yakusho.",
+   "why_ja": "映画は隈研吾の鍋島松濤公園のトイレで始まり、安藤忠雄の神宮通公園のトイレなども登場します。撮影は手持ちカメラで16〜17日ほどでした。",
+   "why_en": "The film opens at Kengo Kuma's toilet 'village' in Nabeshima Shōtō Park and features Tadao Ando's Jingū-dōri Park toilet among others; it was shot handheld in about 16–17 days.",
+   "how_ja": "渋谷区内に点在（渋谷・原宿・恵比寿・代々木・笹塚など）。神宮通公園は渋谷駅と原宿駅の間です。",
+   "how_en": "Spread across Shibuya Ward (Shibuya, Harajuku, Ebisu, Yoyogi, Sasazuka and more); Jingū-dōri Park lies between Shibuya and Harajuku stations.",
+   "when_ja": "公共トイレとして使われています。",
+   "when_en": "In everyday use as public toilets.",
+   "cost_ja": "無料。",
+   "cost_en": "Free.",
+   "caution_ja": "使っている人を撮らない、入口をふさがない。中の撮影は控えます。",
+   "caution_en": "Never photograph users or block entrances; avoid filming inside.",
+   "src": [
+    "https://www.nippon.com/en/japan-topics/c030250/wim-wenders-and-yakusho-koji-take-film-to-the-toilet-with-perfect-days.html",
+    "https://www.designboom.com/architecture/wim-wenders-film-takes-tokyo-toilets-tadao-ando-shigeru-ban-silver-screen-perfect-days-01-16-2024/",
+    "https://www.dezeen.com/2024/03/08/tokyo-toilets-wim-wenders-perfect-days/",
+    "https://www.criterion.com/current/posts/8536-perfect-days-where-the-light-comes-through"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "tomonoura",
+   "name_ja": "鞆の浦",
+   "name_en": "Tomonoura",
+   "pref_ja": "広島県福山市",
+   "pref_en": "Fukuyama, Hiroshima",
+   "kind_ja": "撮影地・港町",
+   "kind_en": "Filmed here · Port town",
+   "area": "fukuyama",
+   "works": [
+    {
+     "ja": "ウルヴァリン：SAMURAI",
+     "en": "The Wolverine",
+     "year": 2013,
+     "kind": "film",
+     "rel": "filmed"
+    }
+   ],
+   "what_ja": "瀬戸内海の潮待ちの港として栄えた町。江戸時代の港の施設と町並みが残ります。",
+   "what_en": "A Seto Inland Sea port where ships once waited for the tide, with Edo-period harbour structures and streets intact.",
+   "why_ja": "日本政府観光局（JNTO）は、マーベル映画『ウルヴァリン：SAMURAI』の撮影地として、またスタジオジブリ『崖の上のポニョ』に関わる町として紹介しています。",
+   "why_en": "JNTO describes it as a filming location of Marvel's The Wolverine and a town associated with Studio Ghibli's Ponyo.",
+   "how_ja": "JR福山駅からバスで鞆の浦へ。",
+   "how_en": "Bus from JR Fukuyama Station to Tomonoura.",
+   "when_ja": "通年。",
+   "when_en": "All year.",
+   "cost_ja": "町歩きは無料。施設ごとに入館料。",
+   "cost_en": "Free to walk; individual sites charge admission.",
+   "caution_ja": "人の暮らす古い町並みです。路地は狭く、民家の前で立ち止まらない。",
+   "caution_en": "A lived-in old town with narrow lanes; do not linger outside homes.",
+   "src": [
+    "https://www.japan.travel/tw/spot/875/",
+    "https://www.pref.hiroshima.lg.jp/lab/topics/20211018/01/",
+    "https://www.mlit.go.jp/tagengo-db/R1-00573.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "akime",
+   "name_ja": "坊津町秋目（『007は二度死ぬ』の記念碑）",
+   "name_en": "Akime, Bōnotsu (You Only Live Twice monument)",
+   "pref_ja": "鹿児島県南さつま市",
+   "pref_en": "Minamisatsuma, Kagoshima",
+   "kind_ja": "撮影地・漁村",
+   "kind_en": "Filmed here · Fishing village",
+   "area": "kagoshima",
+   "works": [
+    {
+     "ja": "007は二度死ぬ",
+     "en": "You Only Live Twice",
+     "year": 1967,
+     "kind": "film",
+     "rel": "filmed"
+    }
+   ],
+   "what_ja": "薩摩半島の南西の小さな漁港の集落。1967年のボンド映画の撮影地です。",
+   "what_en": "A small fishing hamlet on the south-west of the Satsuma Peninsula, used as a location for the 1967 Bond film.",
+   "why_ja": "1990年に建てられた記念碑に、製作者アルバート・R・ブロッコリの英文の証明と署名、ショーン・コネリーと丹波哲郎の署名が刻まれています。碑は鑑真記念館の近くで、秋目漁港を見下ろします。",
+   "why_en": "A monument erected in 1990 carries producer Albert R. Broccoli's English testimony and signature with the signatures of Sean Connery and Tetsurō Tanba. It stands near the Ganjin Memorial Hall, overlooking Akime fishing port.",
+   "how_ja": "鹿児島市から遠く、公共交通は本数が限られます。行き方は南さつま市の観光案内で確かめます。",
+   "how_en": "Remote from Kagoshima city with limited public transport; check routes with Minamisatsuma's tourism office.",
+   "when_ja": "通年。",
+   "when_en": "All year.",
+   "cost_ja": "無料（碑）。",
+   "cost_en": "Free (monument).",
+   "caution_ja": "漁港は仕事の場です。作業の邪魔をしない、私有地に車を止めない。",
+   "caution_en": "The harbour is a workplace — keep clear of fishing work and do not park on private land.",
+   "src": [
+    "https://matcha-jp.com/jp/place-master/12190",
+    "https://toyokeizai.net/articles/-/863312?display=b"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "gonpachi",
+   "name_ja": "権八 西麻布",
+   "name_en": "Gonpachi Nishi-Azabu",
+   "pref_ja": "東京都港区",
+   "pref_en": "Minato, Tokyo",
+   "kind_ja": "着想のもと・居酒屋",
+   "kind_en": "Inspiration · Izakaya",
+   "area": "roppongi",
+   "works": [
+    {
+     "ja": "キル・ビル",
+     "en": "Kill Bill: Volume 1",
+     "year": 2003,
+     "kind": "film",
+     "rel": "inspired"
+    }
+   ],
+   "what_ja": "西麻布交差点のそばの、そば・串焼き・天ぷらの大きな和食店。",
+   "what_en": "A large Japanese restaurant serving soba, skewers and tempura beside the Nishi-Azabu crossing.",
+   "why_ja": "店の案内では、タランティーノ監督『キル・ビル』の場面のモデルになったと紹介しています。撮影がこの店で行われたわけではありません。",
+   "why_en": "The restaurant states that it served as a model for a scene in Tarantino's Kill Bill; the film was not shot here.",
+   "how_ja": "六本木駅・乃木坂駅から歩いて約10分。",
+   "how_en": "About 10 minutes on foot from Roppongi or Nogizaka stations.",
+   "when_ja": "夜遅くまで営業（時間は公式で確認）。",
+   "when_en": "Open late (check hours officially).",
+   "cost_ja": "居酒屋の価格帯。",
+   "cost_en": "Izakaya prices.",
+   "book_ja": "席が埋まりやすく、予約を勧める案内があります。",
+   "book_en": "Often full; booking is advised.",
+   "caution_ja": "食事の店です。見学だけの入店はしません。",
+   "caution_en": "A restaurant — do not walk in just to look around.",
+   "src": [
+    "https://gonpachi.jp/nishi-azabu",
+    "https://www.fun-japan.jp/jp/articles/8619"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "suga-jinja",
+   "name_ja": "須賀神社の男坂（四谷）",
+   "name_en": "Suga Shrine stairs, Yotsuya",
+   "pref_ja": "東京都新宿区",
+   "pref_en": "Shinjuku, Tokyo",
+   "kind_ja": "舞台のモデル・神社",
+   "kind_en": "Setting model · Shrine",
+   "area": "shinjuku",
+   "works": [
+    {
+     "ja": "君の名は。",
+     "en": "Your Name.",
+     "year": 2016,
+     "kind": "anime",
+     "rel": "model"
+    }
+   ],
+   "what_ja": "四谷の総鎮守・須賀神社の参道の石段。",
+   "what_en": "The stone stairway leading to Suga Shrine, Yotsuya's guardian shrine.",
+   "why_ja": "新海誠監督のアニメ映画のラストシーンの階段のモデルとして知られています。",
+   "why_en": "Known as the model for the stairway in the final scene of Makoto Shinkai's animated film.",
+   "how_ja": "東京メトロ丸ノ内線 四谷三丁目駅から歩いて約8分。",
+   "how_en": "About 8 minutes on foot from Yotsuya-sanchōme Station (Tokyo Metro Marunouchi Line).",
+   "when_ja": "通年。住宅地の中なので、朝夕の静かな時間に短く。",
+   "when_en": "All year; it sits in a residential area, so keep visits short and quiet.",
+   "cost_ja": "無料。",
+   "cost_en": "Free.",
+   "caution_ja": "階段は参拝と生活の道です。座り込まない、通る人を止めない、住宅を撮らない。",
+   "caution_en": "The stairs are a route for worshippers and residents — do not sit on them, block people or photograph houses.",
+   "src": [
+    "https://www.knt.co.jp/meito/sp/kiminonaha/",
+    "https://travel.navitime.com/ja/area/jp/guide/NTJarticle0021/"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "id": "kamakurakokomae",
+   "name_ja": "江ノ電 鎌倉高校前駅そばの踏切",
+   "name_en": "Level crossing by Kamakura-Kōkōmae Station (Enoden)",
+   "pref_ja": "神奈川県鎌倉市",
+   "pref_en": "Kamakura, Kanagawa",
+   "kind_ja": "舞台のモデル・踏切",
+   "kind_en": "Setting model · Level crossing",
+   "area": "kamakura",
+   "works": [
+    {
+     "ja": "SLAM DUNK",
+     "en": "Slam Dunk",
+     "year": 1993,
+     "kind": "anime",
+     "rel": "model"
+    }
+   ],
+   "what_ja": "海沿いを走る江ノ島電鉄の踏切。漫画・アニメ『SLAM DUNK』に描かれた踏切として、海外の旅行者が多く集まります。",
+   "what_en": "A seaside level crossing on the Enoshima Electric Railway, widely visited by overseas fans as the crossing drawn in the Slam Dunk manga and anime.",
+   "why_ja": "鎌倉市は2017年4月から土日祝とゴールデンウィークに警備員を置き、2025年9月には約18mの撮影エリアとごみ箱を置く実験をしました。注意の看板は英語・中国語などでも出ています。",
+   "why_en": "Kamakura City has posted guards on weekends, holidays and Golden Week since April 2017, and in September 2025 trialled an 18-metre photo area with bins. Warning signs are in English, Chinese and other languages.",
+   "how_ja": "江ノ電 鎌倉高校前駅のすぐそば。",
+   "how_en": "Next to Kamakura-Kōkōmae Station on the Enoden line.",
+   "when_ja": "休日の昼は特に混みます。平日の朝が比較的すいています。",
+   "when_en": "Weekend middays are busiest; weekday mornings are quieter.",
+   "cost_ja": "無料。",
+   "cost_en": "Free.",
+   "caution_ja": "車道に出て撮らない、線路に近づかない。住宅への立ち入り・ポイ捨てが問題になっています。",
+   "caution_en": "Do not step into the road for photos or approach the tracks; trespassing and littering have been reported as problems.",
+   "src": [
+    "https://www.kanaloco.jp/news/government/article-988191.html",
+    "https://www.kanaloco.jp/news/government/article-1207658.html",
+    "https://www.bengo4.com/c_18/n_19379/"
+   ],
+   "checked": "2026-12-30"
+  }
+ ]
+}

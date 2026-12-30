@@ -29,10 +29,12 @@
    ]
   },
   "kuncho": {
-   "tip_ja": "所在地は豆田町6-31、JR日田駅から徒歩約20分。",
-   "tip_en": "6-31 Mameda-machi, about 20 min on foot from JR Hita.",
+   "tip_ja": "JR日田駅から徒歩約20分（マップルの掲載）。入館無料、9:00〜16:30。",
+   "tip_en": "About 20 min on foot from JR Hita (per Mapple); free entry, 9:00–16:30.",
    "src": [
-    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html"
+    "https://www.ana.co.jp/ja/jp/japan-travel-planner/oita/0000032.html",
+    "https://www.mapple.net/article/14241/",
+    "https://rurubu.jp/andmore/spot/80040716"
    ]
   }
  },

@@ -1,0 +1,67 @@
+{
+ "id": "access",
+ "kind": "who",
+ "order": 3,
+ "icon": "wheelchair",
+ "profile": {"needs": ["step"]},
+ "name_ja": "車いす・ベビーカーで行く",
+ "name_en": "Travelling by wheelchair or with a stroller",
+ "short_ja": "車いす・ベビーカー",
+ "short_en": "Wheelchair & stroller",
+ "lead_ja": "新幹線の車いす席はネットで予約できます（東海道・山陽・九州新幹線はスマートEX、東日本の新幹線はえきねっと）。駅ではスロープの手伝いを頼めます。",
+ "lead_en": "Shinkansen wheelchair spaces can be booked online (SmartEX for the Tokaido, Sanyo and Kyushu lines; Ekinet for JR East lines), and station staff will set up a boarding ramp.",
+ "for_ja": "車いすを使う人とその同行者、ベビーカーで移動する家族",
+ "for_en": "Wheelchair users and their companions, and families with strollers",
+ "first": [
+  {"ja": "新幹線の車いす席をネットで予約する", "en": "Book a Shinkansen wheelchair space online", "href": "#rail"},
+  {"ja": "車いすのまま乗れるタクシー（UDタクシー）を知っておく", "en": "Know the wheelchair-accessible UD taxis", "href": "#taxi"},
+  {"ja": "宿の車いす用の部屋は予約の前に確かめる", "en": "Confirm an accessible room before booking", "href": "#stay"}
+ ],
+ "sections": [
+  {"id": "rail", "h_ja": "新幹線と特急", "h_en": "Shinkansen and limited expresses", "items": [
+   {"h_ja": "東海道・山陽・九州新幹線（スマートEX）", "h_en": "Tokaido, Sanyo, Kyushu Shinkansen (SmartEX)",
+    "ja": "スマートEXで車いす対応の席を予約できます。16両編成では11号車で、「車いすスペース（移乗席あり）」「車いすスペース（移乗席なし）」「付添席」の3種類を、種類ごとに予約します。発売は乗車日の1か月前の10時からです。",
+    "en": "SmartEX sells wheelchair spaces: on 16-car trains they are in car 11, in three types (space with transfer seat, space without seat, companion seat), each booked separately. Sales open at 10:00 one month before travel.",
+    "links": [{"ja": "車いす対応座席の予約（スマートEX）", "en": "Wheelchair seats on SmartEX", "url": "https://smart-ex.jp/reservation/reserve_smart/wheelchair/"}],
+    "src": ["https://smart-ex.jp/reservation/reserve_smart/wheelchair/"]},
+   {"h_ja": "東日本・北陸の新幹線（えきねっと）とJR西日本", "h_en": "JR East and Hokuriku lines (Ekinet), JR West",
+    "ja": "東北・北海道・上越・北陸・山形・秋田新幹線の車いす対応席は、2024年から「えきねっと」でも予約できるようになりました（一部の駅だけ）。座席には、1席分空いていて車いすを固定する「移乗席あり」と、座席がなく車いすのまま乗る「移乗席なし」があります。電話で頼むと、乗る日・区間・列車・付き添いの有無・電動か手動かを聞かれます。",
+    "en": "Since 2024, wheelchair spaces on the Tohoku, Hokkaido, Joetsu, Hokuriku, Yamagata and Akita Shinkansen can also be booked on Ekinet (from some stations only). Spaces come with a transfer seat or as an open space to stay in the wheelchair. Booking by phone, you'll be asked the date, route, train, whether a companion travels and whether the chair is powered or manual.",
+    "links": [{"ja": "車いすをご利用のお客さま（JR西日本）", "en": "Wheelchair users (JR West, Japanese)", "url": "https://www.jr-odekake.net/railroad/service/barrierfree/wheelchair/index.html"},
+              {"ja": "歩行の不自由な方へ（JR東日本）", "en": "Limited mobility (JR East, Japanese)", "url": "https://www.jreast.co.jp/equipment/equipment_1/wheelchair/index.html"}],
+    "src": ["https://www.itmedia.co.jp/mobile/articles/2402/20/news187.html", "https://www.jr-odekake.net/railroad/service/barrierfree/wheelchair/index.html"]},
+   {"h_ja": "電動車いすの大きさ", "h_en": "Powered wheelchair size",
+    "ja": "JR西日本では、電動車いすで乗れるのはホームから客室に直接乗り降りできる普通列車などで、大きさは長さ・高さ120cm、幅70cmほどが目安です。係員が乗り降りの渡り板を置きます。",
+    "en": "On JR West, powered wheelchairs can use trains you can roll onto straight from the platform (such as local trains); a guide size is about 120 cm long and high and 70 cm wide. Staff place a boarding ramp.",
+    "links": [{"ja": "電動車いす（JR西日本）", "en": "Powered wheelchairs (JR West)", "url": "https://www.jr-odekake.net/railroad/service/barrierfree/electric-wheelchair/"}],
+    "src": ["https://www.jr-odekake.net/railroad/service/barrierfree/electric-wheelchair/"]}
+  ]},
+  {"id": "metro", "h_ja": "地下鉄の駅", "h_en": "Subway stations", "items": [
+   {"h_ja": "段差のない経路とエレベーター", "h_en": "Step-free routes and lifts",
+    "ja": "東京メトロと都営地下鉄は全駅のエレベーター・バリアフリートイレ・段差のない経路をまとめた「バリアフリー便利帳」を出し、止まっているエレベーターの情報も公開しています。大阪メトロは大阪府のページから各駅の設備に進めます。",
+    "en": "Tokyo Metro and Toei publish a barrier-free guide with lifts, accessible toilets and step-free routes for every station, plus lift outages. For Osaka Metro, start from Osaka Prefecture's page.",
+    "links": [{"ja": "東京メトロ バリアフリー", "en": "Tokyo Metro accessibility", "url": "https://www.tokyometro.jp/safety/barrierfree/index.html"},
+              {"ja": "大阪メトロの駅（大阪府）", "en": "Osaka Metro stations (Osaka Pref.)", "url": "https://www.pref.osaka.lg.jp/o130170/kenshi_kikaku/bf_jyoho/osakachikatetsu.html"}],
+    "src": ["https://www.tokyometro.jp/safety/barrierfree/index.html", "https://www.pref.osaka.lg.jp/o130170/kenshi_kikaku/bf_jyoho/osakachikatetsu.html"]}
+  ]},
+  {"id": "taxi", "h_ja": "UDタクシー", "h_en": "UD taxis", "items": [
+   {"h_ja": "車いすのまま乗れるタクシー", "h_en": "Taxis you can board in a wheelchair",
+    "ja": "国土交通省は2012年から、車いすのまま乗り降りできる乗降口やスロープなどの基準を満たした車を「ユニバーサルデザインタクシー」として認定し、車体にマークを付けています。2020年にスロープの耐える重さの標準が200kgから300kgに上がりました。認定の段階によって仕様が違うので、大きな電動車いすのときは配車を頼むときに伝えます。",
+    "en": "Since 2012 the transport ministry certifies 'Universal Design taxis' with a door and ramp that let you board in a wheelchair, marked on the body. In 2020 the standard ramp load rose from 200 kg to 300 kg. Specifications differ by certification level, so mention a large powered chair when you book.",
+    "src": ["https://www.mlit.go.jp/report/press/jidosha03_hh_000435.html", "https://www.mlit.go.jp/report/press/jidosha03_hh_000428.html"]}
+  ]},
+  {"id": "stay", "h_ja": "宿の部屋", "h_en": "Rooms", "items": [
+   {"h_ja": "車いす使用者用の客室", "h_en": "Wheelchair-accessible rooms",
+    "ja": "2019年9月以降に建てた床面積2,000m²以上・客室50室以上のホテルと旅館は、客室の1%以上（端数は切り上げ）を車いす使用者用にする決まりです。古い建物や小さな宿にはないことが多いので、部屋の入口の幅・ベッドの高さ・浴室の段差を予約の前に聞きます。",
+    "en": "Hotels and ryokan of 2,000 m² or more with 50+ rooms built since September 2019 must make at least 1% of rooms (rounded up) wheelchair-accessible. Older or smaller places often have none, so ask about door width, bed height and any step into the bathroom before booking.",
+    "src": ["https://www.mlit.go.jp/barrierfree/transport-bf/bfqa/detail_0008.html", "https://www.mlit.go.jp/common/001283044.pdf"]}
+  ]},
+  {"id": "towns", "h_ja": "街ごとの段差の注意", "h_en": "Step notes by town", "items": [
+   {"h_ja": "エリアのページの注意", "h_en": "Notes on area pages",
+    "ja": "坂・石段・反り橋・乗り換えの長い駅など、街ごとの段差の注意をまとめました。",
+    "en": "Hills, stone steps, arched bridges and long station transfers, town by town.",
+    "auto": "access_notes"}
+  ]}
+ ],
+ "checked": "2026-12-30"
+}

@@ -278,24 +278,37 @@
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
     "min": 45,
-    "how_ja": "京急線で品川へ、JR山手線に乗り換え。空港リムジンバスもあります",
-    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line; airport limousine buses also run"
+    "how_ja": "京急線で品川へ、JR山手線に乗り換え（約45分）。空港リムジンバスは渋谷マークシティ5階のバスターミナルまで約40分の目安",
+    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line (about 45 min); airport limousine buses reach the Mark City 5F terminal in about 40 min",
+    "src": [
+     "https://tokyo-haneda.com/text/access/train/index.html",
+     "https://tokyo-haneda.com/text/access/bus/index.html",
+     "https://tokyotouristinfo.com/detail/M0246"
+    ]
    },
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
     "min": 85,
-    "how_ja": "JR 成田エクスプレス（全席指定、乗り換えなし）",
-    "how_en": "JR Narita Express, no change (reserved seats)"
+    "how_ja": "JR 成田エクスプレス（全席指定、乗り換えなし）か空港リムジンバス（約85分の掲載）",
+    "how_en": "JR Narita Express, no change (reserved seats), or the airport limousine bus (listed at about 85 min)",
+    "src": [
+     "https://www.jreast.co.jp/multi/nex/tickets/index.html",
+     "https://www.nta.co.jp/dp-jr/hotels/3621-303/detail"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "品川駅（新幹線）",
     "from_en": "Shinagawa (bullet train)",
-    "min": 13,
+    "min": 14,
+    "fare": 210,
     "how_ja": "JR山手線（乗り換えなし）",
-    "how_en": "JR Yamanote Line, no change"
+    "how_en": "JR Yamanote Line, no change",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2248/st-2236"
+    ]
    }
   ],
   "walk_ja": "渋谷駅から原宿駅まで歩いて約20分。明治通りか表参道を通れば、店を見ながら歩けます。",

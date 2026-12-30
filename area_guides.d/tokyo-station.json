@@ -3,7 +3,13 @@
  "tagline_en": "The red-brick station and the Imperial Palace — Tokyo's easiest base for bullet trains",
  "intro_ja": "東京駅の丸の内側は、赤れんがの駅舎の前に皇居へ続く広場と、高層のオフィスビルが並ぶ地区です。ビルの低層階にはレストランや店が入り、皇居の東御苑は無料で歩けます。新幹線のほぼすべてと成田・羽田への列車やバスが出るため、移動の多い旅に向いています。",
  "intro_en": "The Marunouchi side of Tokyo Station pairs the restored red-brick station building with a plaza leading to the Imperial Palace and a district of office towers whose lower floors hold restaurants and shops. The palace's East Gardens are free to walk. Nearly every bullet train and trains and buses to both airports start here, which suits itineraries with a lot of travel.",
- "known_for": ["history", "business", "shopping", "dining", "nature"],
+ "known_for": [
+  "history",
+  "business",
+  "shopping",
+  "dining",
+  "nature"
+ ],
  "feel": {
   "price": 3,
   "pace": "calm",
@@ -46,7 +52,10 @@
    "book": "no",
    "tip_ja": "駅舎の正面全体を撮るなら、向かいのKITTEの屋上庭園（6階、無料）からが定番です。",
    "tip_en": "For a full view of the façade, go up to the free 6th-floor rooftop garden of KITTE opposite.",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Tokyo Station Marunouchi building",
    "wikipedia_en": "Tokyo Station",
    "lat": 35.6812,
@@ -77,7 +86,10 @@
     "Closed on Mondays and Fridays (holiday rules vary)",
     "Closed over the New Year (28 Dec–3 Jan)"
    ],
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "access_ja": "大手町駅から大手門まで徒歩約5分",
    "access_en": "About 5 min on foot from Otemachi Station to Otemon Gate",
    "commons_query": "Imperial Palace East Gardens Tokyo",
@@ -100,12 +112,16 @@
    "book": "no",
    "tip_ja": "お堀のまわり1周約5kmは、地元の人のランニングコースです。",
    "tip_en": "The 5 km loop around the moat is Tokyo's favourite running route.",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Nijubashi Imperial Palace Tokyo",
    "wikipedia_en": "Kōkyo Gaien",
    "lat": 35.6797,
    "lon": 139.7531,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.env.go.jp/garden/kokyogaien/"
   },
   {
    "id": "ramenst",
@@ -128,7 +144,10 @@
     "Popular shops can have 30-minute-plus queues at lunch and dinner",
     "There are no coin lockers in the ramen street itself"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "access_ja": "JR東京駅の八重洲地下中央口を出てすぐ",
    "access_en": "Just outside the Yaesu Underground Central Exit of JR Tokyo Station",
    "commons_query": "Tokyo Ramen Street Tokyo Station",
@@ -146,7 +165,9 @@
    "desc_en": "A cobbled, tree-lined street of international boutiques and cafés, with the trees lit up in winter.",
    "mins": 45,
    "book": "no",
-   "tags": ["stroller_ok"],
+   "tags": [
+    "stroller_ok"
+   ],
    "commons_query": "Marunouchi Naka-dori illumination",
    "wikipedia_en": "Marunouchi",
    "lat": 35.679,
@@ -154,7 +175,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [0, 2, 1, 4],
+ "half_day": [
+  0,
+  2,
+  1,
+  4
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -186,30 +212,64 @@
   }
  ],
  "budget": {
-  "lunch": [1200, 4000],
-  "dinner": [4000, 12000],
-  "drink": [800, 1800],
-  "cafe": [700, 1500]
+  "lunch": [
+   1200,
+   4000
+  ],
+  "dinner": [
+   4000,
+   12000
+  ],
+  "drink": [
+   800,
+   1800
+  ],
+  "cafe": [
+   700,
+   1500
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
-    "min": 60,
-    "how_ja": "JR 成田エクスプレス（全席指定）。低料金の空港バスもあります",
-    "how_en": "JR Narita Express (reserved seats); low-cost airport buses also run"
+    "min": 53,
+    "fare": 3140,
+    "how_ja": "JR成田エクスプレス（最速53分、普通車3,140円）。京成線とJRを乗り継ぐ安い経路は約1時間30分",
+    "how_en": "JR Narita Express (from 53 min, ¥3,140 standard class); the cheaper Keisei + JR route takes about 1 h 30 min",
+    "src": [
+     "https://www.jreast.co.jp/multi/nex/",
+     "https://ekitan.com/transit/article/access/sta2590_air21"
+    ]
    },
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
     "min": 30,
-    "how_ja": "東京モノレールで浜松町へ、JR山手線・京浜東北線に乗り換え",
-    "how_en": "Tokyo Monorail to Hamamatsucho, then JR Yamanote or Keihin-Tohoku Line"
+    "how_ja": "東京モノレールで浜松町、または京急線で品川へ出てJRに乗り換え（約30分）。空港バスは約35分",
+    "how_en": "Tokyo Monorail to Hamamatsucho or Keikyu to Shinagawa, then JR (about 30 min); airport buses take about 35 min",
+    "src": [
+     "https://tokyo-haneda.com/access/train/index.html",
+     "https://tokyo-haneda.com/text/access/bus/index.html"
+    ]
    }
   ],
   "walk_ja": "丸の内側（皇居・駅舎）と八重洲側（地下街・高速バス）は、駅の中の自由通路でつながっています。皇居の東御苑まで歩いて約10分、銀座まで約15分です。",
-  "walk_en": "The Marunouchi side (palace, station building) and Yaesu side (underground malls, highway buses) are linked by a free passage through the station. The East Gardens are about 10 min on foot, Ginza about 15 min."
+  "walk_en": "The Marunouchi side (palace, station building) and Yaesu side (underground malls, highway buses) are linked by a free passage through the station. The East Gardens are about 10 min on foot, Ginza about 15 min.",
+  "terminal": [
+   {
+    "from_ja": "品川駅（東海道新幹線）",
+    "from_en": "Shinagawa Station (Tokaido Shinkansen)",
+    "min": 7,
+    "fare": 210,
+    "how_ja": "JR山手線・東海道線・横須賀線（乗り換えなし、7〜14分・210円）",
+    "how_en": "JR Yamanote, Tokaido or Yokosuka Line (no change, 7–14 min, ¥210)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2236/st-2590"
+    ]
+   }
+  ]
  },
  "from_here": [
   {

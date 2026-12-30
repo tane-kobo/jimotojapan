@@ -1,12 +1,12 @@
 {
  "town_ja": [
   "北九州市の中心。山陽新幹線で博多から約16分、門司港へはJRで約12分。小倉駅の南に魚町銀天街などのアーケードが続きます。",
-  "アーケードの先に、焼うどん発祥とされる「だるま堂」のある鳥町食道街、「北九州の台所」旦過市場（2026年11月24日に新施設「旦過市場いちばん館」開業）、紫川を渡って小倉城。",
+  "アーケードの先に「北九州の台所」旦過市場（2026年11月24日に新施設「旦過市場いちばん館」開業）、紫川を渡って小倉城。焼うどん発祥とされる「だるま堂」は、2024年1月の鳥町食道街の火災のあと小倉井筒屋6階に移りました。",
   "イワシやサバをぬか床で甘辛く炊く「ぬか炊き」は小倉の郷土料理。旦過市場の宇佐美商店は親子3代60年以上続くぬか炊きの店です。"
  ],
  "town_en": [
   "The heart of Kitakyushu. Hakata is about 16 min away by Sanyo Shinkansen; Mojiko is 12 min by JR. Arcades such as Uomachi Gintengai run south of Kokura Station.",
-  "Beyond them lie the Torimachi food alley with Darumado (credited with inventing yaki-udon), Tanga Market — 'Kitakyushu's kitchen', where the new Ichibankan opened on 24 November 2026 — and, across the Murasaki River, Kokura Castle.",
+  "Beyond them lie Tanga Market — 'Kitakyushu's kitchen', where the new Ichibankan opened on 24 November 2026 — and, across the Murasaki River, Kokura Castle. Darumado, credited with inventing yaki-udon, moved to the 6th floor of Kokura Izutsuya after the January 2024 fire in the Torimachi food alley.",
   "Nukadaki, sardines or mackerel simmered sweet-savoury with rice-bran paste, is the local dish; Usami Shoten in Tanga Market has made it for three generations and over 60 years."
  ],
  "sight_notes": {
@@ -236,13 +236,16 @@
    "what_en": "Said to have been born at Darumado in 1945, using dried udon in place of yakisoba noodles amid food shortages.",
    "order_ja": "焼うどん",
    "order_en": "Yaki-udon",
-   "where_ja": "鳥町食道街のだるま堂",
-   "where_en": "Darumado, Torimachi Shokudogai",
+   "where_ja": "だるま堂（2024年4月から小倉井筒屋6階）",
+   "where_en": "Darumado (Kokura Izutsuya 6F since April 2024)",
    "season_ja": "通年",
    "season_en": "Year-round",
    "src": [
     "https://www.walkerplus.com/article/118480/",
-    "https://tabelog.com/matome/29012/"
+    "https://tabelog.com/matome/29012/",
+    "https://news.tnc.co.jp/news/articles/NID2024020520282",
+    "https://mrs.living.jp/fukuoka/fo_newopen/reporter/5666014",
+    "https://sasatto.jp/article/special/gourmet/entry-6872.html"
    ]
   },
   {
@@ -285,23 +288,22 @@
    "cat": "food",
    "name_ja": "だるま堂",
    "name_en": "Darumado",
-   "why_ja": "焼うどん発祥とされる店。",
-   "why_en": "Credited with inventing yaki-udon.",
+   "why_ja": "1945年創業、焼うどん発祥とされる店。鳥町食道街の店は2024年1月3日の火災で焼失し、2024年4月26日に小倉井筒屋6階で営業を再開（席数は以前の約3倍と報じられています）。",
+   "why_en": "Founded 1945 and credited with inventing yaki-udon. Its Torimachi shop burned in the fire of 3 January 2024; it reopened on 26 April 2024 on the 6th floor of Kokura Izutsuya, with roughly three times the seats.",
    "order_ja": "焼うどん",
    "order_en": "Yaki-udon",
-   "hours_ja": "12:00〜18:00の掲載（不定休あり）",
-   "hours_en": "Listed 12:00–18:00 (irregular closures)",
-   "closed_ja": "木曜の掲載",
-   "closed_en": "Listed as Thursdays",
-   "station_ja": "魚町（鳥町食道街）、小倉駅から徒歩約8分",
-   "station_en": "Uomachi (Torimachi alley), about 8 min from Kokura Station",
+   "station_ja": "小倉井筒屋6階（小倉駅の南、魚町）",
+   "station_en": "Kokura Izutsuya 6F (south of Kokura Station, Uomachi)",
    "src": [
-    "https://tabelog.com/matome/29012/",
-    "https://tabelog.com/en/fukuoka/A4004/A400401/40001172/",
-    "https://www.walkerplus.com/article/118480/"
+    "https://news.tnc.co.jp/news/articles/NID2024020520282",
+    "https://mrs.living.jp/fukuoka/fo_newopen/reporter/5666014",
+    "https://sasatto.jp/article/special/gourmet/entry-6872.html",
+    "https://news.tnc.co.jp/news/articles/NID2024010419996"
    ],
    "type": "shop",
-   "checked": "2026-12-30"
+   "checked": "2026-12-30",
+   "hours_ja": "小倉井筒屋の営業時間に準じます（店で確認）",
+   "hours_en": "Follows Kokura Izutsuya's hours (check with the shop)"
   },
   {
    "id": "usami-shop",
@@ -458,8 +460,8 @@
     },
     {
      "t": "12:00",
-     "x_ja": "鳥町食道街のだるま堂で焼うどん",
-     "x_en": "Yaki-udon at Darumado"
+     "x_ja": "小倉井筒屋6階のだるま堂で焼うどん",
+     "x_en": "Yaki-udon at Darumado, Kokura Izutsuya 6F"
     },
     {
      "t": "13:30",
@@ -471,7 +473,8 @@
     "https://www.gltjp.com/ja/directory/item/16673/",
     "https://www.walkerplus.com/article/133640",
     "https://www.walkerplus.com/article/118480/",
-    "https://www.crossroadfukuoka.jp/feature/kokura-castle"
+    "https://www.crossroadfukuoka.jp/feature/kokura-castle",
+    "https://news.tnc.co.jp/news/articles/NID2024020520282"
    ]
   },
   {
@@ -577,12 +580,14 @@
  "streets": [
   {
    "id": "st-uomachi",
-   "name_ja": "魚町銀天街〜鳥町食道街",
-   "name_en": "Uomachi Gintengai to Torimachi",
-   "text_ja": "小倉駅の南に続くアーケードと路地の飲食店街。",
-   "text_en": "The arcade and food alleys south of the station.",
+   "name_ja": "魚町銀天街",
+   "name_en": "Uomachi Gintengai",
+   "text_ja": "小倉駅の南に続くアーケード。隣の旧鳥町食道街の跡地は2024年1月の火災のあと「魚町みらい広場」として暫定利用されています。",
+   "text_en": "The arcade running south of the station; the former Torimachi food alley beside it, burned in January 2024, is now an interim event space, Uomachi Mirai Hiroba.",
    "src": [
-    "https://tabelog.com/matome/29012/"
+    "https://tabelog.com/matome/29012/",
+    "https://news.tnc.co.jp/news/articles/NID2024010419996",
+    "https://ssl.city.kitakyushu.lg.jp/files/001220342.pdf"
    ]
   }
  ],

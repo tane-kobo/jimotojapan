@@ -23,7 +23,8 @@
     "https://www.env.go.jp/garden/content/000072793.pdf",
     "https://www.env.go.jp/garden/shinjukugyoen/topics/post_364.html",
     "https://www.env.go.jp/garden/shinjukugyoen/topics/post_9.html"
-   ]
+   ],
+   "official_url": "https://www.env.go.jp/garden/shinjukugyoen/"
   },
   "tocho": {
    "tip_ja": "45階の展望室は無料で、21:30まで入れます。日が暮れたら外に出て、第一本庁舎の壁に映すプロジェクションマッピング（18:00から。季節で回数が変わります）を都民広場から見るのが地元の流れです。",
@@ -780,7 +781,8 @@
    "src": [
     "https://rurubu.jp/andmore/spot/80011230",
     "https://san-tatsu.jp/articles/99119/"
-   ]
+   ],
+   "official_url": "https://takano.jp/takano/shop/detail/9103/"
   },
   {
    "id": "lambre",
@@ -1286,5 +1288,266 @@
     "https://www.gltjp.com/ja/directory/item/11561/"
    ]
   }
- ]
+ ],
+ "hook_ja": "西口の都庁45階は地上約200mの展望室で入場無料（21:30まで）。東口の裏には約200軒が並ぶゴールデン街、線路沿いには戦後の闇市から続く思い出横丁。南口のバスタ新宿からは河口湖・富士山方面の高速バスが出ます。",
+ "hook_en": "On the west side, the Tokyo Metropolitan Government Building's 45th-floor observatory sits about 200 m up and is free until 21:30. Behind the east side, some 200 bars pack Golden Gai; along the tracks, Omoide Yokocho grew out of a post-war black market. From Busta Shinjuku at the south exit, highway buses run straight to Kawaguchiko and Mt Fuji.",
+ "who_ja": "乗り換えを減らして東京じゅうと箱根・富士山方面へ動きたい人、夜は小さな飲み屋を1〜2軒ずつ回りたい人",
+ "who_en": "Travellers who want few changes across Tokyo and direct trains or buses to Hakone and Mt Fuji, and who like hopping between tiny bars at night",
+ "only_here": [
+  {
+   "text_ja": "都庁45階の無料展望室で西の富士山を探し、18:00から都民広場で第一本庁舎の壁に映すプロジェクションマッピングを見る",
+   "text_en": "Look for Mt Fuji from the free 45th-floor observatory, then watch the projection mapping on the main tower's wall from the Citizens' Plaza from 18:00",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/74/index.html",
+    "https://www.metro.tokyo.lg.jp/ja/information/press/2026/10/2026100214"
+   ]
+  },
+  {
+   "text_ja": "ゴールデン街で戸口の札のチャージ（席料）を確かめてから、2〜3人で1軒に入る",
+   "text_en": "Check the cover charge posted at the door in Golden Gai, then go in as two or three",
+   "src": [
+    "https://www.nippon.com/ja/articles/-/7551"
+   ]
+  },
+  {
+   "text_ja": "思い出横丁の「ささもと」で、煮込んでから炭火で焼くもつの串と、焼酎をワインで割る「葡萄割り」を頼む",
+   "text_en": "At Sasamoto in Omoide Yokocho, order offal simmered then charcoal-grilled on skewers, with budo-wari (shochu cut with wine)",
+   "src": [
+    "https://bestcarweb.jp/news/entame/724772"
+   ]
+  },
+  {
+   "text_ja": "東口改札から約15秒のBERG（ルミネエスト地下1階）で、朝7時からビールかコーヒーを1杯",
+   "text_en": "Have a beer or coffee from 7:00 at BERG, about 15 seconds from the east ticket gates (Lumine Est B1)",
+   "src": [
+    "https://gurunavi.com/ja/g030072/rev/rst"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "都庁の展望室",
+   "label_en": "City hall observatory",
+   "value_ja": "地上約200m・無料",
+   "value_en": "about 200 m · free",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/74/index.html"
+   ]
+  },
+  {
+   "label_ja": "ゴールデン街の店",
+   "label_en": "Bars in Golden Gai",
+   "value_ja": "約200軒",
+   "value_en": "about 200",
+   "src": [
+    "https://www.nippon.com/ja/articles/-/7551"
+   ]
+  },
+  {
+   "label_ja": "思い出横丁の飲食店",
+   "label_en": "Eateries in Omoide Yokocho",
+   "value_ja": "約60軒",
+   "value_en": "about 60",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s550651/"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（京急＋JR）",
+   "label_en": "From Haneda (Keikyu + JR)",
+   "value_ja": "約45分・590円",
+   "value_en": "about 45 min · ¥590",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-2334"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "west",
+   "name_ja": "西口・西新宿（高層ホテル街）",
+   "name_en": "West exit / Nishi-Shinjuku (high-rise hotels)",
+   "text_ja": "都庁と高層ビルの間に大きなホテルが並びます。例：京王プラザホテルはJR新宿駅西口から徒歩約5分、都営大江戸線都庁前駅B1出口から約1分。",
+   "text_en": "Large hotels stand among the towers around city hall. Example: Keio Plaza Hotel is about 5 min on foot from JR Shinjuku's west exit and about 1 min from exit B1 of Tochomae on the Toei Oedo Line.",
+   "exit_ja": "JR新宿駅西口／都営大江戸線 都庁前駅",
+   "exit_en": "JR Shinjuku west exit / Tochomae (Toei Oedo Line)",
+   "walk_ja": "西口から約5分（奥のホテルは10分以上）",
+   "walk_en": "about 5 min from the west exit (10+ min for hotels further in)",
+   "fits_ja": "夜は静かに過ごしたい人、都営大江戸線で六本木・築地方面へ出る人",
+   "fits_en": "Those who want quiet nights, or who ride the Oedo Line to Roppongi and Tsukiji",
+   "avoid_ja": "JRの駅から遠いホテルもあり、大きな荷物で東口の飲み屋街へ通う場合",
+   "avoid_en": "Some hotels are a long walk from JR; awkward if you plan nightly trips to the east-side bars with heavy luggage",
+   "src": [
+    "https://www.fun-japan.jp/jp/articles/14707",
+    "https://yado.knt.co.jp/st/S130081/?kno=2802450"
+   ]
+  },
+  {
+   "id": "east",
+   "name_ja": "東口・歌舞伎町・新宿三丁目",
+   "name_en": "East exit / Kabukicho / Shinjuku-sanchome",
+   "text_ja": "百貨店と飲食店が集まり、夜まで人通りが多い側です。例：ホテルグレイスリー新宿はJR新宿駅東口から徒歩約5分、西武新宿駅から約3分。新宿三丁目駅（東京メトロ丸ノ内線・副都心線、都営新宿線）を使う宿もあります。",
+   "text_en": "Department stores and restaurants, busy until late. Example: Hotel Gracery Shinjuku is about 5 min on foot from JR Shinjuku's east exit and about 3 min from Seibu-Shinjuku. Some hotels are closer to Shinjuku-sanchome (Marunouchi, Fukutoshin and Toei Shinjuku lines).",
+   "exit_ja": "JR新宿駅東口／西武新宿駅／新宿三丁目駅",
+   "exit_en": "JR Shinjuku east exit / Seibu-Shinjuku / Shinjuku-sanchome",
+   "walk_ja": "東口から約5分",
+   "walk_en": "about 5 min from the east exit",
+   "fits_ja": "買い物と食事、夜の飲み歩きを中心にしたい人",
+   "fits_en": "Shopping, eating out and late nights",
+   "avoid_ja": "静かな夜を求める場合（歌舞伎町の周りは深夜までにぎやか）",
+   "avoid_en": "Light sleepers: the streets around Kabukicho stay loud past midnight",
+   "src": [
+    "https://www.fun-japan.jp/jp/articles/14707",
+    "https://www.jalan.net/yad309286/"
+   ]
+  },
+  {
+   "id": "south",
+   "name_ja": "南口・新南口（バスタ新宿の周り）",
+   "name_en": "South / New South exit (around Busta Shinjuku)",
+   "text_ja": "高速バスと空港リムジンバスのバスタ新宿（4階が乗り場）に近い側。例：小田急ホテルセンチュリーサザンタワーはJR新宿駅南口・新南改札・バスタ新宿から徒歩約3分。",
+   "text_en": "Next to Busta Shinjuku, the highway and airport-bus terminal (departures on the 4th floor). Example: Odakyu Hotel Century Southern Tower is about 3 min on foot from JR Shinjuku's south exit, the New South gates and Busta Shinjuku.",
+   "exit_ja": "JR新宿駅南口・新南改札／バスタ新宿",
+   "exit_en": "JR Shinjuku south exit / New South gates / Busta Shinjuku",
+   "walk_ja": "南口・新南改札から約3分",
+   "walk_en": "about 3 min from the south or New South gates",
+   "fits_ja": "空港リムジンバスや河口湖行きの高速バスを使う人、初めての東京で駅の近くに泊まりたい人",
+   "fits_en": "Airport-bus and Kawaguchiko-bus users, and first-time visitors who want to be by the station",
+   "avoid_ja": "宿代を抑えたい場合（駅に近い分、料金は高めの傾向）",
+   "avoid_en": "Tight budgets: rates here tend to run higher",
+   "src": [
+    "https://travel.rakuten.co.jp/HOTEL/1356/",
+    "https://www.fun-japan.jp/jp/articles/14707",
+    "https://www.bushikaku.net/article/13218/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線・方向ごとに0時台で、時刻表で確かめます。乗り過ごしたときのタクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight to 1 am depending on line and direction; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf",
+    "https://bunshun.jp/articles/-/8245"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "スーツケースが入る大きなロッカーは午前中に埋まる日が多い駅です。マルチエキューブのロッカーはサイズごとの空きをWEBで見られ、店に預けるecbo cloakもあります。",
+   "text_en": "Suitcase-size lockers are often all taken by late morning. Multi-ecube lockers show availability by size online, and ecbo cloak lets you leave bags at partner shops.",
+   "src": [
+    "https://matcha-jp.com/jp/25578",
+    "https://ecbonist.ecbo.io/shinjuku_coinlocker_luggagestorage"
+   ]
+  },
+  {
+   "id": "cash",
+   "kind": "cash",
+   "text_ja": "思い出横丁はほとんどの店が現金払いです。ゴールデン街も店ごとにチャージがあり、入る前に戸口で確かめます。",
+   "text_en": "Most places in Omoide Yokocho take cash only; Golden Gai bars each set their own cover charge, posted at the door.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s550651/",
+    "https://www.nippon.com/ja/articles/-/7551"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "思い出横丁は休日の19時以降が混み、通路が狭いので大きな荷物では通れません。早い時間か平日に。",
+   "text_en": "Omoide Yokocho fills up after 19:00 on weekends and its alleys are too narrow for luggage; go early or on a weekday.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s550651/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "xygpxjR1KRQ",
+    "title": "新宿思い出横丁、歌舞伎町、ゴールデン街、新宿二丁目界隈までノンストップ４０分歩き / 新宿人気スポット Shinjuku Popular Spots",
+    "channel": "",
+    "published": "",
+    "why_ja": "駅から思い出横丁・歌舞伎町・ゴールデン街までの道順と距離感が、通しで分かります。",
+    "why_en": "Shows the walk from the station through Omoide Yokocho, Kabukicho and Golden Gai in one take, so you can judge distances.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "hzbt_MLNaXQ",
+    "title": "【新宿の歴史2】思い出横丁、ゴールデン街、箱根山、東口交差点、都電、靖国通り、京王線移転、西口駅ビル、淀橋浄水場、京王プラザホテル、甲州街道、御大典広場、その他新宿の失われた風景など・・・",
+    "channel": "",
+    "published": "",
+    "why_ja": "西口の高層ビル街が浄水場の跡地であることなど、今の街の成り立ちを古い写真で追えます。",
+    "why_en": "Old photos trace how today's Shinjuku formed, including the west-side towers on the site of the former Yodobashi water works.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://www.timeout.jp/tokyo/ja/nightlife/yokocho-guide-omoide-yokocho",
+    "title": "思い出横丁ガイド",
+    "site": "Time Out Tokyo",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "横丁の店を種類別に紹介していて、1軒目を選ぶときに使えます。",
+    "why_en": "Introduces the alley's places by type; useful for picking a first stop.",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://www.nippon.com/ja/articles/-/7551",
+    "title": "新宿ゴールデン街",
+    "site": "nippon.com",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "ゴールデン街の成り立ちと、チャージや少人数で入る作法の背景が分かります。",
+    "why_en": "Explains Golden Gai's history and the etiquette behind cover charges and small groups.",
+    "checked": "2026-12-30"
+   }
+  ]
+ }
 }

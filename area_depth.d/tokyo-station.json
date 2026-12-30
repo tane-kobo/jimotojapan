@@ -29,7 +29,8 @@
    "src": [
     "https://visit-chiyoda.tokyo/app/spot/detail/416",
     "https://www.triptojapan.com/ja/places/tokyo-imperial-palace-east-gardens/QBhrmBDCQIiSMRaih00gFg"
-   ]
+   ],
+   "official_url": "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
   },
   "ramenst": {
    "tip_ja": "六厘舎は朝7:30から「朝つけめん」の部があり、開店30分前から列。昼夜は10:00〜23:00。食券制・カウンター中心の26席。",
@@ -37,7 +38,8 @@
    "src": [
     "https://www.gltjp.com/ja/directory/item/18696/",
     "https://yomuno.jp/posts/131681"
-   ]
+   ],
+   "official_url": "https://www.tokyoeki-1bangai.co.jp/street/ramen/en/"
   },
   "nakadori": {
    "tip_ja": "丸の内イルミネーションは2026年11月12日〜2027年2月14日、仲通りの約200本の街路樹が16:00〜23:00（12月は24:00まで）点灯。行幸通りは11月27日〜12月25日。",
@@ -1151,5 +1153,245 @@
     "https://www.museum.or.jp/museum/17475"
    ]
   }
- ]
+ ],
+ "hook_ja": "新幹線の起点で、成田空港から成田エクスプレスで最速53分、羽田空港から約30分。西の丸の内側に赤レンガの駅舎と皇居、東の八重洲側に地下街と高速バスの乗り場があり、改札の中の駅弁屋 祭には全国の駅弁が150種類以上並びます。",
+ "hook_en": "The starting point of the shinkansen lines: from 53 min by Narita Express from Narita and about 30 min from Haneda. The red-brick station building and the Imperial Palace lie to the west on the Marunouchi side; underground malls and highway-bus stops to the east on the Yaesu side. Ekiben-ya Matsuri inside the gates sells 150+ kinds of station bento from across Japan.",
+ "who_ja": "新幹線で京都・大阪などへ移動する日があり、空港への列車にも乗り換えなしで乗りたい人。朝の皇居東御苑と夜の丸の内を歩きたい人",
+ "who_en": "Those with shinkansen days to Kyoto, Osaka and beyond who also want no-change trains to the airports, plus morning walks in the East Gardens and evenings in Marunouchi",
+ "only_here": [
+  {
+   "text_ja": "改札内の駅弁屋 祭（5:30〜）で全国150種類以上の駅弁から選び、そのまま新幹線へ",
+   "text_en": "Choose from 150+ station bento at Ekiben-ya Matsuri inside the gates (from 5:30) and board the shinkansen",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14714/"
+   ]
+  },
+  {
+   "text_ja": "KITTEの屋上庭園から、赤レンガの丸の内駅舎の全体を見下ろす",
+   "text_en": "Look down on the whole red-brick Marunouchi building from the KITTE rooftop garden",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s308822/"
+   ]
+  },
+  {
+   "text_ja": "旧江戸城の本丸・二の丸の跡の皇居東御苑を、無料・予約なしで歩く（月・金曜休み）",
+   "text_en": "Walk the East Gardens on the site of Edo Castle's inner citadels, free and without booking (closed Mon and Fri)",
+   "src": [
+    "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
+   ]
+  },
+  {
+   "text_ja": "東京ラーメンストリートの六厘舎の「朝つけめん」（7:30〜）",
+   "text_en": "Rokurinsha's 'morning tsukemen' from 7:30 on Tokyo Ramen Street",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18696/"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "成田空港から（成田エクスプレス）",
+   "label_en": "From Narita (Narita Express)",
+   "value_ja": "最速53分・3,140円",
+   "value_en": "from 53 min · ¥3,140",
+   "src": [
+    "https://www.jreast.co.jp/multi/nex/"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から",
+   "label_en": "From Haneda",
+   "value_ja": "約30分",
+   "value_en": "about 30 min",
+   "src": [
+    "https://tokyo-haneda.com/access/train/index.html"
+   ]
+  },
+  {
+   "label_ja": "駅弁屋 祭の駅弁",
+   "label_en": "Bento at Ekiben-ya Matsuri",
+   "value_ja": "150種類以上",
+   "value_en": "150+ kinds",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14714/"
+   ]
+  },
+  {
+   "label_ja": "東京ラーメンストリート",
+   "label_en": "Tokyo Ramen Street",
+   "value_ja": "10店・10:30〜23:00",
+   "value_en": "10 shops · 10:30–23:00",
+   "src": [
+    "https://www.tokyoeki-1bangai.co.jp/street/ramen/en/",
+    "https://www.tokyoeki-1bangai.co.jp/serviceguide/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "nihombashi-exit",
+   "name_ja": "八重洲・日本橋口の側（新幹線の改札の側）",
+   "name_en": "Yaesu / Nihombashi exit side (shinkansen gates)",
+   "text_ja": "新幹線の改札に近い東側。日本橋口に直結するホテルがあり、八重洲中央口から徒歩3分ほどの宿もあります。京橋方面には大浴場つきのビジネスホテルやシティホテルが多くあります。",
+   "text_en": "The east side, close to the shinkansen gates. One hotel connects directly to the Nihombashi exit and others are about 3 min from the Yaesu central exit; towards Kyobashi there are many business and city hotels, some with large baths.",
+   "exit_ja": "日本橋口・八重洲中央口・八重洲南口など",
+   "exit_en": "Nihombashi, Yaesu central and Yaesu south exits",
+   "walk_ja": "日本橋口から徒歩0分（直結）〜八重洲中央口から約3分",
+   "walk_en": "0 min (connected) from the Nihombashi exit to about 3 min from Yaesu central",
+   "fits_ja": "新幹線を朝早く使う人、八重洲南口から高速バスに乗る人",
+   "fits_en": "Early shinkansen departures, and highway buses from Yaesu south",
+   "avoid_ja": "丸ノ内線を毎日使う場合（丸ノ内線の駅は駅の反対の丸の内側）",
+   "avoid_en": "Daily Marunouchi Line use: its station is on the opposite, Marunouchi side",
+   "src": [
+    "https://icotto.jp/presses/8916",
+    "https://my-best.com/18229"
+   ]
+  },
+  {
+   "id": "marunouchi",
+   "name_ja": "丸の内の側（赤レンガの駅舎・皇居の側）",
+   "name_en": "Marunouchi side (red-brick building and palace)",
+   "text_ja": "東京ステーションホテルは丸の内南口に直結し、北口から徒歩1分ほどのホテルもあります。皇居東御苑の大手門へ歩いて行け、丸ノ内線の駅もこちら側です。",
+   "text_en": "The Tokyo Station Hotel connects directly to the Marunouchi south exit, and other hotels are about a minute from the north exit. The East Gardens' Otemon gate is walkable and the Marunouchi Line station is on this side.",
+   "exit_ja": "丸の内南口・丸の内北口",
+   "exit_en": "Marunouchi south / north exits",
+   "walk_ja": "丸の内南口から徒歩0分（直結）、北口から約1分",
+   "walk_en": "0 min (connected) from Marunouchi south; about 1 min from the north exit",
+   "fits_ja": "朝の皇居と夜の丸の内仲通りを歩きたい人、丸ノ内線で銀座・新宿へ出る人",
+   "fits_en": "Morning palace walks and evening strolls on Naka-dori, and the Marunouchi Line to Ginza or Shinjuku",
+   "avoid_ja": "宿代を抑えたい場合（高級ホテルが中心です）",
+   "avoid_en": "Tight budgets: mostly upscale hotels",
+   "src": [
+    "https://icotto.jp/presses/8916",
+    "https://www.nta.co.jp/media/tripa/articles/Syg3i"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます（品川駅からの最終の東京駅行きは0:30発の例）。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable (one example: the last Shinagawa–Tokyo train at 0:30). Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2236/st-2590",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大型のロッカーは午前中に埋まる日が多くあります。八重洲北口改札横の「マルチエキューブ」は事前予約ができます。丸の内北口ドームにはヤマト運輸の手荷物預かり、改札内のグランスタにもクロークがあります（8:30〜20:30）。",
+   "text_en": "Large lockers are often full by late morning. The 'Multi Ecube' lockers beside the Yaesu north gate can be booked ahead; Yamato runs a cloakroom in the Marunouchi north dome, and there is another inside the gates in GRANSTA (8:30–20:30).",
+   "src": [
+    "https://matcha-jp.com/jp/25515",
+    "https://travel.willer.co.jp/willer-colle/16406/"
+   ]
+  },
+  {
+   "id": "cash",
+   "kind": "cash",
+   "text_ja": "東京ラーメンストリートではバーコード・QR決済が使えず、交通系電子マネーだけの店もあります。",
+   "text_en": "Barcode/QR payment is not accepted on Tokyo Ramen Street, and some shops take only transit e-money.",
+   "src": [
+    "https://www.tokyoeki-1bangai.co.jp/serviceguide/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "皇居東御苑は月曜・金曜と12月28日〜1月3日が休み（祝日は原則公開）。東京ステーションギャラリー・三菱一号館美術館は月曜休館です。",
+   "text_en": "The East Gardens close Mondays, Fridays and 28 Dec–3 Jan (open on most public holidays). The Tokyo Station Gallery and Mitsubishi Ichigokan Museum close on Mondays.",
+   "src": [
+    "https://www.kunaicho.go.jp/visit/higashigyoen/index.html"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "東海道新幹線の改札内は狭く、段差や改札が多くあります。丸ノ内線（丸の内側）から新幹線（八重洲側）へは駅を横切る移動になります。",
+   "text_en": "The Tokaido Shinkansen concourse is narrow, with steps and several gate lines. From the Marunouchi Line (west) to the shinkansen (east) you cross the whole station.",
+   "src": [
+    "https://www.youtube.com/watch?v=QJF-iZhah2Y",
+    "https://www.youtube.com/watch?v=nDcT132G1cM"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "B_JrrERQR0M",
+    "title": "【4K.東京駅】新幹線改札内とJR在来線のりかえをMAP付き完全ガイド",
+    "channel": "",
+    "published": "",
+    "why_ja": "東北・上越・北陸新幹線の改札内と、JR各線への乗り換えを地図つきで案内しています。",
+    "why_en": "A mapped walk through the Tohoku/Joetsu/Hokuriku shinkansen concourse and the transfers to JR lines.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "8gWdekl7BS0",
+    "title": "【4K】東京駅.丸の内から八重洲へ通り抜ける【行き方/連絡通路】",
+    "channel": "",
+    "published": "",
+    "why_ja": "改札を通らずに丸の内側から八重洲側へ抜ける自由通路の道順が分かります。",
+    "why_en": "Shows the free passage from the Marunouchi side to Yaesu without entering the gates.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://media.jreast.co.jp/articles/129",
+    "title": "東京駅│ラーメンストリートとラーメン横丁は別施設！",
+    "site": "JR東日本 (media.jreast)",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "名前の似た東京ラーメンストリートと東京ラーメン横丁の場所の違いが分かります。",
+    "why_en": "Explains the difference between the similarly named Tokyo Ramen Street and Tokyo Ramen Yokocho.",
+    "checked": "2026-12-30"
+   }
+  ]
+ }
 }

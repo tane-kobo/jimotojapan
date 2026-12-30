@@ -53,7 +53,12 @@
    "wikipedia_en": "Toba Aquarium",
    "lat": 34.4815,
    "lon": 136.8455,
-   "official_url": "https://aquarium.co.jp/"
+   "official_url": "https://aquarium.co.jp/",
+   "walk_min": 10,
+   "walk_src": [
+    "https://www.kankomie.or.jp/report/1647",
+    "https://www.walkerplus.com/spot/ar0624s03767/data.html"
+   ]
   },
   {
    "id": "mikimoto",

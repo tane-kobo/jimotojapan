@@ -1099,5 +1099,9 @@
  "th_theme_title": "{name}｜テーマで探す日本 | Jimoto Japan",
  "th_theme_title_s": "{name}｜Jimoto Japan",
  "th_tattoo": "入れ墨",
- "th_season_more": "月ごとの特集（祭り・桜・紅葉・雪）"
+ "th_season_more": "月ごとの特集（祭り・桜・紅葉・雪）",
+ "cmp_ctx_recent": "最近見たエリア「{area}」を入れました。違うときは、エリアの欄に打って入れ直してください。",
+ "cmp_area_ph": "例：有馬、ありま、arima",
+ "cq_same_a": "宿Aと同じ（{area}）",
+ "cq_need_area": "はじめに、泊まるエリアを入れてください（例：有馬温泉、新宿、なんば）。"
 }

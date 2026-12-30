@@ -1,0 +1,259 @@
+{
+ "note": "主要都市と、先に『完成』させるエリア（2026-12-30 利用者の決定：地方を広げる前に主要約20都市・約120エリアを完成度の基準まで仕上げる）。並びは見られる見込みの多い順。選び方は docs/TRIP_DEPTH.md の 9.3。",
+ "checked": "2026-12-30",
+ "cities": [
+  {
+   "id": "tokyo",
+   "ja": "東京",
+   "en": "Tokyo",
+   "areas": [
+    "shinjuku",
+    "shibuya",
+    "asakusa",
+    "ginza",
+    "ueno",
+    "tokyo-station",
+    "ikebukuro",
+    "akihabara",
+    "shinagawa",
+    "roppongi",
+    "nihonbashi",
+    "hamamatsucho",
+    "shimbashi",
+    "akasaka",
+    "ebisu",
+    "oshiage",
+    "odaiba",
+    "tsukiji",
+    "kinshicho",
+    "ryogoku",
+    "asakusabashi",
+    "suidobashi",
+    "gotanda",
+    "kamata",
+    "kitasenju",
+    "haneda"
+   ]
+  },
+  {
+   "id": "osaka",
+   "ja": "大阪",
+   "en": "Osaka",
+   "areas": [
+    "namba",
+    "umeda",
+    "shinsaibashi",
+    "shin-osaka",
+    "tennoji",
+    "nippombashi",
+    "hommachi",
+    "yodoyabashi",
+    "kitashinchi",
+    "kyobashi",
+    "usj",
+    "shin-imamiya",
+    "tenma",
+    "nakanoshima",
+    "bentencho",
+    "tanimachi",
+    "fukushima-osaka",
+    "juso"
+   ]
+  },
+  {
+   "id": "kyoto",
+   "ja": "京都",
+   "en": "Kyoto",
+   "areas": [
+    "kyoto-station",
+    "gion",
+    "karasuma",
+    "higashiyama",
+    "arashiyama",
+    "nijo",
+    "gojo",
+    "fushimi-inari",
+    "kinkakuji",
+    "demachiyanagi",
+    "fushimi",
+    "ginkakuji"
+   ]
+  },
+  {
+   "id": "nara",
+   "ja": "奈良",
+   "en": "Nara",
+   "areas": [
+    "nara"
+   ]
+  },
+  {
+   "id": "kobe",
+   "ja": "神戸",
+   "en": "Kobe",
+   "areas": [
+    "kobe",
+    "motomachi-kobe",
+    "shin-kobe",
+    "harborland",
+    "arima"
+   ]
+  },
+  {
+   "id": "yokohama",
+   "ja": "横浜",
+   "en": "Yokohama",
+   "areas": [
+    "yokohama",
+    "minatomirai",
+    "kannai",
+    "shin-yokohama"
+   ]
+  },
+  {
+   "id": "nagoya",
+   "ja": "名古屋",
+   "en": "Nagoya",
+   "areas": [
+    "nagoya",
+    "sakae",
+    "meieki-fushimi",
+    "kanayama",
+    "meijo"
+   ]
+  },
+  {
+   "id": "kanazawa",
+   "ja": "金沢",
+   "en": "Kanazawa",
+   "areas": [
+    "kanazawa",
+    "korinbo",
+    "higashichaya"
+   ]
+  },
+  {
+   "id": "hiroshima",
+   "ja": "広島・宮島",
+   "en": "Hiroshima & Miyajima",
+   "areas": [
+    "hiroshima",
+    "hatchobori",
+    "miyajima"
+   ]
+  },
+  {
+   "id": "fukuoka",
+   "ja": "福岡",
+   "en": "Fukuoka",
+   "areas": [
+    "hakata",
+    "tenjin",
+    "nakasu",
+    "ohori",
+    "momochi"
+   ]
+  },
+  {
+   "id": "sapporo",
+   "ja": "札幌",
+   "en": "Sapporo",
+   "areas": [
+    "sapporo",
+    "susukino",
+    "odori",
+    "nakajima-koen",
+    "maruyama",
+    "jozankei"
+   ]
+  },
+  {
+   "id": "sendai",
+   "ja": "仙台・松島",
+   "en": "Sendai & Matsushima",
+   "areas": [
+    "sendai",
+    "matsushima"
+   ]
+  },
+  {
+   "id": "hakone",
+   "ja": "箱根・小田原",
+   "en": "Hakone & Odawara",
+   "areas": [
+    "hakone",
+    "odawara"
+   ]
+  },
+  {
+   "id": "nikko",
+   "ja": "日光・鬼怒川",
+   "en": "Nikko & Kinugawa",
+   "areas": [
+    "nikko",
+    "kinugawa"
+   ]
+  },
+  {
+   "id": "kamakura",
+   "ja": "鎌倉・江の島",
+   "en": "Kamakura & Enoshima",
+   "areas": [
+    "kamakura",
+    "enoshima"
+   ]
+  },
+  {
+   "id": "takayama",
+   "ja": "高山・白川郷",
+   "en": "Takayama & Shirakawa-go",
+   "areas": [
+    "takayama",
+    "shirakawago"
+   ]
+  },
+  {
+   "id": "naha",
+   "ja": "那覇",
+   "en": "Naha",
+   "areas": [
+    "naha",
+    "shuri",
+    "omoromachi"
+   ]
+  },
+  {
+   "id": "kagoshima",
+   "ja": "鹿児島",
+   "en": "Kagoshima",
+   "areas": [
+    "kagoshima"
+   ]
+  },
+  {
+   "id": "nagasaki",
+   "ja": "長崎",
+   "en": "Nagasaki",
+   "areas": [
+    "nagasaki"
+   ]
+  },
+  {
+   "id": "fuji",
+   "ja": "富士五湖",
+   "en": "Fuji Five Lakes",
+   "areas": [
+    "kawaguchiko",
+    "fujiyoshida"
+   ]
+  },
+  {
+   "id": "matsumoto",
+   "ja": "松本",
+   "en": "Matsumoto",
+   "areas": [
+    "matsumoto"
+   ]
+  }
+ ]
+}

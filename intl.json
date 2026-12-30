@@ -1,0 +1,813 @@
+{
+ "_note": "外国からの旅行者がよく探すもの（scripts/trip_intl.py → intl.html）。事実は facts（出典つき）と ready/items.json の項目（id で参照。同じ事実を2か所に書かない）。links の langs はそのページが用意している言語（出典で確かめたものだけ）。",
+ "checked": "2026-12-30",
+ "survey": {
+  "src": "https://www.mlit.go.jp/kankocho/content/001998584.pdf",
+  "n": 4110,
+  "fy_ja": "2025年度",
+  "fy_en": "FY2025",
+  "pub_ja": "2026年4月公表",
+  "pub_en": "published April 2026",
+  "top": [
+   [
+    "ごみ箱の少なさ",
+    "Too few rubbish bins",
+    17.2
+   ],
+   [
+    "施設のスタッフとの意思疎通（英語が通じない等）",
+    "Communicating with staff (e.g. English not understood)",
+    15.4
+   ],
+   [
+    "観光地や地域の混雑",
+    "Crowding at tourist sites",
+    12.9
+   ],
+   [
+    "交通機関の利用（乗り場・経路・乗り方）",
+    "Using public transport (platforms, routes, how to ride)",
+    12.2
+   ],
+   [
+    "多言語表示の少なさ・わかりにくさ",
+    "Too few or unclear multilingual signs",
+    10.9
+   ],
+   [
+    "クレジット／デビットカードの利用",
+    "Using credit/debit cards",
+    10.7
+   ],
+   [
+    "入国手続き",
+    "Immigration procedures",
+    10.3
+   ]
+  ],
+  "none": 43.7
+ },
+ "topics": [
+  {
+   "id": "food",
+   "s": {
+    "ja": "食事の制限",
+    "en": "Dietary needs"
+   },
+   "icon": "food",
+   "h": {
+    "ja": "食事の制限（ハラール・ベジタリアン・アレルギー）",
+    "en": "Dietary needs (halal, vegetarian, allergies)"
+   },
+   "key": {
+    "ja": "日本にはハラールの統一の認証機関がありません。店の認証の表示と、公式の店探しのページで確かめます。",
+    "en": "Japan has no single halal certification body: look for the certifier shown by the restaurant and use the official finders."
+   },
+   "facts": [
+    {
+     "ja": "日本政府観光局（JNTO）によると、ハラールの店はハラル・ジャパン協会（Halal Japan Business Association）や日本ムスリム協会などの認証を掲げていることがあり、JNTOはハラールの店のデータベース「Halal Gourmet Japan」を紹介しています。",
+     "en": "According to JNTO, halal restaurants may display certification from bodies such as the Halal Japan Business Association or the Japan Muslim Association, and JNTO points visitors to the Halal Gourmet Japan restaurant database.",
+     "src": [
+      "https://www.japan.travel/en/guide/vegetarian-guide/",
+      "https://www.japan.travel/en/guide/muslim-travelers/"
+     ]
+    },
+    {
+     "ja": "JNTOは、日本では「ベジタリアン」の意味が広く受け取られるため、そう伝えるだけでは足りないことがあると注意しています。日本ヴィーガン協会・ベジプロジェクトジャパンの認証シールを掲げる店があります。",
+     "en": "JNTO warns that simply asking for 'vegetarian' may not be enough, as the term is understood more broadly in Japan. Some restaurants display stickers from the Japan Vegan Society or VegeProject Japan.",
+     "src": [
+      "https://www.japan.travel/en/guide/vegetarian-guide/"
+     ]
+    },
+    {
+     "ja": "コーシャ・グルテンフリーの全国の公式の店探しは見つかりませんでした。材料は店で確かめます（下の「食事のカード」）。",
+     "en": "No official nationwide finder for kosher or gluten-free food was found; confirm ingredients at the restaurant (see the food card below).",
+     "src": [
+      "https://www.japan.travel/en/guide/vegetarian-guide/"
+     ]
+    }
+   ],
+   "ready": [
+    "food-needs"
+   ],
+   "links": [
+    {
+     "href": "talk/food.html",
+     "t": {
+      "ja": "食事のカード（見せて伝える）",
+      "en": "Food card to show staff"
+     }
+    },
+    {
+     "href": "https://www.japan.travel/en/guide/vegetarian-guide/",
+     "t": {
+      "ja": "JNTO ベジタリアン・ヴィーガンの案内",
+      "en": "JNTO vegetarian & vegan guide"
+     },
+     "langs": [
+      "en",
+      "ko",
+      "zh-Hant",
+      "id",
+      "th",
+      "de",
+      "fr",
+      "it",
+      "pt",
+      "ar"
+     ],
+     "lang_src": [
+      "https://www.japan.travel/en/guide/vegetarian-guide/"
+     ]
+    },
+    {
+     "href": "https://www.japan.travel/en/guide/muslim-travelers/",
+     "t": {
+      "ja": "JNTO ムスリムの旅行者への案内",
+      "en": "JNTO guide for Muslim travellers"
+     },
+     "langs": [
+      "en",
+      "ar",
+      "de",
+      "fr"
+     ],
+     "lang_src": [
+      "https://www.japan.travel/en/guide/muslim-travelers/"
+     ]
+    },
+    {
+     "href": "https://www.japan.travel/en/my/muslim-guide/links",
+     "t": {
+      "ja": "都道府県・都市のムスリム向けガイドの一覧（JNTO）",
+      "en": "Regional guides for Muslim visitors (JNTO list)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prayer",
+   "s": {
+    "ja": "礼拝室",
+    "en": "Prayer rooms"
+   },
+   "icon": "pin",
+   "h": {
+    "ja": "礼拝室",
+    "en": "Prayer rooms"
+   },
+   "key": {
+    "ja": "礼拝室は大きな都市と主な空港に多く、羽田は第2・第3ターミナル、関西空港は第1ターミナルにあります。",
+    "en": "Prayer rooms are mostly in big cities and major airports: Haneda Terminals 2 and 3, and Kansai Terminal 1."
+   },
+   "facts": [
+    {
+     "ja": "JNTOによると、礼拝室は主に大きな都市にあり、主な空港・観光地・ムスリム対応のホテルで増えています。",
+     "en": "According to JNTO, prayer rooms are mostly in larger cities, and are increasingly provided at major airports, tourist areas and Muslim-friendly hotels.",
+     "src": [
+      "https://www.japan.travel/en/guide/muslim-travelers/"
+     ]
+    },
+    {
+     "ja": "羽田空港：第1ターミナルにはありません。第2ターミナル（3階の国際線一般エリア、2階の国際線の出国後エリア）と第3ターミナル（3階の一般エリア）にあります。",
+     "en": "Haneda Airport: none in Terminal 1; rooms in Terminal 2 (3F international general area and 2F international airside) and Terminal 3 (3F general area).",
+     "src": [
+      "https://tokyo-haneda.com/en/service/facilities/prayer_room.html"
+     ]
+    },
+    {
+     "ja": "関西空港：第1ターミナルの3階と国際線の搭乗口エリアにあり、男女別の礼拝室と清めの場所があります。誰でも使えます。",
+     "en": "Kansai Airport: Terminal 1, 3F and the international gate area, with separate rooms and ablution areas for men and women; open to all.",
+     "src": [
+      "https://www.kansai-airport.or.jp/en/service/other/prayer-room"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "href": "https://tokyo-haneda.com/en/service/facilities/prayer_room.html",
+     "t": {
+      "ja": "羽田空港の礼拝室（公式）",
+      "en": "Haneda prayer rooms (official)"
+     },
+     "langs": [
+      "en"
+     ],
+     "lang_src": [
+      "https://tokyo-haneda.com/en/service/facilities/prayer_room.html"
+     ]
+    },
+    {
+     "href": "https://www.kansai-airport.or.jp/en/service/other/prayer-room",
+     "t": {
+      "ja": "関西空港の礼拝室（公式）",
+      "en": "Kansai Airport prayer rooms (official)"
+     },
+     "langs": [
+      "en"
+     ],
+     "lang_src": [
+      "https://www.kansai-airport.or.jp/en/service/other/prayer-room"
+     ]
+    },
+    {
+     "href": "https://www.narita-airport.jp/en/service/other/",
+     "t": {
+      "ja": "成田空港の施設・サービス（公式）",
+      "en": "Narita Airport facilities (official)"
+     },
+     "langs": [
+      "en"
+     ],
+     "lang_src": [
+      "https://www.narita-airport.jp/en/service/other/"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "s": {
+    "ja": "お金・ATM",
+    "en": "Money & ATMs"
+   },
+   "icon": "atm",
+   "h": {
+    "ja": "お金：カード・ICカード・ATM",
+    "en": "Money: cards, IC cards, ATMs"
+   },
+   "key": {
+    "ja": "カードの使えない店がまだあります。現金を少し持ち、円はセブン銀行かゆうちょ銀行のATMで引き出します。",
+    "en": "Some places still don't take cards. Carry some cash and withdraw yen at Seven Bank or Japan Post Bank ATMs."
+   },
+   "facts": [
+    {
+     "ja": "セブン銀行のATMで使える海外発行のカードは、Visa・Plus・Mastercard・Maestro・Cirrus・銀聯・American Express・JCB・Discover・Diners Club の印のあるもの（使えないカードもあります）。海外発行のカードの1回の引き出しは10万円まで、磁気カードは3万円までです。",
+     "en": "Seven Bank ATMs accept overseas cards bearing Visa, Plus, Mastercard, Maestro, Cirrus, UnionPay, American Express, JCB, Discover or Diners Club marks (some cards may not work). Overseas cards can withdraw up to ¥100,000 per transaction, or ¥30,000 for magnetic-stripe cards.",
+     "src": [
+      "https://www.sevenbank.co.jp/intlcard/card2.html"
+     ]
+    }
+   ],
+   "ready": [
+    "cash",
+    "atm",
+    "iccard",
+    "icleft"
+   ],
+   "links": [
+    {
+     "href": "https://www.sevenbank.co.jp/intlcard/card2.html",
+     "t": {
+      "ja": "セブン銀行：海外発行のカード（公式）",
+      "en": "Seven Bank: overseas cards (official)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taxfree",
+   "s": {
+    "ja": "免税",
+    "en": "Tax-free"
+   },
+   "icon": "store",
+   "h": {
+    "ja": "免税で買う（2026年11月から返金の方式）",
+    "en": "Tax-free shopping (refund system from November 2026)"
+   },
+   "key": {
+    "ja": "2026年11月1日の購入分から、店では税込で払い、出国の時に返金を受ける方式です。",
+    "en": "From purchases on 1 November 2026, you pay tax-included prices and get the tax back after departure checks."
+   },
+   "facts": [],
+   "ready": [
+    "taxfree",
+    "taxfree-out"
+   ],
+   "links": []
+  },
+  {
+   "id": "connect",
+   "s": {
+    "ja": "スマホの通信",
+    "en": "Data & Wi-Fi"
+   },
+   "icon": "apps",
+   "h": {
+    "ja": "スマホの通信（eSIM・SIM・Wi-Fi）",
+    "en": "Staying connected (eSIM, SIM, Wi-Fi)"
+   },
+   "key": {
+    "ja": "地図・翻訳・乗換案内に通信は欠かせません。着く前に方法を決めます。",
+    "en": "Maps, translation and route apps all need data — decide how before you land."
+   },
+   "facts": [
+    {
+     "ja": "JNTOによると、主な国際空港のターミナルには無料Wi-Fiがあり、ソフトバンクの「Free Wi-Fi Passport」で海外の携帯電話から2週間、全国の約40万か所のアクセスポイントを使えます。",
+     "en": "According to JNTO, major international airports offer free Wi-Fi in their terminals, and SoftBank's Free Wi-Fi Passport gives foreign phones two weeks' access to about 400,000 hotspots nationwide.",
+     "src": [
+      "https://www.japan.travel/en/plan/wifi-and-connectivity/"
+     ]
+    }
+   ],
+   "ready": [
+    "data",
+    "power"
+   ],
+   "links": [
+    {
+     "href": "https://www.japan.travel/en/plan/wifi-and-connectivity/",
+     "t": {
+      "ja": "JNTO Wi-Fi と通信の案内",
+      "en": "JNTO Wi-Fi & connectivity guide"
+     },
+     "langs": [
+      "en",
+      "de",
+      "es",
+      "pt",
+      "zh-Hant"
+     ],
+     "lang_src": [
+      "https://www.japan.travel/en/plan/wifi-and-connectivity/"
+     ]
+    },
+    {
+     "href": "apps/index.html",
+     "t": {
+      "ja": "旅に役立つアプリ",
+      "en": "Useful apps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "s": {
+    "ja": "言葉",
+    "en": "Language"
+   },
+   "icon": "speaker",
+   "h": {
+    "ja": "言葉（英語が通じるか）",
+    "en": "Language (is English spoken?)"
+   },
+   "key": {
+    "ja": "訪日客の困りごとの2位が「スタッフと話が通じない」でした。このサイトの「英語の案内あり」の印と、見せて使うカードを使います。",
+    "en": "Communicating with staff was visitors' second most common difficulty. Use this site's language badges and the show-to-staff cards."
+   },
+   "facts": [],
+   "ready": [
+    "signs"
+   ],
+   "links": [
+    {
+     "href": "languages.html",
+     "t": {
+      "ja": "「英語の案内あり」の印の見方",
+      "en": "How to read the language badges"
+     }
+    },
+    {
+     "href": "signs/index.html",
+     "t": {
+      "ja": "日本語の掲示の意味",
+      "en": "Japanese signs decoder"
+     }
+    },
+    {
+     "href": "talk/index.html",
+     "t": {
+      "ja": "見せて伝えるカード",
+      "en": "Show-to-staff phrase cards"
+     }
+    }
+   ]
+  },
+  {
+   "id": "onsen",
+   "s": {
+    "ja": "入れ墨と温泉",
+    "en": "Tattoos & onsen"
+   },
+   "icon": "info",
+   "h": {
+    "ja": "入れ墨と温泉・銭湯",
+    "en": "Tattoos at onsen and sento"
+   },
+   "key": {
+    "ja": "入れ墨の扱いは施設ごとに違います。行く前に施設の案内で確かめ、貸切風呂も考えます。",
+    "en": "Tattoo rules differ by facility — check each one beforehand and consider a private bath."
+   },
+   "facts": [
+    {
+     "ja": "JNTOは「入れ墨可」をうたう温泉施設が増えているとして7か所を紹介し、最新の情報は各施設の公式サイトで確かめるよう案内しています。その一つ、愛媛の道後温泉は3つの浴場ですべての客を受け入れていると紹介されています。",
+     "en": "JNTO notes that more and more onsen declare themselves tattoo-friendly, lists seven examples, and advises checking each facility's official site. One of them, Dōgo Onsen in Ehime, is described as welcoming all visitors at its three bathhouses.",
+     "src": [
+      "https://www.japan.travel/en/au/story/7-tattoo-friendly-onsen-japan"
+     ]
+    }
+   ],
+   "ready": [
+    "onsen"
+   ],
+   "links": [
+    {
+     "href": "https://www.japan.travel/en/au/story/7-tattoo-friendly-onsen-japan",
+     "t": {
+      "ja": "JNTO 入れ墨可の温泉7選",
+      "en": "JNTO: 7 tattoo-friendly onsen"
+     }
+    },
+    {
+     "href": "theme/sento.html",
+     "t": {
+      "ja": "銭湯・共同湯（各カードに入れ墨の扱い）",
+      "en": "Sento & communal baths (tattoo rules on each card)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "smoking",
+   "s": {
+    "ja": "たばこ・お酒",
+    "en": "Smoking & drinking"
+   },
+   "icon": "warn",
+   "h": {
+    "ja": "たばこ・お酒の決まり",
+    "en": "Smoking and drinking rules"
+   },
+   "key": {
+    "ja": "東京では、従業員のいる飲食店の店内は原則禁煙です。渋谷駅の周りは夜の路上飲酒が通年禁止です。",
+    "en": "In Tokyo, restaurants with employees are smoke-free indoors; around Shibuya Station, drinking on the street at night is banned all year."
+   },
+   "facts": [
+    {
+     "ja": "東京都の受動喫煙防止条例は2020年4月1日に全面施行され、従業員のいる飲食店は店内で喫煙できません（従業員のいない店は、届け出て喫煙可にできる）。",
+     "en": "Tokyo's ordinance against second-hand smoke took full effect on 1 April 2020: restaurants with employees cannot allow indoor smoking (those without employees may, after notifying the authorities).",
+     "src": [
+      "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/tokyo/eng/kangaekata_public.html",
+      "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/kitsuen/leaflet/shisetsukanrihandbook.files/judoukituen_pamphlet_EN.pdf"
+     ]
+    },
+    {
+     "ja": "渋谷区は2024年10月から、渋谷駅周辺の路上・公園での飲酒を通年で18時〜翌5時に禁止しています（罰則なし）。",
+     "en": "Since October 2024 Shibuya Ward has banned drinking on streets and in parks around Shibuya Station from 18:00 to 05:00 all year (no penalty).",
+     "src": [
+      "https://www.travelvoice.jp/20240618-155832",
+      "https://sp.m.jiji.com/english/show/33669"
+     ]
+    }
+   ],
+   "links": [
+    {
+     "href": "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/tokyo/eng/kangaekata_public.html",
+     "t": {
+      "ja": "東京都：受動喫煙防止の決まり（英語）",
+      "en": "Tokyo: second-hand smoke rules (English)"
+     },
+     "langs": [
+      "en"
+     ],
+     "lang_src": [
+      "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/tokyo/eng/kangaekata_public.html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "manners",
+   "s": {
+    "ja": "ごみ・マナー",
+    "en": "Rubbish & etiquette"
+   },
+   "icon": "check",
+   "h": {
+    "ja": "ごみ・マナー・チップ",
+    "en": "Rubbish, etiquette and tipping"
+   },
+   "key": {
+    "ja": "ごみ箱が少ないので、小さな袋を持ち歩きます。訪日客の困りごとの1位でした。",
+    "en": "Bins are scarce, so carry a small bag — the most common difficulty visitors report."
+   },
+   "facts": [],
+   "ready": [
+    "tipping",
+    "trash",
+    "etiquette"
+   ],
+   "links": [
+    {
+     "href": "theme/famous-abroad.html",
+     "t": {
+      "ja": "混む名所と地元の決まり",
+      "en": "Busy famous places and local rules"
+     }
+    },
+    {
+     "href": "who/nightlife.html",
+     "t": {
+      "ja": "夜の街・バー・クラブの決まり",
+      "en": "Nightlife, bars and clubs: the rules"
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "s": {
+    "ja": "体調・緊急",
+    "en": "Health & emergencies"
+   },
+   "icon": "medical",
+   "h": {
+    "ja": "体調・緊急（ほかの言語で）",
+    "en": "Health and emergencies (in other languages)"
+   },
+   "key": {
+    "ja": "110は警察、119は救急・消防。JNTOの24時間の窓口は英語・中国語・韓国語で話せます。",
+    "en": "Police 110, ambulance and fire 119. JNTO's 24-hour hotline speaks English, Chinese and Korean."
+   },
+   "facts": [
+    {
+     "ja": "東京消防庁の119番は、英語・中国語・韓国語・ポルトガル語・スペイン語で、通訳センターを介した同時通訳をしています（稲城市と島しょは対象外）。",
+     "en": "Tokyo Fire Department's 119 line provides simultaneous interpretation through an interpreting centre in English, Chinese, Korean, Portuguese and Spanish (not Inagi City or the islands).",
+     "src": [
+      "https://www.tfd.metro.tokyo.lg.jp/ts/sa/info_center.html"
+     ]
+    },
+    {
+     "ja": "警視庁の総合相談センター（03-3501-0110）は、日本語・英語・中国語・韓国語で受けると案内しています。緊急のときは110です。",
+     "en": "The Tokyo Metropolitan Police general consultation line (03-3501-0110) lists Japanese, English, Chinese and Korean. For emergencies, dial 110.",
+     "src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
+     ]
+    }
+   ],
+   "ready": [
+    "emergency",
+    "hotline",
+    "medical",
+    "insurance",
+    "safetytips",
+    "disaster"
+   ],
+   "links": [
+    {
+     "href": "talk/medical.html",
+     "t": {
+      "ja": "病院・薬局で見せるカード",
+      "en": "Cards for hospitals and pharmacies"
+     }
+    },
+    {
+     "href": "https://www.tfd.metro.tokyo.lg.jp/ts/sa/info_center.html",
+     "t": {
+      "ja": "東京消防庁 119番の外国語対応",
+      "en": "Tokyo Fire Dept: 119 in other languages"
+     },
+     "langs": [
+      "en",
+      "zh-Hans",
+      "ko",
+      "pt",
+      "es"
+     ],
+     "aspect": "staff",
+     "lang_src": [
+      "https://www.tfd.metro.tokyo.lg.jp/ts/sa/info_center.html"
+     ]
+    },
+    {
+     "href": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html",
+     "t": {
+      "ja": "警視庁 総合相談センター",
+      "en": "Tokyo police consultation line"
+     },
+     "langs": [
+      "ja",
+      "en",
+      "zh-Hans",
+      "ko"
+     ],
+     "aspect": "staff",
+     "lang_src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "luggage",
+   "s": {
+    "ja": "荷物",
+    "en": "Luggage"
+   },
+   "icon": "luggage",
+   "h": {
+    "ja": "荷物を預ける・送る",
+    "en": "Storing and sending luggage"
+   },
+   "key": {
+    "ja": "大きなスーツケースは宿や空港へ送り、電車は身軽に乗ります。",
+    "en": "Send big suitcases ahead to your hotel or airport and ride trains light."
+   },
+   "facts": [],
+   "ready": [
+    "luggage",
+    "laundry"
+   ],
+   "links": [
+    {
+     "href": "luggage.html",
+     "t": {
+      "ja": "荷物の預け方・送り方",
+      "en": "Luggage storage and forwarding"
+     }
+    },
+    {
+     "href": "move.html",
+     "t": {
+      "ja": "移動手段（レンタカー・タクシー・高速バス）",
+      "en": "Getting around (car hire, taxis, highway buses)"
+     }
+    },
+    {
+     "href": "who/access.html",
+     "t": {
+      "ja": "車いす・段差の少ない旅",
+      "en": "Step-free and wheelchair travel"
+     }
+    }
+   ]
+  },
+  {
+   "id": "crowds",
+   "s": {
+    "ja": "混む時期",
+    "en": "Busy seasons"
+   },
+   "icon": "clock",
+   "h": {
+    "ja": "混む時期・休みの日",
+    "en": "Crowded seasons and holidays"
+   },
+   "key": {
+    "ja": "ゴールデンウィーク（4月29日・5月3〜5日の祝日）と年末年始は、宿と新幹線が早く埋まります。",
+    "en": "Golden Week (holidays on 29 April and 3–5 May) and the New Year period fill hotels and bullet trains early."
+   },
+   "facts": [
+    {
+     "ja": "国民の祝日：4月29日 昭和の日、5月3日 憲法記念日、5月4日 みどりの日、5月5日 こどもの日（内閣府）。",
+     "en": "National holidays: 29 April Shōwa Day, 3 May Constitution Day, 4 May Greenery Day, 5 May Children's Day (Cabinet Office).",
+     "src": [
+      "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+     ]
+    }
+   ],
+   "ready": [
+    "crowds",
+    "lasttrain"
+   ],
+   "links": [
+    {
+     "href": "season/april.html",
+     "t": {
+      "ja": "4月の特集（ゴールデンウィークの始まり）",
+      "en": "April feature (start of Golden Week)"
+     }
+    },
+    {
+     "href": "season/august.html",
+     "t": {
+      "ja": "8月の特集（お盆）",
+      "en": "August feature (Obon)"
+     }
+    },
+    {
+     "href": "season/new-year.html",
+     "t": {
+      "ja": "年末年始の特集",
+      "en": "New Year feature"
+     }
+    }
+   ]
+  },
+  {
+   "id": "screen",
+   "s": {
+    "ja": "映画の舞台・有名な場所",
+    "en": "Film & famous places"
+   },
+   "icon": "star",
+   "h": {
+    "ja": "映画の舞台・外国で有名な場所",
+    "en": "Film locations and places famous abroad"
+   },
+   "key": {
+    "ja": "撮影した場所と、モデルになった場所を分けて載せています。",
+    "en": "Filmed-here and inspired-by locations are kept apart."
+   },
+   "facts": [],
+   "links": [
+    {
+     "href": "theme/screen.html",
+     "t": {
+      "ja": "映画・ドラマ・アニメの舞台",
+      "en": "Film, TV & anime locations"
+     }
+    },
+    {
+     "href": "theme/famous-abroad.html",
+     "t": {
+      "ja": "実は外国人に有名な場所",
+      "en": "Places famous abroad"
+     }
+    }
+   ]
+  }
+ ],
+ "cities": [
+  {
+   "city": "tokyo",
+   "items": [
+    {
+     "ja": "119番は5言語の同時通訳（東京消防庁）。警察の相談窓口 03-3501-0110 は英語・中国語・韓国語も。",
+     "en": "119 has interpretation in five languages (Tokyo Fire Dept); the police consultation line 03-3501-0110 also takes English, Chinese and Korean.",
+     "src": [
+      "https://www.tfd.metro.tokyo.lg.jp/ts/sa/info_center.html",
+      "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
+     ],
+     "topic": "health"
+    },
+    {
+     "ja": "羽田空港の礼拝室は第2・第3ターミナル（第1にはなし）。",
+     "en": "Haneda's prayer rooms are in Terminals 2 and 3 (none in Terminal 1).",
+     "src": [
+      "https://tokyo-haneda.com/en/service/facilities/prayer_room.html"
+     ],
+     "topic": "prayer"
+    },
+    {
+     "ja": "従業員のいる飲食店は店内禁煙。渋谷駅周辺は18時〜翌5時の路上飲酒が禁止。",
+     "en": "Restaurants with employees are smoke-free indoors; no street drinking 18:00–05:00 around Shibuya Station.",
+     "src": [
+      "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/tokyo/eng/kangaekata_public.html",
+      "https://www.travelvoice.jp/20240618-155832"
+     ],
+     "topic": "smoking"
+    }
+   ]
+  },
+  {
+   "city": "kyoto",
+   "items": [
+    {
+     "ja": "祇園の花見小路から入る石畳の私道は、進入も撮影も禁止の札があります。",
+     "en": "Signs ban entering and photographing the private stone lanes off Hanami-kōji in Gion.",
+     "src": [
+      "https://www.bengo4.com/c_18/n_17525/"
+     ],
+     "topic": "manners"
+    },
+    {
+     "ja": "錦市場は歩きながらの飲食が禁止です。",
+     "en": "No eating while walking in Nishiki Market.",
+     "src": [
+      "https://www.pref.kyoto.jp/kanko/documents/messezi.pdf"
+     ],
+     "topic": "manners"
+    }
+   ]
+  },
+  {
+   "city": "osaka",
+   "items": [
+    {
+     "ja": "関西空港の礼拝室は第1ターミナルの3階と国際線の搭乗口エリア（男女別、清めの場所あり）。",
+     "en": "Kansai Airport prayer rooms: Terminal 1, 3F and the international gate area (separate for men and women, with ablution areas).",
+     "src": [
+      "https://www.kansai-airport.or.jp/en/service/other/prayer-room"
+     ],
+     "topic": "prayer"
+    }
+   ]
+  },
+  {
+   "city": "nara",
+   "items": [
+    {
+     "ja": "奈良公園の鹿による人身事故は、2025年度（12月31日まで）外国人80件・日本人30件。鹿せんべい以外は与えない。",
+     "en": "Deer injuries in Nara Park, FY2025 to 31 December: 80 foreign visitors, 30 Japanese. Feed only deer crackers.",
+     "src": [
+      "https://www.pref.nara.lg.jp/documents/6506/20260526105513.pdf"
+     ],
+     "topic": "manners"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "taxi",
+ "kind": "move",
+ "order": 2,
+ "icon": "taxi",
+ "slot": "taxi_booking",
+ "slot2": "airport_transfer",
+ "name_ja": "タクシー・ハイヤー・空港送迎",
+ "name_en": "Taxis, hire cars and airport transfers",
+ "short_ja": "タクシー・ハイヤー",
+ "short_en": "Taxi & hire car",
+ "lead_ja": "タクシーはアプリで呼べます（GO・Uber・S.RIDE・DiDiなど）。半日〜1日の貸切（観光タクシー）は、高齢の方・子ども連れ・4人ほどのグループで、乗り換えと歩く距離を大きく減らせます。",
+ "lead_en": "You can call a taxi by app (GO, Uber, S.RIDE, DiDi and others). A half- or full-day charter (sightseeing taxi) cuts transfers and walking for older travellers, families and groups of about four.",
+ "for_ja": "高齢の方と行く人、子ども連れ、荷物の多い人、終電を逃した人",
+ "for_en": "Travellers with older people or children, anyone with heavy bags, anyone who missed the last train",
+ "first": [
+  {"ja": "タクシーのアプリを1つ入れておく", "en": "Install one taxi app before you need it", "href": "#apps"},
+  {"ja": "貸切の観光タクシーは早めに予約（英語の運転手は人数が限られる）", "en": "Book sightseeing taxis early (English-speaking drivers are limited)", "href": "#charter"},
+  {"ja": "空港から都心へは、定額のタクシーとリムジンバスを比べる", "en": "From the airport, compare flat-fare taxis and limousine buses", "href": "#airport"}
+ ],
+ "sections": [
+  {"id": "apps", "h_ja": "タクシーを呼ぶアプリ", "h_en": "Taxi apps", "items": [
+   {"h_ja": "日本で使える主なアプリ", "h_en": "Main apps in Japan",
+    "ja": "GO（日本の多くの地域）、Uber（日本では提携するタクシーを呼ぶ形）、S.RIDE（東京23区などが中心）、DiDi（多くの都道府県）。使えるエリアはアプリで確かめます。どれも登録したカードで支払えます。",
+    "en": "GO (much of Japan), Uber (hails licensed partner taxis in Japan), S.RIDE (mainly Tokyo's 23 wards and nearby), DiDi (many prefectures). Check coverage in each app; all let you pay by registered card.",
+    "links": [{"ja": "GO", "en": "GO", "url": "https://go.goinc.jp/en"},
+              {"ja": "Uber（タクシー）", "en": "Uber Taxi Japan", "url": "https://www.uber.com/jp/en/ride/ubertaxi/"}],
+    "src": ["https://go.goinc.jp/en", "https://www.uber.com/jp/en/ride/ubertaxi/", "https://jidounten-lab.com/u_45638"]},
+   {"h_ja": "深夜料金", "h_en": "Late-night surcharge",
+    "ja": "多くの地域で22時〜翌5時は運賃が2割増しになります。",
+    "en": "In most regions fares rise 20% between 22:00 and 05:00.",
+    "auto": "taxi_night"}
+  ]},
+  {"id": "charter", "h_ja": "貸切の観光タクシー・ハイヤー", "h_en": "Sightseeing taxis and hire cars", "items": [
+   {"h_ja": "いつ役立つか", "h_en": "When it's worth it",
+    "ja": "時間で運転手つきの車を借り切る観光タクシーは、乗り換えや坂の多い街、バスが少ない郊外、高齢の方や小さな子どもとの移動で、歩く距離と待ち時間を減らせます。4人で1台なら1人あたりの費用も下がります。拝観料・駐車料・有料道路の料金は別にかかることが多いです。",
+    "en": "Chartering a car and driver by the hour cuts walking and waiting in hilly towns, rural areas with few buses, and trips with older people or small children. Shared by four, the cost per person drops. Admission, parking and toll fees are usually extra.",
+    "src": ["https://www.veltra.com/jp/japan/kyoto/a/16992"]},
+   {"h_ja": "東京：日本交通の観光タクシー", "h_en": "Tokyo: Nihon Kotsu sightseeing taxi",
+    "ja": "日本交通の東京観光タクシーは、3.5時間のコースが21,110円から。普通の車（JPN TAXI）は4人まで、大きな車は6人までです。外国語の運転手は事前予約が必要で、英語を話す運転手は人数が限られるので早めに頼みます。",
+    "en": "Nihon Kotsu's Tokyo sightseeing taxi starts at ¥21,110 for a 3.5-hour course; standard cars (JPN Taxi) take up to 4 people, large vehicles up to 6. Foreign-language drivers must be booked ahead and English-speaking drivers are limited, so book early.",
+    "src": ["https://www.gltjp.com/en/directory/item/14404/"]},
+   {"h_ja": "京都：MK・ヤサカ", "h_en": "Kyoto: MK and Yasaka",
+    "ja": "MKタクシーは英語などを話す運転手の貸切観光を、ヤサカタクシーは英語を話す運転手のハイヤーを出しています。ふつうのタクシーで英語が通じるとは限りません。",
+    "en": "MK Taxi offers private sightseeing with English- (and other language) speaking drivers; Yasaka offers a limousine service with English-speaking chauffeurs. Don't assume a regular cab driver speaks English.",
+    "links": [{"ja": "MKタクシー（英語）", "en": "MK Taxi (English)", "url": "https://www.mk-group.co.jp/english"},
+              {"ja": "ヤサカタクシー（英語）", "en": "Yasaka Taxi (English)", "url": "https://www.yasakataxi.jp/english/"}],
+    "src": ["https://www.mk-group.co.jp/english", "https://www.kyotostation.com/taxis-in-kyoto/"]},
+   {"h_ja": "車いすのまま乗れる車", "h_en": "Wheelchair-accessible cars",
+    "ja": "国の認定を受けたUDタクシーは、車いすのまま乗り降りできます。くわしくは「車いす・ベビーカー」のページへ。",
+    "en": "Government-certified UD taxis let you board in a wheelchair. See the wheelchair and stroller guide.",
+    "href": "who/access.html"}
+  ]},
+  {"id": "airport", "h_ja": "空港から・空港へ", "h_en": "To and from the airport", "items": [
+   {"h_ja": "羽田・成田の定額タクシー", "h_en": "Haneda and Narita flat fares",
+    "ja": "羽田空港と成田空港から東京23区の多くの区へは、区ごとに決まった定額のタクシー運賃があります（定額のない区もあります）。金額は空港の案内で確かめ、乗る前に「定額で」と伝えます。",
+    "en": "From Haneda and Narita, taxis to many of Tokyo's 23 wards run on fixed fares set by ward (some wards have none). Check the amounts on the airport's page and ask for the flat fare before you set off.",
+    "links": [{"ja": "羽田空港の定額タクシー（PDF）", "en": "Haneda flat-fare taxis (PDF)", "url": "https://tokyo-haneda.com/site_resource/access/pdf/hiqualified_taxi.pdf"}],
+    "src": ["https://tokyo-haneda.com/site_resource/access/pdf/hiqualified_taxi.pdf", "https://jidounten-lab.com/haneda-taxi"]},
+   {"h_ja": "リムジンバス", "h_en": "Limousine buses",
+    "ja": "羽田・成田から都心の主なホテルや駅へはリムジンバス、関西空港からは関西空港リムジンバスが走っています。",
+    "en": "Limousine buses run from Haneda and Narita to major hotels and stations in Tokyo, and from Kansai Airport to destinations across Kansai.",
+    "links": [{"ja": "東京空港交通（リムジンバス）", "en": "Airport Limousine (Tokyo)", "url": "https://www.limousinebus.co.jp/"},
+              {"ja": "関西空港交通", "en": "Kansai Airport Limousine", "url": "https://www.kate.co.jp/"}],
+    "src": ["https://www.limousinebus.co.jp/", "https://www.kate.co.jp/"]}
+  ]},
+  {"id": "words", "h_ja": "ことば", "h_en": "Terms", "items": [
+   {"h_ja": "ハイヤーとタクシー", "h_en": "Hire car vs taxi",
+    "ja": "ハイヤーは、街で拾わずに予約して使う運転手つきの車です。タクシーは街で手を挙げたり、乗り場やアプリで呼んだりして使います。",
+    "en": "A hire car (haiyā) is a chauffeured car you book in advance, not one you hail. A taxi is hailed on the street, taken from a rank or called by app.",
+    "src": ["https://www.taxi-tokyo.or.jp/"]}
+  ]}
+ ],
+ "checked": "2026-12-30"
+}

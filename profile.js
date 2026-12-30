@@ -5,16 +5,16 @@ const PROFILE = (() => {
   const KEY = "jtt_profile_v1";
   const L = (document.documentElement.lang || "en").startsWith("ja") ? "ja" : "en";
   const TX = {
-    ja: { open: "旅の条件", title: "旅の条件", party: "同行者", kids: "子どもの年齢", age: "主な旅行者の年代", region: "住んでいる国・地域", interests: "興味のあること",
+    ja: { open: "旅の条件", title: "旅の条件", party: "同行者", kids: "子どもの年齢", age: "主な旅行者の年代", region: "住んでいる国・地域", interests: "興味のあること", needs: "移動で気をつけたいこと",
       save: "保存", clear: "消す", note: "この端末にだけ保存します。条件に合わせて表示の順番を変えます。", set: "条件：",
       p: { solo: "ひとり", couple: "ふたり", friends: "友人と", family: "家族（子ども連れ）", seniors: "高齢の家族と", business: "仕事で" },
       k: { baby: "赤ちゃん", u6: "6歳未満", "6to12": "6〜12歳" }, a: { "18-29": "18〜29歳", "30-49": "30〜49歳", "50-64": "50〜64歳", "65+": "65歳以上" },
-      i: { food: "食べ歩き", shopping: "買い物", nightlife: "夜遊び", history: "歴史・文化", nature: "自然", onsen: "温泉", anime: "アニメ・ポップカルチャー", theme: "テーマパーク" } },
-    en: { open: "Your trip", title: "Your trip", party: "Traveling as", kids: "Kids' ages", age: "Main traveler's age", region: "Home country / region", interests: "Interests",
+      i: { food: "食べ歩き", shopping: "買い物", nightlife: "夜遊び", history: "歴史・文化", nature: "自然", onsen: "温泉", anime: "アニメ・ポップカルチャー", theme: "テーマパーク" }, n: { step: "段差を避けたい（車いす・ベビーカー）", car: "車で回りたい" } },
+    en: { open: "Your trip", title: "Your trip", party: "Traveling as", kids: "Kids' ages", age: "Main traveler's age", region: "Home country / region", interests: "Interests", needs: "Getting around",
       save: "Save", clear: "Clear", note: "Saved on this device only. Used to put the most relevant information first.", set: "Trip: ",
       p: { solo: "Solo", couple: "Couple", friends: "Friends", family: "Family with kids", seniors: "With seniors", business: "Business" },
       k: { baby: "Baby", u6: "Under 6", "6to12": "6–12" }, a: { "18-29": "18–29", "30-49": "30–49", "50-64": "50–64", "65+": "65+" },
-      i: { food: "Food", shopping: "Shopping", nightlife: "Nightlife", history: "History & culture", nature: "Nature", onsen: "Onsen", anime: "Anime & pop culture", theme: "Theme parks" } } }[L];
+      i: { food: "Food", shopping: "Shopping", nightlife: "Nightlife", history: "History & culture", nature: "Nature", onsen: "Onsen", anime: "Anime & pop culture", theme: "Theme parks" }, n: { step: "Avoid steps (wheelchair / stroller)", car: "Prefer to drive" } } }[L];
   // 地域の一覧（visitor_profiles.json の分類があればページが PROFILE_REGIONS で差し替える）
   const REG = (typeof PROFILE_REGIONS !== "undefined" && PROFILE_REGIONS) || [
     ["kr", "Korea"], ["tw", "Taiwan"], ["cn", "China"], ["hk", "Hong Kong"], ["us", "USA"], ["th", "Thailand"], ["au", "Australia"], ["ph", "Philippines"],
@@ -44,6 +44,7 @@ const PROFILE = (() => {
 <p class="pl">${esc(TX.age)}</p>${chips("age", TX.a, false, p.age)}
 <p class="pl">${esc(TX.region)}</p><select name="region"><option value="">—</option>${REG.map(([k, v]) => `<option value="${k}"${p.region === k ? " selected" : ""}>${esc(v)}</option>`).join("")}</select>
 <p class="pl">${esc(TX.interests)}</p>${chips("interests", TX.i, true, p.interests)}
+<p class="pl">${esc(TX.needs)}</p>${chips("needs", TX.n, true, p.needs)}
 <p class="fine">${esc(TX.note)}</p>
 <div class="pf-act"><button class="btn" value="save">${esc(TX.save)}</button> <button class="btn ghost" value="clear">${esc(TX.clear)}</button></div></form>`;
     d.querySelectorAll(".pf-g").forEach(g => g.addEventListener("click", e => {
@@ -62,7 +63,7 @@ const PROFILE = (() => {
       if (d.returnValue !== "save") return;
       const one = n => (d.querySelector(`.pf-g[data-n="${n}"] .on`) || {}).dataset?.v || "";
       const many = n => [...d.querySelectorAll(`.pf-g[data-n="${n}"] .on`)].map(x => x.dataset.v);
-      put({ party: one("party"), kids: one("party") === "family" ? many("kids") : [], age: one("age"), region: d.querySelector("select").value, interests: many("interests") });
+      put({ party: one("party"), kids: one("party") === "family" ? many("kids") : [], age: one("age"), region: d.querySelector("select").value, interests: many("interests"), needs: many("needs") });
     };
     d.showModal();
   }

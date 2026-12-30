@@ -1,0 +1,78 @@
+{
+ "id": "family",
+ "kind": "who",
+ "order": 2,
+ "icon": "users",
+ "profile": {"party": ["family"]},
+ "name_ja": "子ども・家族と行く",
+ "name_en": "Travelling with children",
+ "short_ja": "子ども連れ",
+ "short_en": "With kids",
+ "lead_ja": "JRでは小学生は大人の半額、小学校に入る前の子は大人と一緒なら原則無料です。ベビーカーはたたまずに電車やバスに乗れます。",
+ "lead_en": "On JR, primary-school children pay half fare and younger children ride free with an adult in most cases. Strollers can go on trains and buses unfolded.",
+ "for_ja": "赤ちゃんや小学生と旅行する家族、ベビーカーで動く人",
+ "for_en": "Families with babies or primary-school children, and anyone moving with a stroller",
+ "first": [
+  {"ja": "子どもの運賃の決まりを知っておく（JR・地下鉄）", "en": "Know the child-fare rules (JR and subway)", "href": "#fares"},
+  {"ja": "授乳室・おむつ替えの場所を地図で探す（東京）", "en": "Find nursing and changing rooms on a map (Tokyo)", "href": "#baby"},
+  {"ja": "雨の日・子ども連れの回り方がある街から選ぶ", "en": "Pick a town with a rainy-day or kids' route", "href": "#rain"}
+ ],
+ "sections": [
+  {"id": "fares", "h_ja": "子どもの運賃", "h_en": "Children's fares", "items": [
+   {"h_ja": "JRの年齢の区分", "h_en": "JR age groups",
+    "ja": "JRでは12歳以上が「おとな」、6歳〜12歳未満が「こども」、1歳〜6歳未満が「幼児」、1歳未満が「乳児」です。6歳でも小学校に入る前は幼児、12歳でも小学生はこどもです。こどもの乗車券・特急券・指定席券は大人の半額ですが、グリーン券と寝台券は大人と同じ料金です。",
+    "en": "JR counts 12 and over as adult, 6–11 as child, 1–5 as infant and under 1 as baby. A 6-year-old not yet at primary school counts as an infant; a 12-year-old still at primary school counts as a child. Child fares, limited-express and reserved-seat charges are half the adult price, but Green Car and sleeper charges are the same as for adults.",
+    "links": [{"ja": "おとなとこども（JR東日本）", "en": "Adults and children (JR East, Japanese)", "url": "https://www.jreast.co.jp/kippu/06.html"}],
+    "src": ["https://www.jreast.co.jp/kippu/06.html"]},
+   {"h_ja": "幼児が席を使うとき", "h_en": "When an infant takes a seat",
+    "ja": "幼児・乳児は大人と一緒なら原則無料ですが、1人で指定席やグリーン席を使うときは、こどもの運賃と料金が必要です。新幹線で膝に乗せずに座らせたいときは、こどもの指定席券を買います。",
+    "en": "Infants and babies ride free with an adult in principle, but an infant occupying a reserved or Green seat alone needs a child fare and charge. To give a toddler their own Shinkansen seat, buy a child reserved-seat ticket.",
+    "src": ["https://secure.okbiz.jp/eki-net/faq/show/1983", "https://www.jreast.co.jp/kippu/06.html"]},
+   {"h_ja": "東京の地下鉄の乗り放題券", "h_en": "Tokyo subway day tickets",
+    "ja": "旅行者向けの「Tokyo Subway Ticket」は、東京メトロと都営地下鉄の全線が24時間1,000円・48時間1,500円・72時間2,000円で、こどもは半額（500円・750円・1,000円）です（2026年12月確認）。",
+    "en": "The Tokyo Subway Ticket for visitors covers all Tokyo Metro and Toei lines: 24 hours ¥1,000, 48 hours ¥1,500, 72 hours ¥2,000; children half price (¥500, ¥750, ¥1,000). (Checked December 2026.)",
+    "links": [{"ja": "Tokyo Subway Ticket（東京メトロ）", "en": "Tokyo Subway Ticket (Tokyo Metro)", "url": "https://www.tokyometro.jp/en/ticket/value/travel/"}],
+    "src": ["https://www.tokyometro.jp/en/ticket/value/travel/", "https://www.kotsu.metro.tokyo.jp/eng/tickets/index.html"]}
+  ]},
+  {"id": "stroller", "h_ja": "ベビーカー", "h_en": "Strollers", "items": [
+   {"h_ja": "たたまずに乗れる", "h_en": "No need to fold",
+    "ja": "国土交通省と鉄道・バス会社の申し合わせで、電車やバスにはベビーカーをたたまずに乗れます（混雑や走行の状況で、たたむようお願いされることはあります）。ベビーカーの絵のマークがあるエレベーターや車内のスペースが使いやすい場所で、駅のエスカレーターには「ベビーカー使用禁止」のマークがあります。",
+    "en": "Under a joint policy of the transport ministry and operators, strollers may stay unfolded on trains and buses (staff may ask you to fold it when crowded). Lifts and on-board spaces with the stroller symbol are designed for them; escalators carry a no-strollers sign.",
+    "src": ["https://www.mlit.go.jp/sogoseisaku/barrierfree/sosei_barrierfree_tk_000091.html", "https://www.mlit.go.jp/common/001186019.pdf"]},
+   {"h_ja": "街ごとの段差の注意", "h_en": "Step notes by town",
+    "ja": "反り橋や石段、週末の夜の混雑など、ベビーカーで通りにくい場所をエリアのページに載せています。",
+    "en": "Arched bridges, stone stairs, weekend-night crowds and other stroller obstacles are noted on each area page.",
+    "auto": "access_notes"}
+  ]},
+  {"id": "baby", "h_ja": "授乳・おむつ替え", "h_en": "Nursing and nappy changing", "items": [
+   {"h_ja": "東京：「赤ちゃん・ふらっと」", "h_en": "Tokyo: Akachan Furatto rooms",
+    "ja": "東京都は、授乳とおむつ替えのできる場所を「赤ちゃん・ふらっと」として届け出の制度にしていて、都内1,650か所（2026年8月時点）の一覧を公開しています。地図で探すときは都の「とうきょう子育てスイッチ」を使います。入口に丸いマークがあります。",
+    "en": "Tokyo registers nursing and changing spaces as 'Akachan Furatto' and publishes a list of about 1,650 sites (August 2026). To search on a map, use the city's Tokyo Kosodate Switch site. Look for the round logo at the entrance.",
+    "links": [{"ja": "赤ちゃん・ふらっと（東京都）", "en": "Akachan Furatto list (Tokyo, Japanese)", "url": "https://www.fukushi.metro.tokyo.lg.jp/kodomo/kosodate/akachanflat.html"},
+              {"ja": "とうきょう子育てスイッチ", "en": "Tokyo Kosodate Switch (map)", "url": "https://www.fukushi.metro.tokyo.lg.jp/kodomo/kosodate/kosodateswitch.html"}],
+    "src": ["https://www.fukushi.metro.tokyo.lg.jp/kodomo/kosodate/akachanflat.html"]}
+  ]},
+  {"id": "stay", "h_ja": "宿で確かめること", "h_en": "What to check with the hotel", "items": [
+   {"ask": true, "h_ja": "添い寝の決まり", "h_en": "Co-sleeping rules",
+    "ja": "子どもが大人のベッドで一緒に寝る「添い寝」が無料になる年齢と人数は、宿ごとに違います。例えば東横INNの各店の掲載では「12歳未満のお子さま1名まで添い寝無料」です。人数が多いときは、和室や家族向けの部屋のほうが広く使えることがあります。",
+    "en": "The age and number of children who can share an adult bed for free differ by hotel; Toyoko Inn listings, for example, say one child under 12 sleeps free in an adult's bed. For larger families, Japanese-style or family rooms can give more space.",
+    "src": ["https://www.tour.ne.jp/j_hotel/7929/"]},
+   {"ask": true, "h_ja": "ベビーベッド・ベッドガード・浴槽", "h_en": "Cot, bed rail, bath",
+    "ja": "ベビーベッドやベッドガードの貸し出し、ベビーバス、離乳食を温める電子レンジがあるかを聞いておきます。",
+    "en": "Ask whether the hotel lends cots or bed rails, has a baby bath, and a microwave for warming baby food."}
+  ]},
+  {"id": "car", "h_ja": "車で動くとき", "h_en": "If you drive", "items": [
+   {"h_ja": "6歳未満はチャイルドシート", "h_en": "Child seats under 6",
+    "ja": "道路交通法で、6歳未満の子どもを車に乗せて運転するときはチャイルドシートを使う決まりです。レンタカーは予約のときにチャイルドシートとジュニアシートを頼めます。",
+    "en": "Japanese law requires a child seat for any child under 6 in a car. Rental companies take child and booster seat requests when you book.",
+    "href": "move/rentacar.html", "src": ["https://www.npa.go.jp/bureau/traffic/anzen/childseat.html"]}
+  ]},
+  {"id": "rain", "h_ja": "雨の日と子ども連れの回り方", "h_en": "Rainy-day and kids' routes", "items": [
+   {"h_ja": "時刻つきの回り方がある街", "h_en": "Towns with timed routes",
+    "ja": "主な都市のエリアには、雨の日のアーケードや屋内の回り方と、子ども連れの回り方を、時刻つきで載せています。",
+    "en": "Areas in the main cities have timed rainy-day routes (arcades, indoor sights) and routes for children.",
+    "auto": "kids_routes"}
+  ]}
+ ],
+ "checked": "2026-12-30"
+}

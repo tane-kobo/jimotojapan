@@ -52,7 +52,12 @@
    "wikipedia_en": "",
    "lat": 35.381,
    "lon": 136.269,
-   "official_url": "https://www.kurokabe.co.jp/"
+   "official_url": "https://www.kurokabe.co.jp/",
+   "walk_min": 5,
+   "walk_src": [
+    "https://co-trip.jp/article/688215",
+    "https://www.mapple.net/article/91206/"
+   ]
   },
   {
    "id": "nagahamajo",

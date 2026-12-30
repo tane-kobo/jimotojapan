@@ -13,14 +13,16 @@
  ],
  "sight_notes": {
   "kabukiza": {
-   "tip_ja": "1幕だけ見る「一幕見席」は4階。指定席は前日12:00からオンライン（1人4枚まで、手数料110円）、自由席は当日10:00に窓口で現金のみ（1人1枚）。料金は演目ごとで、2026年8月は2,000〜3,500円でした。",
-   "tip_en": "Single-act 'hitomakumi' seats are on the 4th floor: reserved seats go on sale online from 12:00 the day before (up to four, ¥110 fee); unreserved seats at the box office from 10:00 on the day, cash only, one each. Prices are per act — ¥2,000–3,500 in August 2026.",
+   "tip_ja": "1幕だけ見る「一幕見席」は4階。2026年10月から全席指定になり、前売りは観劇前日の正午から、当日分は10:00〜18:00に一幕見窓口で席を選んで買います（現金かクレジットカード、1人1枚）。料金は演目ごとです。",
+   "tip_en": "Single-act seats are on the 4th floor. Since October 2026 they are all reserved: advance sales open at noon the day before; on the day, choose a seat at the single-act window 10:00–18:00 (cash or credit card, one each). Prices are set per act.",
    "miss_ja": "4階には売店も食堂もなく、下の階にも下りられません。幕間の弁当は先に地下2階で買っておきます。",
    "miss_en": "The 4th floor has no shop or restaurant and you can't go downstairs, so buy a bento in the basement (B2) first.",
    "src": [
-    "https://watabi.org/articles/japan-kabuki-guide",
-    "https://matcha-jp.com/jp/1198"
-   ]
+    "https://www.kabuki-bito.jp/news/10274/",
+    "https://www.kabuki-za.co.jp/ticket/",
+    "https://watabi.org/articles/japan-kabuki-guide"
+   ],
+   "official_url": "https://www.kabuki-za.co.jp/"
   },
   "hokoten": {
    "tip_ja": "土・日・祝の12:00〜17:00（4〜9月は18:00まで）、中央通りの銀座通り口〜8丁目の約1.1kmが歩行者天国になります。自転車は通れません。",
@@ -30,7 +32,8 @@
    "src": [
     "https://www.ginza.jp/?p=19921",
     "https://www.jal.co.jp/ja-jp/ontrip/tokyo/17331189.html"
-   ]
+   ],
+   "official_url": "https://www.ginza.jp/"
   },
   "tsukiji": {
    "tip_ja": "一般客は9:00〜14:00ごろが中心。早朝は業務の仕入れの時間なので、観光は9〜13時がよいです。現金だけの店が多くあります。",
@@ -52,7 +55,8 @@
     "https://www.kensetsu.metro.tokyo.lg.jp/content/000007662.pdf",
     "https://www.enjoytokyo.jp/spot/s_13002809/",
     "https://www.gotokyo.org/jp/plan/getting-around/cruise-ships-waterbuses/index.html"
-   ]
+   ],
+   "official_url": "https://www.tokyo-park.or.jp/park/hama-rikyu/"
   }
  },
  "nearby": [
@@ -623,9 +627,11 @@
   },
   {
    "id": "kabuki4f",
-   "text_ja": "歌舞伎座の一幕見の自由席は当日10時から窓口で現金のみ。4階には売店がないので、弁当は先に地下2階で。",
-   "text_en": "Kabukiza's unreserved single-act seats are sold from 10:00 on the day, cash only; there's no food on the 4th floor, so buy a bento in B2 first.",
+   "text_ja": "歌舞伎座の一幕見席の当日分は10時から窓口で（現金かクレジットカード、交通系IC・QRは不可）。4階には売店がないので、弁当は先に地下2階で。",
+   "text_en": "Kabukiza's same-day single-act seats go on sale at the window from 10:00 (cash or credit card; no transit IC or QR). There's no food on the 4th floor, so buy a bento in B2 first.",
    "src": [
+    "https://www.kabuki-bito.jp/news/10274/",
+    "https://www.kabuki-za.co.jp/ticket/",
     "https://watabi.org/articles/japan-kabuki-guide"
    ]
   },
@@ -860,5 +866,232 @@
     "https://san-tatsu.jp/supporter/reports/1018/"
    ]
   }
- ]
+ ],
+ "hook_ja": "中央通りの1丁目から8丁目まで約1.1kmに、百貨店と明治・大正創業の老舗が並びます。土・日・祝の12時からは車道が歩行者天国になります。歌舞伎座の4階では1幕だけの観劇ができ、東京駅へは丸ノ内線で約2分、羽田空港へは東銀座から京急直通で約29分です。",
+ "hook_en": "Department stores and shops founded in the Meiji and Taisho eras line the 1.1 km of Chuo-dori from 1-chome to 8-chome, and the road becomes a pedestrian zone from noon at weekends and on holidays. Kabukiza's 4th floor sells single-act seats; Tokyo Station is about 2 min away on the Marunouchi Line, and Haneda about 29 min by Keikyu through-train from Higashi-Ginza.",
+ "who_ja": "百貨店と老舗の買い物、1幕だけの歌舞伎、築地場外市場の朝ごはんを、歩いて回れる範囲でまとめたい人",
+ "who_en": "Those who want department stores and old shops, a single act of kabuki and breakfast at Tsukiji Outer Market, all within walking distance",
+ "only_here": [
+  {
+   "text_ja": "歌舞伎座4階の一幕見席で、演目を1幕だけ見る（字幕ガイドも使えます）",
+   "text_en": "Watch a single act from Kabukiza's 4th-floor seats (the subtitle guide is available there too)",
+   "src": [
+    "https://www.kabuki-bito.jp/news/10274/",
+    "https://www.kabuki-za.co.jp/ticket/"
+   ]
+  },
+  {
+   "text_ja": "土・日・祝の12:00〜17:00（4〜9月は18:00まで）、歩行者天国の中央通りを歩く",
+   "text_en": "Walk Chuo-dori as a pedestrian zone, 12:00–17:00 at weekends and on holidays (to 18:00 Apr–Sep)",
+   "src": [
+    "https://www.ginza.jp/?p=19921"
+   ]
+  },
+  {
+   "text_ja": "1934年創建の、現存する日本最古のビヤホール（ライオン銀座七丁目店）で一杯",
+   "text_en": "A beer at Lion Ginza 7-chome, opened in 1934 and Japan's oldest surviving beer hall",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010700"
+   ]
+  },
+  {
+   "text_ja": "1869年創業の銀座木村家で、酒種のあんぱんを買う",
+   "text_en": "Buy sakadane anpan at Ginza Kimuraya, founded in 1869",
+   "src": [
+    "https://www.ginza.jp/?p=932"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "中央通り（1〜8丁目）",
+   "label_en": "Chuo-dori (1–8-chome)",
+   "value_ja": "約1.1km",
+   "value_en": "about 1.1 km",
+   "src": [
+    "https://www.ginza.jp/?p=19921"
+   ]
+  },
+  {
+   "label_ja": "歩行者天国",
+   "label_en": "Pedestrian zone",
+   "value_ja": "土日祝12時〜",
+   "value_en": "weekends & holidays from 12:00",
+   "src": [
+    "https://www.ginza.jp/?p=19921"
+   ]
+  },
+  {
+   "label_ja": "東京駅から（丸ノ内線）",
+   "label_en": "From Tokyo Station (Marunouchi Line)",
+   "value_ja": "約2分・180円",
+   "value_en": "about 2 min · ¥180",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-1996"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（東銀座へ直通）",
+   "label_en": "From Haneda (through to Higashi-Ginza)",
+   "value_ja": "約29分・590円",
+   "value_en": "about 29 min · ¥590",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-2861"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "higashiginza",
+   "name_ja": "東銀座駅の周り（歌舞伎座の側）",
+   "name_en": "Around Higashi-Ginza Station (Kabukiza side)",
+   "text_ja": "日比谷線・都営浅草線の東銀座駅に直結、または出口から徒歩1分ほどのホテルが集まります。都営浅草線は羽田・成田の両空港へ直通し、築地場外市場にも歩いて行けます。",
+   "text_en": "Hotels sit directly above, or a minute from, Higashi-Ginza Station on the Hibiya and Toei Asakusa lines. The Toei Asakusa Line runs through to both Haneda and Narita, and Tsukiji Outer Market is walkable.",
+   "exit_ja": "東銀座駅A3出口（日比谷線）・A7・A8出口（都営浅草線）など",
+   "exit_en": "Higashi-Ginza exits A3 (Hibiya Line), A7 and A8 (Toei Asakusa Line)",
+   "walk_ja": "東銀座駅から徒歩0〜1分",
+   "walk_en": "0–1 min from Higashi-Ginza Station",
+   "fits_ja": "空港へ乗り換えなしで出たい人、歌舞伎座と築地へ歩きたい人",
+   "fits_en": "No-change trains to the airports, and walking to Kabukiza and Tsukiji",
+   "avoid_ja": "JRを毎日使う場合（有楽町駅まで地下道で約10分）",
+   "avoid_en": "Daily JR use: Yurakucho is about 10 min away through the underground passage",
+   "src": [
+    "https://aumo.jp/articles/63313",
+    "https://skyticket.jp/hotel/detail/property_14985/"
+   ]
+  },
+  {
+   "id": "shimbashi",
+   "name_ja": "銀座7・8丁目（新橋駅の側）",
+   "name_en": "Ginza 7–8-chome (Shimbashi side)",
+   "text_ja": "新橋駅から徒歩5分ほどの側で、隣の新橋には手頃な飲食店が多くあります。JR・銀座線・都営浅草線・ゆりかもめの新橋駅を使えます。",
+   "text_en": "About 5 min from Shimbashi Station, whose neighbourhood has many inexpensive places to eat. Shimbashi serves JR, the Ginza Line, the Toei Asakusa Line and the Yurikamome.",
+   "exit_ja": "新橋駅銀座口など",
+   "exit_en": "Shimbashi Station, Ginza exit and others",
+   "walk_ja": "新橋駅から徒歩約5分",
+   "walk_en": "about 5 min from Shimbashi Station",
+   "fits_ja": "素泊まりで外で食べたい人、JRとゆりかもめを使う人",
+   "fits_en": "Room-only stays with meals out, and JR or Yurikamome users",
+   "avoid_ja": "静かな夜を求める場合（新橋側は夜遅くまで飲食店が開いています）",
+   "avoid_en": "Quiet nights: the Shimbashi side stays busy late",
+   "src": [
+    "https://aumo.jp/hotel/areas/263",
+    "https://aumo.jp/articles/24198"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "GINZA SIX 1階の観光案内所「TERMINAL GINZA」で荷物を預けられます（荷物の預かり・配送は10:30〜20:30、案内所は9:00〜21:00）。銀座駅と地下通路でつながっています。",
+   "text_en": "TERMINAL GINZA, the tourist centre on GINZA SIX's 1st floor, stores and ships bags (10:30–20:30; the desk itself 9:00–21:00). It connects underground to Ginza Station.",
+   "src": [
+    "https://tokyotouristinfo.com/detail/M0156",
+    "https://www.ginza.jp/?p=362"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "歌舞伎座の一幕見席は2026年10月から全席指定。前売りは観劇前日の正午から、当日分は10:00〜18:00に一幕見窓口で席を選んで買います（現金かクレジットカード、1人1枚。交通系IC・QRは使えません）。",
+   "text_en": "Since October 2026 all of Kabukiza's single-act seats are reserved: advance sales open at noon the day before, and on the day the single-act window sells seats 10:00–18:00 (cash or credit card, one each; no transit IC or QR).",
+   "src": [
+    "https://www.kabuki-bito.jp/news/10274/",
+    "https://www.kabuki-za.co.jp/ticket/"
+   ]
+  },
+  {
+   "id": "cash",
+   "kind": "cash",
+   "text_ja": "築地場外市場は現金だけの店が多く、水曜・日曜・祝日に休む店も多くあります。",
+   "text_en": "Many Tsukiji Outer Market stalls are cash-only, and many close on Wednesdays, Sundays and holidays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "皇居東御苑は月曜・金曜が休みで、冬は16時に閉まります。",
+   "text_en": "The Imperial Palace East Gardens close on Mondays and Fridays, and at 16:00 in winter.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/18846/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "Hqwd7qaTUCk",
+    "title": "【4K】休日の銀座 歩行者天国を散歩 (Mar. 2025)",
+    "channel": "",
+    "published": "",
+    "why_ja": "休日の歩行者天国の中央通りの人の多さと、置かれる椅子の様子が分かります。",
+    "why_en": "Shows how busy Chuo-dori gets as a weekend pedestrian zone, and the chairs set out on the road.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "Z2a-nPZ7qF0",
+    "title": "銀座で初めての歩行者天国（１９７０年８月２日）",
+    "channel": "",
+    "published": "",
+    "why_ja": "1970年8月2日に始まった歩行者天国の初日の記録映像です。",
+    "why_en": "Archive footage of the first pedestrian-zone day on 2 August 1970.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://matcha-jp.com/jp/1198",
+    "title": "【東銀座】歌舞伎座チケットの値段と買い方は?当日券の購入方法も",
+    "site": "MATCHA",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "前売り券・当日券・一幕見席の違いが分かります。最新の発売方法は歌舞伎座の案内で確かめます。",
+    "why_en": "Explains advance, same-day and single-act tickets; check Kabukiza's own notice for the current sales rules.",
+    "checked": "2026-12-30"
+   }
+  ]
+ }
 }

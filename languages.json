@@ -1,0 +1,485 @@
+{
+ "_note": "言語の対応（scripts/trip_intl.py）。ref＝データの項目（theme:<テーマ>/<スポット> または depth:<エリア>/<層>/<id>）。langs＝その言語の案内が確かにあるもの。aspects＝何の案内か（sign 現地の解説の看板・pamphlet パンフレット・web 公式のページ・audio 音声ガイド・app アプリ／QR・guide 解説文（用途の記載なし）・staff 係員／電話・menu 献立・booking 予約）。basis：tagengo＝観光庁の地域観光資源の多言語解説文データベースに、その言語の解説文が載っている（看板などが今もあるかは別）／official＝施設・自治体の公式の記載。src と checked は必須（なければ点検で止まる）。推測で書かない。",
+ "items": [
+  {
+   "ref": "theme:screen/engyoji",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
+   ],
+   "aspects": [
+    "sign"
+   ],
+   "basis": "tagengo",
+   "title_src": "十地院",
+   "year": 2020,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01599.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "theme:screen/tomonoura",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
+   ],
+   "aspects": [
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "鞆ケ浦 港湾",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-00573.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "theme:famous-abroad/jigokudani",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "app"
+   ],
+   "basis": "tagengo",
+   "title_src": "地獄谷野猿公苑 野猿公苑",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-02200.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "theme:chin/sazaedo",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "aspects": [
+    "sign",
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "さざえ堂",
+   "year": 2022,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R4-00504.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "theme:kisai/nozawa-dosojin",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "pamphlet",
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "野沢温泉の道祖神祭り 解説文（道祖神について）",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-00629.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "theme:kisai/yoshida-himatsuri",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
+   ],
+   "aspects": [
+    "pamphlet"
+   ],
+   "basis": "tagengo",
+   "title_src": "吉田の火祭り・すすき祭り",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-00149.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "theme:reijo/enryakuji",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "sign"
+   ],
+   "basis": "tagengo",
+   "title_src": "根本中堂 立て看板",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-00753.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "theme:sento/nozawa-sotoyu",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "pamphlet",
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "野沢温泉・１３の外湯 解説文",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-00621.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:arashiyama/nearby/saihoji",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "pamphlet"
+   ],
+   "basis": "tagengo",
+   "title_src": "事前申し込みについて",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-00443.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:aso/nearby/monzen",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "aspects": [
+    "sign"
+   ],
+   "basis": "tagengo",
+   "title_src": "門前町商店街（阿蘇谷湧泉群ジオサイト） 福岡県 熊本県",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-02869.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:beppu/nearby/kitsuki",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "aspects": [
+    "pamphlet",
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "杵築城下町 酢屋の坂",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01320.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:fushimi/shops/yumehyakushu",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "aspects": [
+    "pamphlet",
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "伏見夢百衆 施設紹介",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-01293.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:kunisaki/nearby/showa",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "昭和の町 昭和ロマン蔵",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-02610.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:kunisaki/shops/romangura",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "昭和の町 昭和ロマン蔵",
+   "year": 2019,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-02610.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:kunisaki/views/v-kumano",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "aspects": [
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "熊野磨崖仏 自然の崖面に掘られた大日如来像と不動明王",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01229.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:nikko/nearby/kanmangafuchi",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "sign"
+   ],
+   "basis": "tagengo",
+   "title_src": "日光山輪王寺 並び地蔵［含満ヶ淵］",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-00303.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:otaru/nearby/temiya",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant",
+    "ko"
+   ],
+   "aspects": [
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "旧手宮線散策路",
+   "year": 2023,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R5-00007.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:takachiho/shops/hatsue",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "高千穂牛 レストラン和、初栄",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01362.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:yakushima/baths/b-hirauchi",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "pamphlet",
+    "app"
+   ],
+   "basis": "tagengo",
+   "title_src": "平内海中温泉",
+   "year": 2018,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/H30-01436.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:izumo/views/v-shimenawa",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "sign"
+   ],
+   "basis": "tagengo",
+   "title_src": "神楽殿",
+   "year": 2021,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R3-00183.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:arita/views/v-izumi",
+   "langs": [
+    "en",
+    "ko"
+   ],
+   "aspects": [
+    "pamphlet",
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "泉山磁石場",
+   "year": 2020,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01931.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:namba/nearby/sumiyoshi",
+   "langs": [
+    "en",
+    "zh-Hans",
+    "zh-Hant"
+   ],
+   "aspects": [
+    "web"
+   ],
+   "basis": "tagengo",
+   "title_src": "反橋",
+   "year": 2021,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R3-00129.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:shin-imamiya/nearby/shitennoji-s",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "guide"
+   ],
+   "basis": "tagengo",
+   "title_src": "四天王寺",
+   "year": 2022,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R4-00628.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:hommachi/nearby/nakanoshima",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "guide"
+   ],
+   "basis": "tagengo",
+   "title_src": "大阪市中央公会堂",
+   "year": 2022,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:kitashinchi/nearby/nakanoshima",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "guide"
+   ],
+   "basis": "tagengo",
+   "title_src": "大阪市中央公会堂",
+   "year": 2022,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:shinsaibashi/nearby/nakanoshima",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "guide"
+   ],
+   "basis": "tagengo",
+   "title_src": "大阪市中央公会堂",
+   "year": 2022,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:tenma/nearby/nakanoshima",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "guide"
+   ],
+   "basis": "tagengo",
+   "title_src": "大阪市中央公会堂",
+   "year": 2022,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "checked": "2026-12-30"
+  },
+  {
+   "ref": "depth:umeda/nearby/nakanoshima",
+   "langs": [
+    "en"
+   ],
+   "aspects": [
+    "guide"
+   ],
+   "basis": "tagengo",
+   "title_src": "大阪市中央公会堂",
+   "year": 2022,
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R4-00631.html"
+   ],
+   "checked": "2026-12-30"
+  }
+ ]
+}

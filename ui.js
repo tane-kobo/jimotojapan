@@ -76,3 +76,8 @@
   const run = () => { document.querySelectorAll(SEL).forEach(hs); document.querySelectorAll(".hl-grid").forEach(dots); toc(); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
 })();
+// エリアのページを見たら、そのエリアを「最近見たエリア」としてこの端末にだけ残す（くらべる・滞在中の欄の初めの値に使う。外へは送らない）
+(() => {
+  const m = location.pathname.match(/\/area\/([a-z0-9-]+)\.html$/);
+  if (m) try { localStorage.setItem("jtt_last_area", JSON.stringify({ id: m[1], at: Date.now() })); } catch (e) {}
+})();

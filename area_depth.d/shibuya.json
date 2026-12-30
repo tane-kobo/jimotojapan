@@ -31,7 +31,8 @@
     "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking",
     "https://www.gotokyo.org/en/spot/1749/index.html",
     "https://rurubu.jp/andmore/article/9157"
-   ]
+   ],
+   "official_url": "https://www.shibuya-scramble-square.com/sky/"
   },
   "nonbei": {
    "tip_ja": "線路沿いの約100mに、5〜10人しか入れない店が約40軒並ぶ長屋の飲み屋街。戦後の闇市から生まれ、2021年の時点で71年続いています。",
@@ -52,7 +53,8 @@
    "src": [
     "https://watabi.org/articles/meiji-jingu-guide",
     "https://www.gotokyo.org/jp/spot/76/index.html"
-   ]
+   ],
+   "official_url": "https://www.meijijingu.or.jp/"
   },
   "omotesando": {
    "tip_ja": "表参道の突き当たりを右へ進むと根津美術館。毎年4〜5月のカキツバタの季節に国宝「燕子花図屏風」を出します（オンライン日時指定、一般1,800円、月曜休館）。",
@@ -702,7 +704,8 @@
    "checked": "2026-12-30",
    "src": [
     "https://www.gltjp.com/ja/directory/item/17439/"
-   ]
+   ],
+   "official_url": "https://www.tokyu-dept.co.jp/shibuya_foodshow/"
   }
  ],
  "calendar": [
@@ -1087,5 +1090,249 @@
     "https://www.gltjp.com/ja/directory/item/17439/"
    ]
   }
- ]
+ ],
+ "hook_ja": "地上229mの屋上展望「渋谷スカイ」から、1回の青信号で四方から人が渡るスクランブル交差点を見下ろせます。足元の線路沿いには、約100mに5〜10人しか入れない店が約40軒並ぶのんべい横丁。坂を北へ上れば明治神宮の森です。",
+ "hook_en": "From the rooftop of Shibuya Sky, 229 m up, you look straight down on the Scramble Crossing as crowds cross from every side on one green light. Along the tracks below, Nonbei Yokocho packs about 40 bars seating five to ten each into some 100 m; uphill to the north lies the forest of Meiji Jingu.",
+ "who_ja": "原宿・表参道・代官山まで歩いて回り、夜は道玄坂の老舗やのんべい横丁で食べて飲みたい人",
+ "who_en": "Travellers who want to walk to Harajuku, Omotesando and Daikanyama, and eat and drink at Dogenzaka's old-timers or Nonbei Yokocho at night",
+ "only_here": [
+  {
+   "text_ja": "渋谷スカイの屋上で、11〜12月なら日没の約1時間前の枠を取り、交差点と西の富士山のシルエットを見る（Web 2,700円・15時以降3,400円）",
+   "text_en": "On Shibuya Sky's roof, book a slot about an hour before sunset in Nov–Dec for the crossing and Mt Fuji's silhouette (online ¥2,700, ¥3,400 from 15:00)",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/1749/index.html",
+    "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking"
+   ]
+  },
+  {
+   "text_ja": "1926年創業の名曲喫茶ライオンで、15時か19時の約1時間の定時コンサートを聴く（店内は撮影禁止）",
+   "text_en": "Catch the hour-long 15:00 or 19:00 record concert at Meikyoku Kissa Lion, a classical-music café from 1926 (no photos inside)",
+   "src": [
+    "https://discoverjapan-web.com/article/25486",
+    "https://www.gltjp.com/ja/directory/item/18799/"
+   ]
+  },
+  {
+   "text_ja": "のんべい横丁で、5〜10席の店に空きを見つけて1杯だけ飲み、次の店へ",
+   "text_en": "Find a free stool in one of Nonbei Yokocho's five-to-ten-seat bars, have one drink and move on",
+   "src": [
+    "https://www.businessinsider.jp/post-217134"
+   ]
+  },
+  {
+   "text_ja": "1952年創業の道玄坂の喜楽で、焦がしネギの醤油ラーメン",
+   "text_en": "Burnt-leek shoyu ramen at Kiraku on Dogenzaka, open since 1952",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/restaurant/shibuyaramen"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "渋谷スカイの高さ",
+   "label_en": "Shibuya Sky height",
+   "value_ja": "229m",
+   "value_en": "229 m",
+   "src": [
+    "https://www.shibuya-scramble-square.com/sky/"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（電車）",
+   "label_en": "From Haneda (train)",
+   "value_ja": "約45分",
+   "value_en": "about 45 min",
+   "src": [
+    "https://tokyo-haneda.com/text/access/train/index.html"
+   ]
+  },
+  {
+   "label_ja": "のんべい横丁の店",
+   "label_en": "Bars in Nonbei Yokocho",
+   "value_ja": "約40軒",
+   "value_en": "about 40",
+   "src": [
+    "https://www.businessinsider.jp/post-217134"
+   ]
+  },
+  {
+   "label_ja": "路上飲酒の禁止",
+   "label_en": "Street drinking ban",
+   "value_ja": "18時〜翌5時",
+   "value_en": "18:00–5:00",
+   "src": [
+    "https://www.ben54.jp/news/1267"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "markcity",
+   "name_ja": "道玄坂側（マークシティ・駅直結のホテル）",
+   "name_en": "Dogenzaka side (Mark City, hotels connected to the station)",
+   "text_ja": "例：渋谷エクセルホテル東急は渋谷マークシティの上にあり、JR渋谷駅中央改札から徒歩約3分、東急・東京メトロのA5出口から約1分。同じビルの5階は空港リムジンバスなどのバスターミナルです。",
+   "text_en": "Example: Shibuya Excel Hotel Tokyu sits above Shibuya Mark City, about 3 min from JR Shibuya's central gates and about 1 min from Tokyu/Tokyo Metro exit A5. The building's 5th floor is a bus terminal used by airport limousine buses.",
+   "exit_ja": "JR中央改札・玉川改札／東急・東京メトロA5出口／京王井の頭線",
+   "exit_en": "JR central or Tamagawa gates / Tokyu & Metro exit A5 / Keio Inokashira Line",
+   "walk_ja": "改札から約1〜3分",
+   "walk_en": "about 1–3 min from the gates",
+   "fits_ja": "空港バスを使う人、雨の日も濡れずに駅へ出たい人、井の頭線で下北沢・吉祥寺へ行く人",
+   "fits_en": "Airport-bus users, anyone wanting a covered walk to trains, and trips on the Inokashira Line to Shimokitazawa and Kichijoji",
+   "avoid_ja": "宿代を抑えたい場合（駅直結の分、高めの傾向）",
+   "avoid_en": "Tight budgets: station-connected hotels tend to cost more",
+   "src": [
+    "https://yado.knt.co.jp/st/S130067/",
+    "https://tokyotouristinfo.com/detail/M0246"
+   ]
+  },
+  {
+   "id": "sakuragaoka",
+   "name_ja": "桜丘側（西口の南、国道246号沿い）",
+   "name_en": "Sakuragaoka side (south of the west exit, along Route 246)",
+   "text_ja": "例：セルリアンタワー東急ホテル（桜丘町、高さ184m）はJR・東京メトロ・東急・京王の渋谷駅から徒歩約5分。羽田空港からは空港リムジンバスで約60分の掲載です。",
+   "text_en": "Example: Cerulean Tower Tokyu Hotel (Sakuragaoka-cho, 184 m tall) is about 5 min on foot from the JR, Metro, Tokyu and Keio stations; listings give about 60 min from Haneda by airport limousine bus.",
+   "exit_ja": "JR渋谷駅西口・南口側",
+   "exit_en": "JR Shibuya west / south side",
+   "walk_ja": "渋谷駅から約5分（歩道橋を渡る）",
+   "walk_en": "about 5 min from the station (via a footbridge)",
+   "fits_ja": "スクランブル交差点の喧噪から少し離れたい人、東急東横線をよく使う人",
+   "fits_en": "Those wanting a little distance from the crossing's crowds, or frequent Tokyu Toyoko Line riders",
+   "avoid_ja": "大きな荷物で動く場合（再開発の工事中で、駅の通路が長く変わりやすい）",
+   "avoid_en": "Heavy luggage: station redevelopment keeps changing and lengthening the passages",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/303/index.html",
+    "https://www.nta.co.jp/dp-jr/hotels/3621-303/detail",
+    "https://www.travelbook.co.jp/t-252/topic-12264/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線・方向ごとに0時台で、時刻表で確かめます。駅の周りでは18時〜翌5時の路上・公園での飲酒が通年で禁止です。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight to 1 am depending on line; check the timetable. Drinking on streets and in parks around the station is banned 18:00–5:00 all year. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.ben54.jp/news/1267",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "東急の駅のロッカーには現金が使えない場所があり（交通系ICやクレジットカード）、2026年8月1日から一部は繁忙期に100円、最繁忙期に200円上がります。入らない荷物は ecbo cloak などの店舗預かりへ。",
+   "text_en": "Some Tokyu station lockers take no cash (IC cards or credit cards only), and since 1 August 2026 some cost ¥100 more in busy periods and ¥200 more at peak. For oversized bags, use shop-based storage such as ecbo cloak.",
+   "src": [
+    "https://www.tokyu.co.jp/area/shibuya/station/coin-locker/",
+    "https://www.tokyu.co.jp/railway/coin-locker/variable-pricing/"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "渋谷スカイの日没前後の枠は早く売り切れ、Webで売り切れると窓口でも買えません。窓口はWebより300円高く、屋上は悪天候で閉まります。",
+   "text_en": "Shibuya Sky's sunset slots sell out early, and once sold out online the counter has none either. The counter costs ¥300 more than online, and the roof closes in bad weather.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/1749/index.html",
+    "https://www.trvlogue.com/ja/shibuya-sky-tickets-booking"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "原宿の瑞穂の豆大福は日曜休みで、昼ごろには売り切れが多い店です。根津美術館は月曜休館でオンラインの日時指定。",
+   "text_en": "Mizuho's mame-daifuku in Harajuku closes on Sundays and often sells out by midday; the Nezu Museum closes on Mondays and uses timed online tickets.",
+   "src": [
+    "https://aumo.jp/articles/50818",
+    "https://www.museum.or.jp/event/123362"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "dXK2ez7WdCQ",
+    "title": "渋谷・のんべい横丁の記録～再開発でも残ったバラック横丁～",
+    "channel": "",
+    "published": "",
+    "why_ja": "再開発の進む駅前で残った横丁の成り立ちが分かります。",
+    "why_en": "Explains how the alley survived amid the station's redevelopment.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "pT6ztznxiYw",
+    "title": "渋谷駅周辺再開発 2034年度完成に向け残るは3プロジェクト(2025年6月3日)",
+    "channel": "",
+    "published": "2025-06-03",
+    "why_ja": "駅の工事がいつまで続くか（全体の完成は2034年度）と、残る計画が分かります。",
+    "why_en": "Shows how long station works will continue (full completion in fiscal 2034) and what is left.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://www.businessinsider.jp/post-217134",
+    "title": "渋谷・のんべい横丁",
+    "site": "Business Insider Japan",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "横丁の店の数や広さ、戦後から続く経緯が数字で分かります。",
+    "why_en": "Gives the alley's size, number of bars and post-war history in figures.",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://discoverjapan-web.com/article/25486",
+    "title": "「名曲喫茶ライオン」渋谷に佇むクラシック音楽の聖地",
+    "site": "Discover Japan",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "定時コンサートの時間と、戦後に同じ造りで建て直された店の由来が分かります。",
+    "why_en": "Covers the concert times and how the café was rebuilt to its original design after the war.",
+    "checked": "2026-12-30"
+   }
+  ]
+ }
 }

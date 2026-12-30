@@ -50,7 +50,11 @@
    "wikipedia_en": "Hikone Castle",
    "lat": 35.2763,
    "lon": 136.2516,
-   "official_url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html"
+   "official_url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/8/2_1/3/4586.html",
+   "walk_min": 15,
+   "walk_src": [
+    "https://www.city.hikone.lg.jp/material/files/group/4/R8-11-2_press-release_flyer.pdf"
+   ]
   },
   {
    "id": "genkyuen",

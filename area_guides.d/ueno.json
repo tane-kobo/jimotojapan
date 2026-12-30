@@ -236,24 +236,36 @@
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
     "min": 45,
-    "how_ja": "京成スカイライナー（全席指定）で京成上野へ",
-    "how_en": "Keisei Skyliner (reserved seats) to Keisei-Ueno"
+    "how_ja": "京成スカイライナー（全席指定）で京成上野へ（最短約41分）",
+    "how_en": "Keisei Skyliner (all seats reserved) to Keisei-Ueno (from about 41 min)",
+    "src": [
+     "https://travelist.jp/airport_NRT/guide/posts/p703",
+     "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/skyliner/"
+    ]
    },
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
     "min": 40,
-    "how_ja": "東京モノレールで浜松町へ、JR山手線・京浜東北線に乗り換え",
-    "how_en": "Tokyo Monorail to Hamamatsucho, then JR Yamanote or Keihin-Tohoku Line"
+    "how_ja": "東京モノレールで浜松町、または京急線で品川へ出て、JR山手線・京浜東北線に乗り換え（乗り換え1回、約40分）",
+    "how_en": "Tokyo Monorail to Hamamatsucho or Keikyu to Shinagawa, then the JR Yamanote or Keihin-Tohoku Line (one change, about 40 min)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-1627",
+     "https://ekitan.com/transit/fare/sf-9453/st-1627"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
-    "min": 7,
-    "how_ja": "JR山手線・京浜東北線。東北・北陸新幹線は上野にも止まります",
-    "how_en": "JR Yamanote or Keihin-Tohoku Line; Tohoku and Hokuriku shinkansen also stop at Ueno"
+    "min": 8,
+    "fare": 200,
+    "how_ja": "JR山手線で約8分・200円。東北・北陸新幹線は上野にも止まります",
+    "how_en": "JR Yamanote Line, about 8 min, ¥200; Tohoku and Hokuriku shinkansen also stop at Ueno",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-1627"
+    ]
    }
   ],
   "walk_ja": "上野公園・アメ横・不忍池は駅から歩いて回れます。浅草へは歩いて約25分、谷中へは公園を抜けて約20分です。",

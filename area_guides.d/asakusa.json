@@ -1,0 +1,365 @@
+{
+ "tagline_ja": "浅草寺と仲見世、江戸の下町の雰囲気が残る街",
+ "tagline_en": "Tokyo's old town, built around Senso-ji temple",
+ "intro_ja": "浅草は、江戸の下町の雰囲気を最も残す地区です。大提灯の雷門から浅草寺まで参道の店が続き、周辺には天ぷらや甘味の老舗があります。夜は早めに静かになるため、観光は朝が適しています。",
+ "intro_en": "Asakusa preserves more of old Tokyo than any other district. Shops line the approach from the giant lantern at Kaminarimon gate to Senso-ji temple, surrounded by century-old tempura houses and sweet shops. The area quietens early in the evening; mornings are best for sightseeing.",
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "street-food",
+  "views",
+  "local-life"
+ ],
+ "feel": {
+  "price": 1,
+  "pace": "lively",
+  "night": "quiet",
+  "best_time_ja": "朝8時前、または日没後（浅草寺がライトアップされます）",
+  "best_time_en": "Before 8:00, or after dark when Senso-ji is lit up"
+ },
+ "stay_if_ja": [
+  "混む前の朝の浅草寺を歩きたい（境内は24時間入れます）",
+  "羽田・成田の両空港へ乗り換えなしで行きたい"
+ ],
+ "stay_if_en": [
+  "Visiting Senso-ji before the crowds (the grounds are open 24 hours)",
+  "Direct trains to both Haneda and Narita"
+ ],
+ "skip_if_ja": [
+  "新宿・渋谷で過ごす夜が多い：渋谷まで銀座線で約30分かかります",
+  "夜遅くまで遊びたい：多くの店が20時ごろに閉まります"
+ ],
+ "skip_if_en": [
+  "Evenings in Shinjuku or Shibuya: Shibuya is about 30 min away",
+  "Late nightlife: most places close around 20:00"
+ ],
+ "highlights": [
+  {
+   "id": "sensoji",
+   "name_ja": "浅草寺・雷門",
+   "name_en": "Senso-ji Temple & Kaminarimon",
+   "type": "sight",
+   "desc_ja": "7世紀に始まったとされる東京最古の寺です。赤い大提灯の雷門から参道を進んだ先に本堂があります。境内は24時間開いています。",
+   "desc_en": "Tokyo's oldest temple, said to date from the 7th century. The approach runs from Kaminarimon gate, with its huge red lantern, to the main hall. The grounds are open 24 hours.",
+   "mins": 60,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "when_ja": "本堂 6:00〜17:00（10〜3月は6:30から）。朝8時前が空いています",
+   "when_en": "Main hall 6:00–17:00 (from 6:30 Oct–Mar); quietest before 8:00",
+   "book": "no",
+   "tip_ja": "おみくじは100円。凶が出たら境内の棚に結んで帰るのがならわしです。",
+   "tip_en": "Omikuji fortunes cost ¥100; unlucky ones are customarily tied to the rack in the grounds.",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Senso-ji Kaminarimon lantern",
+   "wikipedia_en": "Sensō-ji",
+   "lat": 35.7148,
+   "lon": 139.7967,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "nakamise",
+   "name_ja": "仲見世通り",
+   "name_en": "Nakamise-dori",
+   "type": "shopping",
+   "desc_ja": "雷門から本堂の手前の宝蔵門まで約250m続く参道の商店街です。人形焼・揚げまんじゅう・扇子・手ぬぐいなどの店が並びます。",
+   "desc_en": "The 250 m shopping street leading from Kaminarimon to the temple's inner gate, with stalls selling ningyo-yaki cakes, fried manju, fans and tenugui towels.",
+   "mins": 30,
+   "when_ja": "店は10時ごろから。18時前後に閉まる店が多いですが、通りはいつでも歩けます",
+   "when_en": "Stalls open around 10:00; many close around 18:00, but the street is always open",
+   "book": "no",
+   "tip_ja": "歩きながら食べず、買った店の前で食べ終えるのが仲見世の決まりです。",
+   "tip_en": "Eating while walking is not permitted on Nakamise; food is eaten at the stall.",
+   "pitfalls_ja": [
+    "昼前後はすれ違うのも難しいほど混みます"
+   ],
+   "pitfalls_en": [
+    "Around midday it's shoulder-to-shoulder"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Nakamise-dori Asakusa",
+   "wikipedia_en": "Sensō-ji",
+   "lat": 35.7125,
+   "lon": 139.7966,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "actic",
+   "name_ja": "浅草文化観光センター",
+   "name_en": "Asakusa Culture Tourist Information Center",
+   "type": "sight",
+   "desc_ja": "雷門の向かいにある観光案内所です。8階の展望テラスは無料で、仲見世と浅草寺、スカイツリーをまとめて見渡せます。",
+   "desc_en": "The tourist office opposite Kaminarimon. Its free 8th-floor terrace overlooks Nakamise, Senso-ji and Skytree.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Asakusa Culture Tourist Information Center",
+   "wikipedia_en": "Asakusa",
+   "lat": 35.7107,
+   "lon": 139.7967,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "skytree",
+   "name_ja": "東京スカイツリー",
+   "name_en": "Tokyo Skytree",
+   "type": "sight",
+   "desc_ja": "高さ634mの電波塔で、350mと450mに展望台があります。晴れた日は富士山まで見えます。",
+   "desc_en": "The 634 m broadcast tower, with observation decks at 350 m and 450 m. Mount Fuji is visible on clear days.",
+   "mins": 90,
+   "when_ja": "晴れた日の朝か、日没の前後",
+   "when_en": "A clear morning, or around sunset",
+   "book": "recommended",
+   "tip_ja": "浅草から東武線で1駅。隅田川を渡って歩いても約20分です。",
+   "tip_en": "One stop on the Tobu line from Asakusa, or about 20 min on foot across the Sumida River.",
+   "pitfalls_ja": [
+    "雲が低い日は展望台から何も見えないことがあります。当日の天気を見てから行きましょう"
+   ],
+   "pitfalls_en": [
+    "Low cloud can hide the view entirely; check the weather on the day"
+   ],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "access_ja": "東武線 とうきょうスカイツリー駅すぐ",
+   "access_en": "Right by Tokyo Skytree Station (Tobu line)",
+   "commons_query": "Tokyo Skytree from Sumida River",
+   "wikipedia_en": "Tokyo Skytree",
+   "lat": 35.7101,
+   "lon": 139.8107,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "kappabashi",
+   "name_ja": "かっぱ橋道具街",
+   "name_en": "Kappabashi Kitchen Town",
+   "type": "shopping",
+   "desc_ja": "料理人向けの道具の専門店が約800mにわたって集まる通りです。包丁・器・食品サンプルを一般の人も買えます。",
+   "desc_en": "An 800 m street of shops supplying Tokyo's chefs — knives, tableware and plastic food samples, all open to the public.",
+   "mins": 60,
+   "when_ja": "平日か土曜の昼間",
+   "when_en": "Weekday or Saturday daytime",
+   "book": "no",
+   "tip_ja": "包丁店の中には、刃に名前を彫ってくれる店があります。",
+   "tip_en": "Several knife shops offer name engraving on the blade.",
+   "pitfalls_ja": [
+    "日曜・祝日は休む店が多いです",
+    "包丁は機内に持ち込めません。預け荷物に入れましょう"
+   ],
+   "pitfalls_en": [
+    "Many shops close on Sundays and holidays",
+    "Knives are not permitted in cabin baggage; pack them in checked luggage"
+   ],
+   "commons_query": "Kappabashi dougu street",
+   "wikipedia_en": "Kappabashi-dori",
+   "lat": 35.7139,
+   "lon": 139.7883,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "hoppy",
+   "name_ja": "ホッピー通り",
+   "name_en": "Hoppy Street",
+   "type": "nightlife",
+   "desc_ja": "道に席を出した大衆居酒屋が並ぶ通りです。牛すじの煮込みと、ビール風味の飲み物「ホッピー」が名物。昼から飲めます。",
+   "desc_en": "A lane of open-front izakaya with tables out on the street, famous for beef-tendon stew and Hoppy, a beer-flavoured mixer. Drinking starts at midday.",
+   "mins": 60,
+   "cost_ja": "1人 2,000〜3,500円程度",
+   "cost_en": "About ¥2,000–3,500 per person",
+   "book": "no",
+   "pitfalls_ja": [
+    "現金のみの店が多いです"
+   ],
+   "pitfalls_en": [
+    "Many places are cash only"
+   ],
+   "commons_query": "Hoppy Street Asakusa",
+   "wikipedia_en": "Asakusa",
+   "lat": 35.7138,
+   "lon": 139.793,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  0,
+  1,
+  2,
+  4
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "天丼・天ぷら",
+   "name_en": "Tendon and tempura",
+   "desc_ja": "ごま油で揚げた濃い色の天ぷらが浅草の流儀です。創業100年を超える店もあります。",
+   "desc_en": "Asakusa-style tempura is fried in sesame oil to a deep golden brown; some places have been at it for over a century.",
+   "price_ja": "天丼 1,500〜3,000円程度",
+   "price_en": "Tendon about ¥1,500–3,000"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "人形焼・揚げまんじゅう",
+   "name_en": "Ningyo-yaki and fried manju",
+   "desc_ja": "仲見世で焼きたて・揚げたてを買える浅草の定番の甘味です。",
+   "desc_en": "Asakusa's classic sweets, sold hot off the griddle or out of the fryer on Nakamise.",
+   "price_ja": "100〜500円程度",
+   "price_en": "About ¥100–500"
+  },
+  {
+   "id": "e3",
+   "kind": "buy",
+   "name_ja": "包丁と器",
+   "name_en": "Kitchen knives and tableware",
+   "desc_ja": "かっぱ橋で、料理人が使う品を買えます。",
+   "desc_en": "Professional-grade kitchenware at Kappabashi.",
+   "price_ja": "包丁 1万円前後〜",
+   "price_en": "Knives from around ¥10,000"
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "手ぬぐい・扇子",
+   "name_en": "Tenugui and folding fans",
+   "desc_ja": "江戸の柄の手ぬぐいは、軽くてかさばらないお土産になります。",
+   "desc_en": "Edo-pattern cotton towels are light and pack flat — easy souvenirs.",
+   "price_ja": "1,000〜2,000円程度",
+   "price_en": "About ¥1,000–2,000"
+  }
+ ],
+ "budget": {
+  "lunch": [
+   1000,
+   3000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1200
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 40,
+    "fare": 650,
+    "how_ja": "京急線・都営浅草線の直通（乗り換えなしの列車で約41分、650円）",
+    "how_en": "Keikyu Line through-train on the Toei Asakusa Line (about 41 min with no change, ¥650)",
+    "src": [
+     "https://tokyo-haneda.com/access/train/index.html",
+     "https://ekitan.com/transit/fare/sf-2821/st-1491"
+    ]
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
+    "min": 60,
+    "fare": 1290,
+    "how_ja": "京成線・都営浅草線の直通（アクセス特急、約1時間、1,290円）",
+    "how_en": "Keisei Access Express through on the Toei Asakusa Line (about 1 h, ¥1,290)",
+    "src": [
+     "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/express_fares.php",
+     "https://newt.net/jpn/tokyo/mag-0118506004"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "上野駅（新幹線）",
+    "from_en": "Ueno Station (bullet train)",
+    "min": 5,
+    "fare": 180,
+    "how_ja": "銀座線（乗り換えなし）。JRから銀座線への乗り換えに5分前後",
+    "how_en": "Ginza Line, no change; allow about 5 min to transfer from JR",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-1627/st-1491"
+    ]
+   },
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 20,
+    "how_ja": "JRで神田、銀座線に乗り換え",
+    "how_en": "JR to Kanda, then the Ginza Line",
+    "src": [
+     "https://ekitan.com/transit/article/access/sta2590_asakusa"
+    ]
+   }
+  ],
+  "walk_ja": "浅草寺・仲見世・ホッピー通りは歩いて数分の範囲です。スカイツリーへは川を渡って歩いて約20分。",
+  "walk_en": "Senso-ji, Nakamise and Hoppy Street are all a few minutes apart. Skytree is about 20 min on foot across the river."
+ },
+ "from_here": [
+  {
+   "to_ja": "とうきょうスカイツリー駅",
+   "to_en": "Tokyo Skytree Station",
+   "min": 3,
+   "how_ja": "東武スカイツリーライン",
+   "how_en": "Tobu Skytree Line",
+   "area": "oshiage"
+  },
+  {
+   "to_ja": "上野",
+   "to_en": "Ueno",
+   "min": 5,
+   "how_ja": "銀座線",
+   "how_en": "Ginza Line",
+   "area": "ueno"
+  },
+  {
+   "to_ja": "秋葉原",
+   "to_en": "Akihabara",
+   "min": 5,
+   "how_ja": "つくばエクスプレス",
+   "how_en": "Tsukuba Express",
+   "area": "akihabara"
+  },
+  {
+   "to_ja": "銀座",
+   "to_en": "Ginza",
+   "min": 18,
+   "how_ja": "銀座線",
+   "how_en": "Ginza Line",
+   "area": "ginza"
+  }
+ ],
+ "local_take_ja": "地元の人は朝のうちに浅草寺へお参りし、昼は天丼かホッピー通りへ。夕方は隅田川の岸から、ライトアップされたスカイツリーを眺めます。",
+ "local_take_en": "Locals visit Senso-ji early, lunch on tendon or at Hoppy Street, and watch Skytree light up from the Sumida riverbank in the evening.",
+ "good_to_know_ja": [
+  "浅草駅は、銀座線・都営浅草線・東武線・つくばエクスプレスでそれぞれ場所が離れています",
+  "人力車の客引きは断っても問題ありません。乗るなら料金を先に確かめましょう"
+ ],
+ "good_to_know_en": [
+  "Asakusa's Ginza Line, Toei Asakusa Line, Tobu and Tsukuba Express stations are separate buildings",
+  "Rickshaw offers can be declined; confirm the fare before riding"
+ ],
+ "sources": [
+  "https://www.gltjp.com/en/directory/item/sensoji-temple/",
+  "https://www.romancing-japan.com/posts/sensoji-temple-asakusa-guide/"
+ ],
+ "checked": "2026-12-29",
+ "status": "draft"
+}

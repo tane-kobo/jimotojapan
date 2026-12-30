@@ -1102,5 +1102,9 @@
  "th_theme_title": "{name} in Japan: Where to Go | Jimoto Japan",
  "th_theme_title_s": "{name} | Jimoto Japan",
  "th_tattoo": "Tattoos",
- "th_season_more": "Month-by-month features (festivals, blossom, autumn leaves, snow)"
+ "th_season_more": "Month-by-month features (festivals, blossom, autumn leaves, snow)",
+ "cmp_ctx_recent": "We filled in {area}, the area you looked at last. If that's wrong, type another area in the field.",
+ "cmp_area_ph": "e.g. Arima, Shinjuku, Namba",
+ "cq_same_a": "Same as Hotel A ({area})",
+ "cq_need_area": "First, enter the area you're staying in (e.g. Arima Onsen, Shinjuku, Namba)."
 }

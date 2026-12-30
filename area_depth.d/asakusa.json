@@ -22,7 +22,8 @@
     "https://www.minnacamera.com/spots/790",
     "https://www.mapple.net/article/65836/",
     "https://matcha-jp.com/jp/932"
-   ]
+   ],
+   "official_url": "https://www.senso-ji.jp/"
   },
   "nakamise": {
    "tip_ja": "約250mに約90軒。江戸時代初めに境内に店が出たのが始まりで、日本で最も古い商店街の一つとされます。",
@@ -414,7 +415,8 @@
     "https://rurubu.jp/andmore/spot/80011412",
     "https://serai.jp/gourmet/223141",
     "https://gurunavi.com/ja/g492118/rev/rst"
-   ]
+   ],
+   "official_url": "https://dozeu.com/"
   },
   {
    "id": "umezono",
@@ -457,7 +459,8 @@
    "src": [
     "https://san-tatsu.jp/articles/249816/",
     "https://san-tatsu.jp/spots/249831/"
-   ]
+   ],
+   "official_url": "https://funawa.jp/fr/129"
   },
   {
    "id": "kameju",
@@ -940,5 +943,246 @@
     "https://www.minnacamera.com/spots/790"
    ]
   }
- ]
+ ],
+ "hook_ja": "雷門から本堂まで約250mの仲見世に約90軒。本堂は17時に閉まりますが境内はいつでも入れ、五重塔は日没から23時までライトアップされます。羽田空港からは京急・都営浅草線の直通で約40分、成田空港からも京成アクセス特急で約1時間、乗り換えなしで着きます。",
+ "hook_en": "About 90 shops line the 250 m Nakamise from Kaminarimon to the main hall. The hall closes at 17:00 but the grounds never do, and the pagoda is lit from dusk to 23:00. Through trains reach Asakusa from Haneda in about 40 min (Keikyu/Toei Asakusa Line) and from Narita in about an hour (Keisei Access Express), no changes.",
+ "who_ja": "人の少ない早朝の浅草寺を歩き、江戸から続く甘味・天丼・どぜうの老舗で食べたい人。羽田・成田の両方へ乗り換えなしで出たい人",
+ "who_en": "Those who want Senso-ji at dawn before the crowds and meals at Edo-era sweet, tempura and loach houses, with no-change trains to both Haneda and Narita",
+ "only_here": [
+  {
+   "text_ja": "6時台の人のいない雷門と仲見世を歩き、本堂の開く6:00（10〜3月は6:30）に参拝する",
+   "text_en": "Walk an empty Kaminarimon and Nakamise around 6 am and visit the main hall when it opens at 6:00 (6:30 Oct–Mar)",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s30376/",
+    "https://www.minnacamera.com/spots/790"
+   ]
+  },
+  {
+   "text_ja": "1801年創業の駒形どぜうで、江戸の商家造りの座敷でどぜう鍋",
+   "text_en": "Dojo (loach) hotpot on the tatami of Komagata Dozeu, founded 1801, in an Edo merchant-house style building",
+   "src": [
+    "https://dozeu.com/history/",
+    "https://rurubu.jp/andmore/spot/80011412"
+   ]
+  },
+  {
+   "text_ja": "1880年創業の神谷バーで電気ブラン（火曜休み）",
+   "text_en": "Denki Bran at Kamiya Bar, open since 1880 (closed Tuesdays)",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14486/",
+    "https://allabout.co.jp/gm/gc/395276/2/"
+   ]
+  },
+  {
+   "text_ja": "浅草演芸ホールに昼の部（11:40〜）か夜の部（16:40〜）の途中から入り、落語を1〜2席",
+   "text_en": "Drop into Asakusa Engei Hall mid-show, day (from 11:40) or evening (from 16:40), for a rakugo story or two",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s194981/data.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "仲見世",
+   "label_en": "Nakamise",
+   "value_ja": "約250mに約90軒",
+   "value_en": "about 90 shops in 250 m",
+   "src": [
+    "https://www.asoview.com/note/1582/"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（直通）",
+   "label_en": "From Haneda (through train)",
+   "value_ja": "約40分",
+   "value_en": "about 40 min",
+   "src": [
+    "https://tokyo-haneda.com/access/train/index.html"
+   ]
+  },
+  {
+   "label_ja": "成田空港から（京成）",
+   "label_en": "From Narita (Keisei)",
+   "value_ja": "約1時間・1,290円",
+   "value_en": "about 1 h · ¥1,290",
+   "src": [
+    "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/express_fares.php",
+    "https://newt.net/jpn/tokyo/mag-0118506004"
+   ]
+  },
+  {
+   "label_ja": "五重塔のライトアップ",
+   "label_en": "Pagoda lit until",
+   "value_ja": "23時まで",
+   "value_en": "23:00",
+   "src": [
+    "https://www.minnacamera.com/spots/790"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "kaminarimon",
+   "name_ja": "雷門・浅草駅（銀座線・都営浅草線・東武）の周り",
+   "name_en": "Around Kaminarimon and Asakusa Station (Ginza, Toei Asakusa, Tobu lines)",
+   "text_ja": "浅草寺と仲見世の目の前。銀座線・都営浅草線・東武線の浅草駅から徒歩2〜5分ほどの宿が多く、どの線に乗るかで使う出口が変わります。",
+   "text_en": "Right by Senso-ji and Nakamise. Many hotels are 2–5 min from the Ginza, Toei Asakusa and Tobu stations; the exit you need depends on the line.",
+   "exit_ja": "銀座線2番出口・都営浅草線A4出口など",
+   "exit_en": "Ginza Line exit 2, Toei Asakusa Line exit A4 and others",
+   "walk_ja": "浅草駅から徒歩2〜5分",
+   "walk_en": "2–5 min from Asakusa Station",
+   "fits_ja": "早朝の境内を歩きたい人、羽田・成田へ都営浅草線の直通で出たい人",
+   "fits_en": "Dawn walks at the temple, and through trains to Haneda or Narita on the Toei Asakusa Line",
+   "avoid_ja": "夜遅くまで遊ぶ場合（多くの店が20時ごろに閉まる）",
+   "avoid_en": "Late nights out: most shops close around 20:00",
+   "src": [
+    "https://www.nta.co.jp/media/tripa/articles/lpOS2",
+    "https://www.jalan.net/130000/spt_guide000000169966/"
+   ]
+  },
+  {
+   "id": "tx",
+   "name_ja": "つくばエクスプレス浅草駅・国際通り（西側）",
+   "name_en": "Tsukuba Express Asakusa Station / Kokusai-dori (west side)",
+   "text_ja": "国際通りの地下につくばエクスプレスの浅草駅があり、手頃なビジネスホテルが多い側です。銀座線の浅草駅までは徒歩10分ほど。浅草ビューホテルはつくばエクスプレス浅草駅に直結しています。かっぱ橋道具街に近い側です。",
+   "text_en": "Tsukuba Express runs under Kokusai-dori, with many mid-priced business hotels. The Ginza Line station is about 10 min away on foot; Asakusa View Hotel connects directly to the TX station. Closer to Kappabashi kitchen-tool street.",
+   "exit_ja": "つくばエクスプレス浅草駅A1出口など",
+   "exit_en": "Tsukuba Express Asakusa exit A1 and others",
+   "walk_ja": "TX浅草駅から徒歩0〜3分、銀座線の浅草駅まで約10分",
+   "walk_en": "0–3 min from TX Asakusa; about 10 min to the Ginza Line station",
+   "fits_ja": "宿代を抑えたい人、つくばエクスプレスで秋葉原へ出る人",
+   "fits_en": "Budget stays, and Tsukuba Express trips to Akihabara",
+   "avoid_ja": "銀座線・都営浅草線を毎日使う場合（駅まで10分ほど歩く）",
+   "avoid_en": "Daily Ginza or Toei Asakusa Line use: about a 10-minute walk each way",
+   "src": [
+    "https://my-best.com/19133",
+    "https://www.nta.co.jp/media/tripa/articles/lpOS2"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます。浅草寺の本堂は17時に閉まり、仲見世の店も夕方には閉まります。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. Senso-ji's hall shuts at 17:00 and Nakamise shops close by early evening. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s30376/",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "東武浅草駅のEKIMISE 2階に大型コインロッカーが13個（一部は電子マネー対応）。浅草3丁目の観光案内窓口（Tourist Information Desk Asakusa）では8:00〜19:00に荷物を預かります。",
+   "text_en": "EKIMISE (Tobu Asakusa) has 13 large lockers on its 2nd floor, some taking e-money. The Tourist Information Desk Asakusa in Asakusa 3-chome keeps bags 8:00–19:00.",
+   "src": [
+    "https://www.bushikaku.net/article/80114/",
+    "https://tokyotouristinfo.com/area/7"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "雷門の向かいの亀十のどら焼きは店頭販売だけで、平日の午前でも20分ほど並び、売り切れる日もあります。",
+   "text_en": "Kameju's dorayaki, opposite Kaminarimon, is sold over the counter only; expect about 20 minutes' queue even on weekday mornings, and sell-outs.",
+   "src": [
+    "https://co-trip.jp/article/616265"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "神谷バーと珈琲天国は火曜休み。",
+   "text_en": "Kamiya Bar and Coffee Tengoku close on Tuesdays.",
+   "src": [
+    "https://allabout.co.jp/gm/gc/395276/2/"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "三社祭（5月の第3週末の金〜日、2026年は5月15〜17日）と隅田川花火大会（7月の最終土曜、2026年は7月25日）は、駅と周辺の道が大きく混み、宿も早く埋まります。",
+   "text_en": "Sanja Matsuri (Fri–Sun of the third weekend of May; 15–17 May in 2026) and the Sumida River fireworks (last Saturday of July; 25 July in 2026) pack the stations and streets, and hotels fill early.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev030/index.html",
+    "https://hanabi.walkerplus.com/detail/ar0313e00858/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "N1y83NxuVqY",
+    "title": "【早朝観光 in 浅草】朝６時なら雷門も浅草寺も見放題！",
+    "channel": "",
+    "published": "",
+    "why_ja": "店が開く前の6時ごろの雷門・仲見世・境内の様子が分かります。",
+    "why_en": "Shows Kaminarimon, Nakamise and the temple grounds around 6 am before shops open.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "EMLQL3tg6rM",
+    "title": "【速報】仲見世屋根、８０年ぶり改修 浅草寺の参道商店街",
+    "channel": "",
+    "published": "",
+    "why_ja": "戦後から続く仲見世の屋根の大規模な改修を伝える報道映像です。",
+    "why_en": "News footage of the first major re-roofing of Nakamise since the war.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://matcha-jp.com/jp/979",
+    "title": "浅草旅行者の強い味方! 浅草文化観光センター",
+    "site": "MATCHA",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "雷門の向かいの観光案内所の使い方と、無料の8階展望テラス（22時まで）が分かります。",
+    "why_en": "How to use the tourist centre opposite Kaminarimon, including its free 8th-floor terrace (open to 22:00).",
+    "checked": "2026-12-30"
+   },
+   {
+    "url": "https://co-trip.jp/article/616265",
+    "title": "亀十のどら焼き",
+    "site": "ことりっぷ",
+    "type": "media",
+    "lang": "ja",
+    "why_ja": "並ぶ時間と売り切れの目安など、亀十で買うときの実際が分かります。",
+    "why_en": "Practical notes on queuing and sell-outs at Kameju.",
+    "checked": "2026-12-30"
+   }
+  ]
+ }
 }
