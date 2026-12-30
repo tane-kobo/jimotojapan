@@ -52,7 +52,8 @@
    "commons_query": "Nagasaki Peace Park statue",
    "wikipedia_en": "Nagasaki Atomic Bomb Museum",
    "lat": 32.7765,
-   "lon": 129.8636
+   "lon": 129.8636,
+   "official_url": "https://www.city.nagasaki.lg.jp/sisetsu/5090000/p031566.html"
   },
   {
    "id": "glover",
@@ -114,7 +115,8 @@
    "commons_query": "Dejima Nagasaki",
    "wikipedia_en": "Dejima",
    "lat": 32.7437,
-   "lon": 129.873
+   "lon": 129.873,
+   "official_url": "https://nagasakidejima.jp/en/"
   },
   {
    "id": "inasayama",
@@ -203,5 +205,33 @@
   "https://www.mapple.net/region/a0702010104_g04000000_s-situation=couple/spot/"
  ],
  "checked": "2026-12-30",
- "status": "verified"
+ "status": "verified",
+ "access": {
+  "airports": [
+   {
+    "from_ja": "長崎空港",
+    "from_en": "Nagasaki Airport",
+    "min": 45,
+    "fare": 1400,
+    "how_ja": "空港リムジンバスで長崎駅前へ（約45分・1,400円、2025年9月の改定後。交通系ICカードが使えます）",
+    "how_en": "Airport limousine bus to Nagasaki-ekimae (about 45 min, ¥1,400 after the September 2025 fare change; transit IC cards accepted)",
+    "src": [
+     "https://tour.l-tike.com/contents/media/article20251204.html",
+     "https://travelist.jp/airport_NGS/guide/posts/p1048"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "博多駅",
+    "from_en": "Hakata Station",
+    "min": 80,
+    "how_ja": "特急リレーかもめで武雄温泉、同じホームの向かいで西九州新幹線かもめに乗り換え（最速1時間20分）",
+    "how_en": "Relay Kamome limited express to Takeo-Onsen, then the Nishi-Kyushu Shinkansen Kamome across the same platform (1 h 20 min at fastest)",
+    "src": [
+     "https://www.jrkyushu.co.jp/railway/netyoyaku/route/nagasaki/"
+    ]
+   }
+  ]
+ }
 }

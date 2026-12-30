@@ -1432,6 +1432,33 @@ a.lgb:hover{border-color:var(--brand)}
 .md-t{font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--ink-3);text-transform:uppercase}
 .md-arts .md-why{margin:4px 0 0}
 
+/* 人に届くための部品（scripts/trip_reach.py・docs/REACH.md） */
+/* エリアの「要点」：引用できる短い問いと答え（確認日つき） */
+.decide .keyfacts{border-top:1px solid var(--line);padding-top:var(--s3)}
+.keyfacts .kf{margin:0;display:grid;gap:var(--s2)}
+.keyfacts .kf-q dt{font-weight:600;font-size:14px;line-height:1.5}
+.keyfacts .kf-q dd{margin:2px 0 0;font-size:14px;line-height:1.65}
+.keyfacts .kf-d{color:var(--sub);white-space:nowrap}
+.keyfacts .fine{margin:var(--s2) 0 0}
+/* 都市の「失敗しない手引き（見本）」 */
+.gsample{margin:var(--s5) 0;border:1px solid var(--line);border-radius:var(--r);padding:var(--s4);background:var(--card,#fff)}
+.gsample>h2{margin:0 0 var(--s2);font-size:var(--fs-18,18px);line-height:1.4}
+.gsample .gs-lead{margin:0 0 var(--s3);line-height:1.65}
+.gsample h3{font-size:15px;margin:var(--s3) 0 var(--s1)}
+.gs-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.gs-list li{display:flex;gap:10px;align-items:flex-start;font-size:14px;line-height:1.6}
+.gs-box{flex:0 0 auto;width:16px;height:16px;margin-top:3px;border:1.5px solid currentColor;border-radius:3px;opacity:.6}
+.gs-act{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s3) 0 0}
+.gs-act .btn{min-height:44px}
+.gs-thanks{margin:var(--s2) 0 0;padding:10px 12px;border-radius:var(--r);background:var(--brand-soft);font-weight:600}
+.gs-disclose{margin:var(--s2) 0 0}
+@media print{
+  html.gs-printing body>*:not(main){display:none!important}
+  html.gs-printing main>*:not(.gsample){display:none!important}
+  html.gs-printing .gsample{border:0;padding:0;margin:0}
+  html.gs-printing .gs-act,html.gs-printing .gs-thanks,html.gs-printing .gs-disclose{display:none!important}
+}
+
 /* エリアのページの組み替え（2026-12-30 利用者の承認）：最初の3画面に「合う人 → どこに泊まるか → 着き方 → 宿を見る」、ほかはたたむ。
    scripts/build_trip.py の decide_block・fold・fold_sec が作る。 */
 .decide{margin:var(--s3) 0 var(--s5)}

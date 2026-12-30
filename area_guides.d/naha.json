@@ -94,7 +94,8 @@
    "commons_query": "Shuri Castle Seiden",
    "wikipedia_en": "Shuri Castle",
    "lat": 26.217,
-   "lon": 127.7195
+   "lon": 127.7195,
+   "official_url": "https://oki-park.jp/shurijo/"
   },
   {
    "id": "naminoue",
@@ -160,5 +161,32 @@
   "https://rurubu.jp/andmore/spot/80042429/beach"
  ],
  "checked": "2026-12-30",
- "status": "verified"
+ "status": "verified",
+ "access": {
+  "airports": [
+   {
+    "from_ja": "那覇空港",
+    "from_en": "Naha Airport",
+    "min": 12,
+    "how_ja": "ゆいレールで県庁前・牧志へ（乗り換えなし、県庁前まで約10〜12分）",
+    "how_en": "Yui Rail to Kenchomae or Makishi, no change (about 10–12 min to Kenchomae)",
+    "src": [
+     "https://tour.l-tike.com/contents/media/article20250204.html",
+     "https://travelist.jp/airport_OKA/guide/posts/p428"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "泊港（とまりん・慶良間諸島への船）",
+    "from_en": "Tomari Port (Tomarin, ferries to the Kerama Islands)",
+    "min": 15,
+    "how_ja": "ゆいレール美栄橋駅から徒歩約15分",
+    "how_en": "About 15 min on foot from Yui Rail Miebashi Station",
+    "src": [
+     "https://www.walkerplus.com/spot/ar1047s16137/data.html"
+    ]
+   }
+  ]
+ }
 }

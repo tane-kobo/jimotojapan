@@ -63,7 +63,8 @@
    "commons_query": "Takayama Jinya",
    "wikipedia_en": "Takayama Jin'ya",
    "lat": 36.1393,
-   "lon": 137.2577
+   "lon": 137.2577,
+   "official_url": "https://jinya.gifu.jp/en/"
   },
   {
    "id": "asaichi",
@@ -129,7 +130,8 @@
    "commons_query": "Takayama Festival Floats Exhibition Hall",
    "wikipedia_en": "Takayama Festival",
    "lat": 36.1475,
-   "lon": 137.2613
+   "lon": 137.2613,
+   "official_url": "http://www.hidahachimangu.jp/yataikaikan/welcome.html"
   }
  ],
  "half_day": [
@@ -174,5 +176,34 @@
   "https://www.mlit.go.jp/tagengo-db/R3-00664.html"
  ],
  "checked": "2026-12-30",
- "status": "verified"
+ "status": "verified",
+ "access": {
+  "airports": [
+   {
+    "from_ja": "中部国際空港（セントレア）",
+    "from_en": "Chubu Centrair Airport",
+    "min": 178,
+    "how_ja": "名鉄ミュースカイで名鉄名古屋へ（最短28分・1,430円）、JR名古屋駅で特急ひだに乗り換え（約2時間30分・指定席6,140円）",
+    "how_en": "Meitetsu μSKY to Meitetsu Nagoya (28 min at fastest, ¥1,430), then the Hida limited express from JR Nagoya (about 2 h 30 min, ¥6,140 reserved)",
+    "src": [
+     "https://www.nagoya-info.jp/access/centrair/",
+     "https://jr-group.jp/hida-ryokin"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "名古屋駅（新幹線）",
+    "from_en": "Nagoya Station (bullet train)",
+    "min": 150,
+    "fare": 6140,
+    "how_ja": "JR特急ひだ（乗り換えなし、約2時間30分・指定席6,140円）",
+    "how_en": "JR Hida limited express, no change (about 2 h 30 min, ¥6,140 reserved)",
+    "src": [
+     "https://jr-group.jp/hida-ryokin",
+     "https://ekitan.com/zh-tw/article/hida"
+    ]
+   }
+  ]
+ }
 }

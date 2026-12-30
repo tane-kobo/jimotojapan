@@ -628,5 +628,208 @@
     "https://todolist-japan.com/zh/miyagawa-morning-market/"
    ]
   }
- ]
+ ],
+ "hook_ja": "飛騨の山に囲まれた商人の町で、上三之町を中心に格子の町家と造り酒屋が並ぶ古い町並が残ります。朝は宮川と陣屋前の2つの朝市。名古屋から特急ひだで約2時間30分です。",
+ "hook_en": "A merchant town ringed by the Hida mountains, where the old streets around Kami-sannomachi keep their latticed townhouses and sake breweries. Two morning markets, by the Miyagawa river and in front of the Jinya, open each day. Nagoya is about 2 h 30 min away on the Hida limited express.",
+ "who_ja": "朝市から歩き始めたい人。白川郷や奥飛騨へ足をのばす人",
+ "who_en": "Those wanting to start the day at the morning markets and go on to Shirakawa-go or Okuhida",
+ "only_here": [
+  {
+   "text_ja": "高山陣屋は江戸時代の郡代・代官所として全国で唯一残る建物で、国の史跡です（元禄5年〔1692年〕から幕府の飛騨の直轄の拠点）",
+   "text_en": "Takayama Jinya is the only surviving Edo-period district magistrate's office in Japan, a national historic site (the shogunate's base for ruling Hida directly from 1692)",
+   "src": [
+    "https://jinya.gifu.jp/wp/wp-content/themes/original_theme/images/viewing-guide/viewing-guide-ja.pdf"
+   ]
+  },
+  {
+   "text_ja": "宮川朝市と陣屋前朝市を朝のうちに歩く（冬は8:00から、昼12時で終わり）",
+   "text_en": "Walk the Miyagawa and Jinya-mae morning markets early (from 8:00 in winter, finishing at noon)",
+   "src": [
+    "https://www.mapple.net/article/48134/"
+   ]
+  },
+  {
+   "text_ja": "高山祭屋台会館で祭の屋台を見る（11台のうち4台を展示し、年3回入れ替え）",
+   "text_en": "See festival floats at the Takayama Festival Floats Exhibition Hall (four of the eleven on show, rotated three times a year)",
+   "src": [
+    "https://www.kankou-gifu.jp/spot/detail_1244.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "名古屋から（特急ひだ・指定席）",
+   "label_en": "From Nagoya (Hida, reserved)",
+   "value_ja": "約2時間30分・6,140円",
+   "value_en": "about 2 h 30 min · ¥6,140",
+   "src": [
+    "https://jr-group.jp/hida-ryokin",
+    "https://ekitan.com/zh-tw/article/hida"
+   ]
+  },
+  {
+   "label_ja": "高山陣屋（大人）",
+   "label_en": "Takayama Jinya (adult)",
+   "value_ja": "500円（18歳以下無料）",
+   "value_en": "¥500 (free for 18 and under)",
+   "src": [
+    "https://jinya.gifu.jp/en/guide/info/"
+   ]
+  },
+  {
+   "label_ja": "高山祭屋台会館（大人）",
+   "label_en": "Festival Floats Hall (adult)",
+   "value_ja": "1,000円",
+   "value_en": "¥1,000",
+   "src": [
+    "https://www.kankou-gifu.jp/spot/detail_1244.html"
+   ]
+  },
+  {
+   "label_ja": "朝市の終わり",
+   "label_en": "Morning markets end",
+   "value_ja": "12時",
+   "value_en": "noon",
+   "src": [
+    "https://www.mapple.net/article/48134/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "east",
+   "name_ja": "高山駅の東口（乗鞍口・古い町並の側）",
+   "name_en": "Takayama Station east exit (Norikura side, towards the old town)",
+   "text_ja": "観光案内所と濃飛バスセンターがある側で、古い町並へ歩いて出られます。",
+   "text_en": "The side with the tourist office and the Nohi Bus Center, within walking distance of the old town.",
+   "exit_ja": "JR高山駅 東口（乗鞍口）",
+   "exit_en": "JR Takayama Station east exit (Norikura exit)",
+   "walk_ja": "駅から徒歩約2分のホテルの例（古い町並まで徒歩約10分）",
+   "walk_en": "e.g. a hotel about 2 min from the station (about 10 min to the old town)",
+   "fits_ja": "朝市と古い町並を歩きたい人、白川郷へのバスに乗る人",
+   "fits_en": "Walking to the markets and old town; buses to Shirakawa-go",
+   "avoid_ja": "夜遅くまで遊びたい場合（店は夕方に閉まります）",
+   "avoid_en": "Late nights out: shops close in the evening",
+   "src": [
+    "https://icotto.jp/presses/19357"
+   ]
+  },
+  {
+   "id": "west",
+   "name_ja": "高山駅の西口の側",
+   "name_en": "Takayama Station west exit side",
+   "text_ja": "駅の反対側で、東口より落ち着いた側です。濃飛バスセンターへも歩けます。",
+   "text_en": "The other side of the station, quieter than the east, with the bus centre still walkable.",
+   "exit_ja": "JR高山駅 西口",
+   "exit_en": "JR Takayama Station west exit",
+   "walk_ja": "西口から徒歩1分・濃飛バスセンターから徒歩3分のホテルの例",
+   "walk_en": "e.g. a hotel 1 min from the west exit and 3 min from the Nohi Bus Center",
+   "fits_ja": "早朝の特急やバスに乗る人、静かに泊まりたい人",
+   "fits_en": "Early trains or buses; a quieter stay",
+   "avoid_ja": "古い町並へ何度も歩いて行き来したい場合（駅を越えます）",
+   "avoid_en": "Many trips on foot to the old town: you cross the station",
+   "src": [
+    "https://www.jalan.net/yad395342/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "hidaarea",
+   "name_ja": "飛騨エリアフリーきっぷ（JR東海）",
+   "name_en": "Hida Area Free Ticket (JR Central)",
+   "text_ja": "出る駅から飛騨への往復に特急ひだの普通車指定席が使え、飛騨金山〜飛騨古川の間は特急・快速・普通の自由席に乗り降りできます。3日間有効で、4月27日〜5月6日・8月10日〜19日・12月28日〜1月6日は使えません。",
+   "text_en": "Return trip to Hida on the Hida limited express (reserved ordinary seats), plus unlimited unreserved rides between Hida-Kanayama and Hida-Furukawa. Valid three days; not usable 27 Apr–6 May, 10–19 Aug or 28 Dec–6 Jan.",
+   "src": [
+    "https://railway.jr-central.co.jp/tickets/hida-area/",
+    "https://www.toretabi.jp/ticket/tokai_051.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "古い町並の店は17時ごろに閉まり、朝市は12時で終わります。JR高山本線は本数が少なく、飛騨古川や下呂からの帰りは1時間以上空くことがあります。",
+   "text_en": "Old-town shops close around 17:00 and the morning markets end at noon. JR Takayama Line trains are infrequent; returns from Hida-Furukawa or Gero can leave gaps of over an hour.",
+   "src": [
+    "https://www.mapple.net/article/48134/",
+    "https://railway.jr-central.co.jp/time-schedule/srch/_pdf/data/202603/takayama_Gero_C_wh_ud.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "高山駅の東口の正面に観光案内所（8:30〜17:00、4〜10月は18:30まで）があり、濃飛バスセンターが隣にあります。荷物の預け先はここで尋ねられます。駅前の宿には荷物を預かる素泊まりのプランもあります。",
+   "text_en": "The tourist office faces the station's east exit (8:30–17:00, to 18:30 April–October), next to the Nohi Bus Center; ask there about leaving bags. Some hotels by the station sell room-only plans that include luggage storage.",
+   "src": [
+    "https://www.kankou-gifu.jp/spot/detail_9503.html",
+    "https://hotel.travel.rakuten.co.jp/PLAN/165962/5428953"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "高山陣屋は11〜3月が8:45〜16:30（窓口は30分前まで）、12月29日〜1月3日は休み。2027年1月26日も設備の点検と消防訓練で休みです。",
+   "official_url": "https://jinya.gifu.jp/en/news/",
+   "text_en": "Takayama Jinya is open 8:45–16:30 November–March (ticket window closes 30 min earlier) and closed 29 Dec–3 Jan, plus 26 January 2027 for maintenance and a fire drill.",
+   "src": [
+    "https://jinya.gifu.jp/en/guide/info/",
+    "https://jinya.gifu.jp/en/news/",
+    "https://www.pref.gifu.lg.jp/uploaded/attachment/419469.pdf"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "高山祭（4月14・15日、10月9・10日）の日は宿が早く埋まります。特急ひだは年末年始（12月25日〜1月5日）など繁忙期は全車指定席です。",
+   "text_en": "Hotels fill early for the Takayama Festival (14–15 April, 9–10 October). The Hida limited express is all-reserved in peak periods such as 25 Dec–5 Jan.",
+   "src": [
+    "https://www.hankyu-travel.com/kokunai/event/takayama/?p_baitai=9599",
+    "https://timetable.jr-odekake.net/train-timetable/32271?date=20261210"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "AxSx0ydHyZ4",
+    "title": "飛騨高山の古い町並みを散策 Strolling through the old townscape of Hida Takayama",
+    "title_en": "Strolling through Takayama's old town",
+    "channel": "",
+    "published": "",
+    "why_ja": "上三之町など古い町並の通りの様子が分かります。",
+    "why_en": "The streets of the old town such as Kami-sannomachi.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "fwJbW02ZzLk",
+    "title": "Takayama City 4K【α7sⅲ】高山市街歩き",
+    "title_en": "Takayama city walk (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "高山の市街の街並みが分かります。",
+    "why_en": "Takayama's town streets.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

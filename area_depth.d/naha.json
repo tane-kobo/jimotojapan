@@ -806,5 +806,217 @@
     "https://www.veltra.com/jp/yokka/article/sefa-utaki/"
    ]
   }
- ]
+ ],
+ "hook_ja": "沖縄の県都です。那覇空港からゆいレールで県庁前・牧志へ乗り換えなし約10〜12分。国際通りの裏に第一牧志公設市場と平和通りの商店街、東の丘に首里城、泊港から慶良間諸島へ船が出ます。",
+ "hook_en": "Okinawa's capital. The Yui Rail monorail runs from Naha Airport to Kenchomae and Makishi in about 10–12 min with no change. Behind Kokusai-dori lie the Makishi Public Market and the Heiwa-dori arcades, Shuri Castle stands on the hill to the east, and ferries leave Tomari port for the Kerama Islands.",
+ "who_ja": "車なしで、モノレールと船で動きたい人。市場や夜の飲み歩きを楽しみたい人",
+ "who_en": "Those getting around without a car by monorail and ferry, and anyone after markets and evenings out",
+ "only_here": [
+  {
+   "text_ja": "第一牧志公設市場の「持ち上げ」：1階の店で魚介を買い、2階の食堂で調理してもらいます（1階75店・2階12店）",
+   "text_en": "'Mochiage' at Makishi Public Market: buy seafood at a ground-floor stall and have an upstairs restaurant cook it (75 stalls downstairs, 12 restaurants upstairs)",
+   "src": [
+    "https://co-trip.jp/article/613167/",
+    "https://www.mapple.net/article/50808/"
+   ]
+  },
+  {
+   "text_ja": "2019年の火災から復元された首里城正殿の中を見る（2026年11月23日から公開、30分ごとの日時指定の予約制）",
+   "text_en": "See inside Shuri Castle's Seiden, rebuilt after the 2019 fire (open from 23 November 2026 by timed reservation in 30-minute slots)",
+   "src": [
+    "https://oki-park.jp/shurijo/ticket_guide/"
+   ]
+  },
+  {
+   "text_ja": "街の中の波の上ビーチで泳ぐ（遊泳期間は4〜10月、監視は9時〜18時）。崖の上に波上宮",
+   "text_en": "Swim at Naminoue Beach in the middle of the city (season April–October, lifeguards 9:00–18:00), below Naminoue Shrine on the cliff",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80042429/beach"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "那覇空港から県庁前（ゆいレール）",
+   "label_en": "Naha Airport to Kenchomae (Yui Rail)",
+   "value_ja": "約10〜12分",
+   "value_en": "about 10–12 min",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20250204.html",
+    "https://travelist.jp/airport_OKA/guide/posts/p428"
+   ]
+  },
+  {
+   "label_ja": "ゆいレールのタッチ決済の1日上限",
+   "label_en": "Yui Rail contactless daily cap",
+   "value_ja": "800円",
+   "value_en": "¥800",
+   "src": [
+    "https://ryukyushimpo.jp/news/economics/entry-4099337.html"
+   ]
+  },
+  {
+   "label_ja": "那覇空港発の最終（ゆいレール）",
+   "label_en": "Last Yui Rail from the airport",
+   "value_ja": "23:30ごろ",
+   "value_en": "around 23:30",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20250204.html"
+   ]
+  },
+  {
+   "label_ja": "第一牧志公設市場の店（1階・2階）",
+   "label_en": "Makishi Market stalls (1F / 2F)",
+   "value_ja": "75店・12店",
+   "value_en": "75 · 12",
+   "src": [
+    "https://www.mapple.net/article/50808/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "kenchomae",
+   "name_ja": "県庁前駅の周り（国際通りの西の入口）",
+   "name_en": "Around Kenchomae Station (west end of Kokusai-dori)",
+   "text_ja": "空港から近い側で、国際通りの入口と那覇バスターミナルの方へ出やすい側です。",
+   "text_en": "The side nearest the airport, handy for the start of Kokusai-dori and the bus terminal.",
+   "exit_ja": "ゆいレール 県庁前駅",
+   "exit_en": "Yui Rail Kenchomae Station",
+   "walk_ja": "県庁前駅から徒歩約3〜5分のホテルの例",
+   "walk_en": "e.g. hotels about 3–5 min from Kenchomae",
+   "fits_ja": "大きな荷物で空港と行き来する人、バスで本島の北へ出る人",
+   "fits_en": "Big luggage and airport trips; buses north up the island",
+   "avoid_ja": "市場の近くで夜遅くまで飲み歩く場合（牧志の側が近い）",
+   "avoid_en": "Late nights by the market: the Makishi end is closer",
+   "src": [
+    "https://yado.knt.co.jp/areamap/1140101300005/"
+   ]
+  },
+  {
+   "id": "makishi",
+   "name_ja": "牧志駅の周り（国際通りの東・市場の側）",
+   "name_en": "Around Makishi Station (east Kokusai-dori, market side)",
+   "text_ja": "第一牧志公設市場と平和通りの商店街に近い側で、首里城へもゆいレールで1本です。",
+   "text_en": "Close to the Makishi Public Market and the Heiwa-dori arcades, with a direct Yui Rail ride to Shuri Castle.",
+   "exit_ja": "ゆいレール 牧志駅（西口）",
+   "exit_en": "Yui Rail Makishi Station (west exit)",
+   "walk_ja": "牧志駅西口のすぐ隣〜徒歩約4分のホテルの例",
+   "walk_en": "e.g. hotels from right by the west exit to about 4 min away",
+   "fits_ja": "市場と夜の飲み歩き、首里城へ行く人",
+   "fits_en": "Markets, evenings out and Shuri Castle",
+   "avoid_ja": "静かな夜を求める場合",
+   "avoid_en": "Quiet nights",
+   "src": [
+    "https://yado.knt.co.jp/st/S470009/",
+    "https://www.navitime.co.jp/poi?spot=01140-RK38282"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "yuirail",
+   "name_ja": "ゆいレールのタッチ決済の上限・1日乗車券",
+   "name_en": "Yui Rail contactless cap and day ticket",
+   "text_ja": "2025年3月28日からクレジットカードなどのタッチ決済で乗れ、1日800円で頭打ちになります（Visa・Mastercard・JCBなど7ブランド）。初乗りは250円、いちばん高い運賃は390円。紙の1日フリー乗車券（買ってから24時間）は1,000円です。",
+   "text_en": "Since 28 March 2025 you can tap in with contactless cards (seven brands including Visa, Mastercard and JCB), capped at ¥800 a day. Fares run from ¥250 to ¥390. The paper 1-day pass (24 hours from purchase) costs ¥1,000.",
+   "yen": 800,
+   "official_url": "https://www.yui-rail.co.jp/",
+   "src": [
+    "https://ryukyushimpo.jp/news/economics/entry-4099337.html",
+    "https://monomoney-living.com/yuirail-free-ticket-2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "ゆいレールは朝6時から、那覇空港発の最終は23:30ごろです。臨時のダイヤでは変わるので、時刻表で確かめます。",
+   "text_en": "The Yui Rail runs from 6:00, with the last train from Naha Airport around 23:30; special timetables can change this, so check.",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20250204.html"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "国際通りの那覇市観光案内所の中に有料のコインロッカーがあります（当日9:00〜20:00だけ）。ホテルから那覇空港へ荷物を当日に送るサービス（1回1,150円、朝11:00までに預け、空港で15:00〜20:30に受け取り）もあります。",
+   "text_en": "The Naha City tourist office on Kokusai-dori has paid coin lockers (same day, 9:00–20:00 only). A same-day service also takes bags from hotels to Naha Airport (¥1,150 per booking; drop off by 11:00, collect at the airport 15:00–20:30).",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13318/",
+    "https://www.veltra.com/jp/japan/okinawa/okinawa_main_island/a/185258"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "首里城正殿の中は30分ごとの日時指定の予約制で、ウェブで入場券を買います。当日分は空きがあれば時間枠の15分前まで買えます。予約がなくても有料区域から正殿の外観は見られます。",
+   "text_en": "Shuri Castle's Seiden interior is by timed reservation in 30-minute slots, booked online with your ticket; same-day slots can be bought up to 15 min before if any remain. Without a booking you can still see the Seiden from outside within the paid area.",
+   "official_url": "https://oki-park.jp/shurijo/ticket_guide/",
+   "src": [
+    "https://oki-park.jp/shurijo/ticket_guide/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "第一牧志公設市場は毎月第4日曜（12月を除く）休み。花笠食堂は木曜、ジャッキーステーキハウスは水曜休み。",
+   "text_en": "Makishi Public Market closes on the fourth Sunday of each month (except December); Hanagasa Shokudo closes on Thursdays and Jacky's Steakhouse on Wednesdays.",
+   "src": [
+    "https://www.mapple.net/article/50808/"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "慶良間の船は夏に乗船の列ができ、悪天候で欠航します。島に渡る日は旅程の前半に入れます。",
+   "text_en": "Kerama ferries draw boarding queues in summer and are cancelled in bad weather; put your island day early in the trip.",
+   "src": [
+    "https://activityjapan.com/feature/kerama-ferry"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "cNqeXgzSX5I",
+    "title": "4K【Kyushu Walking Tour／九州】07 那覇国際通り夜散歩2026冬｜Naha Kokusai-dori Avenue Night Walk｜Japan｜沖縄｜旅行｜観光｜街歩き",
+    "title_en": "Naha: Kokusai-dori night walk, winter 2026 (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "牧志駅から県庁前駅まで国際通りを歩く夜の様子が分かります（2026年冬）。",
+    "why_en": "Kokusai-dori at night from Makishi to Kenchomae (winter 2026).",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "1vtZ6fDZ7xc",
+    "title": "【沖縄人気スポット】那覇国際通り②端から端まで歩いて紹介（牧志駅〜県庁前）",
+    "title_en": "Walking Kokusai-dori end to end (Makishi to Kenchomae)",
+    "channel": "",
+    "published": "",
+    "why_ja": "国際通りを端から端まで歩く道順が分かります。",
+    "why_en": "Kokusai-dori walked from end to end.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

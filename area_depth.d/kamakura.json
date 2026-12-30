@@ -930,5 +930,223 @@
     "https://tetsudo-ch.com/13028985.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "鎌倉幕府の古都です。駅の東に鶴岡八幡宮と小町通り、西は江ノ電で長谷の大仏と長谷寺、北はJRで一駅の北鎌倉の禅寺。東京駅からJR横須賀線で乗り換えなし約53分・1,040円です。",
+ "hook_en": "The old capital of the Kamakura shogunate. Tsurugaoka Hachimangu and Komachi-dori lie east of the station, the Great Buddha and Hase-dera west along the Enoden, and Kita-Kamakura's Zen temples one JR stop north. Tokyo Station is about 53 min and ¥1,040 away on the JR Yokosuka Line with no change.",
+ "who_ja": "日帰りの人が帰った朝と夕方の鎌倉を歩きたい人。鎌倉・江の島・箱根を組み合わせて回る人",
+ "who_en": "Those wanting Kamakura in the morning and evening after the day-trippers leave, or combining Kamakura, Enoshima and Hakone",
+ "only_here": [
+  {
+   "text_ja": "鎌倉大仏（高徳院）の胎内に入る（拝観300円とは別に50円、受付は拝観時間より早く終わります）",
+   "text_en": "Step inside the Great Buddha at Kotoku-in (¥50 on top of the ¥300 admission; entry closes earlier than the grounds)",
+   "src": [
+    "https://serai.jp/tour/222547"
+   ]
+  },
+  {
+   "text_ja": "報国寺の竹の庭の茶席「休耕庵」で抹茶（600円、干菓子つき）",
+   "text_en": "Matcha at Kyukoan, the tea seat in Hokokuji's bamboo garden (¥600 with a dry sweet)",
+   "src": [
+    "https://www.tour.ne.jp/j_spot/127366/"
+   ]
+  },
+  {
+   "text_ja": "鶴岡八幡宮のぼんぼり祭：8月の立秋前後の4日間、境内に約400基のぼんぼりが並びます",
+   "text_en": "Tsurugaoka Hachimangu's Bonbori Festival: about 400 paper lanterns line the grounds for four days around the start of autumn in August",
+   "src": [
+    "https://kanagawa-kankou.or.jp/features/report10"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "東京駅から（横須賀線）",
+   "label_en": "From Tokyo Station (Yokosuka Line)",
+   "value_ja": "約53分・1,040円",
+   "value_en": "about 53 min · ¥1,040",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1865/st-2590"
+   ]
+  },
+  {
+   "label_ja": "江ノ電1日乗車券のりおりくん（大人）",
+   "label_en": "Enoden one-day pass Noriorikun (adult)",
+   "value_ja": "800円",
+   "value_en": "¥800",
+   "src": [
+    "https://www.enoden.co.jp/train-news/25490"
+   ]
+  },
+  {
+   "label_ja": "鎌倉大仏の拝観（大人）",
+   "label_en": "Great Buddha admission (adult)",
+   "value_ja": "300円",
+   "value_en": "¥300",
+   "src": [
+    "https://serai.jp/tour/222547"
+   ]
+  },
+  {
+   "label_ja": "報国寺の拝観",
+   "label_en": "Hokokuji admission",
+   "value_ja": "400円",
+   "value_en": "¥400",
+   "src": [
+    "https://www.tour.ne.jp/j_spot/127366/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "east",
+   "name_ja": "鎌倉駅の東口（若宮大路・小町通りの側）",
+   "name_en": "Kamakura Station east exit (Wakamiya-oji / Komachi-dori side)",
+   "text_ja": "鶴岡八幡宮へ続く若宮大路と小町通りの側で、朝の八幡宮へ歩いて出られます。",
+   "text_en": "The side of Wakamiya-oji and Komachi-dori leading to Tsurugaoka Hachimangu, walkable to the shrine in the morning.",
+   "exit_ja": "JR鎌倉駅 東口",
+   "exit_en": "JR Kamakura Station east exit",
+   "walk_ja": "東口から徒歩2分のホテルの例",
+   "walk_en": "e.g. hotels 2 min from the east exit",
+   "fits_ja": "朝の鶴岡八幡宮と北鎌倉の禅寺を歩きたい人",
+   "fits_en": "Morning walks to Hachimangu and the Zen temples of Kita-Kamakura",
+   "avoid_ja": "夜に食べ歩きたい場合（夕方以降は閉まる店が多い）",
+   "avoid_en": "Eating out late: many places close by evening",
+   "src": [
+    "https://www.jalan.net/yad327839/qa/",
+    "https://yado.knt.co.jp/st/S140494/"
+   ]
+  },
+  {
+   "id": "west",
+   "name_ja": "鎌倉駅の西口（市役所の側）",
+   "name_en": "Kamakura Station west exit (city hall side)",
+   "text_ja": "東口より落ち着いた側で、江ノ電の鎌倉駅にも近く、長谷の大仏へ出やすい側です。",
+   "text_en": "Quieter than the east side and close to the Enoden platforms, handy for the Great Buddha at Hase.",
+   "exit_ja": "JR鎌倉駅 西口",
+   "exit_en": "JR Kamakura Station west exit",
+   "walk_ja": "西口から徒歩1〜3分のホテルの例",
+   "walk_en": "e.g. hotels 1–3 min from the west exit",
+   "fits_ja": "江ノ電で長谷・江の島へ出る人、静かに泊まりたい人",
+   "fits_en": "Enoden trips to Hase and Enoshima; a quieter stay",
+   "avoid_ja": "小町通りの店を何度も行き来したい場合（駅の反対側）",
+   "avoid_en": "Popping back and forth to Komachi-dori: it's across the station",
+   "src": [
+    "https://www.jalan.net/yad368680/qa/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "noriorikun",
+   "name_ja": "江ノ電1日乗車券「のりおりくん」",
+   "name_en": "Enoden one-day pass 'Noriorikun'",
+   "text_ja": "大人800円で江ノ電全線に1日乗れます。スマホで買う Pass Case 版（2025年3月13日から、小児用はなし）もあります。あじさいの週末は駅で切符を買う列が長くなるので、先に買っておきます。",
+   "text_en": "¥800 adult for a day on the whole Enoden line; a phone version on Pass Case has been sold since 13 March 2025 (no child version). Ticket queues get long on hydrangea weekends, so buy ahead.",
+   "yen": 800,
+   "src": [
+    "https://www.enoden.co.jp/train-news/25490",
+    "https://tetsudo-ch.com/13028985.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "大仏は4〜9月が8:00〜17:30、10〜3月が8:00〜17:00（入場は閉門15分前まで）で、寺社は夕方に閉まります。東京への横須賀線の最終は時刻表で確かめます。",
+   "text_en": "The Great Buddha is open 8:00–17:30 April–September and 8:00–17:00 October–March (last entry 15 min before closing); the temples close by evening. Check the last Yokosuka Line train to Tokyo in the timetable.",
+   "src": [
+    "https://www.gltjp.com/ja/article/item/21413/"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR鎌倉駅の周りには予約できるロッカー（マルチエキューブ）が5か所あります（改札内の江ノ電連絡口の近く、西口改札の近く、東口のロッカールームなど）。料金は日で変わり、ほとんど埋まる日もあるので、予約が勧められています（会員登録とクレジットカードが要ります）。",
+   "text_en": "There are five bookable locker banks (Multi Ecube) around JR Kamakura Station, including inside the gates by the Enoden transfer, by the west gate and in the east-exit locker room. Prices vary by day and they can be almost all taken, so booking is recommended (membership and a credit card required).",
+   "src": [
+    "https://media.jreast.co.jp/articles/5292"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "6月のあじさいの週末は江ノ電の駅が入場規制になるほど混みます。ICカードにチャージしておくか、のりおりくんをネットで買っておきます。",
+   "text_en": "On June hydrangea weekends Enoden stations get so crowded that entry is restricted; top up your IC card or buy Noriorikun online beforehand.",
+   "src": [
+    "https://tetsudo-ch.com/13028985.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "豊島屋本店と力餅家は水曜休み（力餅家は第3火曜も）、イワタコーヒーは火曜休み。",
+   "text_en": "Toshimaya's main shop and Chikaramochiya close on Wednesdays (Chikaramochiya also on the third Tuesday); Iwata Coffee closes on Tuesdays.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80013690"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "長谷寺のあじさいの時期は、あじさい路に別に「あじさい券」が要り、ネットで日時指定の予約ができました（2026年）。",
+   "text_en": "In hydrangea season Hase-dera's hydrangea path needs a separate ticket, which could be booked online for a set time (2026).",
+   "src": [
+    "https://tabi-mag.jp/hasedera-azisai/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "PFgfX_c7b7Q",
+    "title": "4K【鎌倉】食べ歩きが楽しい古都鎌倉・小町通りを散歩、鶴岡八幡宮まで / Walking Tour on Kamakura Komachi Street Kanagawa Japan",
+    "title_en": "Kamakura: Komachi-dori to Tsurugaoka Hachimangu (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "鎌倉駅から小町通りを抜けて鶴岡八幡宮までの道が分かります。",
+    "why_en": "The way from Kamakura Station along Komachi-dori to Tsurugaoka Hachimangu.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "35tEOeDa2ng",
+    "title": "鎌倉｜鎌倉駅周辺から由比ヶ浜までの真夏日散策【4K】",
+    "title_en": "Kamakura: from the station to Yuigahama beach (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "段葛・若宮大路を通って由比ヶ浜まで歩く道が分かります。",
+    "why_en": "The walk via Dankazura and Wakamiya-oji to Yuigahama beach.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://www.gltjp.com/ja/article/item/21143/",
+    "title": "【鎌倉交通ガイド】東京から鎌倉へ!市内観光と江の島への移動手段も網羅",
+    "site": "GLTJP",
+    "type": "media",
+    "why_ja": "東京・羽田・横浜から鎌倉への行き方と、市内・江の島への動き方がまとまっています。",
+    "why_en": "How to reach Kamakura from Tokyo, Haneda and Yokohama, and how to get around to Enoshima.",
+    "checked": "2026-12-30",
+    "title_en": "Kamakura transport guide"
+   }
+  ]
+ }
 }

@@ -3,7 +3,13 @@
  "tagline_en": "The Great Buddha, Tsurugaoka Hachimangu and a seaside railway — an old capital an hour from Tokyo",
  "intro_ja": "鎌倉は、12世紀末に武士の政権・鎌倉幕府が置かれた古都です。駅の東の鶴岡八幡宮と小町通り、西の長谷の大仏と長谷寺を中心に、山あいに寺が点在し、南は海です。江ノ電で江の島へも行けます。東京から日帰りの人が多い街です。",
  "intro_en": "Seat of Japan's first samurai government at the end of the 12th century. Tsurugaoka Hachimangu and Komachi-dori lie east of the station, the Great Buddha and Hase-dera to the west in Hase, temples dot the wooded hills, and the sea is to the south. The Enoden railway runs on to Enoshima. Most visitors come as a day trip from Tokyo.",
- "known_for": ["temples-shrines", "history", "nature", "waterfront", "street-food"],
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "nature",
+  "waterfront",
+  "street-food"
+ ],
  "feel": {
   "price": 2,
   "pace": "very-busy",
@@ -39,14 +45,18 @@
    "book": "no",
    "tip_ja": "少しの追加料金で、大仏の胎内（中）に入れます。",
    "tip_en": "For a small extra fee you can step inside the hollow statue.",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "access_ja": "江ノ電の長谷駅から歩いて約7分",
    "access_en": "About 7 min on foot from Hase Station (Enoden)",
    "commons_query": "Kamakura Daibutsu",
    "wikipedia_en": "Kōtoku-in",
    "lat": 35.3168,
    "lon": 139.5357,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.kotoku-in.jp/"
   },
   {
    "id": "hachimangu",
@@ -60,12 +70,15 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Tsurugaoka Hachimangu",
    "wikipedia_en": "Tsurugaoka Hachimangū",
    "lat": 35.326,
    "lon": 139.5563,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.hachimangu.or.jp/"
   },
   {
    "id": "hasedera",
@@ -85,12 +98,15 @@
    "pitfalls_en": [
     "During the June hydrangea season, timed tickets may be needed for the hydrangea path"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Hase-dera Kamakura",
    "wikipedia_en": "Hase-dera (Kamakura)",
    "lat": 35.3125,
    "lon": 139.5332,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.hasedera.jp/en/"
   },
   {
    "id": "komachi",
@@ -109,7 +125,9 @@
    "pitfalls_en": [
     "Packed at weekends; the city asks visitors not to eat while walking when it's crowded"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Komachi-dori Kamakura",
    "wikipedia_en": "Kamakura",
    "lat": 35.3205,
@@ -131,10 +149,14 @@
    "wikipedia_en": "Hōkoku-ji (Kamakura)",
    "lat": 35.3194,
    "lon": 139.5727,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://houkokuji.or.jp/"
   }
  ],
- "half_day": [3, 1],
+ "half_day": [
+  3,
+  1
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -164,19 +186,35 @@
   }
  ],
  "budget": {
-  "lunch": [1200, 3000],
-  "dinner": [2500, 7000],
-  "drink": [600, 1000],
-  "cafe": [600, 1500]
+  "lunch": [
+   1200,
+   3000
+  ],
+  "dinner": [
+   2500,
+   7000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   600,
+   1500
+  ]
  },
  "access": {
   "terminal": [
    {
     "from_ja": "東京駅",
     "from_en": "Tokyo Station",
-    "min": 60,
-    "how_ja": "JR横須賀線（乗り換えなし）",
-    "how_en": "JR Yokosuka Line, no change"
+    "min": 53,
+    "fare": 1040,
+    "how_ja": "JR横須賀線（乗り換えなし、約53分・1,040円）",
+    "how_en": "JR Yokosuka Line, no change (about 53 min, ¥1,040)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-1865/st-2590"
+    ]
    },
    {
     "from_ja": "新宿駅",
@@ -187,12 +225,45 @@
    }
   ],
   "walk_ja": "鶴岡八幡宮へは鎌倉駅から小町通りを歩いて約10分。大仏と長谷寺へは江ノ電で長谷駅（約5分）、そこから歩いて約5〜7分です。",
-  "walk_en": "Tsurugaoka Hachimangu is about 10 min from Kamakura Station via Komachi-dori. For the Great Buddha and Hase-dera, take the Enoden to Hase (about 5 min) and walk 5–7 min."
+  "walk_en": "Tsurugaoka Hachimangu is about 10 min from Kamakura Station via Komachi-dori. For the Great Buddha and Hase-dera, take the Enoden to Hase (about 5 min) and walk 5–7 min.",
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 60,
+    "how_ja": "京急で横浜へ、JR横須賀線に乗り換え（約1時間）",
+    "how_en": "Keikyu to Yokohama, then the JR Yokosuka Line (about 1 h)",
+    "src": [
+     "https://www.gltjp.com/ja/article/item/21143/"
+    ]
+   }
+  ]
  },
  "from_here": [
-  {"to_ja": "江の島", "to_en": "Enoshima", "min": 25, "how_ja": "江ノ電（乗り換えなし）", "how_en": "Enoden, no change", "area": "enoshima"},
-  {"to_ja": "横浜", "to_en": "Yokohama", "min": 25, "how_ja": "JR横須賀線", "how_en": "JR Yokosuka Line", "area": "yokohama"},
-  {"to_ja": "東京駅", "to_en": "Tokyo Station", "min": 60, "how_ja": "JR横須賀線", "how_en": "JR Yokosuka Line", "area": "tokyo-station"}
+  {
+   "to_ja": "江の島",
+   "to_en": "Enoshima",
+   "min": 25,
+   "how_ja": "江ノ電（乗り換えなし）",
+   "how_en": "Enoden, no change",
+   "area": "enoshima"
+  },
+  {
+   "to_ja": "横浜",
+   "to_en": "Yokohama",
+   "min": 25,
+   "how_ja": "JR横須賀線",
+   "how_en": "JR Yokosuka Line",
+   "area": "yokohama"
+  },
+  {
+   "to_ja": "東京駅",
+   "to_en": "Tokyo Station",
+   "min": 60,
+   "how_ja": "JR横須賀線",
+   "how_en": "JR Yokosuka Line",
+   "area": "tokyo-station"
+  }
  ],
  "local_take_ja": "地元の人は、週末の小町通りと江ノ電を避け、北鎌倉の寺や、海沿いを歩いて過ごします。江ノ電は週末の午後、乗るまでに駅で待つことがあります。",
  "local_take_en": "Locals avoid Komachi-dori and the Enoden at weekends, spending time at the temples of Kita-Kamakura or walking the seafront. On weekend afternoons there can be a wait just to board the Enoden.",

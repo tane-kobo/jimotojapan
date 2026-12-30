@@ -894,5 +894,206 @@
     "https://activityjapan.com/product/103057"
    ]
   }
- ]
+ ],
+ "hook_ja": "港を山が囲む坂の町です。北の浦上（平和公園・原爆資料館）、港の出島と新地中華街、南の丘の洋館（グラバー園・大浦天主堂）、東の中島川（眼鏡橋）を路面電車がつなぎます。博多から最速1時間20分（武雄温泉で新幹線に乗り換え）です。",
+ "hook_en": "A hilly harbour town ringed by mountains. Trams link Urakami to the north (Peace Park and the Atomic Bomb Museum), Dejima and Shinchi Chinatown by the harbour, the Western-style houses on the southern hill (Glover Garden, Oura Church) and the Nakashima River with Megane Bridge to the east. Hakata is 1 h 20 min away at fastest, changing to the bullet train at Takeo-Onsen.",
+ "who_ja": "路面電車で歴史の場所を順に回りたい人。稲佐山の夜景を見てから宿に戻りたい人",
+ "who_en": "Those wanting to tour the historic sites in order by tram, and to see the night view from Mt Inasa before heading back to the hotel",
+ "only_here": [
+  {
+   "text_ja": "平和公園と長崎原爆資料館（1945年8月9日の原爆）。資料館は8:30開館で、8月7〜9日は20:00まで",
+   "text_en": "Peace Park and the Nagasaki Atomic Bomb Museum (the bombing of 9 August 1945); the museum opens at 8:30 and stays open until 20:00 on 7–9 August",
+   "src": [
+    "https://www.city.nagasaki.lg.jp/sisetsu/5090000/p031566.html"
+   ]
+  },
+  {
+   "text_ja": "鎖国の時代のオランダ商館の出島を、21:00まで開いているので夜にも歩けます",
+   "text_en": "Walk Dejima, the Dutch trading post of the closed-country era, even after dark: it's open until 21:00",
+   "src": [
+    "https://nagasakidejima.jp/en/"
+   ]
+  },
+  {
+   "text_ja": "眼鏡橋の護岸の石の中から、ハートの形の石（20個前後とされる）を探す",
+   "text_en": "Hunt for the heart-shaped stones (said to be around 20) set in the embankment by Megane Bridge",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12785"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "博多から（リレーかもめ・かもめ）",
+   "label_en": "From Hakata (Relay Kamome + Kamome)",
+   "value_ja": "最速1時間20分",
+   "value_en": "1 h 20 min at fastest",
+   "src": [
+    "https://www.jrkyushu.co.jp/railway/netyoyaku/route/nagasaki/"
+   ]
+  },
+  {
+   "label_ja": "長崎空港から（リムジンバス）",
+   "label_en": "From Nagasaki Airport (limousine bus)",
+   "value_ja": "約45分・1,400円",
+   "value_en": "about 45 min · ¥1,400",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20251204.html"
+   ]
+  },
+  {
+   "label_ja": "路面電車（1回・1日乗車券）",
+   "label_en": "Tram (per ride · day pass)",
+   "value_ja": "150円・600円",
+   "value_en": "¥150 · ¥600",
+   "src": [
+    "https://monomoney-living.com/nagasaki-tram-1day-2026/"
+   ]
+  },
+  {
+   "label_ja": "稲佐山ロープウェイの上りの最終",
+   "label_en": "Last Mt Inasa ropeway up",
+   "value_ja": "21:00",
+   "value_en": "21:00",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039322"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "station",
+   "name_ja": "長崎駅の東口（かもめ口）の側",
+   "name_en": "Nagasaki Station east (Kamome) exit side",
+   "text_ja": "新幹線・空港バス・路面電車に乗りやすい側で、駅ビルのアミュプラザがあります。",
+   "text_en": "Handy for the bullet train, airport buses and trams, with the Amu Plaza station mall.",
+   "exit_ja": "JR長崎駅 東口・路面電車「長崎駅前」電停",
+   "exit_en": "JR Nagasaki Station east exit, Nagasaki-ekimae tram stop",
+   "walk_ja": "長崎駅東口から徒歩3〜5分（電停から徒歩1分）のホテルの例",
+   "walk_en": "e.g. a hotel 3–5 min from the east exit (1 min from the tram stop)",
+   "fits_ja": "新幹線や空港バスで着いてすぐ荷物を置きたい人",
+   "fits_en": "Dropping bags right off the bullet train or airport bus",
+   "avoid_ja": "夜に思案橋や中華街で食べ歩きたい場合（路面電車で移ります）",
+   "avoid_en": "Evenings in Shianbashi or Chinatown: you take the tram",
+   "src": [
+    "https://www.ikyu.com/00080238/"
+   ]
+  },
+  {
+   "id": "shinchi",
+   "name_ja": "新地中華街・思案橋の側",
+   "name_en": "Shinchi Chinatown / Shianbashi side",
+   "text_ja": "中華街や出島へ歩け、思案橋の飲食店にも近い側です。夜遅くまで食べても歩いて帰れます。",
+   "text_en": "Walkable to Chinatown and Dejima and close to Shianbashi's restaurants, so you can walk back after a late dinner.",
+   "exit_ja": "路面電車「新地中華街」電停",
+   "exit_en": "Shinchi-Chukagai tram stop",
+   "walk_ja": "新地中華街電停から徒歩1分のホテルの例",
+   "walk_en": "e.g. a hotel 1 min from the Shinchi-Chukagai tram stop",
+   "fits_ja": "夜の食事と、グラバー園・大浦天主堂へ歩いて行きたい人",
+   "fits_en": "Dinners out and walking to Glover Garden and Oura Church",
+   "avoid_ja": "毎日新幹線で出かける場合（駅まで路面電車）",
+   "avoid_en": "Daily bullet-train trips: tram to the station",
+   "src": [
+    "https://www.jalan.net/yad340344/",
+    "https://www.nta.co.jp/media/tripa/articles/Y6nRI"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tram1day",
+   "name_ja": "長崎の路面電車 1日乗車券",
+   "name_en": "Nagasaki tram one-day pass",
+   "text_ja": "大人600円（子ども用の1日券はありません）。1回は150円なので4回乗れば元が取れます。運転士不足のため、2026年2月18日から当面4号系統が休止しています。",
+   "text_en": "¥600 adult (no child day pass); a single ride is ¥150, so it pays for itself after four rides. Route 4 has been suspended since 18 February 2026 because of a driver shortage.",
+   "yen": 600,
+   "src": [
+    "https://monomoney-living.com/nagasaki-tram-1day-2026/",
+    "https://www.smbc-card.com/camp/passcase/naga-den/index.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "稲佐山ロープウェイの上りの最終は21:00です。夜景を見るなら、その前に長崎駅前から長崎バス3・4番系統で「ロープウェイ前」へ。路面電車の最終は系統で違うので時刻表で確かめます。",
+   "text_en": "The last Mt Inasa ropeway up leaves at 21:00; for the night view, take Nagasaki Bus routes 3 or 4 from Nagasaki-ekimae to 'Ropeway-mae' before then. Last trams differ by route, so check the timetable.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80039322",
+    "https://www.jtb.co.jp/leisure/fg/qKS006373"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR九州は駅ごとのコインロッカーの数を大きさ別に公開しています（2026年8月28日版）。長崎駅の大きいロッカーの数はこの一覧で確かめ、埋まっていれば宿に先に預けます。",
+   "text_en": "JR Kyushu publishes coin-locker counts by size for each station (28 August 2026 edition); check Nagasaki Station's large lockers there, and leave bags at your hotel if they're full.",
+   "official_url": "https://www.jrkyushu.co.jp/railway/station/locker/__icsFiles/afieldfile/2026/08/28/coin_lockers_260828.pdf",
+   "src": [
+    "https://www.jrkyushu.co.jp/railway/station/locker/__icsFiles/afieldfile/2026/08/28/coin_lockers_260828.pdf"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "原爆資料館は12月29〜31日休み。福砂屋本店は水曜休み。",
+   "text_en": "The Atomic Bomb Museum closes 29–31 December; Fukusaya's main shop closes on Wednesdays.",
+   "src": [
+    "https://www.city.nagasaki.lg.jp/sisetsu/5090000/p031566.html",
+    "https://rurubu.jp/andmore/spot/80039146"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "軍艦島は風速5m/秒・波高0.5mを超えると上陸できません。旅の初めの日に予約して、だめなら別の日に回せるようにします。",
+   "text_en": "Gunkanjima landings are cancelled when wind exceeds 5 m/s or waves 0.5 m; book it for early in your trip so you can switch days.",
+   "src": [
+    "https://activityjapan.com/product/103057"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "6fpd-gkMDGo",
+    "title": "【あっ！とながさき】長崎県長崎市どんな市？？ 長崎駅周辺や市街地を【散策】長崎駅 出島 中華街 眼鏡橋 ベルナード 稲佐山 平和公園 坂本龍馬像Nagasaki NagasakiCity JAPAN",
+    "title_en": "Nagasaki city walk: station, Dejima, Chinatown, Megane Bridge, Mt Inasa, Peace Park",
+    "channel": "",
+    "published": "",
+    "why_ja": "長崎駅から出島・中華街・眼鏡橋・稲佐山・平和公園までの位置関係が分かります。",
+    "why_en": "How the station, Dejima, Chinatown, Megane Bridge, Mt Inasa and Peace Park fit together.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "CsCgaemezCw",
+    "title": "【4K散歩動画】長崎市の夜の繁華街をテクテク【倍速動画】新地中華街 思案橋 眼鏡橋",
+    "title_en": "Nagasaki at night: Shinchi Chinatown, Shianbashi, Megane Bridge (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "新地中華街・思案橋・眼鏡橋の夜の様子が分かります。",
+    "why_en": "Shinchi Chinatown, Shianbashi and Megane Bridge at night.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }
