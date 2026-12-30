@@ -678,5 +678,206 @@
     "https://www.gltjp.com/ja/directory/item/13654/"
    ]
   }
- ]
+ ],
+ "hook_ja": "加賀藩前田家の城下町で、戦災を受けなかったため茶屋街・武家屋敷・用水が残ります。兼六園と金沢城を中心に、近江町市場・3つの茶屋街・21世紀美術館が歩ける距離に集まります。東京からは北陸新幹線かがやきで約2時間25〜35分です。",
+ "hook_en": "The castle town of the Maeda lords of Kaga, spared from wartime bombing, so its teahouse districts, samurai houses and canals survive. Around Kenroku-en and Kanazawa Castle, Omicho Market, three teahouse districts and the 21st Century Museum are all within walking distance. Tokyo is about 2 h 25–35 min away on the Kagayaki bullet train.",
+ "who_ja": "茶屋街や兼六園を朝と夕方の静かな時間に歩きたい人。北陸新幹線で東京と行き来し、白川郷へも足を延ばしたい人",
+ "who_en": "Those wanting to walk the teahouse districts and Kenroku-en in the quiet of morning and evening, travelling to and from Tokyo on the Hokuriku Shinkansen with a side trip to Shirakawa-go",
+ "only_here": [
+  {
+   "text_ja": "兼六園は有料の時間の前に無料の早朝開園があります（入口は蓮池門口と随身坂口だけで、有料の時間の15分前までに出ます）",
+   "text_en": "Kenroku-en has free early-morning opening before paid hours (enter only by the Renchi-mon or Zuishinzaka gates and leave 15 min before paid hours begin)",
+   "src": [
+    "https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/info.html"
+   ]
+  },
+  {
+   "text_ja": "冬の兼六園の雪吊り：松に放射状に張られた縄を、ライトアップの夜にも見られます",
+   "text_en": "Kenroku-en's winter yukitsuri: ropes fanned out over the pines to guard them against snow, also seen on light-up nights",
+   "src": [
+    "https://hoshinoresorts.com/jp/guide/area/chubu/ishikawa/kanazawa/kenrokuen/"
+   ]
+  },
+  {
+   "text_ja": "金沢城公園は入園無料で、菱櫓・五十間長屋などの建物に入るときだけ料金がかかります（土曜などは夜間開園）",
+   "text_en": "Kanazawa Castle Park is free to enter; you only pay to go inside buildings such as the Hishi Yagura and Gojikken Nagaya (evening opening on Saturdays and some other days)",
+   "src": [
+    "https://www.pref.ishikawa.jp/siro-niwa/kanazawajou/info/"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "東京から（かがやき）",
+   "label_en": "From Tokyo (Kagayaki)",
+   "value_ja": "約2時間25〜35分",
+   "value_en": "about 2 h 25–35 min",
+   "src": [
+    "https://ekitan.com/transit/article/shinkansen/section/sf-2590_st-6223"
+   ]
+  },
+  {
+   "label_ja": "小松空港から（リムジンバス）",
+   "label_en": "From Komatsu Airport (limousine bus)",
+   "value_ja": "約40分・1,300円",
+   "value_en": "about 40 min · ¥1,300",
+   "src": [
+    "https://tabiiro.jp/kankou/article/komatsu-airport-kanazawa-station/"
+   ]
+  },
+  {
+   "label_ja": "兼六園の入園料（大人）",
+   "label_en": "Kenroku-en admission (adult)",
+   "value_ja": "320円",
+   "value_en": "¥320",
+   "src": [
+    "https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/info.html"
+   ]
+  },
+  {
+   "label_ja": "金沢市内1日フリー乗車券（大人）",
+   "label_en": "Kanazawa city one-day bus pass (adult)",
+   "value_ja": "800円",
+   "value_en": "¥800",
+   "src": [
+    "https://monomoney-living.com/kanazawa-shinai-1day-free-2026/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "east",
+   "name_ja": "金沢駅の兼六園口（東口）の側",
+   "name_en": "Kanazawa Station, Kenrokuen (east) exit side",
+   "text_ja": "兼六園・茶屋街方面のバスが出る東口バスターミナルの側で、大きなホテルが多い側です。",
+   "text_en": "The side with the east-exit bus terminal for Kenroku-en and the teahouse districts, and most of the large hotels.",
+   "exit_ja": "JR金沢駅 兼六園口（東口）",
+   "exit_en": "JR Kanazawa Station, Kenrokuen exit (east)",
+   "walk_ja": "兼六園口から徒歩約1〜3分のホテルの例",
+   "walk_en": "e.g. hotels about 1–3 min from the Kenrokuen exit",
+   "fits_ja": "新幹線で着いてすぐ荷物を置き、バスで観光に出る人",
+   "fits_en": "Dropping bags straight off the bullet train and sightseeing by bus",
+   "avoid_ja": "宿から歩いて兼六園や茶屋街に行きたい場合（バスで10〜15分）",
+   "avoid_en": "Walking from the hotel to Kenroku-en or the teahouses: it's a 10–15 min bus ride",
+   "src": [
+    "https://www.jalan.net/yad368768",
+    "https://yado.knt.co.jp/areamap/1080202300001/"
+   ]
+  },
+  {
+   "id": "west",
+   "name_ja": "金沢駅の金沢港口（西口）の側",
+   "name_en": "Kanazawa Station, Kanazawa-ko (west) exit side",
+   "text_ja": "新しいホテルが並ぶ側で、東口より落ち着いています。北鉄駅前センターは2023年7月に西口へ移りました。",
+   "text_en": "A quieter side lined with newer hotels; the Hokutetsu bus centre moved to the west exit in July 2023.",
+   "exit_ja": "JR金沢駅 金沢港口（西口）",
+   "exit_en": "JR Kanazawa Station, Kanazawa-ko exit (west)",
+   "walk_ja": "金沢港口から徒歩約3〜4分のホテルの例",
+   "walk_en": "e.g. hotels about 3–4 min from the west exit",
+   "fits_ja": "駅の近くで静かに泊まりたい人",
+   "fits_en": "A quiet stay near the station",
+   "avoid_ja": "兼六園方面のバスに毎日乗る場合（東口の乗り場へ駅を抜けます）",
+   "avoid_en": "Daily buses towards Kenroku-en: you cross the station to the east-side stops",
+   "src": [
+    "https://www.jtb.co.jp/kokunai-hotel/list/1720102/",
+    "https://www.bushikaku.net/article/63365/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "kanazawa1day",
+   "name_ja": "金沢市内1日フリー乗車券",
+   "name_en": "Kanazawa city one-day bus pass",
+   "text_ja": "大人800円・小児400円。城下まち金沢周遊バスや中心部の指定エリアの路線バス（北陸鉄道グループ・西日本JRバス）に1日乗れます（周遊バスは1回220円）。2026年4月から「のりまっし金沢」（ウェブ・アプリ）のデジタル乗車券だけの販売です。金沢ライトアップバスには使えません。",
+   "text_en": "¥800 adult, ¥400 child for a day on the Kanazawa loop buses and city-centre routes within the designated zone (Hokuriku Railroad group and West JR Bus; a loop-bus ride is ¥220). From April 2026 it is sold only as a digital ticket on 'Norimasshi Kanazawa' (web/app). Not valid on the Kanazawa Light-up Bus.",
+   "yen": 800,
+   "src": [
+    "https://www4.city.kanazawa.lg.jp/material/files/group/8/20260417_1dayfreeandmachinori.pdf",
+    "https://monomoney-living.com/kanazawa-shinai-1day-free-2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "東京からの下りのかがやきの最終は、金沢に22時28分に着きます（2026年3月14日改正の時刻表）。路線バスの最終は停留所と曜日で違うので、時刻表で確かめます。",
+   "text_en": "The last Kagayaki from Tokyo reaches Kanazawa at 22:28 (timetable revised 14 March 2026). Last city buses vary by stop and day, so check the timetable.",
+   "src": [
+    "https://jr-group.jp/kagayaki-timetable/"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "金沢駅の観光案内所の中の「手ぶら観光窓口」（石川県観光連盟）で、荷物の一時預かりと当日の配送ができます。駅からホテルへの配送は1個700円で、8:30〜15:00に預けると17時ごろに届く例があります。",
+   "text_en": "The hands-free counter in the Kanazawa Station tourist information centre (Ishikawa Prefecture Tourism League) offers short-term storage and same-day delivery. One example: delivery from the station to a hotel at ¥700 per bag, dropped off 8:30–15:00 and delivered around 17:00.",
+   "src": [
+    "https://www.mlit.go.jp/seisakutokatsu/freight/content/OD_20260618.pdf",
+    "https://hoshinoresorts.com/ja/hotels/omo5kanazawakatamachi/activities/14268/"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "白川郷への高速バスは予約制・モバイル乗車票の便があり、帰りも満席になります。往復とも先に予約します。",
+   "text_en": "Some highway buses to Shirakawa-go are reservation-only with mobile tickets, and return buses fill up too; book both ways in advance.",
+   "src": [
+    "https://www.bushikaku.net/bus/1646428/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "金沢21世紀美術館の展覧会ゾーンは月曜休み（休日なら直後の平日）と年末年始休み。無料の交流ゾーンは年末年始だけ休み。鈴木大拙館は月曜休み、12月29日〜1月3日も休み。",
+   "text_en": "The 21st Century Museum's exhibition zone closes on Mondays (the next weekday if Monday is a holiday) and over New Year; the free public zone closes only over New Year. The D.T. Suzuki Museum closes on Mondays and 29 Dec–3 Jan.",
+   "src": [
+    "https://www.asoview.com/note/1317/",
+    "https://www.museum.or.jp/museum/17080"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "eGXX_6W3MnQ",
+    "title": "【ひがし茶屋街/長町武家屋敷跡/4K HDR】金沢/Higashi Chaya district/Nagamachi Buke-yashiki district/Kanazawa【石川県金沢市】",
+    "title_en": "Kanazawa: Higashi Chaya and Nagamachi samurai district (4K HDR)",
+    "channel": "",
+    "published": "",
+    "why_ja": "ひがし茶屋街・主計町・長町武家屋敷跡の街並みが分かります。",
+    "why_en": "The streets of Higashi Chaya, Kazuemachi and the Nagamachi samurai district.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "F2AL3cc69WY",
+    "title": "【石川県金沢市】朝6時から歩いた金沢の町並みが美しすぎだった件。この動画を見れば町歩きはほぼ網羅、約18kmのロング散歩道。所要時間約7.5時間半。（※観光・食事時間含む）。2024年5月上旬。",
+    "title_en": "Kanazawa on foot from 6 am: an 18 km walk from the station (May 2024)",
+    "channel": "",
+    "published": "",
+    "why_ja": "金沢駅から3つの茶屋街と近江町市場を歩いて回る道順が分かります（2024年5月）。",
+    "why_en": "A walking route from Kanazawa Station through the three teahouse districts and Omicho Market (May 2024).",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

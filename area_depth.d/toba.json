@@ -618,7 +618,8 @@
     "type": "media",
     "why_ja": "2026年シーズンの浦村の牡蠣小屋の開店日・営業時間・予約方法の一覧。",
     "why_en": "Opening dates, hours and booking methods for Uramura's 2026 oyster huts.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "2026 oyster huts in Toba's Uramura: booking required"
    },
    {
     "url": "https://www.kankomie.or.jp/report/228",
@@ -627,7 +628,8 @@
     "type": "media",
     "why_ja": "はちまんかまどの料金・メニュー・アクセスの取材記事。",
     "why_en": "A report on Hachiman Kamado's prices, menu and access.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Ama hut Hachiman Kamado, popular with overseas visitors"
    },
    {
     "url": "https://www.kankomie.or.jp/report/213",
@@ -636,7 +638,8 @@
     "type": "media",
     "why_ja": "水族館の見どころを展示ゾーンごとに解説。",
     "why_en": "A zone-by-zone guide to the aquarium.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Toba Aquarium: highlights, access and prices"
    }
   ]
  },

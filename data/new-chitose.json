@@ -46,7 +46,7 @@
  "taxi_fare": null,
  "base_station": {
   "name_ja": "新千歳空港",
-  "name_en": "新千歳空港",
+  "name_en": "New Chitose Airport",
   "lat": 42.78754,
   "lon": 141.68079,
   "operators": [

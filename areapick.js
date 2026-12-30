@@ -7,8 +7,14 @@
 //   AreaPick.enhance(select, { near: () => 基準のid, extra: [[id, ラベル]] })。<select> は残して値を持たせる（今までの処理はそのまま動く）。
 (() => {
   "use strict";
-  const JA = document.documentElement.lang === "ja";
-  const TX = JA
+  const LG = document.documentElement.lang || "en", JA = LG === "ja";
+  // 韓国語・中国語の版（trip_cjk.py）は、その言語で
+  const TXL = {
+    ko: { ph: "지역·역 이름（예: 오사카, 난바）", none: "찾지 못했습니다. 다른 표기나 영어로도 찾아보세요", near: "가까운 지역:", clear: "지우기", found: "후보 {n}개", hint: "입력하면 후보가 나옵니다", open: "후보 열기" },
+    "zh-Hant": { ph: "地區或車站（例如：大阪、難波）", none: "找不到。請試試其他寫法或英文", near: "附近地區：", clear: "清除", found: "{n} 個候選", hint: "輸入後會出現候選", open: "展開候選" },
+    "zh-Hans": { ph: "区域或车站（例如：大阪、难波）", none: "没找到。请试试其他写法或英文", near: "附近区域：", clear: "清除", found: "{n} 个候选", hint: "输入后会出现候选", open: "展开候选" },
+  };
+  const TX = TXL[LG] ? TXL[LG] : JA
     ? { ph: "エリア名・駅名（例：有馬、ありま）", none: "見つかりません。ひらがな・ローマ字・駅名でもお試しください", near: "近くのエリア：", clear: "消す", found: "{n}件の候補", hint: "打つと候補が出ます", open: "候補を開く" }
     : { ph: "Area or station (e.g. Arima, Namba)", none: "No match. Try another spelling, or the station name", near: "Nearby:", clear: "Clear", found: "{n} suggestions", hint: "Start typing to see areas", open: "Show suggestions" };
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

@@ -768,5 +768,218 @@
     "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/"
    ]
   }
- ]
+ ],
+ "hook_ja": "JR4路線・東京メトロ・都営浅草線・ゆりかもめが集まる新橋駅を中心に、烏森口側の飲み屋街と汐留口側の高層ビル街が並ぶ地区です。羽田空港へは京急線直通の都営浅草線で乗り換えなし、東京駅へはJRで約3分・160円。",
+ "hook_en": "Around Shimbashi Station, served by four JR lines, Tokyo Metro, the Toei Asakusa Line and the Yurikamome, the bar streets of the Karasumori side meet the office towers of Shiodome. Haneda is a no-change ride on the Asakusa Line through-trains. Tokyo Station is about 3 min and ¥160 away by JR.",
+ "who_ja": "築地場外市場へ朝ごはんを食べに歩きたい人。羽田空港へ乗り換えなしで行きたい人。お台場へゆりかもめで出る人",
+ "who_en": "Those walking to Tsukiji Outer Market for breakfast, wanting a no-change train to Haneda, or taking the Yurikamome to Odaiba",
+ "only_here": [
+  {
+   "text_ja": "SL広場に面した日比谷口から、烏森口の高架下の飲み屋街へ歩く（平日の夕方から混み、日曜・祝日は休む店が多い）",
+   "text_en": "Walk from the SL Square (Hibiya exit) to the bars under the tracks on the Karasumori side (busy from weekday evenings; many close on Sundays and holidays)",
+   "src": [
+    "https://www.lifehacker.jp/article/247848hatawara_shinbashi_building/"
+   ]
+  },
+  {
+   "text_ja": "カレッタ汐留の46階、約200mの無料展望スペース SKY VIEW に上る",
+   "text_en": "Go up to Caretta Shiodome's free 46th-floor SKY VIEW, about 200 m up",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010994"
+   ]
+  },
+  {
+   "text_ja": "カレッタ汐留の地下にある入館無料の広告博物館、アドミュージアム東京に寄る（火〜土12:00〜18:00）",
+   "text_en": "Drop into the free ADMT Advertising Museum Tokyo under Caretta Shiodome (Tue–Sat 12:00–18:00)",
+   "src": [
+    "https://www.admt.jp/guide/",
+    "https://www.admt.jp/about/"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "羽田空港から（乗り換えなし）",
+   "label_en": "From Haneda (no change)",
+   "value_ja": "約27〜32分・550円",
+   "value_en": "about 27–32 min · ¥550",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-2354"
+   ]
+  },
+  {
+   "label_ja": "成田空港から（乗り換えなし）",
+   "label_en": "From Narita (no change)",
+   "value_ja": "約1時間21分・1,420円",
+   "value_en": "about 1 h 21 min · ¥1,420",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2692/st-2354"
+   ]
+  },
+  {
+   "label_ja": "東京駅から（JR）",
+   "label_en": "From Tokyo Station (JR)",
+   "value_ja": "約3分・160円",
+   "value_en": "about 3 min · ¥160",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-2354"
+   ]
+  },
+  {
+   "label_ja": "乗り入れ路線",
+   "label_en": "Lines",
+   "value_ja": "JR4・メトロ・都営・ゆりかもめ",
+   "value_en": "4 JR, Metro, Toei, Yurikamome",
+   "src": [
+    "https://matcha-jp.com/jp/23298"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "karasumori",
+   "name_ja": "烏森口の側（飲み屋街の方）",
+   "name_en": "Karasumori exit side (bar district)",
+   "text_ja": "昭和の雰囲気の残る飲み屋街と商店街の側で、ビジネスホテルが多くあります。平日の夜は遅くまでにぎやかです。",
+   "text_en": "The side of old-style bars and shopping streets, with many business hotels; lively late on weekday nights.",
+   "exit_ja": "JR新橋駅烏森口",
+   "exit_en": "JR Shimbashi, Karasumori exit",
+   "walk_ja": "烏森口から徒歩3分のホテルの例",
+   "walk_en": "e.g. hotels 3 min from the Karasumori exit",
+   "fits_ja": "夜に居酒屋をはしごしたい人",
+   "fits_en": "Bar-hopping in the evening",
+   "avoid_ja": "静かな夜を求める場合",
+   "avoid_en": "Quiet nights",
+   "src": [
+    "https://matcha-jp.com/jp/23298",
+    "https://www.gotokyo.org/jp/destinations/central-tokyo/shiodome-and-shimbashi/index.html"
+   ]
+  },
+  {
+   "id": "shiodome",
+   "name_ja": "汐留の側（高層ビルの方）",
+   "name_en": "Shiodome side (tower district)",
+   "text_ja": "高層のオフィスビルが並ぶ側で、イタリア街などに大浴場のあるホテルや高めのホテルもあります。都営大江戸線とゆりかもめの汐留駅が使えます。",
+   "text_en": "The side of office towers, including hotels with large baths in the Italia-gai area and higher-end hotels; Shiodome Station serves the Oedo Line and Yurikamome.",
+   "exit_ja": "JR新橋駅汐留口・汐留駅",
+   "exit_en": "JR Shimbashi Shiodome exit, Shiodome Station",
+   "walk_ja": "汐留口から徒歩約8分の施設の例",
+   "walk_en": "e.g. about 8 min from the Shiodome exit",
+   "fits_ja": "お台場へゆりかもめで出る人、夜は静かにしたい人",
+   "fits_en": "Yurikamome trips to Odaiba and quieter nights",
+   "avoid_ja": "週末に地元の店で飲みたい場合（会社員向けの店は土日に休むことがあります）",
+   "avoid_en": "Weekend drinking locally: office-worker bars often close at weekends",
+   "src": [
+    "https://matcha-jp.com/jp/23298",
+    "https://www.travelbook.co.jp/topic/6617"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "都営浅草線新橋駅の地下1階、改札の外（A3出口の方の通路）に大型のあるロッカーがあります（大型の内寸は高さ856mm・幅342mm・奥行663mm）。",
+   "text_en": "Lockers including large ones sit outside the Toei Asakusa Line gates on B1 at Shimbashi (towards exit A3); large lockers measure 856 × 342 × 663 mm inside.",
+   "src": [
+    "https://www.kotsu.metro.tokyo.jp/other/kanren/stores/shimbashi.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "新橋の飲食店は会社員向けで、日曜・祝日休み、土曜は短縮の店が多い。アドミュージアム東京は日曜・月曜休館。",
+   "text_en": "Shimbashi's restaurants cater to office workers: many close on Sundays and holidays and shorten Saturday hours. ADMT closes on Sundays and Mondays.",
+   "src": [
+    "https://san-tatsu.jp/spots/205104/",
+    "https://www.admt.jp/guide/"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "JRの改札は「銀座口」「汐留口」「日比谷口（SL広場）」「烏森口」に分かれ、出口を間違えると遠回りになります。",
+   "text_en": "JR gates are split into Ginza, Shiodome, Hibiya (SL Square) and Karasumori exits; the wrong one means a detour.",
+   "src": [
+    "https://livejapan.com/ja/in-tokyo/in-pref-tokyo/in-shimbashi/spot-lj0000662/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "n2VtfjXXMS4",
+    "title": "東京夜散歩 汐留・新橋をブラブラ｜Tokyo Night Walk: Shiodome & Shimbashi",
+    "channel": "",
+    "published": "",
+    "why_ja": "汐留からJR新橋駅を通ってSL広場までの夜の道が分かります。",
+    "why_en": "The night walk from Shiodome through JR Shimbashi to SL Square.",
+    "checked": "2026-12-30",
+    "title_en": "Night walk: Shiodome and Shimbashi"
+   },
+   {
+    "id": "9dlhestyUho",
+    "title": "金曜の夜の新橋【4K東京街歩き】",
+    "channel": "",
+    "published": "",
+    "why_ja": "SL広場から烏森口の周りの金曜の夜の混み具合が分かります。",
+    "why_en": "Friday-night crowds from SL Square to the Karasumori side.",
+    "checked": "2026-12-30",
+    "title_en": "Shimbashi on a Friday night (4K)"
+   }
+  ],
+  "articles": []
+ }
 }

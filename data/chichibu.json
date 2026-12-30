@@ -15,7 +15,7 @@
  "taxi_fare": null,
  "base_station": {
   "name_ja": "西武秩父",
-  "name_en": "西武秩父",
+  "name_en": "Seibu-Chichibu",
   "lat": 35.99001,
   "lon": 139.08299,
   "operators": [

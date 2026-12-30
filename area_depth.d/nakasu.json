@@ -922,7 +922,8 @@
     "site": "ウォーカープラス",
     "type": "media",
     "why": "中洲の屋台ごとの営業時間と名物。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Six popular yatai food stalls in Nakasu"
    },
    {
     "url": "https://www.crossroadfukuoka.jp/feature/kushidashrine",
@@ -930,7 +931,8 @@
     "site": "クロスロードふくおか",
     "type": "media",
     "why": "境内の飾り山・博多歴史館など見どころの整理。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Kushida Shrine, guardian of Hakata"
    },
    {
     "url": "https://www.crossroadfukuoka.jp/feature/yamakasa",
@@ -938,7 +940,8 @@
     "site": "クロスロードふくおか",
     "type": "media",
     "why": "山笠の日程と見物の場所。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Hakata Gion Yamakasa, the summer festival of Hakata"
    },
    {
     "url": "https://www.nippon.com/ja/views/b01302/",
@@ -946,7 +949,8 @@
     "site": "nippon.com",
     "type": "media",
     "why": "山笠の成り立ちと町の流（ながれ）の仕組み。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "\"Off to a Japanese festival\" (2): Hakata Gion Yamakasa and Hakata guide"
    },
    {
     "url": "https://co-trip.jp/article/75095/",
@@ -954,7 +958,8 @@
     "site": "ことりっぷ",
     "type": "media",
     "why": "鈴懸本店の茶舗の紹介。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Suzukake's signature parfait, only at the main shop's tea room"
    }
   ]
  },

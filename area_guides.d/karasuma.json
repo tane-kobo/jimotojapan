@@ -62,7 +62,8 @@
    "wikipedia_en": "Nishiki Market",
    "lat": 35.005,
    "lon": 135.7649,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.kyoto-nishiki.or.jp/"
   },
   {
    "id": "gosho",
@@ -95,7 +96,8 @@
    "wikipedia_en": "Kyoto Imperial Palace",
    "lat": 35.0254,
    "lon": 135.7621,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://kyoto-gosho.kunaicho.go.jp/"
   },
   {
    "id": "manga",
@@ -116,7 +118,8 @@
    "wikipedia_en": "Kyoto International Manga Museum",
    "lat": 35.0119,
    "lon": 135.759,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://kyotomm.jp/"
   },
   {
    "id": "rokkakudo",
@@ -219,18 +222,26 @@
    {
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
-    "min": 90,
-    "how_ja": "JR特急はるかで京都駅、地下鉄烏丸線に乗り換え",
-    "how_en": "JR Haruka to Kyoto, then the Karasuma Line"
+    "min": 92,
+    "fare": 3280,
+    "how_ja": "JR特急はるかで京都駅、地下鉄烏丸線に乗り換えて四条駅（約1時間32分・3,280円）",
+    "how_en": "JR Haruka to Kyoto, then the Karasuma Line to Shijo (about 1 h 32 min, ¥3,280)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5130/st-5379"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "京都駅（新幹線）",
     "from_en": "Kyoto Station (bullet train)",
-    "min": 5,
-    "how_ja": "地下鉄烏丸線で四条駅（2駅）",
-    "how_en": "Karasuma Line to Shijo, two stops"
+    "min": 3,
+    "fare": 220,
+    "how_ja": "地下鉄烏丸線で四条駅（乗り換えなし、約3分・220円）",
+    "how_en": "Karasuma Line to Shijo, no change (about 3 min, ¥220)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5198/st-5379"
+    ]
    }
   ],
   "walk_ja": "錦市場・六角堂・百貨店は歩いて5〜10分。祇園・八坂神社へは四条通を東へ約20分、京都御所へは約25分です。",

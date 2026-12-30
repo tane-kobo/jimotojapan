@@ -647,5 +647,215 @@
     "https://www.mapple.net/article/65124/"
    ]
   }
- ]
+ ],
+ "hook_ja": "山陽新幹線の広島駅の周りです。2025年8月から路面電車が駅ビル（ミナモア）の2階に乗り入れ、原爆ドーム前まで乗り換えなしで約15分・240円。宮島口へはJRで乗り換えなしです。",
+ "hook_en": "The area around Hiroshima Station on the Sanyo Shinkansen. Since August 2025 the streetcar runs into the second floor of the station building (minamoa), reaching Genbaku Dome-mae with no change in about 15 min for ¥240. JR runs direct to Miyajimaguchi.",
+ "who_ja": "新幹線で着いて、平和記念公園と宮島を回る人。荷物が大きく、駅の近くに泊まりたい人",
+ "who_en": "Those arriving by shinkansen to see the Peace Park and Miyajima, and anyone with heavy bags wanting a station base",
+ "only_here": [
+  {
+   "text_ja": "路面電車がJRの駅ビルの2階に乗り入れるのは全国で初めて。JRの中央改札から乗り場まで歩いてすぐです",
+   "text_en": "The first place in Japan where a streetcar runs into the second floor of a JR station building; the platforms are a short walk from the JR central gates",
+   "src": [
+    "https://rurubu.jp/andmore/article/23965",
+    "https://allabout.co.jp/gm/gc/491014/",
+    "https://www.watch.impress.co.jp/docs/topic/2034563.html"
+   ]
+  },
+  {
+   "text_ja": "広電の一日乗車乗船券（大人1,000円）で、路面電車の全線と宮島への松大汽船に1日乗れ、宮島訪問税100円も入っています",
+   "text_en": "Hiroden's one-day streetcar-and-ferry pass (¥1,000) covers every streetcar line and the Matsudai ferry to Miyajima, including the ¥100 Miyajima visitor tax",
+   "src": [
+    "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/599/taisyounoitinitijyousyakenntokounyuubasyo20261204.pdf",
+    "https://monomoney-living.com/hiroden-1day-pass-2026/"
+   ]
+  },
+  {
+   "text_ja": "宮島の大鳥居の根元まで歩けるのは干潮の時だけ。満潮の時は海に浮かぶ姿になります",
+   "text_en": "You can walk to the base of Miyajima's great torii only at low tide; at high tide it appears to float",
+   "src": [
+    "https://www.nap-camp.com/mag/124638"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "原爆ドーム前へ（路面電車）",
+   "label_en": "To Genbaku Dome-mae (streetcar)",
+   "value_ja": "約15分・240円（IC 220円）",
+   "value_en": "about 15 min · ¥240 (IC ¥220)",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-8757/st-8706"
+   ]
+  },
+  {
+   "label_ja": "広島空港から（リムジンバス）",
+   "label_en": "From Hiroshima Airport (limousine bus)",
+   "value_ja": "約50分・1,500円",
+   "value_en": "about 50 min · ¥1,500",
+   "src": [
+    "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001621/1028190/1006400.html"
+   ]
+  },
+  {
+   "label_ja": "新大阪から（のぞみ）",
+   "label_en": "From Shin-Osaka (Nozomi)",
+   "value_ja": "約1時間21〜29分",
+   "value_en": "about 1 h 21–29 min",
+   "src": [
+    "https://ekitan.com/transit/shinkansen/section/sf-5429/st-6858/nozomi"
+   ]
+  },
+  {
+   "label_ja": "宮島訪問税",
+   "label_en": "Miyajima visitor tax",
+   "value_ja": "1回100円",
+   "value_en": "¥100 per visit",
+   "src": [
+    "https://monomoney-living.com/miyajima-ferry-2026/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "station",
+   "name_ja": "広島駅の周り（南口・新幹線口）",
+   "name_en": "Around Hiroshima Station (south / shinkansen exits)",
+   "text_ja": "新幹線・JR在来線・路面電車がそろい、宮島や尾道への日帰りにも出やすい側です。南口の駅ビルに直結するホテルもあります。",
+   "text_en": "Shinkansen, JR lines and the streetcar all meet here, handy for day trips to Miyajima or Onomichi; one hotel connects directly to the south-exit station building.",
+   "exit_ja": "JR広島駅 南口（駅ビル直結）",
+   "exit_en": "JR Hiroshima south exit (station-building direct)",
+   "walk_ja": "南口の駅ビルに直結（徒歩0分）のホテルの例",
+   "walk_en": "e.g. connected to the south-exit station building (0 min)",
+   "fits_ja": "新幹線で着く人・荷物の多い人・宮島へ日帰りする人",
+   "fits_en": "Shinkansen arrivals, heavy luggage, Miyajima day trips",
+   "avoid_ja": "夜に繁華街で食べ歩きたい場合（八丁堀・紙屋町へ路面電車で出ます）",
+   "avoid_en": "Evening dining downtown: take the streetcar to Hatchobori/Kamiyacho",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20260731.html"
+   ]
+  },
+  {
+   "id": "hatchobori",
+   "name_ja": "八丁堀・紙屋町（繁華街の中心）",
+   "name_en": "Hatchobori / Kamiyacho (downtown)",
+   "text_ja": "飲食店が多い繁華街の中心で、平和記念公園にも近い側です。広島駅へは路面電車で戻ります。",
+   "text_en": "The downtown core, full of restaurants and closer to the Peace Park; return to Hiroshima Station by streetcar.",
+   "exit_ja": "路面電車 八丁堀電停・紙屋町電停",
+   "exit_en": "Hatchobori / Kamiyacho streetcar stops",
+   "walk_ja": "八丁堀電停から徒歩3分のホテルの例",
+   "walk_en": "e.g. 3 min from the Hatchobori stop",
+   "fits_ja": "夜の食事、平和記念公園を朝に歩く人",
+   "fits_en": "Dinner out, and early walks in the Peace Park",
+   "avoid_ja": "早朝の新幹線に乗る場合（駅まで路面電車）",
+   "avoid_en": "An early shinkansen: streetcar to the station first",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20260731.html"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "hiroden1day",
+   "name_ja": "広電 電車一日乗車券・一日乗車乗船券",
+   "name_en": "Hiroden one-day streetcar pass / streetcar-and-ferry pass",
+   "text_ja": "電車一日乗車券は大人700円（路面電車の全線）。一日乗車乗船券は大人1,000円で、宮島松大汽船と宮島訪問税100円も入ります。",
+   "text_en": "The one-day streetcar pass is ¥700 (all streetcar lines); the streetcar-and-ferry pass is ¥1,000 and adds the Miyajima Matsudai ferry and the ¥100 visitor tax.",
+   "yen": 700,
+   "src": [
+    "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/599/taisyounoitinitijyousyakenntokounyuubasyo20261204.pdf",
+    "https://monomoney-living.com/hiroden-1day-pass-2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "宮島口から広島へのJRの最終は23:27発・0:06着（普通、420円）。宮島のフェリーの最終も先に確かめます。",
+   "text_en": "The last JR train from Miyajimaguchi to Hiroshima leaves 23:27 and arrives 0:06 (local, ¥420); check the last Miyajima ferry first too.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-6955/st-8757"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR広島駅の構内で荷物の一時預かり（1個1,000円）があり、宿への配送もあります。広島駅総合案内所は新幹線口の2階、新幹線の改札を出て左です。",
+   "text_en": "JR Hiroshima Station has a baggage counter (¥1,000 per item) with hotel delivery; the station information centre is on 2F at the shinkansen exit, to the left after the shinkansen gates.",
+   "src": [
+    "https://dive-hiroshima.com/information/post-77631/",
+    "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/017/599/kankouannaijyoitiran080728.pdf"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "宮島ロープウェーの上りの最終は16:00。昼過ぎに島へ渡ると弥山に間に合いません。",
+   "text_en": "The last Miyajima Ropeway up is at 16:00; cross to the island after midday and you'll miss Mt Misen.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/14910/"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "平和記念資料館は8月6日は9:45に開き、19:30以降は完全予約制です。",
+   "text_en": "On 6 August the Peace Memorial Museum opens at 9:45 and is fully reservation-only after 19:30.",
+   "src": [
+    "https://www.city.hiroshima.lg.jp/shisei/kouhou/1004010/1045546/1050818/1052232.html"
+   ]
+  },
+  {
+   "id": "cash",
+   "kind": "cash",
+   "text_ja": "宮島訪問税（1回100円）は行きのフェリーで運賃と一緒に払い、交通系ICカードも使えます。",
+   "text_en": "The Miyajima visitor tax (¥100) is paid with the outbound ferry fare, and IC transit cards work.",
+   "src": [
+    "https://monomoney-living.com/miyajima-ferry-2026/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "byuir1vHNCc",
+    "title": "広島駅(路面電車乗入れ後)を歩くJapan walk Hiroshima station 4kHDR",
+    "title_en": "Walking Hiroshima Station after the streetcar moved in (4K HDR)",
+    "channel": "",
+    "published": "",
+    "why_ja": "駅ビル2階の路面電車の乗り場とJRの改札の位置関係が分かります。",
+    "why_en": "Where the 2F streetcar platforms sit relative to the JR gates.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "PwY5pFH7uEk",
+    "title": "[4K まち歩き] 広島 八丁堀 → 広島駅",
+    "title_en": "Hiroshima walk: Hatchobori to Hiroshima Station (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "八丁堀から路面電車の新しい道筋に沿って広島駅まで歩く道が分かります。",
+    "why_en": "The walk from Hatchobori to the station along the new streetcar route.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

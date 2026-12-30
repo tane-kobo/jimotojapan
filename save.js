@@ -21,8 +21,20 @@ const JJ_POP = {};
       toast: "Saved to My trip", open: "View My trip", removed: "Removed from My trip", nav: "My trip", pop: "Often saved",
       w_q: "What was wrong? (Only the button you tap is counted, anonymously.)", w_closed: "Closed", w_hours: "Hours / closing days", w_price: "Price", w_place: "Location / access", w_other: "Other",
       area_save: "Save this area" },
+    ko: { save: "저장", saved: "저장됨", save_l: "내 여행에 저장: {n}", helpful: "도움이 됐어요", wrong: "정보가 달라요", thanks: "감사합니다",
+      toast: "내 여행에 저장했습니다", open: "내 여행 보기", removed: "내 여행에서 뺐습니다", nav: "내 여행", pop: "많이 저장됨",
+      w_q: "무엇이 달랐나요?（누른 버튼만 익명으로 셉니다）", w_closed: "폐점·휴업", w_hours: "영업시간·휴무일", w_price: "요금", w_place: "위치·가는 법", w_other: "기타",
+      area_save: "이 지역 저장" },
+    "zh-Hant": { save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的旅程", helpful: "有幫助", wrong: "資訊有誤", thanks: "謝謝",
+      toast: "已收藏到我的旅程", open: "查看我的旅程", removed: "已從我的旅程移除", nav: "我的旅程", pop: "很多人收藏",
+      w_q: "哪裡有誤？（只匿名計算你按的按鈕）", w_closed: "已關店・休業", w_hours: "營業時間・公休日", w_price: "價格", w_place: "地點・交通", w_other: "其他",
+      area_save: "收藏這個地區" },
+    "zh-Hans": { save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的行程", helpful: "有帮助", wrong: "信息有误", thanks: "谢谢",
+      toast: "已收藏到我的行程", open: "查看我的行程", removed: "已从我的行程移除", nav: "我的行程", pop: "很多人收藏",
+      w_q: "哪里有误？（只匿名统计你点的按钮）", w_closed: "已关店・停业", w_hours: "营业时间・休息日", w_price: "价格", w_place: "地点・交通", w_other: "其他",
+      area_save: "收藏这个区域" },
   };
-  const T = TX[JA ? "ja" : "en"];
+  const T = TX[document.documentElement.lang] || TX[JA ? "ja" : "en"];   // 中国語・韓国語のページ（scripts/trip_cjk.py）も、その言語で
   const STAR = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.6-5.1-2.7-5.1 2.7 1-5.6-4.1-4 5.7-.8z" fill="var(--svf,none)" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
   const K = "jj_trip_v1", KF = "jj_trip_fb_v1", MAXI = 300;
   const f = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));

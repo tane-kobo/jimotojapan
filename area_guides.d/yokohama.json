@@ -71,7 +71,8 @@
    "wikipedia_en": "Yokohama Air Cabin",
    "lat": 35.452,
    "lon": 139.634,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://yokohama-air-cabin.jp/"
   },
   {
    "id": "redbrick",
@@ -93,7 +94,8 @@
    "wikipedia_en": "Yokohama Red Brick Warehouse",
    "lat": 35.4527,
    "lon": 139.643,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.yokohama-akarenga.jp/"
   },
   {
    "id": "chinatown",
@@ -121,7 +123,8 @@
    "wikipedia_en": "Yokohama Chinatown",
    "lat": 35.4425,
    "lon": 139.6458,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.chinatown.or.jp/"
   }
  ],
  "half_day": [
@@ -174,9 +177,14 @@
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 25,
-    "how_ja": "京急線（乗り換えなし）",
-    "how_en": "Keikyu Line, no change"
+    "min": 30,
+    "fare": 400,
+    "how_ja": "京急で横浜（第1・第2ターミナルから約30分・400円、第3ターミナルから約23〜28分・370円）",
+    "how_en": "Keikyu to Yokohama (about 30 min, ¥400 from Terminals 1/2; about 23–28 min, ¥370 from Terminal 3)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-3260",
+     "https://ekitan.com/transit/fare/sf-9624/st-3260"
+    ]
    },
    {
     "from_ja": "成田空港",
@@ -191,8 +199,12 @@
     "from_ja": "新横浜駅（新幹線）",
     "from_en": "Shin-Yokohama (bullet train)",
     "min": 12,
-    "how_ja": "JR横浜線、または市営地下鉄ブルーライン",
-    "how_en": "JR Yokohama Line or Municipal Subway Blue Line"
+    "fare": 250,
+    "how_ja": "市営地下鉄ブルーライン（乗り換えなし、約11〜12分・250円）。JR横浜線なら約12分・210円",
+    "how_en": "Municipal Subway Blue Line, no change (about 11–12 min, ¥250); or the JR Yokohama Line (about 12 min, ¥210)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2370/st-3260"
+    ]
    }
   ],
   "walk_ja": "東口に百貨店と地下街、西口に飲食店や家電店が集まります。みなとみらいへは東口から歩いて約15分ですが、電車が便利です。",

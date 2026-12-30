@@ -181,6 +181,15 @@ font-size:var(--fs-16);line-height:1.6;background:var(--bg);color:var(--ink);-we
  .trip .bar nav.mainnav{grid-area:nav;display:grid;grid-template-columns:repeat(3,1fr);margin:var(--s2) calc(-1*var(--gut)) 0;border-top:1px solid var(--line)}
  .trip .bar nav.mainnav a{justify-content:center;min-height:44px;padding:0 4px;font-size:var(--fs-14);border-radius:0}
 }
+/* スマホの上のメニュー（2026-12-30）：3つの文字の欄が、中身より狭いと左右が切れていた（「Where to stay」→「here to stay」）。
+   欄を中身に合わせて縮められる幅にし、入らないときは2行に折り返す。上下の余白も少し減らして薄く */
+@media(max-width:760px){
+ .trip .bar .in{padding-top:4px}
+ .trip .bar nav.mainnav{margin-top:4px}
+ html .trip .bar nav.mainnav,html .trip .bar nav.mainnav:has(.sv-nav),html .trip .bar nav.mainnav:has(.jjs-b),html .trip .bar nav.mainnav:has(.jjs-b):not(:has(.sv-nav)){grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:column;grid-auto-columns:auto}
+ .trip .bar nav.mainnav a:not(.sv-nav){min-width:0;white-space:normal;text-align:center;line-height:1.15;overflow-wrap:break-word;padding:0 2px}
+ .trip .bar nav.mainnav a.sv-nav,.trip .bar nav.mainnav .jjs-b{padding:0 10px}
+}
 
 /* ---------- ボタン・チップ・入力欄 ---------- */
 .trip button,.trip .btn{font-family:inherit}
@@ -652,6 +661,32 @@ input.inl{display:inline-block;width:7em;min-height:38px;margin:0;padding:6px 10
  .trip .pfbtn{min-height:44px}
  .sos,.trip .sos{min-height:44px;padding:0 10px}
 }
+/* 白い文字が読めるように、オレンジのボタンは少し濃く（コントラスト 4.5 以上） */
+.search button,.trip .search button{background:color-mix(in srgb,var(--accent) 80%,#000)}
+.trip .search button:hover{background:color-mix(in srgb,var(--accent) 70%,#000)}
+.cardw #kcopy{min-height:44px}
+
+/* ページの中への移動（#emg など）で、見出しが上の固定メニューに隠れないように（2026-12-30）。
+   base.css の固定の72pxはやめ、実際のメニューの高さ（--barh）＋少しの余白をどの見出しにも。個別の決まり（目次の分を足すもの）はそちらが優先 */
+html{scroll-padding-top:0}
+:where([id]){scroll-margin-top:calc(var(--barh,64px) + 12px)}
+.grp,.grp section,.grp details.sec,section.ag{scroll-margin-top:calc(var(--barh,64px) + 60px)}
+/* スマホで読んでいる間、上のメニューと下のボタンが画面の約3割をふさいでいた（2026-12-30）。
+   下へ読み進める間は隠し、少し上に戻すとすぐ出す（ui.js が html に hb-off を付ける）。どの機能もなくさない */
+.trip .bar{transition:transform .2s ease}
+.anav,.xp-jump,.xr-h{transition:top .2s ease}
+html.hb-off{--barh:0px!important}
+html.hb-off .trip .bar{transform:translateY(-100%)}
+html.hb-off .sbar.show{transform:translateY(110%)}
+@media(max-width:760px){.anav{padding:4px 0}.anav a{min-height:40px}}
+@media(prefers-reduced-motion:reduce){.trip .bar,.anav,.xp-jump,.xr-h{transition:none}}
+/* なくしたとき（滞在中のページの緊急の欄） */
+.lost{margin:var(--s3) 0 0}
+.lost>p{margin:0 0 var(--s2)}
+.lost details{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);margin:0 0 var(--s2);padding:0 var(--s4)}
+.lost summary{cursor:pointer;min-height:48px;display:flex;align-items:center;font-weight:700}
+.lost ol{margin:0 0 var(--s3);padding-left:1.3em}.lost li{margin:0 0 6px}
+.lost .fine a{color:inherit}
 
 /* エリアを打って選ぶ欄（areapick.js）。くらべる・滞在中・宿のカードで共通 */
 .trip select[data-ap-on]{display:none!important}
@@ -674,6 +709,50 @@ input.inl{display:inline-block;width:7em;min-height:38px;margin:0;padding:6px 10
 .ctx-note{margin:var(--s2) 0 var(--s3);padding:var(--s2) var(--s3);border-radius:var(--r-s);background:var(--surface-2);font-size:var(--fs-14);color:var(--ink)}
 .ctx-note[hidden]{display:none}
 .ctx-note button{margin-left:var(--s2)}
+
+/* 中国語（繁體・简体）・韓国語のページ（scripts/trip_cjk.py）と、ページの中のその言語の部分。
+   字は端末に入っている字体だけを使う（外から読み込まない。中国本土でも開ける・速い）。lang の付け方で字体が変わる */
+.trip:lang(zh-Hans),.trip :lang(zh-Hans){font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC","Noto Sans CJK SC","Source Han Sans SC",system-ui,sans-serif}
+.trip:lang(zh-Hant),.trip :lang(zh-Hant){font-family:"PingFang TC","PingFang HK","Microsoft JhengHei","Noto Sans TC","Noto Sans CJK TC","Source Han Sans TC",system-ui,sans-serif}
+.trip:lang(ko),.trip :lang(ko){font-family:"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR","Source Han Sans KR",system-ui,sans-serif;word-break:keep-all}
+.trip:lang(zh-Hans) :lang(ja),.trip:lang(zh-Hant) :lang(ja),.trip:lang(ko) :lang(ja){font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif}
+.trip:lang(zh-Hans) :lang(en),.trip:lang(zh-Hant) :lang(en),.trip:lang(ko) :lang(en){font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1.75}
+/* 一覧：押せる行（44px 以上） */
+.cj-alist{list-style:none;padding:0;margin:.4rem 0 1rem;display:grid;gap:.5rem}
+.cj-alist li a{display:flex;flex-wrap:wrap;gap:.2rem .7rem;align-items:baseline;min-height:44px;padding:.7rem .9rem;border:1px solid var(--line,#ddd);border-radius:12px;text-decoration:none;color:inherit;background:var(--card,#fff)}
+.cj-alist li a b{font-size:1.05rem}
+.cj-alist li a small{color:var(--mute,#555);flex-basis:100%}
+.cj-num{font-variant-numeric:tabular-nums;color:var(--ac);font-weight:600;white-space:nowrap}
+.cj-fast .cj-alist li a{border-left:4px solid var(--ac)}
+/* 駅のどちら側に泊まるか */
+.cj-zones .cj-zone{border:1px solid var(--line,#ddd);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0;background:var(--card,#fff)}
+.cj-zone h3{margin:.1rem 0 .5rem;font-size:1.05rem}
+.cj-zone dl{margin:0;display:grid;gap:.35rem}
+.cj-zone dl div{display:grid;grid-template-columns:7.5em 1fr;gap:.6rem}
+.cj-zone dt{color:var(--mute,#555);font-size:.9rem}
+.cj-zone dd{margin:0}
+@media (max-width:420px){.cj-zone dl div{grid-template-columns:1fr;gap:.05rem}}
+.cj-who p{font-size:1.05rem}
+/* 空港・新幹線の駅から */
+.cj-air ul{list-style:none;padding:0;margin:.4rem 0;display:grid;gap:.5rem}
+.cj-air li{border:1px solid var(--line,#ddd);border-radius:12px;padding:.7rem .9rem;background:var(--card,#fff)}
+.cj-air li b{margin-right:.6rem}
+.cj-air li p{margin:.3rem 0 0}
+/* 迷ったらここ */
+.cj-picks{list-style:none;padding:0;display:grid;gap:.6rem}
+.cj-picks li{border:1px solid var(--line,#ddd);border-radius:12px;padding:.7rem .9rem}
+.cj-picks .pl{display:inline-block;font-size:.85rem;color:var(--mute,#555);margin-right:.5rem}
+.cj-picks a{display:inline-flex;align-items:center;min-height:44px}
+.cj-picks p{margin:.1rem 0 0}
+/* 自分の国・地域の窓口 */
+.cj-help{list-style:none;padding:0;display:grid;gap:.5rem}
+.cj-help li{border:1px solid var(--line,#ddd);border-radius:12px;padding:.7rem .9rem}
+.cj-help .tel,.in-g .tel{display:inline-flex;align-items:center;min-height:44px;font-weight:700;font-variant-numeric:tabular-nums}
+.in-gs{margin:1.2rem 0}
+.in-g-st{margin:.2rem 0;font-weight:600}
+.cj-more{margin-top:1.4rem}
+.trip .bigbtn.red small,.bigbtn.red small{color:rgb(255 255 255/.92)}   /* 赤いボタンの説明の字（赤の上の濃い字は読みにくい） */
 
 /* 旅先の深さの層（scripts/area_depth.py）：街を3行で・地元の人が連れて行く周辺・名物と店・季節の暦・落とし穴・回り方 */
 .town3{margin:var(--s4) 0 var(--s3)}
@@ -943,6 +1022,42 @@ input.inl{display:inline-block;width:7em;min-height:38px;margin:0;padding:6px 10
 .sf-notes p{margin:6px 0}
 .sf-more{margin-top:20px}
 @media (min-width:900px){.sf-bk{flex-direction:row;flex-wrap:wrap}.sf-bk .btn{flex:1}}
+/* 予約サイトの欄（使う人に合わせて2〜4つ。1つめを目立たせる） */
+.sf-bk2{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.sf-bk2 h4{margin:0 0 6px;font-size:1rem}
+.sf-sites{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sf-site{display:flex;flex-direction:column;gap:2px;min-height:52px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.sf-site:hover{border-color:var(--ac)}
+.sf-site1{border-color:var(--ac)}
+.sf-site b{font-size:1.02rem;color:var(--ac)}
+.sf-site .sf-jp{font-weight:600;color:var(--sub);font-size:.8rem}
+.sf-sw{font-size:.9rem}
+.sf-sh{font-size:.8rem;color:var(--sub)}
+.sf-gm{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.sf-mc{margin:2px 0;font-size:.95rem}.sf-mc small{color:var(--sub);font-size:.8rem}
+.sf-band{margin:0 0 6px;font-size:.88rem;color:var(--sub)}
+.sf-band a{display:inline-flex;align-items:center;min-height:44px}
+@media (min-width:900px){.sf-sites{grid-template-columns:1fr 1fr}}
+/* 宿の候補（OpenStreetMap）：名前・種類・駅の出口からの目安・選んだ理由・予約サイトと地図のボタン（44px以上） */
+.sf-o{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.sf-o h4{margin:0 0 4px;font-size:1rem}
+.sf-od summary{display:flex;align-items:center;min-height:44px;font-weight:700;color:var(--ac);cursor:pointer}
+.sf-ol{list-style:none;margin:8px 0;padding:0;counter-reset:oc}
+.sf-oc{margin:0 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);counter-increment:oc}
+.sf-on{margin:0;font-size:1.02rem;overflow-wrap:anywhere}
+.sf-on::before{content:counter(oc) ". ";font-weight:700;color:var(--ac)}
+.sf-on small{color:var(--sub);font-size:.8rem}
+.sf-oty{display:inline-block;margin-left:4px;padding:1px 8px;border-radius:999px;background:var(--soft);font-size:.78rem;font-weight:600;color:var(--ink);white-space:nowrap}
+.sf-ow{margin:2px 0;font-size:.88rem;color:var(--sub)}
+.sf-owhy{margin:2px 0 6px;font-size:.9rem}
+.sf-owhy b{font-weight:700}
+.sf-obs{display:flex;flex-wrap:wrap;gap:6px}
+.sf-ob{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;min-width:44px;padding:4px 12px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-decoration:none;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+.sf-ob:hover{border-color:var(--ac)}
+.sf-ob b{font-size:.92rem;color:var(--ac)}
+.sf-ob small{font-size:.74rem;color:var(--sub)}
+.sf-okw{margin:4px 0 0;font-size:.8rem;color:var(--sub)}
+.sf-ocr a{display:inline-flex;align-items:center;min-height:44px}
 
 /* エリアの案内（scripts/area_guide.py）：概要・見どころ・遊ぶ・食べる・予算・アクセスの要点・向いている人・地元の人の一言 */
 .trip .ic{width:20px;height:20px;flex:none}
@@ -1316,6 +1431,61 @@ a.lgb:hover{border-color:var(--brand)}
 .md-arts small{font-size:12px;color:var(--ink-3)}
 .md-t{font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--ink-3);text-transform:uppercase}
 .md-arts .md-why{margin:4px 0 0}
+
+/* エリアのページの組み替え（2026-12-30 利用者の承認）：最初の3画面に「合う人 → どこに泊まるか → 着き方 → 宿を見る」、ほかはたたむ。
+   scripts/build_trip.py の decide_block・fold・fold_sec が作る。 */
+.decide{margin:var(--s3) 0 var(--s5)}
+.decide .dc{margin:0 0 var(--s5)}
+.decide .dc>h2{font-size:var(--fs-18,18px);margin:0 0 var(--s2);line-height:1.35}
+.decide .stayfit{margin:0}
+.decide .zones .dpl{display:grid;gap:var(--s3)}
+.decide .dc-base{margin:0;font-size:15px;line-height:1.65}
+.decide .arr{gap:12px}
+.dc-go{border:1px solid color-mix(in srgb,var(--brand) 35%,var(--line));background:var(--brand-soft);border-radius:var(--r);padding:var(--s4)}
+.trip a.btn.dc-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;font-size:17px;font-weight:700;text-align:center;box-sizing:border-box}
+.dc-go .fine{margin:var(--s2) 0 0}
+.dc-alt{display:flex;flex-wrap:wrap;gap:var(--s1) var(--s4);margin:var(--s2) 0 0}
+.dc-alt a.mini{display:inline-flex;align-items:center;min-height:44px;white-space:normal}
+/* たたんだ節 */
+.fold-h{font-size:var(--fs-14);font-weight:700;color:var(--ink-3);margin:var(--s6) 0 var(--s2);letter-spacing:.02em}
+details.fold{border-top:1px solid var(--line);margin:0;scroll-margin-top:calc(var(--barh,56px) + 8px)}
+details.fold:last-of-type{border-bottom:1px solid var(--line)}
+details.fold>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:var(--s3);min-height:56px;padding:var(--s2) 0}
+details.fold>summary::-webkit-details-marker{display:none}
+details.fold>summary h2{font-size:17px;margin:0;line-height:1.35}
+details.fold>summary .fold-ic{flex:none;color:var(--ink-2);transition:transform .15s}
+details.fold[open]>summary .fold-ic{transform:rotate(180deg)}
+details.fold>summary:hover h2{color:var(--brand)}
+.fold-b{padding:0 0 var(--s5)}
+.fold-b>section,.fold-b>details.sec{margin-top:var(--s3)}
+.fold-b>section>h2{font-size:var(--fs-16)}
+/* 目次は広い画面の地図の下（.otp）にだけ。スマホは見出しの並びがそのまま目次 */
+main[data-area-id] .anav{display:none}
+details.fold [id],.decide [id]{scroll-margin-top:calc(var(--barh,56px) + 8px)}
+/* 並び：広い画面は左に「見出し → 決める要点 → たたんだ節」、右に地図。スマホは 見出し → 決める要点 → 地図 → たたんだ節 */
+main.split{grid-template-areas:"crumbs crumbs" "head map" "decide map" "content map"}
+main.split>.decide{grid-area:decide}
+@media(max-width:960px){
+  main.split{grid-template-areas:"crumbs" "head" "decide" "map" "content"}
+  main[data-area-id] .hero-ph img{max-height:132px}
+  main[data-area-id] .ahead h1{margin-top:var(--s2)}
+  main[data-area-id] .ahead .chips-s{margin-top:var(--s2)}
+}
+/* 上のメニューは ロゴ・言語・緊急 の3つ（2026-12-30 利用者の承認）。スマホは1行で薄く */
+@media(max-width:760px){
+  .trip .bar .in{grid-template-areas:"logo tools";padding-top:0;padding-bottom:0;min-height:52px}
+}
+/* 入口：旅のメモ・サイト内の検索（上のメニューから移した） */
+.home-more{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);margin:var(--s3) 0 0}
+.home-more a{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;color:var(--ink-2);text-decoration:none}
+.home-more a:hover{color:var(--brand)}
+/* 泊まる場所のカード（最初の画面）：事実を詰めて */
+.decide .zones .dp{padding:12px 14px}
+.decide .zones .dp>b{display:block;font-size:16px;margin:0 0 6px}
+.decide .dp-f{margin:0;font-size:14px}
+.decide .dp-f>div{padding:3px 0}
+.dp-more>summary{cursor:pointer;display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--brand)}
+.dp-more>p{margin:0 0 4px;font-size:14px}
 
 /* ☆保存・役に立った・情報が違う（save.js）と旅のメモ（mytrip.html）。docs/TRIP_UGC.md */
 .sv-act{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:8px}

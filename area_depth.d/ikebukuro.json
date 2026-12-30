@@ -17,7 +17,8 @@
    "tip_en": "Combined tickets with the aquarium are sold. Shinjuku's towers are to the west, Skytree to the east; go just before sunset to see both day and night views.",
    "src": [
     "https://iko-yo.net/facilities/191/tickets/linktivity/LINKTIVITY-IDS2S/LINKTIVITY-IDS2S-2"
-   ]
+   ],
+   "official_url": "https://sunshinecity.jp/observatory/"
   },
   "aquarium": {
    "tip_ja": "大人2,600〜3,200円で日によって変わります（料金カレンダー）。子ども1,300円、4歳以上800円。夏は早朝の割引券も。",
@@ -27,7 +28,8 @@
    "src": [
     "https://www.walkerplus.com/event/ar0313e472067/price.html",
     "https://summer.walkerplus.com/odekake/detail/ar0313s03755/data.html"
-   ]
+   ],
+   "official_url": "https://sunshinecity.jp/aquarium/"
   },
   "otome": {
    "tip_ja": "サンシャイン60通りから首都高の高架をくぐった先。平日の午後が歩きやすい。",
@@ -997,5 +999,231 @@
     "https://www.tv-tokyo.co.jp/adomachi/backnumber/20230826/144159.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "JR・東武・西武・東京メトロが集まる山手線の北西の大きな駅で、東口から歩いた先のサンシャインシティに展望台と水族館があります。サンシャイン60展望台は平日の大人700円、土日祝は日時指定の予約が必要。東京駅へは丸ノ内線で約16分です。",
+ "hook_en": "A big north-western Yamanote Line hub where JR, Tobu, Seibu and Tokyo Metro meet, with an observatory and aquarium in Sunshine City east of the station. The Sunshine 60 observatory costs ¥700 for adults on weekdays and needs a timed booking at weekends and on holidays. Tokyo Station is about 16 min away on the Marunouchi Line.",
+ "who_ja": "新宿・渋谷より手ごろな宿で山手線の大きな駅の近くに泊まりたい人。子ども連れで水族館やポケモンセンターに行きたい人。日光・川越・秩父へ私鉄で出る人",
+ "who_en": "Those wanting a big Yamanote hub with lower prices than Shinjuku or Shibuya, families heading to the aquarium or Pokémon Center, and anyone taking private railways to Nikko, Kawagoe or Chichibu",
+ "only_here": [
+  {
+   "text_ja": "サンシャイン60展望台てんぼうパーク（11:00〜21:00、最終入場20:30）から、西の新宿の高層ビル群と東のスカイツリーを見る",
+   "text_en": "From the Sunshine 60 observatory (11:00–21:00, last entry 20:30), see Shinjuku's towers to the west and the Skytree to the east",
+   "src": [
+    "https://sunshinecity.jp/observatory/",
+    "https://sunshinecity.jp/observatory/ticket/"
+   ]
+  },
+  {
+   "text_ja": "2026年1月に入場者数2,000万人を達成した、ビルの屋上のサンシャイン水族館",
+   "text_en": "Sunshine Aquarium on a building rooftop, which passed 20 million visitors in January 2026",
+   "src": [
+    "https://co.sunshinecity.co.jp/archives/007/202601/9dda95158d3ba7c7d5a05d971bed41ddbe537e7194f5c6306b6797c5395bd0e4.pdf"
+   ]
+  },
+  {
+   "text_ja": "西口から歩いて、フランク・ロイド・ライト設計の自由学園明日館を見学する（月曜休館）",
+   "text_en": "Walk from the west exit to Jiyu Gakuen Myonichikan, designed by Frank Lloyd Wright (closed Mondays)",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/563/index.html",
+    "https://jiyu.jp/en/calender"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "展望台（大人・平日）",
+   "label_en": "Observatory (adult, weekday)",
+   "value_ja": "700円（土日祝900円）",
+   "value_en": "¥700 (¥900 weekends)",
+   "src": [
+    "https://sunshinecity.jp/observatory/ticket/"
+   ]
+  },
+  {
+   "label_ja": "水族館（大人）",
+   "label_en": "Aquarium (adult)",
+   "value_ja": "2,600〜3,200円（日による）",
+   "value_en": "¥2,600–3,200 (by date)",
+   "src": [
+    "https://sunshinecity.jp/aquarium/ticket/"
+   ]
+  },
+  {
+   "label_ja": "東京駅から（丸ノ内線）",
+   "label_en": "From Tokyo Station (Marunouchi Line)",
+   "value_ja": "約16分・210円",
+   "value_en": "about 16 min · ¥210",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-1541"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（電車）",
+   "label_en": "From Haneda (train)",
+   "value_ja": "約50〜54分",
+   "value_en": "about 50–54 min",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-1541"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "east",
+   "name_ja": "東口の側（サンシャインシティの方）",
+   "name_en": "East exit side (towards Sunshine City)",
+   "text_ja": "サンシャインシティまで商業施設と飲食店が続く、にぎやかな側です。観光や買い物、夜の食事を中心にするなら便利です。",
+   "text_en": "The busy side, with shops and restaurants all the way to Sunshine City; convenient for sightseeing, shopping and evening meals.",
+   "exit_ja": "JR池袋駅東口（西武の側）",
+   "exit_en": "JR Ikebukuro east exit (Seibu side)",
+   "walk_ja": "東口からサンシャインシティまで徒歩約10分",
+   "walk_en": "about 10 min on foot from the east exit to Sunshine City",
+   "fits_ja": "水族館・展望台・乙女ロードへ歩きたい人",
+   "fits_en": "Walking to the aquarium, observatory and Otome Road",
+   "avoid_ja": "静かな夜を求める場合（繁華街の中です）",
+   "avoid_en": "Quiet nights: it's the entertainment district",
+   "src": [
+    "https://allabout.co.jp/gm/gc/31416/2/",
+    "https://www.travelbook.co.jp/t-252/topic-7105/"
+   ]
+  },
+  {
+   "id": "west",
+   "name_ja": "西口の側（東武の方）",
+   "name_en": "West exit side (Tobu side)",
+   "text_ja": "駅から少し離れると住宅中心の落ち着いた街並みになる側で、駅から徒歩2分ほどのホテルも多くあります。夜遅くは使える出口が変わる場所があるので、宿の案内を確かめます。",
+   "text_en": "Calmer and residential a little away from the station, with many hotels about 2 min from it. Some exits change late at night, so check your hotel's directions.",
+   "exit_ja": "JR池袋駅西口（東武の側）・西口（北）など",
+   "exit_en": "JR Ikebukuro west exit (Tobu side), west (north) exit and others",
+   "walk_ja": "西口から徒歩約2分〜",
+   "walk_en": "from about 2 min from the west exit",
+   "fits_ja": "静かに泊まりたい人、東武東上線で川越へ出る人",
+   "fits_en": "Quieter stays, and the Tobu Tojo Line to Kawagoe",
+   "avoid_ja": "サンシャインシティへ毎日歩く場合（駅を東へ抜けます）",
+   "avoid_en": "Daily walks to Sunshine City: you cross to the east side each time",
+   "src": [
+    "https://allabout.co.jp/gm/gc/31416/2/",
+    "https://www.travelbook.co.jp/t-252/topic-7105/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます。展望台は21時まで（最終入場20:30）。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. The observatory closes at 21:00 (last entry 20:30). Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://sunshinecity.jp/observatory/",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR中央1改札を出て右、丸ノ内線東改札の近くのロッカー（Fロッカー）に大型があります（大型15個・800円の記載）。北改札の左、南改札の指定席券売機の近くにも大型があります。",
+   "text_en": "Large lockers sit right of JR Central Gate 1 near the Marunouchi Line east gate (bank F: 15 large, ¥800 listed), with more left of the north gate and near the reserved-seat machines at the south gate.",
+   "src": [
+    "https://www.mapple.net/original/520772/",
+    "https://www.airtrip.jp/travel-column/26421"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "展望台は土日祝と特定日は日時指定の事前チケットが必要（平日は60階で当日券）。水族館も日によって料金が変わります。",
+   "text_en": "The observatory needs timed advance tickets at weekends, on holidays and on set dates (same-day tickets on the 60th floor on weekdays); the aquarium's price varies by date.",
+   "src": [
+    "https://sunshinecity.jp/observatory/ticket/",
+    "https://sunshinecity.jp/aquarium/ticket/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "自由学園明日館は月曜休館。池袋防災館は第1・3火曜とその翌日が休館（見学はウェブ予約）。",
+   "text_en": "Jiyu Gakuen Myonichikan closes Mondays. The Ikebukuro Life Safety Learning Center closes on the 1st and 3rd Tuesdays and the following day (book online).",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/563/index.html",
+    "https://www.tfd.metro.tokyo.lg.jp/taiken/ikebukuro/index.html"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "池袋は「西口に東武、東口に西武」で、名前と方角が逆です。",
+   "text_en": "In Ikebukuro the Tobu store is at the west exit and Seibu at the east, the opposite of what the names suggest.",
+   "src": [
+    "https://www.city.toshima.lg.jp/ike-circle/tourism/spot/documents/pdf2.pdf"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "nvWJlmKp-90",
+    "title": "【池袋駅東口】「池袋」駅東口からサンシャインシティへ散歩 2025年5月10日（土）4K",
+    "channel": "",
+    "published": "",
+    "why_ja": "東口からグリーン大通り・サンシャイン60通りを通ってサンシャインシティまでの道が分かります。",
+    "why_en": "The walk from the east exit via Green Odori and Sunshine 60-dori to Sunshine City.",
+    "checked": "2026-12-30",
+    "title_en": "Walk: Ikebukuro east exit to Sunshine City (May 2025, 4K)"
+   },
+   {
+    "id": "6FFZclCaPDU",
+    "title": "【4K】池袋の繁華街 東口サンシャイン通りや西口ロマンス通りを散歩 (Feb. 2025)",
+    "channel": "",
+    "published": "",
+    "why_ja": "東口と西口の繁華街の違いが分かります。",
+    "why_en": "Shows the difference between the east- and west-exit districts.",
+    "checked": "2026-12-30",
+    "title_en": "Walk: Ikebukuro's Sunshine-dori and Romance-dori (Feb. 2025, 4K)"
+   }
+  ],
+  "articles": []
+ }
 }

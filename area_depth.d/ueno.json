@@ -923,7 +923,8 @@
     "published": "",
     "why_ja": "上野駅からアメ横を抜けて東上野へ歩く道の様子が分かります。",
     "why_en": "Follows the walk from Ueno Station through Ameyoko to Higashi-Ueno.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Walk: Ueno Ameyoko and Higashi-Ueno (Jun. 2025, 4K)"
    },
    {
     "id": "zmvJKNftOtw",
@@ -932,7 +933,8 @@
     "published": "",
     "why_ja": "アメ横の南の端から御徒町の宝飾品店の多い通りまでの様子が分かります。",
     "why_en": "Shows the south end of Ameyoko and Okachimachi's jewellery streets.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Walk: Ueno Ameyoko and Okachimachi (Nov. 2025, 4K)"
    }
   ],
   "articles": [
@@ -944,7 +946,8 @@
     "lang": "ja",
     "why_ja": "上野駅の構内と京成上野駅のロッカーの場所と大きさが分かります。",
     "why_en": "Where the lockers are at Ueno and Keisei-Ueno, and their sizes.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Coin lockers at Ueno Station"
    }
   ]
  }

@@ -1515,7 +1515,8 @@
     "published": "",
     "why_ja": "駅から思い出横丁・歌舞伎町・ゴールデン街までの道順と距離感が、通しで分かります。",
     "why_en": "Shows the walk from the station through Omoide Yokocho, Kabukicho and Golden Gai in one take, so you can judge distances.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shinjuku nonstop 40-minute walk: Omoide Yokocho, Kabukicho, Golden Gai, Ni-chome"
    },
    {
     "id": "hzbt_MLNaXQ",
@@ -1524,7 +1525,8 @@
     "published": "",
     "why_ja": "西口の高層ビル街が浄水場の跡地であることなど、今の街の成り立ちを古い写真で追えます。",
     "why_en": "Old photos trace how today's Shinjuku formed, including the west-side towers on the site of the former Yodobashi water works.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shinjuku history (2): Omoide Yokocho, Golden Gai and lost Shinjuku scenes"
    }
   ],
   "articles": [
@@ -1536,7 +1538,8 @@
     "lang": "ja",
     "why_ja": "横丁の店を種類別に紹介していて、1軒目を選ぶときに使えます。",
     "why_en": "Introduces the alley's places by type; useful for picking a first stop.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Omoide Yokocho guide"
    },
    {
     "url": "https://www.nippon.com/ja/articles/-/7551",
@@ -1546,7 +1549,8 @@
     "lang": "ja",
     "why_ja": "ゴールデン街の成り立ちと、チャージや少人数で入る作法の背景が分かります。",
     "why_en": "Explains Golden Gai's history and the etiquette behind cover charges and small groups.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shinjuku Golden Gai"
    }
   ]
  }

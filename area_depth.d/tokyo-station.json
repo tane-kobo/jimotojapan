@@ -1369,7 +1369,8 @@
     "published": "",
     "why_ja": "東北・上越・北陸新幹線の改札内と、JR各線への乗り換えを地図つきで案内しています。",
     "why_en": "A mapped walk through the Tohoku/Joetsu/Hokuriku shinkansen concourse and the transfers to JR lines.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Tokyo Station: shinkansen gates and JR transfers, with map (4K)"
    },
    {
     "id": "8gWdekl7BS0",
@@ -1378,7 +1379,8 @@
     "published": "",
     "why_ja": "改札を通らずに丸の内側から八重洲側へ抜ける自由通路の道順が分かります。",
     "why_en": "Shows the free passage from the Marunouchi side to Yaesu without entering the gates.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Tokyo Station: walking through from Marunouchi to Yaesu (4K)"
    }
   ],
   "articles": [
@@ -1390,7 +1392,8 @@
     "lang": "ja",
     "why_ja": "名前の似た東京ラーメンストリートと東京ラーメン横丁の場所の違いが分かります。",
     "why_en": "Explains the difference between the similarly named Tokyo Ramen Street and Tokyo Ramen Yokocho.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Tokyo Station: Ramen Street and Ramen Yokocho are separate"
    }
   ]
  }

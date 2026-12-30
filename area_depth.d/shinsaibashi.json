@@ -720,7 +720,8 @@
    "src": [
     "https://www.pokemon-cafe.jp/en/cafe/faq/",
     "https://princeoftravel.com/guides/pokemon-cafe-osaka/"
-   ]
+   ],
+   "official_url": "https://shop.pokemon.co.jp/en/shop/pokemoncenter-osakadx/"
   },
   {
    "id": "riro",
@@ -1142,5 +1143,214 @@
   }
  ],
  "checked": "2026-12-30",
- "status": "verified"
+ "status": "verified",
+ "hook_ja": "南北に約580m続く心斎橋筋商店街と、御堂筋の旗艦店、大丸心斎橋店が並ぶ大阪の買い物の中心です。西にアメリカ村と堀江、南に道頓堀が歩ける距離にあります。新大阪駅からは御堂筋線で約13分・240円です。",
+ "hook_en": "Osaka's shopping centre: the roughly 580 m Shinsaibashi-suji arcade, flagship stores on Midosuji and Daimaru Shinsaibashi. Amerikamura and Horie lie to the west and Dotonbori to the south, all walkable. Shin-Osaka is about 13 min and ¥240 away on the Midosuji Line.",
+ "who_ja": "買い物を中心に過ごしたい人。道頓堀・なんばへ歩きたいが、宿の周りは少し落ち着いていてほしい人",
+ "who_en": "Those focused on shopping who want Dotonbori and Namba on foot but a slightly calmer base",
+ "only_here": [
+  {
+   "text_ja": "長堀通の交差点の石畳の横断歩道が、1964年まで架かっていた「心斎橋」の場所で、欄干の一部が残されています",
+   "text_en": "The paved crossing at Nagahori-dori marks where the Shinsaibashi bridge stood until 1964; part of its railing remains",
+   "src": [
+    "https://osaka-info.jp/spot/shinsaibashi-suji-shopping-street/"
+   ]
+  },
+  {
+   "text_ja": "W.M.ヴォーリズ設計の大丸心斎橋店本館（2019年の建て替えで外壁をそのまま残し、内装も再利用・復原）",
+   "text_en": "Daimaru Shinsaibashi's main building by W.M. Vories, rebuilt in 2019 keeping the original façade and reusing and restoring the interior",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0727s04578/data.html"
+   ]
+  },
+  {
+   "text_ja": "アメリカ村の三角公園の横で1974年から焼いている甲賀流本店のソースマヨ（10個600円）を立って食べる",
+   "text_en": "Eat sauce-and-mayo takoyaki (10 for ¥600) standing beside Triangle Park at Kogaryu's main shop, open since 1974",
+   "src": [
+    "https://www.timeout.com/osaka/restaurants/kogaryu-honten"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "新大阪駅から（御堂筋線）",
+   "label_en": "From Shin-Osaka (Midosuji Line)",
+   "value_ja": "約13分・240円",
+   "value_en": "about 13 min · ¥240",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5429/st-5436"
+   ]
+  },
+  {
+   "label_ja": "関西空港から（南海）",
+   "label_en": "From Kansai Airport (Nankai)",
+   "value_ja": "約56分・1,160円",
+   "value_en": "about 56 min · ¥1,160",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5130/st-5436"
+   ]
+  },
+  {
+   "label_ja": "伊丹空港から（電車）",
+   "label_en": "From Itami Airport (train)",
+   "value_ja": "約47〜51分・680〜770円",
+   "value_en": "about 47–51 min · ¥680–770",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5009/st-5436"
+   ]
+  },
+  {
+   "label_ja": "心斎橋筋商店街",
+   "label_en": "Shinsaibashi-suji arcade",
+   "value_ja": "南北に約580m",
+   "value_en": "about 580 m north–south",
+   "src": [
+    "https://osaka-info.jp/spot/shinsaibashi-suji-shopping-street/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "station",
+   "name_ja": "心斎橋駅・四ツ橋駅の周り（商店街と御堂筋の間）",
+   "name_en": "Around Shinsaibashi / Yotsubashi stations (arcade and Midosuji)",
+   "text_ja": "商店街と御堂筋に近く、道頓堀も歩ける側です。商店街の周りは夜遅くまで人通りがあります。",
+   "text_en": "Close to the arcade and Midosuji, with Dotonbori on foot; the streets around the arcade stay busy late.",
+   "exit_ja": "心斎橋駅（御堂筋線・長堀鶴見緑地線）・四ツ橋駅（四つ橋線）",
+   "exit_en": "Shinsaibashi (Midosuji / Nagahori Tsurumi-ryokuchi lines), Yotsubashi (Yotsubashi Line)",
+   "walk_ja": "心斎橋駅・四ツ橋駅から各徒歩3分のホテルの例",
+   "walk_en": "e.g. hotels 3 min from Shinsaibashi or Yotsubashi",
+   "fits_ja": "買い物と道頓堀の食べ歩きを歩いて回りたい人",
+   "fits_en": "Shopping and Dotonbori food on foot",
+   "avoid_ja": "静かな夜を求める場合",
+   "avoid_en": "Quiet nights",
+   "src": [
+    "https://www.cocolocala.jp/hotels/18818",
+    "https://www.travel.co.jp/stay/city/shinsaibashi-100030713/"
+   ]
+  },
+  {
+   "id": "nagahoribashi",
+   "name_ja": "長堀橋・堺筋の側（東）",
+   "name_en": "Nagahoribashi / Sakaisuji side (east)",
+   "text_ja": "商店街から少し東の、堺筋線と御堂筋線を使い分けられる側です。心斎橋へは歩いて10分ほどのホテルもあります。",
+   "text_en": "A little east of the arcade, where you can use both the Sakaisuji and Midosuji lines; some hotels are about 10 min on foot from Shinsaibashi.",
+   "exit_ja": "長堀橋駅（堺筋線・長堀鶴見緑地線）",
+   "exit_en": "Nagahoribashi (Sakaisuji / Nagahori Tsurumi-ryokuchi lines)",
+   "walk_ja": "長堀橋駅から徒歩1分・心斎橋駅から徒歩6分のホテルの例",
+   "walk_en": "e.g. 1 min from Nagahoribashi, 6 min from Shinsaibashi",
+   "fits_ja": "黒門市場や日本橋（でんでんタウン）へも出たい人、少し落ち着いて泊まりたい人",
+   "fits_en": "Trips to Kuromon Market and Den Den Town, and a calmer stay",
+   "avoid_ja": "毎日アメリカ村・堀江で過ごす場合（西の端まで歩きます）",
+   "avoid_en": "Daily Amerikamura/Horie time: a walk across",
+   "src": [
+    "https://www.cocolocala.jp/hotels/18818",
+    "https://www.travel.co.jp/stay/city/shinsaibashi-100030713/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "enjoyeco",
+   "name_ja": "エンジョイエコカード（Osaka Metro・大阪シティバスの1日乗車券）",
+   "name_en": "Enjoy Eco Card (one-day pass for Osaka Metro and Osaka City Bus)",
+   "text_ja": "平日820円、土日祝620円（大人）。Osaka Metro全線（夢洲駅を除く）と大阪シティバスに1日乗れ、当日は市内の観光施設の割引もあります。デジタル版もあります。",
+   "text_en": "¥820 on weekdays, ¥620 at weekends and on holidays (adult). Unlimited Osaka Metro (except Yumeshima) and Osaka City Bus rides for the day, with same-day discounts at city sights; a digital version is also sold.",
+   "yen": 820,
+   "src": [
+    "https://subway.osakametro.co.jp/guide/page/enjoy-eco.php"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時前後で、時刻表で確かめます。心斎橋筋商店街の周りは夜遅くまで人通りがあります。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. The streets around the arcade stay busy late.",
+   "src": [
+    "https://www.cocolocala.jp/hotels/18818"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大型のロッカーを探すなら、御堂筋線で1駅南のなんば駅にM・Lサイズが多くあります。心斎橋駅の周りには大きさの制限のない荷物預かりもあります。",
+   "text_en": "For large lockers, Namba on the Midosuji Line (one stop south) has many M and L lockers. Near Shinsaibashi there are also luggage-storage services with no size limit.",
+   "src": [
+    "https://travel.willer.co.jp/willer-colle/16206/",
+    "https://calatayud.viajeseci.radicalstorage.com/ja/luggage-storage/da-ban/xi-chang-ku-yi/he-wu-yu-karixi-chang-ku-yi"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "大丸心斎橋店は元日と1月2日を除いて年中無休で、2027年1月3・4日は10:00〜20:00。道頓堀の大阪松竹座は2026年5月で閉館しました。",
+   "text_en": "Daimaru Shinsaibashi is open every day except 1–2 January (10:00–20:00 on 3–4 Jan 2027). Osaka Shochikuza on Dotonbori closed in May 2026.",
+   "src": [
+    "https://www.daimaru.co.jp/shinsaibashi/hours.html",
+    "https://www.shochiku.co.jp/wp-content/uploads/2025/08/shochiku20250828-1.pdf"
+   ]
+  },
+  {
+   "id": "cash",
+   "kind": "cash",
+   "text_ja": "うさみ亭マツバヤのようにカードの使えない老舗があります。",
+   "text_en": "Some long-established shops, such as Usami-tei Matsubaya, don't take cards.",
+   "src": [
+    "https://tabelog.com/en/osaka/A2701/A270201/27000931/"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "ポケモンカフェは予約がないと入れません。受付は31日前の18時（日本時間）に始まります。",
+   "text_en": "Pokémon Café requires a reservation; booking opens 31 days ahead at 18:00 Japan time.",
+   "src": [
+    "https://www.pokemon-cafe.jp/en/cafe/faq/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "f9dRmvfXrz4",
+    "title": "【4K/大阪夜散歩】大阪市中央区心斎橋筋商店街の街歩き Night Walking around Shinsaibashi-suji shopping street,Osaka,Japan,2025",
+    "title_en": "Night walk: Shinsaibashi-suji arcade, Osaka (2025, 4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "商店街の北から南までの夜の様子が分かります。",
+    "why_en": "The arcade from north to south at night.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "9ersuJ8PdnU",
+    "title": "【4K/大阪散歩】大阪市中央区アメリカ村を街歩き Walking around Amerikamura,Osaka,Japan,2025",
+    "title_en": "Walk: Amerikamura, Osaka (2025, 4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "三角公園を中心にしたアメリカ村の昼の様子が分かります。",
+    "why_en": "Amerikamura around Triangle Park by day.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

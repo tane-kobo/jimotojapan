@@ -240,6 +240,7 @@
     S.pin = { lat: a, lon: o, r: S.method === "st" ? S.pin.r : r };
     if (user) S.touched = true;
     const [na, nd] = nearestArea(a, o);
+    if (!S.area) { await setArea(na.id, true); return; }   // エリアをまだ選んでいない：駅・場所からいちばん近いエリアに
     if (na && na.id !== S.area.id && dist(a, o, S.area.base.lat, S.area.base.lon) > 3000 && nd < dist(a, o, S.area.base.lat, S.area.base.lon) - 500) { await setArea(na.id, true); return; }
     drawMap(); run();
   }
@@ -249,7 +250,7 @@
     for (let n = 0; n < S.g.N; n++) {
       const k = S.rail.names[S.g.name[n]], en = (S.meta.names_en[k] || "").toLowerCase();
       if (k.toLowerCase() === q || en === q || stName(k, S.rail.ops[S.rail.lines[S.g.line[n]][0]]).toLowerCase() === q) {
-        const d = dist(S.area.base.lat, S.area.base.lon, S.g.lat[n], S.g.lon[n]); if (d < bd) { bd = d; best = n; }
+        const d = S.area ? dist(S.area.base.lat, S.area.base.lon, S.g.lat[n], S.g.lon[n]) : 0; if (d < bd) { bd = d; best = n; }
       }
     }
     return best;
@@ -279,7 +280,8 @@
   const H = s => fmt(U.hr, { n: s });
   function run() {
     const res = $("res");
-    if (!S.g || !S.area) { res.innerHTML = `<p class="empty">${esc(U.loading)}</p>`; return; }
+    if (!S.g) { res.innerHTML = `<p class="empty">${esc(U.loading)}</p>`; return; }
+    if (!S.area) { res.innerHTML = `<p class="empty">${esc(U.pick || U.empty)}</p>`; return; }
     if (!S.pin) { res.innerHTML = `<p class="empty">${esc(U.empty)}</p>`; updateUrl(); return; }
     const { all, nArea } = destList();
     const smp = samples();
@@ -467,11 +469,12 @@
   }
   async function init() {
     $("res").innerHTML = `<p class="empty">${esc(U.loading)}</p>`;
+    if (!new URLSearchParams(location.search).has("lat")) setTab("st");   // 読み込みを待たずに「駅名から」を開く（場所つきで来たときは下で地図に）
     const [meta, rail] = await Promise.all([fetch("data/meta.json").then(r => r.json()), fetch("data/rail.json").then(r => r.json())]);
     S.meta = meta; S.rail = rail; S.g = prepGraph(rail);
     if (window.AreaPick) {   // 地方→エリアの長い選択をやめ、打って選ぶ欄にする（サイト共通の部品）
       const rn = Object.fromEntries(meta.regions.map(r => [r.id, r[L] || r.en]));
-      $("area").innerHTML = meta.areas.map(a => `<option value="${a.id}" data-s="${esc(rn[a.r] || "")}" data-ll="${a.base.lat},${a.base.lon}" data-k="${esc(a.k || [a.ja, a.en, a.base.n, a.id].map(AreaPick.norm).join("|"))}">${esc(L === "ja" ? a.ja : a.en)}</option>`).join("");
+      $("area").innerHTML = `<option value=""></option>` + meta.areas.map(a => `<option value="${a.id}" data-s="${esc(rn[a.r] || "")}" data-ll="${a.base.lat},${a.base.lon}" data-k="${esc(a.k || [a.ja, a.en, a.base.n, a.id].map(AreaPick.norm).join("|"))}">${esc(L === "ja" ? a.ja : a.en)}</option>`).join("");
       $("reg").closest("label").hidden = true; S.ap = AreaPick.enhance($("area"), { chips: false });
     }
     const q = new URLSearchParams(location.search);
@@ -480,17 +483,23 @@
     document.querySelector(`input[name=mode][value=${S.mode}]`).checked = true;
     $("maphint").textContent = S.mode === "rental" ? U.map_help_r : U.map_help;
     const lat = parseFloat(q.get("lat")), lon = parseFloat(q.get("lon")), r = parseInt(q.get("r") || "0", 10);
+    // エリアの決め方（例の地名は入れない）：URL → 場所（lat/lon）→ 直前に見ていたエリアのページ → くらべる候補 → 滞在中に選んだエリア → 見たエリア → 「選ぶ」
     let aid = q.get("area");
-    if (!areaById(aid)) aid = Number.isFinite(lat) && Number.isFinite(lon) ? nearestArea(lat, lon)[0].id : (L === "ja" ? "namba" : "namba");
+    const ls = k => { try { return localStorage.getItem(k) || ""; } catch (e) { return ""; } };
+    const refA = (document.referrer.match(/\/area\/([a-z0-9-]+)\.html/) || [])[1];
+    let lastA = ""; try { lastA = (JSON.parse(ls("jtt_last_area") || "null") || {}).id || ""; } catch (e) {}
+    if (!areaById(aid)) aid = Number.isFinite(lat) && Number.isFinite(lon) ? nearestArea(lat, lon)[0].id
+      : [refA, S.short[0], ls("jtt_now_area"), lastA].find(x => x && areaById(x)) || "";
     if ([250, 500].includes(r)) document.querySelector(`input[name=unc][value="${r}"]`).checked = true;
-    await setArea(aid, false);
+    if (aid) await setArea(aid, false);
+    else { S.area = null; if (!S.ap) { $("reg").value = S.meta.regions[0] && S.meta.regions[0].id; } run(); }
     const nq = parseInt(q.get("n") || "0", 10); if (nq >= 1 && nq <= 60) $("nights").value = nq;   // 宿探し（stay.html）から泊数を引き継ぐ
     setTab("st");   // 予約ページに書いてある「〇〇駅 徒歩N分」から入れるのがいちばん早い
     if (Number.isFinite(lat) && Number.isFinite(lon)) { setTab("map"); S.pin = { lat, lon, r: [0, 250, 500].includes(r) ? r : 0 }; S.touched = true; drawMap(); run(); }
     drawRoom();
   }
   $("reg").addEventListener("change", e => { const a = S.meta.areas.find(x => x.r === e.target.value); if (a) setArea(a.id, false); });
-  $("area").addEventListener("change", e => setArea(e.target.value, false));
+  $("area").addEventListener("change", e => { if (e.target.value) setArea(e.target.value, false); });
   document.querySelectorAll("input[name=mode]").forEach(i => i.addEventListener("change", () => {
     S.mode = document.querySelector("input[name=mode]:checked").value; S.touched = true;
     $("maphint").textContent = S.mode === "rental" ? U.map_help_r : U.map_help;

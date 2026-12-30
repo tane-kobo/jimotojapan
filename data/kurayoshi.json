@@ -15,7 +15,7 @@
  "taxi_fare": null,
  "base_station": {
   "name_ja": "倉吉",
-  "name_en": "倉吉",
+  "name_en": "Kurayoshi",
   "lat": 35.45499,
   "lon": 133.84903,
   "operators": [

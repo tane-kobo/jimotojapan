@@ -1189,5 +1189,209 @@
     "https://www.crossroadfukuoka.jp/spot/11346"
    ]
   }
- ]
+ ],
+ "hook_ja": "福岡空港から地下鉄で約5分・260円の博多駅の周りです。駅の西の博多口から櫛田神社・キャナルシティ・中洲の屋台へ歩け、東の筑紫口はビジネスホテルの多い静かな側です。",
+ "hook_en": "The area around Hakata Station, about 5 min and ¥260 from Fukuoka Airport by subway. From the west-side Hakata exit you can walk to Kushida Shrine, Canal City and the Nakasu food stalls; the east-side Chikushi exit is quieter, with many business hotels.",
+ "who_ja": "空港から近い宿で短い旅をしたい人。新幹線で九州をまわる拠点がほしい人",
+ "who_en": "Short-trip travellers wanting a hotel close to the airport, and anyone using the shinkansen to tour Kyushu",
+ "only_here": [
+  {
+   "text_ja": "福岡空港（国内線）から博多駅まで地下鉄で約5分。空港と都心がこれほど近い大都市は多くありません",
+   "text_en": "Fukuoka Airport (domestic) to Hakata Station is about 5 min by subway: few big cities have an airport this close",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-8026/st-7930"
+   ]
+  },
+  {
+   "text_ja": "7月15日の博多祇園山笠の追い山は早朝4時59分に櫛田神社から走り出します",
+   "text_en": "The Oiyama race of the Hakata Gion Yamakasa sets off from Kushida Shrine at 4:59 a.m. on 15 July",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2026/documents/20260527_yamakasa.pdf"
+   ]
+  },
+  {
+   "text_ja": "中洲の那珂川沿いに夜だけ屋台が並びます（19時ごろ〜深夜2時ごろの店が多く、雨の日は休む店もあります）",
+   "text_en": "Food stalls line the Naka river at Nakasu by night (many open about 19:00–2:00; some close in rain)",
+   "src": [
+    "https://matcha-jp.com/jp/3818",
+    "https://macaro-ni.jp/120732"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "福岡空港から（地下鉄）",
+   "label_en": "From Fukuoka Airport (subway)",
+   "value_ja": "約5分・260円",
+   "value_en": "about 5 min · ¥260",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-8026/st-7930"
+   ]
+  },
+  {
+   "label_ja": "新大阪から（のぞみ）",
+   "label_en": "From Shin-Osaka (Nozomi)",
+   "value_ja": "約2時間28〜31分",
+   "value_en": "about 2 h 28–31 min",
+   "src": [
+    "https://ekitan.com/transit/shinkansen/section/sf-5429/st-7930/nozomi"
+   ]
+  },
+  {
+   "label_ja": "地下鉄1日乗車券（大人）",
+   "label_en": "Subway day ticket (adult)",
+   "value_ja": "640円",
+   "value_en": "¥640",
+   "src": [
+    "https://monomoney-living.com/fukuoka-subway-1day-pass-2026/",
+    "https://fun-japan.jp/jp/articles/13679"
+   ]
+  },
+  {
+   "label_ja": "博多駅の大型ロッカー（JR九州）",
+   "label_en": "Large locker at Hakata (JR Kyushu)",
+   "value_ja": "24時間1,000円",
+   "value_en": "¥1,000 per 24 h",
+   "src": [
+    "https://www.jrkyushu.co.jp/railway/station/locker/__icsFiles/afieldfile/2026/08/28/coin_lockers_260828.pdf"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "hakataguchi",
+   "name_ja": "博多口の側（西）",
+   "name_en": "Hakata exit side (west)",
+   "text_ja": "博多阪急・KITTE博多・博多バスターミナルがあり、祇園・櫛田神社・キャナルシティへ歩ける観光と買い物の側です。",
+   "text_en": "Home to Hakata Hankyu, KITTE Hakata and the Hakata Bus Terminal, within walking distance of Gion, Kushida Shrine and Canal City: the sightseeing and shopping side.",
+   "exit_ja": "JR博多駅 博多口",
+   "exit_en": "JR Hakata Station, Hakata exit",
+   "walk_ja": "博多口から徒歩約1分のホテルの例",
+   "walk_en": "e.g. about 1 min from the Hakata exit",
+   "fits_ja": "観光・買い物、太宰府行きのバス",
+   "fits_en": "Sightseeing, shopping and buses to Dazaifu",
+   "avoid_ja": "静かな夜を求める場合",
+   "avoid_en": "If you want quiet nights",
+   "src": [
+    "https://matcha-jp.com/jp/28091",
+    "https://www.nta.co.jp/media/tripa/articles/CFJqr"
+   ]
+  },
+  {
+   "id": "chikushi",
+   "name_ja": "筑紫口の側（東）",
+   "name_en": "Chikushi exit side (east)",
+   "text_ja": "ビジネスホテル・飲食店・コンビニが点在し、新幹線や九州をまわる移動に便利な側です。ビジネス街で夜は静かです。",
+   "text_en": "Business hotels, restaurants and convenience stores dot this side, handy for the shinkansen and Kyushu touring; an office district, quiet at night.",
+   "exit_ja": "JR博多駅 筑紫口",
+   "exit_en": "JR Hakata Station, Chikushi exit",
+   "walk_ja": "筑紫口から徒歩1分のホテルの例",
+   "walk_en": "e.g. 1 min from the Chikushi exit",
+   "fits_ja": "新幹線を使う人、静かに眠りたい人",
+   "fits_en": "Shinkansen users and light sleepers",
+   "avoid_ja": "屋台・中洲へ毎晩歩く場合（博多口の側より遠い）",
+   "avoid_en": "Nightly walks to Nakasu: farther than the Hakata side",
+   "src": [
+    "https://matcha-jp.com/jp/28091"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "fksubway1day",
+   "name_ja": "福岡市地下鉄 1日乗車券",
+   "name_en": "Fukuoka City Subway one-day ticket",
+   "text_ja": "大人640円（小児320円）。空港線・箱崎線・七隈線の全線に、使った日の始発から終電まで乗れます。タッチ決済にも1日640円の上限があります。",
+   "text_en": "¥640 adult (¥320 child) for all three lines (Airport, Hakozaki, Nanakuma) from first to last train on the day used; contactless payment is also capped at ¥640 a day.",
+   "yen": 640,
+   "src": [
+    "https://monomoney-living.com/fukuoka-subway-1day-pass-2026/",
+    "https://fun-japan.jp/jp/articles/13679"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "天神から博多への地下鉄の最終は、空港線で0:14発・0:19着。出発前に終電検索で確かめます。",
+   "text_en": "The last subway from Tenjin to Hakata on the Airport Line leaves 0:14 and arrives 0:19; confirm with a last-train search.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-7824/st-7930"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR九州の博多駅のロッカーは大型が24時間1,000円。天神駅・博多駅のロッカーには空き状況を調べる2次元コードがあり、筑紫口の改札の近くには検索モニターがあります。",
+   "text_en": "JR Kyushu's large lockers at Hakata cost ¥1,000 per 24 h. Lockers at Tenjin and Hakata carry a QR code to check availability, with a search monitor near the Chikushi gate.",
+   "official_url": "https://www.jrkyushu.co.jp/railway/station/locker/__icsFiles/afieldfile/2026/08/28/coin_lockers_260828.pdf",
+   "src": [
+    "https://www.jrkyushu.co.jp/railway/station/locker/__icsFiles/afieldfile/2026/08/28/coin_lockers_260828.pdf",
+    "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2025/documents/coinlocker250519.pdf"
+   ]
+  },
+  {
+   "id": "cash",
+   "kind": "cash",
+   "text_ja": "博多バスターミナルから太宰府への直行バス「旅人」はキャッシュレスの運用です。",
+   "text_en": "The Tabito direct bus from Hakata Bus Terminal to Dazaifu runs cashless.",
+   "src": [
+    "https://san-tatsu.jp/pressrelease/446396/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "日曜は休む老舗が多くあります（柳橋連合市場は日曜・祝日、新三浦は日曜）。",
+   "text_en": "Many long-running shops close on Sundays (Yanagibashi Market on Sundays and holidays, Shin-Miura on Sundays).",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/12640",
+    "https://r.gnavi.co.jp/f004700/",
+    "https://rurubu.jp/andmore/article/8840"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "5kVYu0q2rGM",
+    "title": "4K【Fukuoka Walking Tour／福岡博多】37 博多駅博多口～筑紫口｜Hakata Station Walk｜Japan｜Kyushu｜九州｜旅行｜観光｜街歩き",
+    "title_en": "Hakata Station: walking between the Hakata and Chikushi exits (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "博多口と筑紫口の間の通り抜けと、週末の駅の混み具合が分かります。",
+    "why_en": "The passage between the Hakata and Chikushi exits, and weekend crowds.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "VypZr3OqGvI",
+    "title": "福岡中洲屋台横丁を歩く",
+    "title_en": "Walking Nakasu's food-stall lane, Fukuoka",
+    "channel": "",
+    "published": "",
+    "why_ja": "キャナルシティから中洲の屋台・春吉橋への道が分かります。",
+    "why_en": "The route from Canal City to the Nakasu stalls and Haruyoshi bridge.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

@@ -55,7 +55,8 @@
    "wikipedia_en": "Yebisu Garden Place",
    "lat": 35.6421,
    "lon": 139.7136,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://gardenplace.jp/"
   },
   {
    "id": "brewery",
@@ -78,7 +79,8 @@
    "wikipedia_en": "Yebisu",
    "lat": 35.6425,
    "lon": 139.7135,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.sapporobeer.jp/brewery/y_museum/"
   },
   {
    "id": "topmuseum",
@@ -103,7 +105,8 @@
    "wikipedia_en": "Tokyo Photographic Art Museum",
    "lat": 35.6417,
    "lon": 139.714,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://topmuseum.jp/"
   },
   {
    "id": "yokocho",
@@ -219,9 +222,13 @@
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 40,
-    "how_ja": "京急線で品川へ、JR山手線に乗り換え",
-    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line"
+    "min": 30,
+    "fare": 530,
+    "how_ja": "京急線で品川へ、JR山手線に乗り換え（乗り換え1回、約30分・530円）",
+    "how_en": "Keikyu Line to Shinagawa, then the JR Yamanote Line (one change, about 30 min, ¥530)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-1673"
+    ]
    },
    {
     "from_ja": "成田空港",
@@ -235,9 +242,13 @@
    {
     "from_ja": "品川駅（新幹線）",
     "from_en": "Shinagawa (bullet train)",
-    "min": 10,
-    "how_ja": "JR山手線（乗り換えなし）",
-    "how_en": "JR Yamanote Line, no change"
+    "min": 11,
+    "fare": 200,
+    "how_ja": "JR山手線（乗り換えなし、11分・200円）",
+    "how_en": "JR Yamanote Line, no change (11 min, ¥200)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-1673/st-2236"
+    ]
    }
   ],
   "walk_ja": "東口にガーデンプレイス、西口に飲食店が集まります。渋谷へは歩いて約20分、代官山へは約10分です。",

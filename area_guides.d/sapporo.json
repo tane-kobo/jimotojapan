@@ -3,7 +3,12 @@
  "tagline_en": "Sapporo's rail hub, linked underground to Odori and Susukino",
  "intro_ja": "札幌駅は、新千歳空港からの快速エアポートが着く札幌の玄関口です。駅ビルと百貨店に飲食店と北海道の土産が集まり、地下通路「チ・カ・ホ」で大通・すすきのまで雪の日も外に出ずに歩けます。北海道大学の構内や時計台も歩いて行ける範囲です。",
  "intro_en": "Sapporo's gateway, where the Rapid Airport train from New Chitose arrives. The station buildings and department stores are full of restaurants and Hokkaido souvenirs, and the Chi-Ka-Ho underground walkway leads to Odori and Susukino without stepping into the snow. Hokkaido University's campus and the Clock Tower are within walking distance.",
- "known_for": ["shopping", "dining", "views", "business"],
+ "known_for": [
+  "shopping",
+  "dining",
+  "views",
+  "business"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -39,12 +44,17 @@
    "when_ja": "夕暮れから夜",
    "when_en": "Dusk into night",
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "JR Tower Sapporo",
    "wikipedia_en": "JR Tower",
    "lat": 43.068,
    "lon": 141.351,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.jr-tower.com/t38"
   },
   {
    "id": "tokeidai",
@@ -61,12 +71,15 @@
    "pitfalls_en": [
     "The building is small and hemmed in by office towers; the photo platform across the street fits it all in"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Sapporo Clock Tower",
    "wikipedia_en": "Sapporo Clock Tower",
    "lat": 43.0625,
    "lon": 141.3536,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://sapporoshi-tokeidai.jp/"
   },
   {
    "id": "hokudai",
@@ -82,7 +95,10 @@
    "when_ja": "イチョウ並木は10月下旬〜11月上旬",
    "when_en": "Ginkgo avenue late October to early November",
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Hokkaido University ginkgo avenue",
    "wikipedia_en": "Hokkaido University",
    "lat": 43.0735,
@@ -100,7 +116,9 @@
    "cost_ja": "見学は無料、試飲は有料",
    "cost_en": "Free entry; tastings charged",
    "book": "no",
-   "tags": ["rainy_day"],
+   "tags": [
+    "rainy_day"
+   ],
    "access_ja": "札幌駅からバスかタクシーで約10分",
    "access_en": "About 10 min from Sapporo Station by bus or taxi",
    "commons_query": "Sapporo Beer Museum",
@@ -121,7 +139,11 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Chi-Ka-Ho Sapporo underground walkway",
    "wikipedia_en": "Sapporo Ekimae-dōri Underground Walkway",
    "lat": 43.065,
@@ -129,7 +151,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [2, 0, 4, 1],
+ "half_day": [
+  2,
+  0,
+  4,
+  1
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -171,29 +198,86 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 2500],
-  "dinner": [3000, 7000],
-  "drink": [500, 900],
-  "cafe": [500, 1300]
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1300
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "新千歳空港",
     "from_en": "New Chitose Airport",
-    "min": 40,
-    "how_ja": "JR快速エアポート（乗り換えなし）",
-    "how_en": "JR Rapid Airport, no change"
+    "min": 43,
+    "fare": 1230,
+    "how_ja": "JR快速エアポート（乗り換えなし、約33〜43分・1,230円）",
+    "how_en": "JR Rapid Airport, no change (about 33–43 min, ¥1,230)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-255/st-200"
+    ]
    }
   ],
   "walk_ja": "時計台・北大へは歩いて約10分、大通公園へは地下通路で約10分、すすきのへは約20〜25分です。",
-  "walk_en": "The Clock Tower and Hokkaido University are about 10 min on foot, Odori Park about 10 min underground, and Susukino 20–25 min."
+  "walk_en": "The Clock Tower and Hokkaido University are about 10 min on foot, Odori Park about 10 min underground, and Susukino 20–25 min.",
+  "terminal": [
+   {
+    "from_ja": "新千歳空港駅（JR）",
+    "from_en": "New Chitose Airport Station (JR)",
+    "min": 43,
+    "fare": 1230,
+    "how_ja": "快速エアポートで札幌駅（乗り換えなし）",
+    "how_en": "Rapid Airport to Sapporo, no change",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-255/st-200"
+    ]
+   }
+  ]
  },
  "from_here": [
-  {"to_ja": "すすきの", "to_en": "Susukino", "min": 5, "how_ja": "地下鉄南北線", "how_en": "Namboku Line", "area": "susukino"},
-  {"to_ja": "小樽", "to_en": "Otaru", "min": 35, "how_ja": "JR快速", "how_en": "JR Rapid", "area": "otaru"},
-  {"to_ja": "定山渓温泉", "to_en": "Jozankei Onsen", "min": 60, "how_ja": "路線バス（予約制の直行バスあり）", "how_en": "Bus (including a reservation-only express)", "area": "jozankei"},
-  {"to_ja": "旭川", "to_en": "Asahikawa", "min": 85, "how_ja": "JR特急", "how_en": "JR limited express", "area": "asahikawa"}
+  {
+   "to_ja": "すすきの",
+   "to_en": "Susukino",
+   "min": 5,
+   "how_ja": "地下鉄南北線",
+   "how_en": "Namboku Line",
+   "area": "susukino"
+  },
+  {
+   "to_ja": "小樽",
+   "to_en": "Otaru",
+   "min": 35,
+   "how_ja": "JR快速",
+   "how_en": "JR Rapid",
+   "area": "otaru"
+  },
+  {
+   "to_ja": "定山渓温泉",
+   "to_en": "Jozankei Onsen",
+   "min": 60,
+   "how_ja": "路線バス（予約制の直行バスあり）",
+   "how_en": "Bus (including a reservation-only express)",
+   "area": "jozankei"
+  },
+  {
+   "to_ja": "旭川",
+   "to_en": "Asahikawa",
+   "min": 85,
+   "how_ja": "JR特急",
+   "how_en": "JR limited express",
+   "area": "asahikawa"
+  }
  ],
  "local_take_ja": "冬の地元の人は、札幌駅から大通・すすきのまで、チ・カ・ホとポールタウンの地下通路を歩きます。北大の構内は、秋のイチョウ並木の時期に散歩する人でにぎわいます。",
  "local_take_en": "In winter locals walk from the station to Odori and Susukino entirely underground. Hokkaido University's campus fills with strollers when the ginkgo avenue turns gold in autumn.",

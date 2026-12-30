@@ -703,5 +703,209 @@
     "https://rurubu.jp/andmore/spot/80029265"
    ]
   }
+ ],
+ "hook_ja": "山と海にはさまれた神戸の中心です。三宮から北の坂の上に北野の異人館、南西に中華街の南京町、南に港があります。新神戸駅から地下鉄で1駅（約2分・210円）、新大阪からはJR新快速で約27〜29分・580円です。",
+ "hook_en": "Central Kobe, squeezed between mountains and sea: the Kitano merchant houses up the slope north of Sannomiya, Nankinmachi Chinatown to the south-west and the port to the south. Shin-Kobe is one subway stop away (about 2 min, ¥210), and Shin-Osaka about 27–29 min and ¥580 by JR Special Rapid.",
+ "who_ja": "異人館・中華街・港を歩いて回りたい人。大阪・姫路・有馬へも出られる拠点がほしい人",
+ "who_en": "Those wanting to walk the merchant houses, Chinatown and the port, with Osaka, Himeji and Arima within reach",
+ "only_here": [
+  {
+   "text_ja": "神戸空港から三宮までポートライナーで約17〜18分・340円。空港から街の中心までが近い港町です",
+   "text_en": "The Port Liner links Kobe Airport with Sannomiya in about 17–18 min for ¥340: the airport is unusually close to the centre",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-9517/st-5351"
+   ]
+  },
+  {
+   "text_ja": "神戸ルミナリエ（第32回）は2027年1月29日〜2月7日、メリケンパーク・東遊園地・旧居留地の3か所で開かれます",
+   "text_en": "Kobe Luminarie (32nd) runs 29 Jan–7 Feb 2027 at Meriken Park, Higashi Yuenchi and the old foreign settlement",
+   "src": [
+    "https://www.zaikei.co.jp/releases/3454628/",
+    "https://tetsudo-ch.com/13030919.html"
+   ]
+  },
+  {
+   "text_ja": "2024年4月に改装した神戸ポートタワーには、高さ約100mの屋上デッキができました",
+   "text_en": "Kobe Port Tower, renovated in April 2024, now has a rooftop deck about 100 m up",
+   "src": [
+    "https://www.mapple.net/article/15784/",
+    "https://rurubu.jp/andmore/spot/80029434"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "新神戸駅から（地下鉄）",
+   "label_en": "From Shin-Kobe (subway)",
+   "value_ja": "約2分・210円",
+   "value_en": "about 2 min · ¥210",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5435/st-5350"
+   ]
+  },
+  {
+   "label_ja": "神戸空港から（ポートライナー）",
+   "label_en": "From Kobe Airport (Port Liner)",
+   "value_ja": "約17〜18分・340円",
+   "value_en": "about 17–18 min · ¥340",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-9517/st-5351"
+   ]
+  },
+  {
+   "label_ja": "関西空港から（リムジンバス）",
+   "label_en": "From Kansai Airport (limousine bus)",
+   "value_ja": "2,200円",
+   "value_en": "¥2,200",
+   "src": [
+    "https://www.hankyu-kankobus.co.jp/limousine/uploads/be/news/osirase_20250927kix-kob.pdf"
+   ]
+  },
+  {
+   "label_ja": "大阪へのJRの最終",
+   "label_en": "Last JR train to Osaka",
+   "value_ja": "三ノ宮0:10発",
+   "value_en": "Sannomiya 0:10",
+   "src": [
+    "https://ekitan.com/transit/last/sf-5347/st-5006"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "sannomiya",
+   "name_ja": "三宮駅の周り（JR・阪急・地下鉄）",
+   "name_en": "Around Sannomiya (JR, Hankyu, subway)",
+   "text_ja": "JR・阪急・阪神・地下鉄・ポートライナーの駅が集まり、観光にも出張にも動きやすい側です。北野へも南京町へも歩けます。",
+   "text_en": "JR, Hankyu, Hanshin, the subway and the Port Liner meet here, so it works for sightseeing and business alike; Kitano and Nankinmachi are walkable.",
+   "exit_ja": "JR三ノ宮駅 東口・地下鉄三宮駅・阪急神戸三宮駅",
+   "exit_en": "JR Sannomiya east exit, subway Sannomiya, Hankyu Kobe-Sannomiya",
+   "walk_ja": "JR三ノ宮駅東口から徒歩約2分・地下鉄三宮駅から徒歩1分のホテルの例",
+   "walk_en": "e.g. about 2 min from the JR east exit, 1 min from the subway",
+   "fits_ja": "初めての神戸、大阪・姫路・神戸空港へ出る人",
+   "fits_en": "A first visit; trips to Osaka, Himeji or Kobe Airport",
+   "avoid_ja": "静かな夜がほしい場合（繁華街の中です）",
+   "avoid_en": "Quiet nights: it's the busy centre",
+   "src": [
+    "https://www.jtb.co.jp/kokunai-hotel/list/2810014/",
+    "https://my-best.com/18967"
+   ]
+  },
+  {
+   "id": "motomachi",
+   "name_ja": "元町・旧居留地の側（南西）",
+   "name_en": "Motomachi / old settlement side (south-west)",
+   "text_ja": "南京町とメリケンパークに近く、三宮から電車で1駅です。旧居留地はオフィス街に近く、夜は落ち着いています。",
+   "text_en": "Close to Nankinmachi and Meriken Park, one stop from Sannomiya; the old settlement borders the office district and is calm at night.",
+   "exit_ja": "JR・阪神 元町駅",
+   "exit_en": "JR / Hanshin Motomachi",
+   "walk_ja": "JR・阪神元町駅から徒歩1分の駅前ホテルの例",
+   "walk_en": "e.g. 1 min from JR/Hanshin Motomachi",
+   "fits_ja": "南京町・港を中心に歩く人",
+   "fits_en": "Walking Chinatown and the port",
+   "avoid_ja": "新神戸駅を何度も使う場合（三宮で乗り換え）",
+   "avoid_en": "Frequent use of Shin-Kobe: change at Sannomiya",
+   "src": [
+    "https://www.jtb.co.jp/kokunai-hotel/list/2810014/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "三ノ宮から大阪へのJRの最終は0:10発・0:46着（普通、420円）、新大阪へは23:36発・0:04着。出発前に終電検索で確かめます。",
+   "text_en": "The last JR train from Sannomiya to Osaka leaves 0:10 and arrives 0:46 (local, ¥420); to Shin-Osaka, 23:36 → 0:04. Confirm with a last-train search.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-5347/st-5006",
+    "https://ekitan.com/transit/last/sf-5347/st-5429"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR三ノ宮駅は東口の改札の近くにロッカーが最も多く、西口1階と中央改札の前にも大型があります。神戸市総合インフォメーションセンターはJR東口を出て南側すぐ、ポートライナー三宮駅の下です。",
+   "text_en": "JR Sannomiya has the most lockers near the east gates, with large ones on the west-exit ground floor and by the central gate. The Kobe Information Center is just south of the JR east exit, under the Port Liner station.",
+   "src": [
+    "https://livejapan.com/ja/in-kansai/in-pref-hyogo/in-kobe_sannomiya_kitano/article-a2000343/",
+    "https://www.city.kobe.lg.jp/a64051/kanko/leisure/information.html"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "ルミナリエ（2027年1月29日〜2月7日）は休日に混みます。メリケンパーク会場の一部は有料（当日券は平日1,000円・土日1,500円）で、平日の前売券（500円）が安くなります。",
+   "text_en": "Luminarie (29 Jan–7 Feb 2027) is crowded at weekends. Part of the Meriken Park site is paid (on the day ¥1,000 weekdays, ¥1,500 weekends); weekday advance tickets (¥500) are cheapest.",
+   "src": [
+    "https://www.zaikei.co.jp/releases/3454628/",
+    "https://tetsudo-ch.com/13030919.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "摩耶山のケーブル・ロープウェーは火曜休み、冬の平日は17:30で終わります。灘の酒蔵の資料館は16:30で閉まります。",
+   "text_en": "The Maya cable car and ropeway close on Tuesdays and finish at 17:30 on winter weekdays; the Nada sake museums close at 16:30.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/10732/",
+    "https://www.airtrip.jp/travel-column/7922"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "wjUOHlFVcXg",
+    "title": "【4K】神戸三宮を散歩 駅から南京町まで",
+    "title_en": "Kobe: walking from Sannomiya Station to Nankinmachi (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "三宮駅から南京町までの道順が分かります。",
+    "why_en": "The route from Sannomiya Station to Nankinmachi.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "Xr22wl9L_9Q",
+    "title": "［神戸街あるき］三宮から元町までぶらり 神戸生まれが教えるとっておきのルート",
+    "title_en": "Kobe walk: Sannomiya to Motomachi, a local's route",
+    "channel": "",
+    "published": "",
+    "why_ja": "JR三ノ宮駅から雨に濡れずに元町まで歩く道が分かります。",
+    "why_en": "A route from JR Sannomiya to Motomachi that keeps you out of the rain.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ },
+ "passes": [
+  {
+   "id": "kobe-subway-qr",
+   "name_ja": "神戸市営地下鉄QR1日乗車券",
+   "name_en": "Kobe Municipal Subway QR one-day ticket",
+   "text_ja": "大人980円、地下鉄全線に1日乗れます（2026年4月1日から、ウェブでだけ販売）。市バスは含まれません。前の磁気の「市バス・地下鉄共通1日乗車券」は2026年9月30日で使えなくなりました。",
+   "text_en": "¥980 (adult) for unlimited subway rides for a day (sold online only since 1 April 2026); city buses are not included. The old magnetic bus-and-subway day ticket stopped being valid on 30 September 2026.",
+   "yen": 980,
+   "src": [
+    "https://www.city.kobe.lg.jp/a90404/591668083928.html",
+    "https://www.city.kobe.lg.jp/a90404/886392310133.html"
+   ]
+  }
  ]
 }

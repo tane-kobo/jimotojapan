@@ -54,7 +54,8 @@
    "wikipedia_en": "Hie Shrine",
    "lat": 35.6747,
    "lon": 139.7395,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.hiejinja.net/about/"
   },
   {
    "id": "diet",
@@ -91,7 +92,8 @@
    "wikipedia_en": "National Diet Building",
    "lat": 35.6759,
    "lon": 139.7448,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html"
   },
   {
    "id": "toyokawa",
@@ -111,7 +113,8 @@
    "wikipedia_en": "Toyokawa Inari",
    "lat": 35.6774,
    "lon": 139.7298,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "http://www.toyokawainari-tokyo.jp/guide_top.html"
   }
  ],
  "half_day": [
@@ -162,18 +165,26 @@
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 40,
-    "how_ja": "空港リムジンバス、または京急線と地下鉄の乗り継ぎ",
-    "how_en": "Airport limousine bus, or Keikyu Line and subway"
+    "min": 45,
+    "fare": 660,
+    "how_ja": "京急線・都営浅草線の直通から地下鉄に乗り換えて赤坂見附へ（乗り換え1回、約38〜45分・660円）。空港リムジンバスもあります",
+    "how_en": "Keikyu/Toei Asakusa through-train, then one subway change to Akasaka-mitsuke (about 38–45 min, ¥660); airport limousine buses also run",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-1474"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
-    "min": 10,
-    "how_ja": "丸ノ内線（赤坂見附・国会議事堂前まで乗り換えなし）",
-    "how_en": "Marunouchi Line to Akasaka-mitsuke or Kokkai-gijidomae, no change"
+    "min": 9,
+    "fare": 180,
+    "how_ja": "丸ノ内線で赤坂見附へ（乗り換えなし、約9分・180円）",
+    "how_en": "Marunouchi Line to Akasaka-mitsuke, no change (about 9 min, ¥180)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-1474"
+    ]
    }
   ],
   "walk_ja": "赤坂・赤坂見附・溜池山王・永田町・国会議事堂前の駅は地下でつながっています。日枝神社と国会議事堂は歩いて約10分です。",

@@ -3,7 +3,13 @@
  "tagline_en": "Kenroku-en, geisha teahouse districts and Omicho's seafood in an old castle town",
  "intro_ja": "金沢は、江戸時代に加賀藩・前田家の城下町として栄えた街です。日本三名園の一つ・兼六園と金沢城を中心に、格子戸の茶屋が並ぶひがし茶屋街、武家屋敷の長町、海鮮の近江町市場、現代美術の21世紀美術館が、歩いてかバスで回れる範囲にあります。",
  "intro_en": "A city that flourished as the castle town of the Maeda lords in the Edo period. Around Kenroku-en, one of Japan's three great gardens, and Kanazawa Castle are the latticed teahouses of the Higashi Chaya district, the samurai lanes of Nagamachi, Omicho seafood market and the 21st Century Museum of contemporary art — all within walking or short bus distance.",
- "known_for": ["history", "nature", "markets", "museums", "culture"],
+ "known_for": [
+  "history",
+  "nature",
+  "markets",
+  "museums",
+  "culture"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -48,12 +54,16 @@
    "pitfalls_en": [
     "Admission is cash only"
    ],
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Kenrokuen Kotoji lantern",
    "wikipedia_en": "Kenroku-en",
    "lat": 36.5621,
    "lon": 136.6627,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/info.html"
   },
   {
    "id": "castle",
@@ -66,12 +76,16 @@
    "cost_ja": "公園は無料。復元された建物の中は有料",
    "cost_en": "Grounds free; the rebuilt buildings charge for entry",
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Kanazawa Castle Gojukken Nagaya",
    "wikipedia_en": "Kanazawa Castle",
    "lat": 36.5653,
    "lon": 136.6596,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.pref.ishikawa.jp/siro-niwa/kanazawajou/"
   },
   {
    "id": "higashichaya",
@@ -86,7 +100,9 @@
    "when_ja": "朝か夕方",
    "when_en": "Morning or early evening",
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Higashi Chaya District Kanazawa",
    "wikipedia_en": "Higashi Chaya District",
    "lat": 36.5726,
@@ -112,7 +128,10 @@
     "Popular diners have queues by late morning",
     "Many stalls close on certain weekdays (varies by shop)"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "commons_query": "Omicho Market Kanazawa",
    "wikipedia_en": "Ōmichō Market",
    "lat": 36.5715,
@@ -130,12 +149,17 @@
    "cost_ja": "展覧会によります。無料で入れる場所もあります",
    "cost_en": "Depends on the exhibition; some areas are free",
    "book": "recommended",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "21st Century Museum of Contemporary Art Kanazawa",
    "wikipedia_en": "21st Century Museum of Contemporary Art, Kanazawa",
    "lat": 36.5608,
    "lon": 136.6582,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.kanazawa21.jp/"
   },
   {
    "id": "nagamachi",
@@ -148,7 +172,9 @@
    "cost_ja": "通りは無料",
    "cost_en": "Streets free",
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Nagamachi samurai district Kanazawa",
    "wikipedia_en": "Nagamachi",
    "lat": 36.5628,
@@ -156,7 +182,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [3, 1, 0, 4],
+ "half_day": [
+  3,
+  1,
+  0,
+  4
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -194,44 +225,88 @@
   }
  ],
  "budget": {
-  "lunch": [1200, 3500],
-  "dinner": [3500, 9000],
-  "drink": [600, 1000],
-  "cafe": [600, 1500]
+  "lunch": [
+   1200,
+   3500
+  ],
+  "dinner": [
+   3500,
+   9000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   600,
+   1500
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "小松空港",
     "from_en": "Komatsu Airport",
-    "min": 45,
-    "how_ja": "空港リムジンバス（金沢駅へ）",
-    "how_en": "Airport limousine bus to Kanazawa Station"
+    "min": 40,
+    "fare": 1300,
+    "how_ja": "空港リムジンバスで金沢駅へ（約40分・1,300円、定員制）",
+    "how_en": "Airport limousine bus to Kanazawa Station (about 40 min, ¥1,300; seats are limited)",
+    "src": [
+     "https://tabiiro.jp/kankou/article/komatsu-airport-kanazawa-station/"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅",
     "from_en": "Tokyo Station",
-    "min": 150,
-    "how_ja": "北陸新幹線（乗り換えなし）",
-    "how_en": "Hokuriku Shinkansen, no change"
+    "min": 145,
+    "how_ja": "北陸新幹線かがやき（乗り換えなし、約2時間25〜35分、全席指定）",
+    "how_en": "Hokuriku Shinkansen Kagayaki, no change (about 2 h 25–35 min; all seats reserved)",
+    "src": [
+     "https://ekitan.com/transit/article/shinkansen/section/sf-2590_st-6223"
+    ]
    },
    {
     "from_ja": "大阪駅",
     "from_en": "Osaka Station",
-    "min": 130,
-    "how_ja": "JR特急サンダーバードで敦賀、北陸新幹線に乗り換え",
-    "how_en": "JR Thunderbird to Tsuruga, then the Hokuriku Shinkansen"
+    "min": 143,
+    "fare": 9210,
+    "how_ja": "JR特急サンダーバードで敦賀、北陸新幹線に乗り換え（最速で約2時間23分・指定席9,210円）",
+    "how_en": "JR Thunderbird to Tsuruga, then the Hokuriku Shinkansen (about 2 h 23 min at fastest; ¥9,210 with reserved seats)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-4959/st-6223"
+    ]
    }
   ],
   "walk_ja": "金沢駅から近江町市場へは歩いて約15分。兼六園・金沢城・21世紀美術館は互いに歩いて5〜10分、ひがし茶屋街へは兼六園から約20分です。駅からはバスが便利です。",
   "walk_en": "Omicho Market is about 15 min on foot from Kanazawa Station. Kenroku-en, the castle and the 21st Century Museum are 5–10 min apart, and Higashi Chaya about 20 min from Kenroku-en. Buses from the station are the easiest way in."
  },
  "from_here": [
-  {"to_ja": "加賀温泉郷", "to_en": "Kaga Onsen", "min": 15, "how_ja": "北陸新幹線で加賀温泉駅", "how_en": "Hokuriku Shinkansen to Kaga-Onsen", "area": "kaga"},
-  {"to_ja": "白川郷", "to_en": "Shirakawa-go", "min": 80, "how_ja": "高速バス（予約制）", "how_en": "Highway bus (reservations required)", "area": "shirakawago"},
-  {"to_ja": "富山", "to_en": "Toyama", "min": 25, "how_ja": "北陸新幹線", "how_en": "Hokuriku Shinkansen", "area": "toyama"}
+  {
+   "to_ja": "加賀温泉郷",
+   "to_en": "Kaga Onsen",
+   "min": 15,
+   "how_ja": "北陸新幹線で加賀温泉駅",
+   "how_en": "Hokuriku Shinkansen to Kaga-Onsen",
+   "area": "kaga"
+  },
+  {
+   "to_ja": "白川郷",
+   "to_en": "Shirakawa-go",
+   "min": 80,
+   "how_ja": "高速バス（予約制）",
+   "how_en": "Highway bus (reservations required)",
+   "area": "shirakawago"
+  },
+  {
+   "to_ja": "富山",
+   "to_en": "Toyama",
+   "min": 25,
+   "how_ja": "北陸新幹線",
+   "how_en": "Hokuriku Shinkansen",
+   "area": "toyama"
+  }
  ],
  "local_take_ja": "地元の人は、兼六園を朝の無料の時間に散歩します。ひがし茶屋街は、日帰りの人が帰った夕方以降が静かで、町家の灯りがきれいです。",
  "local_take_en": "Locals stroll Kenroku-en during the free early-morning hours. Higashi Chaya is calmest after the day-trippers leave, when the teahouse lights come on.",

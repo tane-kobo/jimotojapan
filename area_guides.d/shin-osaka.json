@@ -3,7 +3,9 @@
  "tagline_en": "The bullet-train station district — convenient for early departures and heavy luggage",
  "intro_ja": "新大阪は、東海道・山陽新幹線が停まる大阪の新幹線の駅です。駅の周りはオフィスとビジネスホテルが中心で、観光の名所はほとんどありません。地下鉄御堂筋線で梅田まで約6分、なんばまで約15分なので、移動の拠点として泊まる人が多い地区です。",
  "intro_en": "Osaka's shinkansen station on the Tokaido and Sanyo lines. The surrounding streets are mostly offices and business hotels, with few sights, but the Midosuji Line reaches Umeda in about 6 min and Namba in about 15, so it works well as a transit base.",
- "known_for": ["business"],
+ "known_for": [
+  "business"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -39,12 +41,40 @@
    "book": "no",
    "tip_ja": "新幹線の改札の中にも土産物店と駅弁の店があります。",
    "tip_en": "There are souvenir and ekiben shops inside the shinkansen gates too.",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Shin-Osaka Station concourse",
    "wikipedia_en": "Shin-Ōsaka Station",
    "lat": 34.7335,
    "lon": 135.5003,
    "walk_min_from_base": null
+  },
+  {
+   "id": "negiyaki-h",
+   "name_ja": "ねぎ焼やまもと 新大阪駅店（新幹線改札内）",
+   "name_en": "Negiyaki Yamamoto inside the shinkansen gates",
+   "type": "dining",
+   "desc_ja": "1965年に十三で創業した店の、新幹線改札内の店（2011年開店）。ねぎをたっぷり使ったねぎ焼を、乗る前に食べられます。",
+   "desc_en": "The shinkansen-gate branch (opened 2011) of the Juso restaurant founded in 1965, serving scallion-heavy negiyaki before your train.",
+   "mins": 30,
+   "book": "no",
+   "tip_ja": "新幹線の切符で改札に入ってから行く店です。中央口から入った先にあり、カウンター6席とフードコートの席があります。",
+   "tip_en": "You need to be through the shinkansen gates: it's past the Central gate, with 6 counter seats plus food-court seating.",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Negiyaki",
+   "wikipedia_en": "Okonomiyaki",
+   "lat": 34.7335,
+   "lon": 135.5003,
+   "walk_min_from_base": null,
+   "src": [
+    "https://ssl.tabelog.com/en/osaka/A2701/A270301/27060413/",
+    "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/negiyakiyamamoto-honten"
+   ]
   }
  ],
  "eat_buy": [
@@ -76,35 +106,77 @@
   }
  ],
  "budget": {
-  "lunch": [900, 2000],
-  "dinner": [2000, 5000],
-  "drink": [500, 900],
-  "cafe": [450, 1000]
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   450,
+   1000
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
-    "min": 50,
-    "how_ja": "JR特急はるか（乗り換えなし）",
-    "how_en": "JR Haruka limited express, no change"
-   },
-   {
-    "from_ja": "伊丹空港",
-    "from_en": "Itami Airport",
-    "min": 25,
-    "how_ja": "空港リムジンバス",
-    "how_en": "Airport limousine bus"
+    "min": 55,
+    "how_ja": "JR特急はるかで乗り換えなし（約49〜60分）",
+    "how_en": "JR Haruka limited express, no change (about 49–60 min)",
+    "src": [
+     "https://ekitan.com/transit/express/section/exm-110331/exs-110331004/sf-5429/st-5130"
+    ]
    }
   ],
   "walk_ja": "宿の多くは駅から歩いて5〜10分です。駅の東口・北口・南口のどこに近いかで歩く時間が変わります。",
-  "walk_en": "Most hotels are 5–10 min from the station; which exit (east, north or south) matters for the walk."
+  "walk_en": "Most hotels are 5–10 min from the station; which exit (east, north or south) matters for the walk.",
+  "terminal": [
+   {
+    "from_ja": "京都駅（新幹線）",
+    "from_en": "Kyoto Station (bullet train)",
+    "min": 14,
+    "fare": 1450,
+    "how_ja": "東海道新幹線で約14分（1,450円）。JR京都線の新快速なら約24分・580円",
+    "how_en": "About 14 min by Tokaido Shinkansen (¥1,450), or about 24 min and ¥580 by JR Special Rapid",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5429/st-5198"
+    ]
+   }
+  ]
  },
  "from_here": [
-  {"to_ja": "梅田（大阪駅）", "to_en": "Umeda (Osaka Station)", "min": 5, "how_ja": "JR京都線で1駅、または地下鉄御堂筋線", "how_en": "One stop on the JR Kyoto Line, or the Midosuji Line", "area": "umeda"},
-  {"to_ja": "なんば", "to_en": "Namba", "min": 15, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "namba"},
-  {"to_ja": "京都", "to_en": "Kyoto", "min": 15, "how_ja": "新幹線。JR新快速なら約25分", "how_en": "Shinkansen; about 25 min by JR Special Rapid", "area": "kyoto-station"}
+  {
+   "to_ja": "梅田（大阪駅）",
+   "to_en": "Umeda (Osaka Station)",
+   "min": 5,
+   "how_ja": "JR京都線で1駅、または地下鉄御堂筋線",
+   "how_en": "One stop on the JR Kyoto Line, or the Midosuji Line",
+   "area": "umeda"
+  },
+  {
+   "to_ja": "なんば",
+   "to_en": "Namba",
+   "min": 15,
+   "how_ja": "地下鉄御堂筋線",
+   "how_en": "Midosuji Line",
+   "area": "namba"
+  },
+  {
+   "to_ja": "京都",
+   "to_en": "Kyoto",
+   "min": 15,
+   "how_ja": "新幹線。JR新快速なら約25分",
+   "how_en": "Shinkansen; about 25 min by JR Special Rapid",
+   "area": "kyoto-station"
+  }
  ],
  "local_take_ja": "地元の人は、新大阪を「新幹線に乗るための駅」と考えています。食事や観光は梅田・なんばまで出かけます。",
  "local_take_en": "To locals Shin-Osaka is simply where you catch the shinkansen; for meals and sightseeing they go into Umeda or Namba.",

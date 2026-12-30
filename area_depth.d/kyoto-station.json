@@ -1634,7 +1634,8 @@
     "published": "",
     "why_ja": "新幹線のホームから中央口のバス・タクシーのりばまでの道順が分かります。",
     "why_en": "The route from the shinkansen platforms to the central-exit bus and taxi stands.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "JR Kyoto Station guide: from the shinkansen platform to Kyoto Tower, buses and taxis"
    },
    {
     "id": "9PGzGY3sLTA",
@@ -1643,7 +1644,8 @@
     "published": "",
     "why_ja": "年末の京都駅前から八条口までの混み方が分かります。",
     "why_en": "Shows year-end crowds from the station front to the Hachijo exit.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Walk: Kyoto Station from the front to the shinkansen platform and Hachijo exit (30 Dec, 4K)"
    }
   ],
   "articles": []

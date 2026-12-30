@@ -810,7 +810,8 @@
     "site": "マイナビニュース",
     "type": "media",
     "why": "宿場町通りの街灯と千住宿の歴史。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Walking Kitasenju's old post town"
    },
    {
     "url": "https://www.enjoytokyo.jp/article/109986/",
@@ -818,7 +819,8 @@
     "site": "レッツエンジョイ東京",
     "type": "media",
     "why": "タカラ湯の縁側と庭の写真つき紹介。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Takara-yu: a public bath with a veranda over a Japanese garden"
    }
   ]
  }

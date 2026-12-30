@@ -46,7 +46,7 @@
  "taxi_fare": null,
  "base_station": {
   "name_ja": "帯広",
-  "name_en": "帯広",
+  "name_en": "Obihiro",
   "lat": 42.91807,
   "lon": 143.20211,
   "operators": [

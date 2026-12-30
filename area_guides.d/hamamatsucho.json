@@ -64,7 +64,8 @@
    "wikipedia_en": "Zōjō-ji",
    "lat": 35.6575,
    "lon": 139.7483,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.zojoji.or.jp/"
   },
   {
    "id": "tokyotower",
@@ -93,7 +94,8 @@
    "wikipedia_en": "Tokyo Tower",
    "lat": 35.6586,
    "lon": 139.7454,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.tokyotower.co.jp/fee/"
   },
   {
    "id": "hamarikyu",
@@ -117,7 +119,8 @@
    "wikipedia_en": "Hama-rikyu Gardens",
    "lat": 35.66,
    "lon": 139.7633,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.tokyo-park.or.jp/park/hama-rikyu/index.html"
   },
   {
    "id": "shibapark",
@@ -190,16 +193,24 @@
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 20,
-    "how_ja": "東京モノレール（乗り換えなし）",
-    "how_en": "Tokyo Monorail, no change"
+    "min": 17,
+    "fare": 520,
+    "how_ja": "東京モノレール（乗り換えなし、第1ターミナルから約17分・520円）",
+    "how_en": "Tokyo Monorail, no change (about 17 min from Terminal 1, ¥520)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-9452/st-2827"
+    ]
    },
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
-    "min": 75,
-    "how_ja": "京成線・都営浅草線の直通で大門へ",
-    "how_en": "Keisei/Toei Asakusa Line through-train to Daimon"
+    "min": 86,
+    "fare": 1420,
+    "how_ja": "京成線・都営浅草線の直通で大門へ（乗り換えなし、約1時間26分・1,420円）",
+    "how_en": "Keisei/Toei Asakusa Line through-train to Daimon (no change, about 1 h 26 min, ¥1,420)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2692/st-2518"
+    ]
    }
   ],
   "terminal": [
@@ -207,8 +218,12 @@
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
     "min": 6,
-    "how_ja": "JR山手線・京浜東北線",
-    "how_en": "JR Yamanote or Keihin-Tohoku Line"
+    "fare": 200,
+    "how_ja": "JR山手線・京浜東北線（約4〜6分・200円）",
+    "how_en": "JR Yamanote or Keihin-Tohoku Line (about 4–6 min, ¥200)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-2827"
+    ]
    }
   ],
   "walk_ja": "浜松町駅と大門駅は隣り合っています。増上寺と東京タワーは駅から西へ、浜離宮は東へ、それぞれ歩いて10分ほどです。",

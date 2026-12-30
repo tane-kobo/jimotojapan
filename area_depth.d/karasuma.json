@@ -758,5 +758,207 @@
   }
  ],
  "checked": "2026-12-30",
- "status": "verified"
+ "status": "verified",
+ "hook_ja": "四条通と烏丸通の交差点を中心に、錦市場・六角堂・百貨店が歩ける京都の街なかです。京都駅から地下鉄烏丸線で四条駅まで約3分・220円、阪急烏丸駅から大阪梅田へ乗り換えなしで行けます。",
+ "hook_en": "Central Kyoto around the Shijo–Karasuma crossing, with Nishiki Market, Rokkaku-do and the department stores on foot. Shijo is about 3 min and ¥220 from Kyoto Station on the Karasuma Line, and Hankyu's Karasuma Station runs direct to Osaka-umeda.",
+ "who_ja": "京都駅にも祇園にも近い場所がいい人。大阪（梅田）へ阪急で乗り換えなしで行きたい人",
+ "who_en": "Those wanting both Kyoto Station and Gion close by, and a no-change Hankyu ride to Osaka (Umeda)",
+ "only_here": [
+  {
+   "text_ja": "東西に細長い錦市場を、阪急烏丸駅から京都河原町駅の方へ歩きながら食べ比べる（買ったものは店先で食べます）",
+   "text_en": "Graze along the long, narrow Nishiki Market from Hankyu Karasuma towards Kyoto-Kawaramachi (eat at the stall where you buy)",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026361",
+    "https://matcha-jp.com/jp/4178"
+   ]
+  },
+  {
+   "text_ja": "京都御所は申込なし・無料で参観でき、日本語・英語・中国語の案内が日によって決まった時刻にあります（月曜休み）",
+   "text_en": "The Kyoto Imperial Palace is free to visit without booking, with guided tours in Japanese, English and Chinese at set times on given days (closed Mondays)",
+   "src": [
+    "https://kyoto-gosho.kunaicho.go.jp/visit"
+   ]
+  },
+  {
+   "text_ja": "祇園祭の前祭の宵山（7月15・16日の夜）は四条通が歩行者天国になり、百貨店の前まで人で埋まります",
+   "text_en": "On the Yoiyama evenings of the Gion Festival (15–16 July), Shijo-dori becomes pedestrian-only and fills up to the department stores",
+   "src": [
+    "https://watabi.org/articles/gion-matsuri-guide"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "京都駅から（地下鉄）",
+   "label_en": "From Kyoto Station (subway)",
+   "value_ja": "約3分・220円",
+   "value_en": "about 3 min · ¥220",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5198/st-5379"
+   ]
+  },
+  {
+   "label_ja": "関西空港から（はるか）",
+   "label_en": "From Kansai Airport (Haruka)",
+   "value_ja": "約1時間32分・3,280円",
+   "value_en": "about 1 h 32 min · ¥3,280",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5130/st-5379"
+   ]
+  },
+  {
+   "label_ja": "京都御所の参観",
+   "label_en": "Kyoto Imperial Palace",
+   "value_ja": "無料・申込なし",
+   "value_en": "Free · no booking",
+   "src": [
+    "https://kyoto-gosho.kunaicho.go.jp/visit"
+   ]
+  },
+  {
+   "label_ja": "六角堂の境内",
+   "label_en": "Rokkaku-do grounds",
+   "value_ja": "6:00〜17:00・無料",
+   "value_en": "6:00–17:00 · free",
+   "src": [
+    "https://tabi-mag.jp/ky0241/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "shijo",
+   "name_ja": "四条烏丸の周り（四条通の側）",
+   "name_en": "Around Shijo-Karasuma (Shijo-dori side)",
+   "text_ja": "市でいちばんの繁華街の四条通に近く、観光の起点になる側です。地下鉄四条駅と阪急烏丸駅は地下でつながっています。",
+   "text_en": "Near Shijo-dori, the city's main shopping street, and a base for sightseeing; Shijo (subway) and Karasuma (Hankyu) are linked underground.",
+   "exit_ja": "地下鉄四条駅・阪急烏丸駅",
+   "exit_en": "Shijo (subway) / Karasuma (Hankyu)",
+   "walk_ja": "四条駅5番出口から徒歩約3分のホテルの例",
+   "walk_en": "e.g. about 3 min from Shijo exit 5",
+   "fits_ja": "京都駅と祇園の両方へ出やすい場所がいい人",
+   "fits_en": "Easy access to both Kyoto Station and Gion",
+   "avoid_ja": "祇園祭の宵山の時期（周りが非常に混み、出口が規制されることがあります）",
+   "avoid_en": "Gion Festival Yoiyama: very crowded, exits may be restricted",
+   "src": [
+    "https://aumo.jp/hotel/areas/471",
+    "https://www.pref.kyoto.jp/fukei/kotu/kisei_k/rinji_kisei/documents/gionmatsuri-r801.pdf"
+   ]
+  },
+  {
+   "id": "oike",
+   "name_ja": "烏丸御池の側（北）",
+   "name_en": "Karasuma-Oike side (north)",
+   "text_ja": "地下鉄烏丸線と東西線が交わる駅の近くで、二条城・東山へも乗り換えなしで出られる側です。",
+   "text_en": "Near the station where the Karasuma and Tozai lines cross, with no-change rides to Nijo Castle and Higashiyama.",
+   "exit_ja": "烏丸御池駅（烏丸線・東西線）",
+   "exit_en": "Karasuma-Oike (Karasuma / Tozai lines)",
+   "walk_ja": "烏丸御池駅6番出口から徒歩2分のホテルの例",
+   "walk_en": "e.g. 2 min from Karasuma-Oike exit 6",
+   "fits_ja": "二条城・京都御所・東山へ地下鉄で回りたい人",
+   "fits_en": "Subway trips to Nijo Castle, the Imperial Palace and Higashiyama",
+   "avoid_ja": "阪急で大阪へ毎日出る場合（烏丸駅まで歩きます）",
+   "avoid_en": "Daily Hankyu trips to Osaka: a walk to Karasuma",
+   "src": [
+    "https://aumo.jp/hotel/areas/471",
+    "https://travel.rakuten.co.jp/ranking/sales/kyoto/B_0007_0_0_0_0.html"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "kyoto1day",
+   "name_ja": "地下鉄・バス1日券（京都市交通局）",
+   "name_en": "Subway & Bus One-Day Pass (Kyoto City Transportation Bureau)",
+   "text_ja": "大人1,100円。京都市営地下鉄と市バスの全線、京都バス・京阪バス・JRバス（一部路線を除く）に1日乗れ、土日祝の観光特急バスにも乗れます。地下鉄だけの1日券は800円。",
+   "text_en": "¥1,100 (adult). Unlimited rides for the day on all Kyoto City subway and bus lines, plus Kyoto Bus, Keihan Bus and JR Bus (some routes excluded), including the weekend/holiday sightseeing express buses. A subway-only day pass costs ¥800.",
+   "yen": 1100,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12172/",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000329/329184/202412_kyoto_A4pamphlet_jpn_fix.pdf"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "京都駅へ戻る烏丸線の最終は、京都駅を23時47分に出て四条に23時50分に着く便が載っています。出発前に終電検索で確かめます。",
+   "text_en": "The last Karasuma Line train listed leaves Kyoto at 23:47 and reaches Shijo at 23:50; check a last-train search before you go out.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-5198/st-5379"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "四条・烏丸の駅は大型ロッカーの情報が少ないため、大きな荷物は京都駅で預けるか、京都駅・河原町の当日配送（宿へ届ける）を使います。",
+   "text_en": "Large-locker information is scarce at Shijo and Karasuma, so leave big bags at Kyoto Station or use same-day hotel delivery from Kyoto Station or Kawaramachi.",
+   "src": [
+    "https://btimes.jp/kyoto/spot/3005/",
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/baggage-service-kyoto/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "京都御所の参観は月曜（祝日なら翌日）と12月28日〜1月4日が休み。京都文化博物館と麩嘉 錦店も月曜休み。",
+   "text_en": "The Imperial Palace closes on Mondays (next day if a holiday) and 28 Dec–4 Jan; the Museum of Kyoto and Fuka Nishiki also close on Mondays.",
+   "src": [
+    "https://kyoto-gosho.kunaicho.go.jp/visit",
+    "https://www.museum.or.jp/museum/5167"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "祇園祭の宵山（7月15・16日の夜）は四条烏丸の周りが非常に混み、地下鉄の出口が規制されることがあります。",
+   "text_en": "On the Gion Festival Yoiyama evenings (15–16 July) the Shijo-Karasuma area is packed and subway exits may be restricted.",
+   "src": [
+    "https://www.pref.kyoto.jp/fukei/kotu/kisei_k/rinji_kisei/documents/gionmatsuri-r801.pdf"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "3TLH0RGJc2U",
+    "title": "12/31(水)京都散歩 大晦日で大盛況の錦市場を歩く【4K】Kyoto Nishiki Market",
+    "title_en": "Walk: Nishiki Market on New Year's Eve (31 Dec, 4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "大晦日の錦市場の混み具合が分かります。",
+    "why_en": "Nishiki Market crowds on New Year's Eve.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "IPdopYxiwYI",
+    "title": "6/16(月)京都散歩 賑わう食のマーケット錦市場を歩く【4K】錦小路 新京極商店街 蛸薬師通り/Kyoto Japan Walk",
+    "title_en": "Walk: Nishiki Market, Shinkyogoku and Takoyakushi-dori (16 Jun, 4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "錦市場から新京極への道が分かります。",
+    "why_en": "The walk from Nishiki Market to Shinkyogoku.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

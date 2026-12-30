@@ -1304,5 +1304,207 @@
     "https://weathernews.jp/koyo/spot/21404/"
    ]
   }
- ]
+ ],
+ "hook_ja": "新千歳空港からJRの快速エアポートで乗り換えなし、約33〜43分・1,230円の札幌駅の周りです。地下歩行空間（チ・カ・ホ）で大通まで地上に出ずに歩け、冬の雪や寒さを避けられます。",
+ "hook_en": "The area around Sapporo Station, about 33–43 min and ¥1,230 from New Chitose Airport on the JR Rapid Airport with no change. The Chi-Ka-Ho underground walkway reaches Odori without going outside, out of winter snow and cold.",
+ "who_ja": "空港からの移動を短くしたい人、冬に雪の中を歩く距離を減らしたい人。小樽・旭川へJRで日帰りする人",
+ "who_en": "Those wanting a short airport transfer, less walking in winter snow, and JR day trips to Otaru or Asahikawa",
+ "only_here": [
+  {
+   "text_ja": "札幌駅から大通まで、地下鉄さっぽろ駅とチ・カ・ホを通って地上に出ずに歩けます",
+   "text_en": "Walk from Sapporo Station to Odori entirely underground, via the Sapporo subway station and Chi-Ka-Ho",
+   "src": [
+    "https://www.youtube.com/watch?v=DaDeo_ghl60"
+   ]
+  },
+  {
+   "text_ja": "さっぽろ雪まつりの週（2027年は2月4〜11日）は札幌じゅうの宿が早く埋まります",
+   "text_en": "During Snow Festival week (4–11 Feb 2027) hotels across Sapporo fill early",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11001.html"
+   ]
+  },
+  {
+   "text_ja": "二条市場・場外市場は朝が本番。11時を過ぎると品が減ります",
+   "text_en": "Nijo and the outer market are best in the morning; stock thins after 11:00",
+   "src": [
+    "https://www.visit-hokkaido.jp/spot/detail_10005.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "新千歳空港から（快速エアポート）",
+   "label_en": "From New Chitose Airport (Rapid Airport)",
+   "value_ja": "約33〜43分・1,230円",
+   "value_en": "about 33–43 min · ¥1,230",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-255/st-200"
+   ]
+  },
+  {
+   "label_ja": "地下鉄の1日の上限（クレジットカードのタッチ）",
+   "label_en": "Subway daily cap (contactless credit card)",
+   "value_ja": "平日830円・土日祝520円",
+   "value_en": "¥830 weekdays · ¥520 weekends/holidays",
+   "src": [
+    "https://www.watch.impress.co.jp/docs/news/2094533.html",
+    "https://www.city.sapporo.jp/st/josyaken/card.html"
+   ]
+  },
+  {
+   "label_ja": "札幌駅の荷物預かり（冬の期間）",
+   "label_en": "Sapporo Station bag storage (winter)",
+   "value_ja": "1個1,000円",
+   "value_en": "¥1,000 per item",
+   "src": [
+    "https://www.sapporo.travel/news/2026-2027_winter-only_luggage_storage_and_same-day_delivery_services/",
+    "https://www.sapporo.travel/news/%E6%89%8B%E8%8D%B7%E7%89%A9%E4%B8%80%E6%99%82%E9%A0%90%E3%81%8B%E3%82%8A%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%81%E6%9C%AD%E5%B9%8C%E9%A7%85%E3%82%B3%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AB/"
+   ]
+  },
+  {
+   "label_ja": "雪まつり 2027",
+   "label_en": "Snow Festival 2027",
+   "value_ja": "2月4〜11日",
+   "value_en": "4–11 Feb",
+   "src": [
+    "https://www.visit-hokkaido.jp/event/detail_11001.html"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "station",
+   "name_ja": "札幌駅の周り",
+   "name_en": "Around Sapporo Station",
+   "text_ja": "移動と買い物を優先したい人の側です。空港への快速エアポート、小樽・旭川へのJRに乗り換えなしで乗れます。",
+   "text_en": "For those putting transport and shopping first: no-change JR rides to the airport, Otaru and Asahikawa.",
+   "exit_ja": "JR札幌駅 北口・南口",
+   "exit_en": "JR Sapporo north / south exits",
+   "walk_ja": "札幌駅北口から徒歩3分のホテルの例",
+   "walk_en": "e.g. 3 min from the north exit",
+   "fits_ja": "初めての札幌、空港との行き来、冬の移動",
+   "fits_en": "First visits, airport runs, winter travel",
+   "avoid_ja": "夜遅くまで飲食したい場合（すすきのの側が向きます）",
+   "avoid_en": "Late nights out: Susukino suits better",
+   "src": [
+    "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000470/"
+   ]
+  },
+  {
+   "id": "odori",
+   "name_ja": "大通の周り（南）",
+   "name_en": "Around Odori (south)",
+   "text_ja": "雪まつりの会場の中心で、散策やイベントに向く側です。札幌駅へは地下を歩いて行けます。",
+   "text_en": "The heart of the Snow Festival, good for strolling and events; Sapporo Station is an underground walk away.",
+   "exit_ja": "地下鉄 大通駅",
+   "exit_en": "Odori subway station",
+   "walk_ja": "大通駅から徒歩5分のホテルの例",
+   "walk_en": "e.g. 5 min from Odori Station",
+   "fits_ja": "雪まつり・大通公園・すすきのへの食事",
+   "fits_en": "Snow Festival, Odori Park, dinners in Susukino",
+   "avoid_ja": "早朝に空港へ出る場合（札幌駅まで移動します）",
+   "avoid_en": "Early airport departures: you first get to Sapporo Station",
+   "src": [
+    "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-sapporo_chitose/article-a1000470/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "sapporo-subway-day",
+   "name_ja": "地下鉄専用1日乗車券・ドニチカキップ（札幌市交通局）",
+   "name_en": "Subway one-day ticket / Donichika ticket (Sapporo)",
+   "text_ja": "地下鉄専用1日乗車券は大人830円、土日祝のドニチカキップは520円。2026年3月26日からはクレジットカードのタッチで乗っても、1日の上限（平日830円・土日祝520円）を超えた分はかかりません（大人だけ。カードやスマホなど媒体が違うと合算されません）。",
+   "text_en": "The subway one-day ticket is ¥830 (adult), the weekend/holiday Donichika ticket ¥520. Since 26 March 2026, contactless credit-card rides are capped at the same daily amounts (adult only; different cards or devices are not combined).",
+   "yen": 830,
+   "src": [
+    "https://www.watch.impress.co.jp/docs/news/2094533.html",
+    "https://www.city.sapporo.jp/st/josyaken/card.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "新千歳空港からすすきのへの最終は、23:21発・0:09着（札幌で地下鉄に乗り換え、1,440円）の経路が載っています。遅い便で着く日は先に確かめます。",
+   "text_en": "The last route listed from New Chitose Airport to Susukino leaves 23:21 and arrives 0:09 (change to the subway at Sapporo, ¥1,440); check ahead on late-arrival days.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-255/st-267"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR札幌駅の西コンコース北口の北海道さっぽろ観光案内所で、2026年12月21日〜2027年2月28日に荷物を預かります（8:30〜20:00、1個1,000円）。市内の宿や新千歳空港への当日配送（予約制）もあります。駅のロッカーは新幹線の工事で場所が分かりにくく、案内所が場所をまとめています。",
+   "text_en": "The Hokkaido-Sapporo Tourist Information Center (JR Sapporo, west concourse north exit) stores bags from 21 Dec 2026 to 28 Feb 2027 (8:30–20:00, ¥1,000 per item), with same-day delivery to city hotels or New Chitose Airport by reservation. Shinkansen works make the station lockers hard to find; the centre has a locker map.",
+   "official_url": "https://www.sapporo.travel/news/2026-2027_winter-only_luggage_storage_and_same-day_delivery_services/",
+   "src": [
+    "https://www.sapporo.travel/news/2026-2027_winter-only_luggage_storage_and_same-day_delivery_services/",
+    "https://www.sapporo.travel/news/%E6%89%8B%E8%8D%B7%E7%89%A9%E4%B8%80%E6%99%82%E9%A0%90%E3%81%8B%E3%82%8A%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%81%E6%9C%AD%E5%B9%8C%E9%A7%85%E3%82%B3%E3%82%A4%E3%83%B3%E3%83%AD%E3%83%83%E3%82%AB/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "年末年始は休む施設が多くあります（時計台は1月1〜3日、開拓の村は12月29日〜1月3日）。",
+   "text_en": "Many sights close over New Year (the Clock Tower 1–3 Jan, the Historical Village 29 Dec–3 Jan).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80000092",
+    "https://www.gltjp.com/ja/directory/item/16237/",
+    "https://iko-yo.net/facilities/29719"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "定山渓へのかっぱライナー号は予約制（前日17時まで）。帰りの便も合わせて取ります。",
+   "text_en": "The Kappa Liner to Jozankei needs booking by 17:00 the day before; book the return too.",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13932/",
+    "https://www.sapporo.travel/?p=115176"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "DaDeo_ghl60",
+    "title": "Walk Underground Passageway（札幌駅前通地下歩行空間） from Sapporo Station to Odori【4K】",
+    "channel": "",
+    "published": "",
+    "why_ja": "札幌駅からアピア・地下鉄さっぽろ駅・チ・カ・ホを通って大通駅まで、区間ごとに分かります。",
+    "why_en": "Sapporo Station through APIA, the subway station and Chi-Ka-Ho to Odori, chaptered by section.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "U_HB4XoHUaQ",
+    "title": "4k Japan Walk Hokkaido Sapporo sta.underground to Susukino北海道札幌駅地下(チカホ)からすすきのへ歩く",
+    "channel": "",
+    "published": "",
+    "why_ja": "札幌駅の地下からすすきのまで歩く道が分かります。",
+    "why_en": "The underground route from Sapporo Station to Susukino.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

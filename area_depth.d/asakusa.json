@@ -1150,7 +1150,8 @@
     "published": "",
     "why_ja": "店が開く前の6時ごろの雷門・仲見世・境内の様子が分かります。",
     "why_en": "Shows Kaminarimon, Nakamise and the temple grounds around 6 am before shops open.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Early-morning Asakusa: Kaminarimon and Senso-ji at 6 a.m."
    },
    {
     "id": "EMLQL3tg6rM",
@@ -1159,7 +1160,8 @@
     "published": "",
     "why_ja": "戦後から続く仲見世の屋根の大規模な改修を伝える報道映像です。",
     "why_en": "News footage of the first major re-roofing of Nakamise since the war.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "News: Nakamise roof renovated for the first time in 80 years"
    }
   ],
   "articles": [
@@ -1171,7 +1173,8 @@
     "lang": "ja",
     "why_ja": "雷門の向かいの観光案内所の使い方と、無料の8階展望テラス（22時まで）が分かります。",
     "why_en": "How to use the tourist centre opposite Kaminarimon, including its free 8th-floor terrace (open to 22:00).",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Asakusa Culture Tourist Information Center"
    },
    {
     "url": "https://co-trip.jp/article/616265",
@@ -1181,7 +1184,8 @@
     "lang": "ja",
     "why_ja": "並ぶ時間と売り切れの目安など、亀十で買うときの実際が分かります。",
     "why_en": "Practical notes on queuing and sell-outs at Kameju.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Kameju's dorayaki"
    }
   ]
  }

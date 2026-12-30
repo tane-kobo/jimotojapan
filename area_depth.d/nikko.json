@@ -24,12 +24,12 @@
    ]
   },
   "taiyuin": {
-   "tip_ja": "三仏堂との共通の輪王寺券（大人900円）が単独で2か所買うより安くなります。",
-   "tip_en": "The combined Rinnoji ticket with Sanbutsudo (¥900) beats buying both separately.",
+   "tip_ja": "輪王寺の券は場所ごとで、大猷院550円・三仏堂400円・宝物殿と逍遥園300円（大人）。3つを見るならセット券1,000円が安くなります。",
+   "tip_en": "Rinnoji sells separate tickets: Taiyuin ¥550, Sanbutsudo ¥400, treasure hall and Shoyoen garden ¥300 (adult). If you'll see all three, the ¥1,000 set ticket is cheaper.",
    "combo_ja": "隣の二荒山神社の神苑は大人300円。",
    "combo_en": "Futarasan Shrine's inner garden next door is ¥300.",
    "src": [
-    "https://www.gltjp.com/zh-hant/directory/item/10113/",
+    "https://www.rinnoji.or.jp/information.html",
     "https://www.nap-camp.com/mag/spot/99052"
    ]
   },
@@ -970,5 +970,228 @@
     "https://tabi-mag.jp/tg0331/"
    ]
   }
- ]
+ ],
+ "hook_ja": "東照宮・輪王寺・二荒山神社の世界遺産の社寺の町です。東武日光駅から社寺の入口の神橋まではバスで約10分、いろは坂を上ると華厳の滝と中禅寺湖。浅草から特急スペーシアXで約1時間50分です。",
+ "hook_en": "The town of the World Heritage shrines and temples of Toshogu, Rinnoji and Futarasan. Shinkyo Bridge at their entrance is about 10 min by bus from Tobu-Nikko Station, and up the Irohazaka road lie Kegon Falls and Lake Chuzenji. Asakusa is about 1 h 50 min away on the Spacia X limited express.",
+ "who_ja": "社寺を朝いちばんに見たい人。奥日光の華厳の滝・中禅寺湖や鬼怒川温泉へ足をのばす人",
+ "who_en": "Those wanting to see the shrines first thing in the morning, and to go on to Kegon Falls, Lake Chuzenji or Kinugawa Onsen",
+ "only_here": [
+  {
+   "text_ja": "東照宮の拝観券1枚で陽明門・眠り猫の東回廊・奥宮・鳴き龍の本地堂まで見られます（大人1,600円）",
+   "text_en": "One Toshogu ticket (¥1,600 adult) covers the Yomeimon gate, the Sleeping Cat on the east corridor, the inner shrine and the Crying Dragon in the Honjido",
+   "src": [
+    "https://matcha-jp.com/jp/27310",
+    "https://toshogu.jp/pages/25/"
+   ]
+  },
+  {
+   "text_ja": "三代将軍家光の霊廟の大猷院：東照宮より落ち着いた黒と金の門が続きます",
+   "text_en": "Taiyuin, mausoleum of the third shogun Iemitsu, with black-and-gold gates calmer than Toshogu's",
+   "src": [
+    "https://www.rinnoji.or.jp/information.html"
+   ]
+  },
+  {
+   "text_ja": "日光の湯波（湯葉を二重に引き上げる）を創業100年以上の湯波料理の店で食べる",
+   "text_en": "Eat Nikko yuba (pulled in a double layer) at a yuba restaurant over 100 years old",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80006939"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "浅草から（スペーシアX）",
+   "label_en": "From Asakusa (Spacia X)",
+   "value_ja": "約1時間50分・全席指定",
+   "value_en": "about 1 h 50 min · all reserved",
+   "src": [
+    "https://www.tobu.co.jp/spaciax/guide/",
+    "https://ekitan.com/zh-tw/article/spacia-x"
+   ]
+  },
+  {
+   "label_ja": "東照宮の拝観券（大人）",
+   "label_en": "Toshogu ticket (adult)",
+   "value_ja": "1,600円",
+   "value_en": "¥1,600",
+   "src": [
+    "https://toshogu.jp/pages/25/"
+   ]
+  },
+  {
+   "label_ja": "輪王寺のセット券（三仏堂・大猷院・宝物殿）",
+   "label_en": "Rinnoji set ticket (Sanbutsudo, Taiyuin, treasure hall)",
+   "value_ja": "1,000円",
+   "value_en": "¥1,000",
+   "src": [
+    "https://www.rinnoji.or.jp/information.html"
+   ]
+  },
+  {
+   "label_ja": "世界遺産めぐり手形（バス・大人）",
+   "label_en": "World Heritage bus pass (adult)",
+   "value_ja": "600円",
+   "value_en": "¥600",
+   "src": [
+    "https://rurubu.jp/andmore/article/25640"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "station",
+   "name_ja": "東武日光駅・JR日光駅の前",
+   "name_en": "In front of Tobu-Nikko and JR Nikko stations",
+   "text_ja": "電車とバスの乗り場のすぐ前で、社寺へも奥日光へもバスで出やすい側です。",
+   "text_en": "Right by the train and bus stops, handy for buses to the shrines and to Oku-Nikko.",
+   "exit_ja": "東武日光駅・JR日光駅",
+   "exit_en": "Tobu-Nikko Station, JR Nikko Station",
+   "walk_ja": "東武日光駅から徒歩1〜2分のホテルの例（JR日光駅の正面）",
+   "walk_en": "e.g. hotels 1–2 min from Tobu-Nikko (facing JR Nikko)",
+   "fits_ja": "大きな荷物があり、朝のバスで社寺や奥日光へ出る人",
+   "fits_en": "Big luggage and early buses to the shrines or Oku-Nikko",
+   "avoid_ja": "社寺の近くで朝を迎えたい場合（バスで約10分）",
+   "avoid_en": "Waking up beside the shrines: about 10 min by bus",
+   "src": [
+    "https://hotel.travel.rakuten.co.jp/hinfo/11380/",
+    "https://www.jalan.net/yad348976/"
+   ]
+  },
+  {
+   "id": "shinkyo",
+   "name_ja": "神橋の上の高台（社寺の近く）",
+   "name_en": "The rise above Shinkyo Bridge (near the shrines)",
+   "text_ja": "神橋の上の高台のクラシックホテルの辺りで、東照宮の杉木立と日光連山が見えます。",
+   "text_en": "Around the classic hotel on the rise above Shinkyo Bridge, looking over Toshogu's cedars to the Nikko mountains.",
+   "exit_ja": "東武日光駅前（ホテルの送迎バス）",
+   "exit_en": "Tobu-Nikko Station forecourt (hotel shuttle)",
+   "walk_ja": "東武日光駅から車で約5分（駅前から無料の送迎バス）のホテルの例",
+   "walk_en": "e.g. a hotel about 5 min by car from Tobu-Nikko (free shuttle from the station)",
+   "fits_ja": "社寺を朝いちばんに歩いて回りたい人",
+   "fits_en": "Walking round the shrines first thing in the morning",
+   "avoid_ja": "毎日電車で鬼怒川などへ出る場合（駅まで送迎かバス）",
+   "avoid_en": "Daily train trips to Kinugawa and beyond: shuttle or bus to the station",
+   "src": [
+    "https://www.jalan.net/yad328359",
+    "https://yado.knt.co.jp/st/S090061/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "sekaiisan",
+   "name_ja": "世界遺産めぐり手形（東武バス日光）",
+   "name_en": "World Heritage loop pass (Tobu Bus Nikko)",
+   "text_ja": "大人600円。JR日光駅・東武日光駅から社寺のある指定の区間のバスに、当日何度でも乗れます（東武日光駅から表参道まで片道350円）。",
+   "text_en": "¥600 adult for unlimited same-day rides on the designated bus section from JR/Tobu Nikko stations to the shrine area (Tobu-Nikko to Omotesando is ¥350 one way).",
+   "yen": 600,
+   "src": [
+    "https://rurubu.jp/andmore/article/25640"
+   ]
+  },
+  {
+   "id": "maas",
+   "name_ja": "NIKKO MaaS フリーパス",
+   "name_en": "NIKKO MaaS Free Pass",
+   "text_ja": "紙の「まるごと日光東武フリーパス」は2025年9月で販売を終え、スマホで買うデジタルのパスに移りました。浅草発の「日光世界遺産」は3,000円からで、出る駅と時期で値段が変わります。",
+   "text_en": "The paper 'Marugoto Nikko Tobu Free Pass' ended in September 2025, replaced by a digital pass bought on your phone. The 'Nikko World Heritage' version from Asakusa starts at ¥3,000; prices vary by departure station and season.",
+   "yen": 3000,
+   "src": [
+    "https://monomoney-living.com/nikko-maas-freepass-2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "社寺は夕方早くに閉まります。東照宮は4〜10月が9:00〜17:00、11〜3月が9:00〜16:00で、受付は閉門の30分前まで。帰りの特急の最終は時刻表で確かめます。",
+   "text_en": "The shrines close early: Toshogu is open 9:00–17:00 April–October and 9:00–16:00 November–March, with entry until 30 min before closing. Check the last limited express home in the timetable.",
+   "src": [
+    "https://toshogu.jp/pages/25/"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "東武日光駅の改札の外にコインロッカーがあり、駅の中の観光案内所の宅配カウンターでは大きな荷物の1日預かりもしています。",
+   "text_en": "Tobu-Nikko Station has coin lockers outside the gates, and the delivery counter in the station's tourist centre also keeps large bags for the day.",
+   "src": [
+    "https://www.tochinavi.net/spot/home/?id=20404",
+    "https://www.tobu.co.jp/tcn/sightseeing/news/105.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "明智平ロープウェイは全面的な架け替えのため2026年1月16日〜2027年8月31日まで運休（工事で延びることがあります）。中禅寺湖の遊覧船は冬は休航。",
+   "official_url": "https://www.tobu.co.jp/corporation/corpration_news/4551/",
+   "text_en": "The Akechidaira Ropeway is closed for full replacement from 16 January 2026 to 31 August 2027 (it may be extended). Lake Chuzenji cruises do not run in winter.",
+   "src": [
+    "https://www.tobu.co.jp/corporation/corpration_news/4551/",
+    "https://www.tochinavi.net/spot/home/index.shtml?id=9831"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "紅葉の週末は、いろは坂の馬返〜明智平だけで1時間半かかることがあり、バスも遅れます。上りは朝6〜7時が空いています。",
+   "text_en": "On autumn-leaf weekends the Irohazaka section from Umagaeshi to Akechidaira alone can take 90 min and buses run late; going up at 6–7 am is quieter.",
+   "src": [
+    "https://matcha-jp.com/jp/22137"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "スペーシアXは全席指定で、特急料金は時期と列車で変わります。先に席を予約します。",
+   "text_en": "Spacia X is all reserved, with surcharges varying by season and train; book seats in advance.",
+   "src": [
+    "https://ekitan.com/zh-tw/article/spacia-x"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "Znhd_n5pzms",
+    "title": "[散歩実況] てつ、東武日光駅から日光東照宮まで歩く。Part 2",
+    "title_en": "Walking from Tobu-Nikko Station to Toshogu, part 2",
+    "channel": "",
+    "published": "",
+    "why_ja": "東武日光駅から東照宮までの道をノーカットで見られます。",
+    "why_en": "The uncut walk from Tobu-Nikko Station to Toshogu.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "7WEaur873Ko",
+    "title": "【日光市内】東武日光駅からJR日光駅、大谷川散策/たびさきさんぽ",
+    "title_en": "Nikko: from Tobu-Nikko to JR Nikko Station and the Daiya River",
+    "channel": "",
+    "published": "",
+    "why_ja": "東武日光駅とJR日光駅の位置関係が分かります。",
+    "why_en": "How Tobu-Nikko and JR Nikko stations relate.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

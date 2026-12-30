@@ -694,5 +694,217 @@
     "https://www.gotokyo.org/jp/spot/329/index.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "溜池山王・赤坂・赤坂見附の3つの駅の周りを合わせた地区で、大きなホテルからビジネスホテルまでそろいます。日枝神社と国会議事堂（参議院の参観）が近く、東京駅から赤坂見附へは丸ノ内線で約9分・180円です。",
+ "hook_en": "The area around Tameike-sanno, Akasaka and Akasaka-mitsuke stations, with everything from grand hotels to business hotels. Hie Shrine and the National Diet (House of Councillors tours) are close, and Akasaka-mitsuke is about 9 min and ¥180 from Tokyo Station on the Marunouchi Line.",
+ "who_ja": "落ち着いた大きなホテルに泊まりたい人。銀座線・丸ノ内線・千代田線などで、銀座・渋谷・新宿へ乗り換えなしで行きたい人",
+ "who_en": "Those wanting a calm, large hotel and no-change subway rides to Ginza, Shibuya and Shinjuku",
+ "only_here": [
+  {
+   "text_ja": "平日の参議院の参観（9時〜16時の毎正時、約60分、9名以下は予約不要）で国会議事堂の中を見る",
+   "text_en": "Tour the National Diet with the House of Councillors (weekdays on the hour 9:00–16:00, about 60 min; groups of up to 9 need no booking)",
+   "src": [
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html"
+   ]
+  },
+  {
+   "text_ja": "日枝神社の山王祭は2年に1度の本祭で、約500人の行列が皇居・東京駅・銀座・日本橋を1日かけて巡る（2026年は6月12日）",
+   "text_en": "Hie Shrine's Sanno Matsuri main festival, held every other year, sends a procession of about 500 people past the Imperial Palace, Tokyo Station, Ginza and Nihonbashi in one day (12 June in 2026)",
+   "src": [
+    "https://summer.walkerplus.com/odekake/detail_e/ar0313e595018/data.html"
+   ]
+  },
+  {
+   "text_ja": "とらや 赤坂店の虎屋菓寮で和菓子を食べる（週末は公式サイトで当日の順番受付）",
+   "text_en": "Eat wagashi at Toraya Karyo at the Toraya Akasaka store (weekend same-day queue via the official site)",
+   "src": [
+    "https://allabout.co.jp/gm/gc/386402/2/"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "東京駅から（丸ノ内線）",
+   "label_en": "From Tokyo Station (Marunouchi Line)",
+   "value_ja": "約9分・180円",
+   "value_en": "about 9 min · ¥180",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-1474"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（電車）",
+   "label_en": "From Haneda (train)",
+   "value_ja": "約38〜45分・660円",
+   "value_en": "about 38–45 min · ¥660",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-1474"
+   ]
+  },
+  {
+   "label_ja": "参議院の参観",
+   "label_en": "Diet tour (Councillors)",
+   "value_ja": "平日・無料・約60分",
+   "value_en": "Weekdays · free · about 60 min",
+   "src": [
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html"
+   ]
+  },
+  {
+   "label_ja": "日枝神社 宝物殿",
+   "label_en": "Hie Shrine treasure hall",
+   "value_ja": "9:00〜16:00",
+   "value_en": "9:00–16:00",
+   "src": [
+    "https://www.hiejinja.net/news/%E5%AE%9D%E7%89%A9%E6%AE%BF%E9%96%8B%E9%A4%A8%E6%97%A5%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "mitsuke",
+   "name_ja": "赤坂見附の側（大きなホテルの方）",
+   "name_en": "Akasaka-mitsuke side (large hotels)",
+   "text_ja": "大きなホテルが多い側で、銀座線と丸ノ内線が使えます。",
+   "text_en": "The side with many large hotels, served by the Ginza and Marunouchi lines.",
+   "exit_ja": "赤坂見附駅（銀座線・丸ノ内線）",
+   "exit_en": "Akasaka-mitsuke (Ginza / Marunouchi lines)",
+   "walk_ja": "赤坂見附駅から徒歩約3分の大きなホテルの例",
+   "walk_en": "e.g. a large hotel about 3 min from Akasaka-mitsuke",
+   "fits_ja": "銀座・渋谷・新宿へ乗り換えなしで出たい人",
+   "fits_en": "No-change trips to Ginza, Shibuya and Shinjuku",
+   "avoid_ja": "名所を歩いて回りたい場合（観光には地下鉄で出ます）",
+   "avoid_en": "Walking to sights: you take the subway for sightseeing",
+   "src": [
+    "https://aumo.jp/articles/62155"
+   ]
+  },
+  {
+   "id": "akasaka-tameike",
+   "name_ja": "赤坂駅・溜池山王の側（赤坂サカス・日枝神社の方）",
+   "name_en": "Akasaka / Tameike-sanno side (Akasaka Sacas, Hie Shrine)",
+   "text_ja": "赤坂サカスや日枝神社に近い側で、千代田線・南北線・銀座線が使えます。出口の目の前のホテルや大浴場のあるホテルがあります。",
+   "text_en": "Near Akasaka Sacas and Hie Shrine, with the Chiyoda, Namboku and Ginza lines; some hotels sit right at an exit and some have large baths.",
+   "exit_ja": "赤坂駅1番出口・溜池山王駅11番出口など",
+   "exit_en": "Akasaka exit 1, Tameike-sanno exit 11 and others",
+   "walk_ja": "赤坂駅1番出口から徒歩1分のホテルの例",
+   "walk_en": "e.g. hotels 1 min from Akasaka exit 1",
+   "fits_ja": "神社めぐりと赤坂の飲食店を楽しみたい人",
+   "fits_en": "Shrines and Akasaka's restaurants",
+   "avoid_ja": "JRを毎日使う場合（地下鉄だけです）",
+   "avoid_en": "Daily JR use: subway only",
+   "src": [
+    "https://aumo.jp/articles/58567",
+    "https://aumo.jp/articles/64039"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "赤坂見附駅・赤坂駅のロッカーは混雑時に満杯になりやすく、大型のスーツケースは入らないことがあるとされています（荷物預かり事業者の案内）。",
+   "text_en": "Lockers at Akasaka-mitsuke and Akasaka fill up at busy times and may not take large suitcases, according to a luggage-storage operator.",
+   "src": [
+    "https://radicalstorage.com/ja/luggage-storage/dong-jing/chi-ban-jian-fu-yi",
+    "https://radicalstorage.com/ja/luggage-storage/dong-jing/chi-ban-yi"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "参議院の参観は土日・祝日・年末年始はなく、本会議の日は開会1時間前から散会まで中止。赤坂青野は日・祝休み。",
+   "text_en": "No Diet tours at weekends, on holidays or over New Year, and none from an hour before a plenary session until it ends. Akasaka Aono closes on Sundays and holidays.",
+   "src": [
+    "https://www.sangiin.go.jp/japanese/taiken/bochou/kengaku.html",
+    "https://www.tv-tokyo.co.jp/adomachi/backnumber/20190119/138754.html"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "虎屋菓寮は週末の昼に60組以上待つこともあり、呼ばれたときに店にいないと順番は無効です。",
+   "text_en": "Toraya Karyo can have 60+ groups waiting on weekend afternoons, and your place lapses if you're not there when called.",
+   "src": [
+    "https://allabout.co.jp/gm/gc/386402/2/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "Q5rzje8GImg",
+    "title": "【4K】日枝神社と赤坂の繁華街を散歩 (Apr. 2025)",
+    "channel": "",
+    "published": "",
+    "why_ja": "日枝神社と赤坂の飲食店街の位置関係が分かります。",
+    "why_en": "How Hie Shrine relates to Akasaka's restaurant streets.",
+    "checked": "2026-12-30",
+    "title_en": "Walk: Hie Shrine and Akasaka's nightlife streets (Apr. 2025, 4K)"
+   },
+   {
+    "id": "OhZa5Nnftd0",
+    "title": "4K【赤坂駅←→日枝神社】【赤坂の飲食店がある街並みを歩く】",
+    "channel": "",
+    "published": "",
+    "why_ja": "赤坂駅から日枝神社までの道が分かります。",
+    "why_en": "The walk from Akasaka Station to Hie Shrine.",
+    "checked": "2026-12-30",
+    "title_en": "Walk: Akasaka Station to Hie Shrine via restaurant streets (4K)"
+   }
+  ],
+  "articles": []
+ }
 }

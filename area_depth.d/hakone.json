@@ -1186,5 +1186,216 @@
     "https://www.hakonenavi.jp/spot/1109"
    ]
   }
- ]
+ ],
+ "hook_ja": "玄関口の箱根湯本から、登山電車・ケーブルカー・ロープウェイ・海賊船を乗り継いで芦ノ湖まで一周できる山の温泉地です。新宿から特急ロマンスカーで乗り換えなし、約1時間25分です。",
+ "hook_en": "A mountain hot-spring area where, from the gateway at Hakone-Yumoto, you can loop to Lake Ashi by mountain railway, cable car, ropeway and pirate ship. The Romancecar limited express runs from Shinjuku with no change in about 1 h 25 min.",
+ "who_ja": "温泉旅館に泊まって部屋の露天風呂や会席料理を楽しみたい人。1泊2日で箱根を一周して富士山を見たい人",
+ "who_en": "Those wanting a ryokan with an in-room open-air bath and kaiseki dinner, or a one-night loop of Hakone with views of Mt Fuji",
+ "only_here": [
+  {
+   "text_ja": "大涌谷の黒たまご（約80℃の温泉池で約60分ゆでた卵）は5個入りで売り、大涌谷でしか買えません",
+   "text_en": "Owakudani's black eggs, boiled for about 60 min in an 80°C hot-spring pool, are sold only in packs of five and only at Owakudani",
+   "src": [
+    "https://www.ana.co.jp/ja/at/japan-travel-planner/kanagawa/0000003.html",
+    "https://skyticket.jp/guide/428549/"
+   ]
+  },
+  {
+   "text_ja": "江戸時代初めから13代続く旧東海道の甘酒茶屋で力餅を食べる（かつて13軒あった茶屋のうち残るのはここだけ）",
+   "text_en": "Eat chikara-mochi at Amazake-chaya on the old Tokaido, run by the same family for 13 generations since the early Edo period (the last of 13 teahouses that once stood here)",
+   "src": [
+    "https://kanagawa-kankou.or.jp/spot/194"
+   ]
+  },
+  {
+   "text_ja": "箱根 彫刻の森美術館の屋外の展示と、来館者が無料で使える温泉の足湯",
+   "text_en": "The outdoor sculptures at the Hakone Open-Air Museum, with a free hot-spring footbath for visitors",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0314s42761/price.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "新宿から（ロマンスカー）",
+   "label_en": "From Shinjuku (Romancecar)",
+   "value_ja": "約1時間25分・2,470円",
+   "value_en": "about 1 h 25 min · ¥2,470",
+   "src": [
+    "https://skyticket.jp/guide/518898/"
+   ]
+  },
+  {
+   "label_ja": "箱根フリーパス（2日間・新宿発）",
+   "label_en": "Hakone Freepass (2 days, from Shinjuku)",
+   "value_ja": "7,100円",
+   "value_en": "¥7,100",
+   "src": [
+    "https://www.kanaloco.jp/news/economy/article-1186062.html"
+   ]
+  },
+  {
+   "label_ja": "海賊船（大人片道）",
+   "label_en": "Pirate ship (adult, one way)",
+   "value_ja": "1,700円",
+   "value_en": "¥1,700",
+   "src": [
+    "https://www.hakonenavi.jp/transportation/ticket/ship/"
+   ]
+  },
+  {
+   "label_ja": "荷物を宿へ（箱根キャリーサービス）",
+   "label_en": "Bags to your inn (Hakone Carry Service)",
+   "value_ja": "1個1,500円から",
+   "value_en": "from ¥1,500 per bag",
+   "src": [
+    "https://www.hakonenavi.jp/hakone-luggage-transport-service/jp"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "yumoto",
+   "name_ja": "箱根湯本駅の周り（早川沿いの温泉街）",
+   "name_en": "Around Hakone-Yumoto Station (the riverside spa town)",
+   "text_ja": "ロマンスカーの終点で、駅から歩ける宿が多い側です。駅前通りに土産物と食事の店があります。",
+   "text_en": "The Romancecar terminus, with many inns walkable from the station and shops and restaurants along the station street.",
+   "exit_ja": "箱根湯本駅（小田急ロマンスカー・箱根登山電車）",
+   "exit_en": "Hakone-Yumoto Station (Odakyu Romancecar, Hakone Tozan Railway)",
+   "walk_ja": "箱根湯本駅から徒歩約3分のホテルの例",
+   "walk_en": "e.g. a hotel about 3 min from Hakone-Yumoto Station",
+   "fits_ja": "大きな荷物があり乗り換えを減らしたい人、帰りの電車に乗りやすい所がいい人",
+   "fits_en": "Big luggage and fewer changes; easy trains home",
+   "avoid_ja": "大涌谷・芦ノ湖の近くで朝を迎えたい場合（登山電車とバスで上ります）",
+   "avoid_en": "Waking up near Owakudani or Lake Ashi: it's a climb by railway and bus",
+   "src": [
+    "https://www.jalan.net/yad328838/",
+    "https://yado.knt.co.jp/st/S140080/"
+   ]
+  },
+  {
+   "id": "gora",
+   "name_ja": "強羅駅の周り（登山電車の終点）",
+   "name_en": "Around Gora Station (end of the mountain railway)",
+   "text_ja": "ケーブルカーへの乗り換えの駅で、大涌谷・芦ノ湖へ早く出られる側です。駅の近くに旅館が集まります。",
+   "text_en": "The change for the cable car, so Owakudani and Lake Ashi are quicker to reach; inns cluster near the station.",
+   "exit_ja": "強羅駅（箱根登山電車・ケーブルカー）",
+   "exit_en": "Gora Station (Hakone Tozan Railway, cable car)",
+   "walk_ja": "強羅駅から徒歩約1〜3分の旅館の例",
+   "walk_en": "e.g. ryokan about 1–3 min from Gora Station",
+   "fits_ja": "朝早くからロープウェイと海賊船で一周したい人",
+   "fits_en": "Starting the ropeway-and-ship loop early",
+   "avoid_ja": "夜に外で食事をしたい場合（夜に開く店は少ない）",
+   "avoid_en": "Eating out at night: few places open late",
+   "src": [
+    "https://yado.knt.co.jp/areamap/1040304300002/",
+    "https://www.jalan.net/yad377213"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "freepass",
+   "name_ja": "箱根フリーパス",
+   "name_en": "Hakone Freepass",
+   "text_ja": "2日間で新宿発7,100円・小田原発6,000円。箱根の8つの乗り物に乗れます。ロマンスカーの特急料金は別で、小田急線の区間は往復1回だけ、伊豆箱根バスには乗れません。",
+   "text_en": "2 days: ¥7,100 from Shinjuku, ¥6,000 from Odawara, covering eight kinds of transport in Hakone. The Romancecar surcharge is extra, the Odakyu section is one round trip only, and Izuhakone buses are not included.",
+   "yen": 7100,
+   "src": [
+    "https://www.kanaloco.jp/news/economy/article-1186062.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "箱根ロープウェイは12〜1月は16:15まで（2〜11月は17:00まで）で、火山ガス・強風・雷で止まることもあります。山の上の乗り物は夕方に終わるので、一周は午前に始めます。帰りのロマンスカーと登山バスの最終は時刻表で確かめます。",
+   "text_en": "The Hakone Ropeway runs until 16:15 in December–January (17:00 February–November) and can stop for volcanic gas, high winds or lightning. The mountain transport ends in late afternoon, so start the loop in the morning; check the last Romancecar and buses in the timetable.",
+   "src": [
+    "https://www.hakonenavi.jp/hakone-ropeway/"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "箱根キャリーサービス：箱根湯本駅で8:30〜12:00に預けると、提携の宿で15:00以降に受け取れます（普通サイズ1,500円・大型2,500円、1個片道）。帰りは宿で10:00までに預け、駅で13:30〜18:30に受け取ります。登山電車やロープウェイは混み、荷物の置き場がありません。",
+   "text_en": "Hakone Carry Service: drop bags at Hakone-Yumoto Station 8:30–12:00 and collect them at a partner inn from 15:00 (¥1,500 standard, ¥2,500 large, per bag one way). On the way back, hand them in at the inn by 10:00 and collect at the station 13:30–18:30. The mountain railway and ropeway get crowded and have no luggage space.",
+   "official_url": "https://www.hakonenavi.jp/hakone-luggage-transport-service/jp",
+   "src": [
+    "https://www.hakonenavi.jp/hakone-luggage-transport-service/jp"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "はつ花そばは水曜、田むら銀かつ亭は水曜と火曜の夜が休み。畑宿寄木会館は月曜休み。",
+   "text_en": "Hatsuhana Soba closes on Wednesdays, Tamura Ginkatsutei on Wednesdays and Tuesday evenings, and the Hatajuku Yosegi Kaikan on Mondays.",
+   "src": [
+    "https://www.hakonenavi.jp/spot/1109"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "1月2日（箱根駅伝の往路）は国道1号が昼まで規制され、箱根町港から湯本・小田原方面のバスが数時間止まります。",
+   "text_en": "On 2 January (the Hakone Ekiden's outward leg) Route 1 is closed until about midday and buses from Hakone-machi port towards Yumoto and Odawara stop for several hours.",
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2166544.html"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "Ur8R2ARa2jM",
+    "title": "【箱根湯本駅】日帰りで満喫！温泉街の歴史と自然をふらり街歩き",
+    "title_en": "Hakone-Yumoto: a day walk through the spa town",
+    "channel": "",
+    "published": "",
+    "why_ja": "箱根湯本の駅前通りから寺社と滝までの道が分かります。",
+    "why_en": "From Hakone-Yumoto's station street to its temples and waterfalls.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "WpVHctwrvsE",
+    "title": "【4K前面展望】箱根登山鉄道鉄道線（箱根湯本～強羅）[4K Cab View] Hakone Tozan Railway",
+    "title_en": "Hakone Tozan Railway cab view, Hakone-Yumoto to Gora (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "箱根湯本から強羅まで登山電車で上る様子が分かります。",
+    "why_en": "The mountain railway's climb from Hakone-Yumoto to Gora.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://www.gotokyo.org/jp/destinations/beyond-tokyo/hakone.html",
+    "title": "箱根",
+    "site": "GO TOKYO（東京の観光公式サイト）",
+    "type": "media",
+    "why_ja": "東京からの行き方（電車・羽田からのバス）がまとまっています。",
+    "why_en": "How to get there from Tokyo, by train or by bus from Haneda.",
+    "checked": "2026-12-30",
+    "title_en": "Hakone"
+   }
+  ]
+ }
 }

@@ -15,7 +15,7 @@
  "taxi_fare": null,
  "base_station": {
   "name_ja": "御殿場",
-  "name_en": "御殿場",
+  "name_en": "Gotemba",
   "lat": 35.29995,
   "lon": 138.93422,
   "operators": [

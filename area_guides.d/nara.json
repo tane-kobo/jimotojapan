@@ -3,7 +3,12 @@
  "tagline_en": "Todai-ji's Great Buddha and the deer of Nara Park — an 8th-century capital explored on foot",
  "intro_ja": "奈良は、710年から都が置かれた日本の古都です。近鉄奈良駅の東に広がる奈良公園に、大仏の東大寺・興福寺・春日大社が集まり、その間を1,000頭を超える鹿が自由に歩いています。南側の「ならまち」には古い町家が残ります。京都・大阪から電車で約40分です。",
  "intro_en": "Japan's capital from 710, and one of its oldest cities. Nara Park, just east of Kintetsu-Nara Station, holds Todai-ji with its Great Buddha, Kofuku-ji and Kasuga Taisha, with over a thousand deer roaming freely between them. Naramachi to the south preserves old merchant townhouses. Kyoto and Osaka are about 40 min away by train.",
- "known_for": ["temples-shrines", "history", "nature", "family"],
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "nature",
+  "family"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -44,12 +49,16 @@
    "book": "no",
    "tip_ja": "大仏殿の中の柱の穴は、大仏の鼻の穴と同じ大きさといわれ、くぐり抜けると願いがかなうとされます。",
    "tip_en": "A hole at the base of one pillar inside is said to be the size of the Buddha's nostril; squeezing through is said to bring good luck.",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Todai-ji Daibutsuden",
    "wikipedia_en": "Tōdai-ji",
    "lat": 34.689,
    "lon": 135.8398,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.todaiji.or.jp/"
   },
   {
    "id": "deer",
@@ -71,7 +80,10 @@
     "The deer are wild and may butt or nip anyone holding crackers; showing empty hands usually sends them away",
     "Feed them only the official deer crackers"
    ],
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Nara Park deer",
    "wikipedia_en": "Nara Park",
    "lat": 34.6851,
@@ -87,12 +99,15 @@
    "desc_en": "A vermilion shrine in the forest at the back of Nara Park, its approach and corridors lined with some 3,000 stone and bronze lanterns. A World Heritage Site.",
    "mins": 60,
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Kasuga Taisha lanterns",
    "wikipedia_en": "Kasuga-taisha",
    "lat": 34.6813,
    "lon": 135.8484,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.kasugataisha.or.jp/"
   },
   {
    "id": "kofukuji",
@@ -111,12 +126,16 @@
    "pitfalls_en": [
     "The five-storey pagoda is under long-term restoration and covered by scaffolding"
    ],
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Kofuku-ji Nara",
    "wikipedia_en": "Kōfuku-ji",
    "lat": 34.6832,
    "lon": 135.8317,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.kohfukuji.com/"
   },
   {
    "id": "naramachi",
@@ -130,7 +149,9 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Naramachi street Nara",
    "wikipedia_en": "Naramachi",
    "lat": 34.678,
@@ -138,7 +159,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [3, 1, 0, 2],
+ "half_day": [
+  3,
+  1,
+  0,
+  2
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -168,19 +194,35 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 2500],
-  "dinner": [2500, 6000],
-  "drink": [500, 900],
-  "cafe": [600, 1300]
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   600,
+   1300
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
-    "min": 90,
-    "how_ja": "空港リムジンバス（直行）",
-    "how_en": "Direct airport limousine bus"
+    "min": 98,
+    "fare": 1650,
+    "how_ja": "JRで天王寺、近鉄に乗り換えて近鉄奈良（乗り換え2回、約1時間38分・1,650円）",
+    "how_en": "JR to Tennoji, then Kintetsu to Kintetsu-Nara (two changes, about 1 h 38 min, ¥1,650)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5130/st-5212"
+    ]
    }
   ],
   "terminal": [
@@ -188,17 +230,42 @@
     "from_ja": "京都駅（新幹線）",
     "from_en": "Kyoto Station (bullet train)",
     "min": 40,
-    "how_ja": "近鉄 特急（乗り換えなし）",
-    "how_en": "Kintetsu limited express, no change"
+    "fare": 1280,
+    "how_ja": "近鉄特急で近鉄奈良（約33〜41分・1,280円）",
+    "how_en": "Kintetsu limited express to Kintetsu-Nara (about 33–41 min, ¥1,280)",
+    "src": [
+     "https://ekitan.com/transit/express/section/exm-110147/exs-110147050/sf-5198/st-5212"
+    ]
    }
   ],
   "walk_ja": "興福寺は近鉄奈良駅から約5分、東大寺は約20分、春日大社は約25分。ならまちへは約10分です。",
   "walk_en": "Kofuku-ji is about 5 min on foot from Kintetsu-Nara, Todai-ji about 20, Kasuga Taisha about 25 and Naramachi about 10."
  },
  "from_here": [
-  {"to_ja": "京都駅", "to_en": "Kyoto Station", "min": 40, "how_ja": "近鉄 特急", "how_en": "Kintetsu limited express", "area": "kyoto-station"},
-  {"to_ja": "大阪（なんば）", "to_en": "Osaka (Namba)", "min": 40, "how_ja": "近鉄 快速急行（乗り換えなし）", "how_en": "Kintetsu rapid express, no change", "area": "namba"},
-  {"to_ja": "法隆寺", "to_en": "Horyu-ji", "min": 30, "how_ja": "JR大和路線で法隆寺駅（JR奈良駅から）", "how_en": "JR Yamatoji Line to Horyuji from JR Nara", "area": "horyuji"}
+  {
+   "to_ja": "京都駅",
+   "to_en": "Kyoto Station",
+   "min": 40,
+   "how_ja": "近鉄 特急",
+   "how_en": "Kintetsu limited express",
+   "area": "kyoto-station"
+  },
+  {
+   "to_ja": "大阪（なんば）",
+   "to_en": "Osaka (Namba)",
+   "min": 40,
+   "how_ja": "近鉄 快速急行（乗り換えなし）",
+   "how_en": "Kintetsu rapid express, no change",
+   "area": "namba"
+  },
+  {
+   "to_ja": "法隆寺",
+   "to_en": "Horyu-ji",
+   "min": 30,
+   "how_ja": "JR大和路線で法隆寺駅（JR奈良駅から）",
+   "how_en": "JR Yamatoji Line to Horyuji from JR Nara",
+   "area": "horyuji"
+  }
  ],
  "local_take_ja": "地元の人は、混む昼を避けて、朝の東大寺の二月堂や、夕方の奈良公園を散歩します。二月堂の舞台からは、奈良の街を見渡せます。",
  "local_take_en": "Locals avoid midday and walk to Todai-ji's Nigatsu-do hall in the morning or the park at dusk; the Nigatsu-do balcony looks out over the whole city.",

@@ -1300,7 +1300,8 @@
     "published": "",
     "why_ja": "再開発の進む駅前で残った横丁の成り立ちが分かります。",
     "why_en": "Explains how the alley survived amid the station's redevelopment.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shibuya Nonbei Yokocho: the shack alley that survived redevelopment"
    },
    {
     "id": "pT6ztznxiYw",
@@ -1309,7 +1310,8 @@
     "published": "2025-06-03",
     "why_ja": "駅の工事がいつまで続くか（全体の完成は2034年度）と、残る計画が分かります。",
     "why_en": "Shows how long station works will continue (full completion in fiscal 2034) and what is left.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shibuya Station redevelopment: three projects left before FY2034 (3 Jun 2025)"
    }
   ],
   "articles": [
@@ -1321,7 +1323,8 @@
     "lang": "ja",
     "why_ja": "横丁の店の数や広さ、戦後から続く経緯が数字で分かります。",
     "why_en": "Gives the alley's size, number of bars and post-war history in figures.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shibuya Nonbei Yokocho"
    },
    {
     "url": "https://discoverjapan-web.com/article/25486",
@@ -1331,7 +1334,8 @@
     "lang": "ja",
     "why_ja": "定時コンサートの時間と、戦後に同じ造りで建て直された店の由来が分かります。",
     "why_en": "Covers the concert times and how the café was rebuilt to its original design after the war.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Meikyoku Kissa Lion, Shibuya's classical-music café"
    }
   ]
  }

@@ -679,7 +679,8 @@
     "site": "るるぶ&more",
     "type": "media",
     "why": "デイリーチコの8段ソフトの紹介。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Nakano's famous giant soft-serve ice cream"
    },
    {
     "url": "https://fun-japan.jp/jp/articles/13370",
@@ -687,7 +688,8 @@
     "site": "FUN! JAPAN",
     "type": "media",
     "why": "ブロードウェイの階ごとの店の傾向。",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Highlights of Nakano Broadway"
    }
   ]
  }

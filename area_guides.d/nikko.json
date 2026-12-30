@@ -41,18 +41,19 @@
    "commons_query": "Nikko Toshogu Yomeimon",
    "wikipedia_en": "Nikkō Tōshō-gū",
    "lat": 36.758,
-   "lon": 139.5988
+   "lon": 139.5988,
+   "official_url": "https://toshogu.jp/"
   },
   {
    "id": "taiyuin",
    "name_ja": "輪王寺 大猷院",
    "name_en": "Rinnoji Taiyuin",
    "type": "culture",
-   "desc_ja": "三代将軍家光の霊廟。東照宮より落ち着いた黒と金の門が続きます。三仏堂と共通の輪王寺券があります。",
-   "desc_en": "The mausoleum of the third shogun Iemitsu, quieter than Toshogu with its black-and-gold gates; a combined Rinnoji ticket includes Sanbutsudo hall.",
+   "desc_ja": "三代将軍家光の霊廟。東照宮より落ち着いた黒と金の門が続きます。三仏堂・宝物殿とのセット券があります。",
+   "desc_en": "The mausoleum of the third shogun Iemitsu, quieter than Toshogu with its black-and-gold gates; a set ticket also covers Sanbutsudo hall and the treasure hall.",
    "mins": 45,
-   "cost_ja": "大人550円、小中学生250円（三仏堂との共通券 大人900円）",
-   "cost_en": "Adults ¥550, children ¥250 (with Sanbutsudo ¥900)",
+   "cost_ja": "大人550円（三仏堂・宝物殿とのセット券 大人1,000円）",
+   "cost_en": "Adults ¥550 (set ticket with Sanbutsudo and the treasure hall ¥1,000)",
    "fee": 550,
    "when_ja": "8:00〜16:30（11〜3月は15:30まで）",
    "when_en": "8:00–16:30 (to 15:30 Nov–Mar)",
@@ -61,7 +62,8 @@
    "commons_query": "Taiyuin Nikko",
    "wikipedia_en": "Taiyū-in",
    "lat": 36.7584,
-   "lon": 139.5945
+   "lon": 139.5945,
+   "official_url": "https://www.rinnoji.or.jp/"
   },
   {
    "id": "shinkyo",
@@ -173,5 +175,43 @@
   "https://matcha-jp.com/jp/22137"
  ],
  "checked": "2026-12-30",
- "status": "verified"
+ "status": "verified",
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 158,
+    "how_ja": "電車で東武日光駅へ約2時間38〜41分（乗り換えあり、片道3,580円から）",
+    "how_en": "About 2 h 38–41 min by train to Tobu-Nikko with changes (from ¥3,580 one way)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-2599"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "浅草駅",
+    "from_en": "Asakusa Station",
+    "min": 110,
+    "how_ja": "東武の特急スペーシアX（乗り換えなし、約1時間50分、全席指定）",
+    "how_en": "Tobu Spacia X limited express, no change (about 1 h 50 min; all reserved)",
+    "src": [
+     "https://www.tobu.co.jp/spaciax/guide/",
+     "https://ekitan.com/zh-tw/article/spacia-x"
+    ]
+   },
+   {
+    "from_ja": "東京駅（新幹線）",
+    "from_en": "Tokyo Station (bullet train)",
+    "min": 136,
+    "fare": 3590,
+    "how_ja": "東北新幹線で宇都宮、JR日光線に乗り換えて日光駅（約2時間16分・3,590円）",
+    "how_en": "Tohoku Shinkansen to Utsunomiya, then the JR Nikko Line to Nikko (about 2 h 16 min, ¥3,590)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-2751"
+    ]
+   }
+  ]
+ }
 }

@@ -76,7 +76,8 @@ const PROFILE = (() => {
     show(get());
     b.addEventListener("click", open);
     const slot = document.getElementById("pfslot");
-    if (slot) slot.replaceWith(b); else { const lang = bar.querySelector("details.lang"); bar.insertBefore(b, lang || null); }
+    if (!slot) return;   // 2026-12-30：ヘッダーの「旅の条件」はやめ、条件は宿探し（stay.html）で答える。枠（#pfslot）を置いたページだけに出す
+    slot.replaceWith(b);
     document.addEventListener("profilechange", e => show(e.detail));
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount); else mount();

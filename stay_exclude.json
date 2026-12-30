@@ -1,0 +1,4 @@
+{
+ "note": "宿探しの宿の候補（tools/fetch_poi.py --stays）から、手作業で確かめて外した OpenStreetMap の宿。キーは OSM の id（n=node, w=way, r=relation と番号）、値は理由と確かめた日。地図のデータそのものの誤りは OpenStreetMap で直すのが本筋だが、ここでは候補に出さないだけにする。",
+ "ids": {}
+}

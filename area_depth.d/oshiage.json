@@ -645,5 +645,227 @@
     "https://www.gotokyo.org/jp/spot/6/index.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "押上駅のすぐ上に東京スカイツリーと東京ソラマチがある街です。大手町から半蔵門線で15分・210円。京成線・都営浅草線で羽田・成田の両空港へ乗り換えなしで行けます。",
+ "hook_en": "Tokyo Skytree and Tokyo Solamachi stand right on top of Oshiage Station. Otemachi is 15 min and ¥210 away on the Hanzomon Line. Keisei and Toei Asakusa Line trains run to both Haneda and Narita with no change.",
+ "who_ja": "スカイツリーと水族館に行く子ども連れ。羽田・成田に乗り換えなしで出たい人、浅草へ1駅で行きたい人",
+ "who_en": "Families heading for Skytree and the aquarium; those wanting no-change trains to Haneda or Narita and Asakusa one stop away",
+ "only_here": [
+  {
+   "text_ja": "東京スカイツリーの350mの天望デッキと450mの天望回廊から関東平野を見渡す（晴れれば富士山）",
+   "text_en": "Look out over the Kanto Plain from Tokyo Skytree's 350 m Tembo Deck and 450 m Tembo Galleria (Mt Fuji on clear days)",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/6/index.html"
+   ]
+  },
+  {
+   "text_ja": "東京ソラマチの5・6階のすみだ水族館に寄る（2026年2月10日に料金改定）",
+   "text_en": "Visit Sumida Aquarium on floors 5–6 of Tokyo Solamachi (prices revised on 10 Feb 2026)",
+   "src": [
+    "https://www.sumida-aquarium.com/wp/wp-content/uploads/2025/12/251201.pdf"
+   ]
+  },
+  {
+   "text_ja": "銭湯の大黒湯の露天風呂からスカイツリーを見上げる（偶数日と奇数日で男女の階が入れ替わる）",
+   "text_en": "Gaze up at Skytree from the open-air bath at Daikokuyu sento (men's and women's floors swap on odd and even days)",
+   "src": [
+    "https://onsen.nifty.com/onsen-matome/210418357571/",
+    "https://news.allabout.co.jp/articles/o/112148/"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "大手町から（半蔵門線）",
+   "label_en": "From Otemachi (Hanzomon Line)",
+   "value_ja": "15分・210円",
+   "value_en": "15 min · ¥210",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1709/st-1752"
+   ]
+  },
+  {
+   "label_ja": "成田空港から（京成アクセス特急）",
+   "label_en": "From Narita (Keisei Access Express)",
+   "value_ja": "1,170円（ICは1,162円）",
+   "value_en": "¥1,170 (¥1,162 by IC card)",
+   "src": [
+    "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/express_fares.php"
+   ]
+  },
+  {
+   "label_ja": "スカイツリーの展望台",
+   "label_en": "Skytree observation decks",
+   "value_ja": "350m・450m",
+   "value_en": "350 m · 450 m",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/6/index.html"
+   ]
+  },
+  {
+   "label_ja": "スカイツリーの最終入場",
+   "label_en": "Skytree last entry",
+   "value_ja": "21:00",
+   "value_en": "21:00",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s06408/price.html"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "b3",
+   "name_ja": "駅のすぐ前（B3出口・ソラマチの向かい）",
+   "name_en": "Right by the station (exit B3, opposite Solamachi)",
+   "text_ja": "スカイツリーとソラマチの向かいで、空港への電車にもすぐ乗れる側です。",
+   "text_en": "Opposite Skytree and Solamachi, with the airport trains moments away.",
+   "exit_ja": "押上駅 B3出口（半蔵門線・京成線・都営浅草線）",
+   "exit_en": "Oshiage Station exit B3 (Hanzomon, Keisei, Toei Asakusa lines)",
+   "walk_ja": "B3出口から徒歩1分のホテルの例",
+   "walk_en": "e.g. hotels 1 min from exit B3",
+   "fits_ja": "大きな荷物で空港と行き来する人、子ども連れ",
+   "fits_en": "Big luggage and airport trips; families",
+   "avoid_ja": "夜遅くまで外で遊びたい場合（ソラマチが閉まると静かになります）",
+   "avoid_en": "Late nights out: it goes quiet when Solamachi closes",
+   "src": [
+    "https://www.jalan.net/yad368910/",
+    "https://aumo.jp/articles/39271"
+   ]
+  },
+  {
+   "id": "back",
+   "name_ja": "駅から少し離れた住宅街（台所つきの宿など）",
+   "name_en": "Quieter streets a little away from the station (apartment-style stays)",
+   "text_ja": "駅から10分ほど歩く代わりに、台所つきの部屋など長く泊まる人向けの宿がある側です。",
+   "text_en": "About 10 minutes' walk from the station, with apartment-style rooms (some with kitchens) for longer stays.",
+   "exit_ja": "押上駅・とうきょうスカイツリー駅",
+   "exit_en": "Oshiage / Tokyo Skytree stations",
+   "walk_ja": "押上駅・とうきょうスカイツリー駅から徒歩9分の宿の例",
+   "walk_en": "e.g. 9 min from Oshiage / Tokyo Skytree stations",
+   "fits_ja": "長く泊まり、自炊もしたい人",
+   "fits_en": "Longer stays with some self-catering",
+   "avoid_ja": "大きな荷物を毎日持って歩く場合",
+   "avoid_en": "Hauling big luggage around each day",
+   "src": [
+    "https://www.jalan.net/yad331063/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "keisei-nrt",
+   "name_ja": "京成線（成田空港〜押上）の運賃",
+   "name_en": "Keisei fare (Narita Airport – Oshiage)",
+   "text_ja": "空港第2ビル・成田空港から押上まで1,170円（ICは1,162円）。成田スカイアクセス線経由か京成本線経由かで運賃が違います。",
+   "text_en": "¥1,170 (¥1,162 by IC card) from Narita Airport / Airport Terminal 2 to Oshiage; the fare differs between the Narita Sky Access route and the Keisei Main Line.",
+   "yen": 1170,
+   "src": [
+    "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/express_fares.php"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "押上駅のコインロッカーの数と大きさは公式の案内で確かめられませんでした。改札の近くのロッカーは埋まっていることが多いので、荷物預かりのサービス（押上駅から徒歩約3分の預かり所の掲載など）も考えます。",
+   "text_en": "We couldn't confirm the number or sizes of coin lockers at Oshiage from official sources. Lockers near the gates are often full, so consider a luggage-storage service (one is listed about 3 min from the station).",
+   "src": [
+    "https://ecbonist.ecbo.io/?p=4334",
+    "https://italo.radicalstorage.com/ja/luggage-storage/tokyo/tokyo-sky-tree/he-wu-yu-kariya-shang-yi-sukaitsuri"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "スカイツリーは日付指定の前売り券が当日券より約400円安い掲載で、人気の時間は売り切れることがあります。450mの天望回廊だけの券はなく、天望デッキの券と組み合わせます。",
+   "text_en": "Date-specified advance Skytree tickets are listed as about ¥400 cheaper than same-day tickets, and popular slots can sell out. There is no Galleria-only ticket; it is added to a Tembo Deck ticket.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s06408/price.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "大黒湯は火曜休み。偶数日と奇数日で男女の階が入れ替わるので、入りたい風呂の日を確かめます。",
+   "text_en": "Daikokuyu closes on Tuesdays, and the men's and women's floors swap on odd and even days, so check which day has the bath you want.",
+   "src": [
+    "https://onsen.nifty.com/onsen-matome/210418357571/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "pWMRybjOFCw",
+    "title": "【アクセス】押上駅～東京スカイツリー 4F・正面エントランス（展望台入口）│東京スカイツリー/TOKYO SKYTREE【公式】",
+    "title_en": "Access: Oshiage Station to Tokyo Skytree's 4F main entrance (official)",
+    "channel": "",
+    "published": "",
+    "why_ja": "スカイツリーの公式の動画で、押上駅から展望台の入口までの道順が分かります。",
+    "why_en": "Skytree's official video of the way from Oshiage Station to the observation deck entrance.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "oefMrPOp9Zg",
+    "title": "4K Japan Walk 🇯🇵 Tokyo Oshiage - Discovering the hidden charm of Skytree’s base",
+    "title_en": "Tokyo Oshiage walk at the foot of Skytree (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "スカイツリーの足元の街並みが分かります。",
+    "why_en": "The streets at the foot of Skytree.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://www.gotokyo.org/jp/spot/6/index.html",
+    "title": "東京スカイツリー",
+    "site": "GO TOKYO（東京の観光公式サイト）",
+    "type": "media",
+    "why_ja": "東京都の観光公式サイトのスカイツリーの案内です。",
+    "why_en": "Tokyo's official tourism site on Skytree.",
+    "checked": "2026-12-30",
+    "title_en": "Tokyo Skytree"
+   }
+  ]
+ }
 }

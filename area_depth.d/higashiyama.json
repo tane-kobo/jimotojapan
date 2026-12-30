@@ -1325,5 +1325,206 @@
     "https://watabi.org/articles/katsura-rikyu-reservation-guide"
    ]
   }
- ]
+ ],
+ "hook_ja": "平安神宮・南禅寺・京都市京セラ美術館の集まる岡崎と、哲学の道から銀閣寺へ続く東山のふもとの地区です。繁華街から離れて静かで、祇園へも歩けます。京都駅からは地下鉄で東山駅まで約13〜15分・260円です。",
+ "hook_en": "Okazaki, home to Heian Shrine, Nanzen-ji and the Kyoto City KYOCERA Museum of Art, and the foot of the Higashiyama hills where the Philosopher's Path runs to Ginkaku-ji. It is quiet, away from the busy districts, yet Gion is walkable. Higashiyama Station is about 13–15 min and ¥260 from Kyoto Station by subway.",
+ "who_ja": "寺と庭を朝の静かな時間に歩きたい人。祇園まで歩いて行けて、夜は静かな場所に泊まりたい人",
+ "who_en": "Those wanting temples and gardens in the quiet morning, and a calm night base within walking distance of Gion",
+ "only_here": [
+  {
+   "text_ja": "南禅寺の境内の赤れんがの水路閣は、琵琶湖疏水の水を運ぶ水道橋で、今も水が流れています",
+   "text_en": "Nanzen-ji's red-brick Suirokaku is an aqueduct carrying Lake Biwa Canal water, and water still flows through it",
+   "src": [
+    "https://tabi-mag.jp/ky0431/"
+   ]
+  },
+  {
+   "text_ja": "哲学の道の中ほどから東へ坂を上ると法然院。茅葺きの山門と白砂壇があり、境内は無料です",
+   "text_en": "Midway along the Philosopher's Path, climb east to Honen-in, with a thatched gate and raked white-sand mounds; the grounds are free",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4240"
+   ]
+  },
+  {
+   "text_ja": "知恩院の三門は1621年に徳川秀忠が建てた、日本最大級の木造二重門です",
+   "text_en": "Chion-in's Sanmon, built by Tokugawa Hidetada in 1621, is among Japan's largest wooden two-storey gates",
+   "src": [
+    "https://tabi-mag.jp/ky0321/"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "京都駅から（地下鉄）",
+   "label_en": "From Kyoto Station (subway)",
+   "value_ja": "約13〜15分・260円",
+   "value_en": "about 13–15 min · ¥260",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5198/st-5874"
+   ]
+  },
+  {
+   "label_ja": "銀閣寺（高校生以上）",
+   "label_en": "Ginkaku-ji (age 16+)",
+   "value_ja": "1,000円（2026年4月から）",
+   "value_en": "¥1,000 (from Apr 2026)",
+   "src": [
+    "https://matcha-jp.com/jp/26616"
+   ]
+  },
+  {
+   "label_ja": "京都市京セラ美術館",
+   "label_en": "Kyoto City KYOCERA Museum",
+   "value_ja": "10:00〜18:00",
+   "value_en": "10:00–18:00",
+   "src": [
+    "https://kyotocity-kyocera.museum/en/"
+   ]
+  },
+  {
+   "label_ja": "平安神宮 神苑（3/15〜9/30）",
+   "label_en": "Heian Shrine garden (15 Mar–30 Sep)",
+   "value_ja": "8:30〜18:00",
+   "value_en": "8:30–18:00",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/common/001771849.pdf"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "okazaki",
+   "name_ja": "岡崎（平安神宮・南禅寺の側）",
+   "name_en": "Okazaki (Heian Shrine / Nanzen-ji side)",
+   "text_ja": "繁華街から離れて静かで、南禅寺・平安神宮・哲学の道を宿から歩いて回りやすい側です。",
+   "text_en": "Quiet and away from the busy districts, with Nanzen-ji, Heian Shrine and the Philosopher's Path easy to walk from your hotel.",
+   "exit_ja": "東山駅・蹴上駅（地下鉄東西線）",
+   "exit_en": "Higashiyama / Keage stations (Tozai Line)",
+   "walk_ja": "蹴上駅から徒歩14分・市バス岡崎神社前から徒歩1分の宿の例",
+   "walk_en": "e.g. 14 min from Keage, 1 min from the Okazaki-jinja-mae bus stop",
+   "fits_ja": "朝の静かな寺と庭を歩きたい人",
+   "fits_en": "Quiet morning temple and garden walks",
+   "avoid_ja": "夜遅くまで食事や買い物をしたい場合（店は早めに閉まります）",
+   "avoid_en": "Late dining and shopping: shops close early",
+   "src": [
+    "https://rurubu.jp/andmore/article/25258",
+    "https://www.jalan.net/yad307302/"
+   ]
+  },
+  {
+   "id": "higashiyama-st",
+   "name_ja": "東山駅・三条の側（祇園寄り）",
+   "name_en": "Higashiyama Station / Sanjo side (towards Gion)",
+   "text_ja": "地下鉄東西線の駅に近く、知恩院・祇園へ南へ歩ける側です。京都駅へは烏丸御池で乗り換えます。",
+   "text_en": "Near the Tozai Line, with Chion-in and Gion a walk south; change at Karasuma-Oike for Kyoto Station.",
+   "exit_ja": "東山駅（地下鉄東西線）",
+   "exit_en": "Higashiyama Station (Tozai Line)",
+   "walk_ja": "東山駅から徒歩10分で平安神宮の近くの美術館の例",
+   "walk_en": "e.g. 10 min from Higashiyama Station to a museum near Heian Shrine",
+   "fits_ja": "祇園の夕食と岡崎の寺の両方を歩きたい人",
+   "fits_en": "Gion dinners and Okazaki temples on foot",
+   "avoid_ja": "新幹線や関西空港への移動が多い場合（京都駅へは乗り換えが必要です）",
+   "avoid_en": "Frequent shinkansen or airport trips: a change to reach Kyoto Station",
+   "src": [
+    "https://aumo.jp/areas/452?page=9",
+    "https://ekitan.com/transit/fare/sf-5198/st-5874"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "kyoto1day",
+   "name_ja": "地下鉄・バス1日券（京都市交通局）",
+   "name_en": "Subway & Bus One-Day Pass (Kyoto City Transportation Bureau)",
+   "text_ja": "大人1,100円。京都市営地下鉄と市バスの全線、京都バス・京阪バス・JRバス（一部路線を除く）に1日乗れ、土日祝の観光特急バスにも乗れます。地下鉄だけの1日券は800円。",
+   "text_en": "¥1,100 (adult). Unlimited rides for the day on all Kyoto City subway and bus lines, plus Kyoto Bus, Keihan Bus and JR Bus (some routes excluded), including the weekend/holiday sightseeing express buses. A subway-only day pass costs ¥800.",
+   "yen": 1100,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12172/",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000329/329184/202412_kyoto_A4pamphlet_jpn_fix.pdf"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "京都駅へ戻る最終電車は、駅探の終電検索で出発前に確かめます。宿の周りの店は早めに閉まります。",
+   "text_en": "Check the last train back to Kyoto Station with a last-train search before you go out. Shops near the hotels close early.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-5198/st-5874",
+    "https://rurubu.jp/andmore/article/25258"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大きな荷物は京都駅で預けるか、京都駅・河原町の当日配送（宿へ届ける）を使います。",
+   "text_en": "Leave big bags at Kyoto Station, or use same-day delivery to your hotel from Kyoto Station or Kawaramachi.",
+   "src": [
+    "https://btimes.jp/kyoto/spot/3005/",
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/baggage-service-kyoto/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "京都市動物園・琵琶湖疏水記念館・修学院離宮は月曜休み。奥丹は木曜、グリル小宝は火・水曜、日の出うどんは日曜が休み。",
+   "text_en": "Kyoto City Zoo, the Lake Biwa Canal Museum and Shugakuin Imperial Villa close on Mondays; Okutan closes Thursdays, Grill Kodakara Tuesdays and Wednesdays, Hinode Udon Sundays.",
+   "src": [
+    "https://zoo.city.kyoto.lg.jp/zoo/uploads/image/shiryo4.pdf",
+    "https://rurubu.jp/andmore/spot/80026218"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "修学院離宮は事前申込制（無料）。当日の整理券は8:40から現地で配られ、数が限られます。",
+   "text_en": "Shugakuin Imperial Villa needs advance application (free); a limited number of same-day tickets are handed out on site from 8:40.",
+   "src": [
+    "https://watabi.org/articles/kyoto-reservation-required-spots-2027"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "3NG9WPGNQ1Y",
+    "title": "5月9日GW明けの京都散歩 南禅寺〜岡崎散策 KYOTOJAPAN",
+    "title_en": "Walk: Nanzen-ji to Okazaki after Golden Week (9 May)",
+    "channel": "",
+    "published": "",
+    "why_ja": "南禅寺・水路閣・インクライン・岡崎の位置関係が分かります。",
+    "why_en": "How Nanzen-ji, Suirokaku, the Incline and Okazaki connect.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "lG6VMV_RlnE",
+    "title": "[4K] Philosopher's Path (Tetsugaku No Michi) in KYOTO🐧 Nonstop Walking Tour / 哲学の道 京都 散歩",
+    "channel": "",
+    "published": "",
+    "why_ja": "哲学の道を銀閣寺の方まで通して歩く様子が分かります。",
+    "why_en": "The whole Philosopher's Path towards Ginkaku-ji.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

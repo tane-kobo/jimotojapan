@@ -3,7 +3,11 @@
  "tagline_en": "Hiroshima's shinkansen station — streetcars to the Peace Park, direct JR trains towards Miyajima",
  "intro_ja": "広島駅は、山陽新幹線が停まる広島の玄関口です。駅ビルにお好み焼きの店と土産物店が集まり、駅から路面電車で平和記念公園・原爆ドームへ約15〜20分、JRで宮島口へ約30分です。移動の多い旅の拠点に向いています。",
  "intro_en": "Hiroshima's gateway on the Sanyo Shinkansen. The station buildings are packed with okonomiyaki counters and souvenir shops; streetcars reach the Peace Memorial Park and A-Bomb Dome in 15–20 min, and JR trains reach Miyajimaguchi in about 30. A good base for a trip with a lot of travel.",
- "known_for": ["dining", "history", "business"],
+ "known_for": [
+  "dining",
+  "history",
+  "business"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -39,14 +43,18 @@
    "cost_ja": "公園は無料、資料館は大人 200円",
    "cost_en": "Park free; museum ¥200",
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "access_ja": "広島駅から路面電車で原爆ドーム前（約15〜20分）",
    "access_en": "Streetcar from Hiroshima Station to Genbaku-Domu-mae, 15–20 min",
    "commons_query": "Atomic Bomb Dome Hiroshima",
    "wikipedia_en": "Hiroshima Peace Memorial Park",
    "lat": 34.3955,
    "lon": 132.4536,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://hpmmuseum.jp/"
   },
   {
    "id": "miyajima",
@@ -65,14 +73,17 @@
    "pitfalls_en": [
     "A ¥100 visitor tax is charged per person for visiting the island"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "JR山陽線で宮島口（約30分）、フェリーで約10分",
    "access_en": "JR Sanyo Line to Miyajimaguchi (about 30 min), then a ferry of about 10 min",
    "commons_query": "Itsukushima Shrine torii",
    "wikipedia_en": "Itsukushima Shrine",
    "lat": 34.2959,
    "lon": 132.3198,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.itsukushimajinja.jp/"
   },
   {
    "id": "ekie",
@@ -83,12 +94,16 @@
    "desc_en": "Several Hiroshima-style okonomiyaki counters in the station's restaurant floors — handy before a train.",
    "mins": 45,
    "book": "no",
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "commons_query": "Hiroshima okonomiyaki",
    "wikipedia_en": "Okonomiyaki",
    "lat": 34.3976,
    "lon": 132.4757,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.ekie.jp/"
   }
  ],
  "eat_buy": [
@@ -120,10 +135,22 @@
   }
  ],
  "budget": {
-  "lunch": [900, 2000],
-  "dinner": [2000, 5000],
-  "drink": [500, 900],
-  "cafe": [450, 1000]
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2000,
+   5000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   450,
+   1000
+  ]
  },
  "access": {
   "airports": [
@@ -131,17 +158,56 @@
     "from_ja": "広島空港",
     "from_en": "Hiroshima Airport",
     "min": 50,
-    "how_ja": "空港リムジンバス",
-    "how_en": "Airport limousine bus"
+    "fare": 1500,
+    "how_ja": "空港リムジンバスで広島駅（約50分・1,500円）。道路の混み具合で遅れることがあります",
+    "how_en": "Airport limousine bus to Hiroshima Station (about 50 min, ¥1,500); traffic can delay it",
+    "src": [
+     "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001621/1028190/1006400.html"
+    ]
    }
   ],
   "walk_ja": "駅の中に飲食店と土産物店が集まります。繁華街（八丁堀）・平和記念公園へは路面電車が便利です。",
-  "walk_en": "Restaurants and shops are inside the station; take the streetcar to downtown Hatchobori and the Peace Park."
+  "walk_en": "Restaurants and shops are inside the station; take the streetcar to downtown Hatchobori and the Peace Park.",
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 85,
+    "fare": 10950,
+    "how_ja": "山陽新幹線のぞみで広島（約1時間21〜29分、指定席10,950円）",
+    "how_en": "Sanyo Shinkansen Nozomi to Hiroshima (reserved seat ¥10,950)",
+    "src": [
+     "https://ekitan.com/transit/shinkansen/section/sf-5429/st-6858/nozomi",
+     "https://ekitan.com/transit/article/shinkansen/section/sf-5429_st-6858"
+    ]
+   }
+  ]
  },
  "from_here": [
-  {"to_ja": "八丁堀・紙屋町", "to_en": "Hatchobori & Kamiyacho", "min": 10, "how_ja": "路面電車", "how_en": "Streetcar", "area": "hatchobori"},
-  {"to_ja": "宮島口", "to_en": "Miyajimaguchi", "min": 30, "how_ja": "JR山陽線（乗り換えなし）", "how_en": "JR Sanyo Line, no change", "area": "miyajima"},
-  {"to_ja": "尾道", "to_en": "Onomichi", "min": 60, "how_ja": "JR山陽線、または新幹線で福山・新尾道", "how_en": "JR Sanyo Line, or shinkansen via Fukuyama or Shin-Onomichi", "area": "onomichi"}
+  {
+   "to_ja": "八丁堀・紙屋町",
+   "to_en": "Hatchobori & Kamiyacho",
+   "min": 10,
+   "how_ja": "路面電車",
+   "how_en": "Streetcar",
+   "area": "hatchobori"
+  },
+  {
+   "to_ja": "宮島口",
+   "to_en": "Miyajimaguchi",
+   "min": 30,
+   "how_ja": "JR山陽線（乗り換えなし）",
+   "how_en": "JR Sanyo Line, no change",
+   "area": "miyajima"
+  },
+  {
+   "to_ja": "尾道",
+   "to_en": "Onomichi",
+   "min": 60,
+   "how_ja": "JR山陽線、または新幹線で福山・新尾道",
+   "how_en": "JR Sanyo Line, or shinkansen via Fukuyama or Shin-Onomichi",
+   "area": "onomichi"
+  }
  ],
  "local_take_ja": "地元の人は、宮島へは朝早く渡り、昼前の混雑の前に厳島神社を参拝します。お好み焼きは、それぞれ行きつけの店があります。",
  "local_take_en": "Locals cross to Miyajima early to visit the shrine before the late-morning crowds, and each has a favourite okonomiyaki counter.",

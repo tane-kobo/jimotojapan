@@ -81,3 +81,24 @@
   const m = location.pathname.match(/\/area\/([a-z0-9-]+)\.html$/);
   if (m) try { localStorage.setItem("jtt_last_area", JSON.stringify({ id: m[1], at: Date.now() })); } catch (e) {}
 })();
+// スマホ：下へ読み進める間は上のメニューと下のボタンを隠し、少し上に戻すとすぐ出す（html.hb-off。見た目は hotel-total.css）。
+// ページの中へのリンク（目次・#emg）で動いたときと、開いた直後は隠さない（移った先の見出しの上にメニューが残る）
+(() => {
+  const bar = document.querySelector("header.bar"); if (!bar) return;
+  const mq = matchMedia("(max-width:760px)"), H = document.documentElement, now = () => performance.now();
+  let y0 = scrollY, acc = 0, off = false, quiet = now() + 1000;
+  const set = v => { if (v !== off) { off = v; H.classList.toggle("hb-off", v); } };
+  const hush = ms => { quiet = now() + ms; set(false); acc = 0; };
+  addEventListener("load", () => { quiet = Math.max(quiet, now() + 700); });
+  addEventListener("hashchange", () => hush(900));
+  document.addEventListener("click", e => { if (e.target.closest('a[href^="#"]')) hush(1200); }, true);
+  bar.addEventListener("focusin", () => set(false));
+  addEventListener("scroll", () => {
+    const y = scrollY, d = y - y0; y0 = y;
+    if (!mq.matches || y < bar.offsetHeight + 40 || bar.querySelector("details[open],[aria-expanded=true]")) { acc = 0; set(false); return; }
+    if (now() < quiet) return;
+    acc = (d > 0) === (acc > 0) ? acc + d : d;
+    if (acc > 30) set(true); else if (acc < -10) set(false);
+  }, { passive: true });
+  mq.addEventListener?.("change", () => { if (!mq.matches) set(false); });
+})();

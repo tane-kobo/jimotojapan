@@ -3,7 +3,13 @@
  "tagline_en": "Covered arcades, Midosuji boutiques and youthful Amerikamura, 5 min from Dotonbori",
  "intro_ja": "心斎橋は、大阪で一番の買い物の街です。屋根付きの心斎橋筋商店街にドラッグストアと服の店が続き、並行する御堂筋には海外ブランドの店が並びます。西側のアメリカ村は古着と若者の文化の街で、南へ歩けばすぐ道頓堀です。",
  "intro_en": "Osaka's main shopping district. The covered Shinsaibashi-suji arcade is lined with drugstores and fashion, the parallel Midosuji avenue with international flagship stores, and Amerikamura to the west is the city's vintage-clothing and youth-culture quarter. Dotonbori is a short walk south.",
- "known_for": ["shopping", "street-food", "nightlife", "luxury", "dining"],
+ "known_for": [
+  "shopping",
+  "street-food",
+  "nightlife",
+  "luxury",
+  "dining"
+ ],
  "feel": {
   "price": 2,
   "pace": "very-busy",
@@ -37,12 +43,17 @@
    "desc_en": "A covered arcade running north–south from Nagahori-dori to Dotonbori: drugstores, fashion and lifestyle shops, dry on a rainy day.",
    "mins": 60,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Shinsaibashi-suji shopping arcade",
    "wikipedia_en": "Shinsaibashi",
    "lat": 34.6735,
    "lon": 135.5013,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.shinsaibashi.or.jp/"
   },
   {
    "id": "daimaru",
@@ -59,12 +70,17 @@
    "pitfalls_en": [
     "The Pokémon Café is by online reservation only; bookings open 31 days ahead at 18:00 Japan time and fill fast"
    ],
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Daimaru Shinsaibashi main building facade",
    "wikipedia_en": "Daimaru",
    "lat": 34.6727,
    "lon": 135.5012,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.daimaru.co.jp/shinsaibashi/"
   },
   {
    "id": "amemura",
@@ -79,7 +95,9 @@
    "when_ja": "午後〜夜",
    "when_en": "Afternoon to evening",
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Amerikamura Osaka",
    "wikipedia_en": "Amerikamura",
    "lat": 34.6719,
@@ -95,7 +113,9 @@
    "desc_en": "Osaka's grand boulevard, lined with ginkgo trees and the street-front stores of international luxury brands. The ginkgoes turn gold around late November.",
    "mins": 45,
    "book": "no",
-   "tags": ["stroller_ok"],
+   "tags": [
+    "stroller_ok"
+   ],
    "commons_query": "Midosuji Shinsaibashi ginkgo",
    "wikipedia_en": "Midōsuji",
    "lat": 34.6745,
@@ -111,7 +131,10 @@
    "desc_en": "Further west beyond Amerikamura, a calmer street of furniture stores, select shops and cafés.",
    "mins": 60,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Orange Street Horie Osaka",
    "wikipedia_en": "Horie, Osaka",
    "lat": 34.6727,
@@ -132,7 +155,9 @@
    "when_ja": "日没後",
    "when_en": "After dark",
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Dotonbori Glico sign night",
    "wikipedia_en": "Dōtonbori",
    "lat": 34.6687,
@@ -140,7 +165,13 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [4, 2, 1, 0, 5],
+ "half_day": [
+  4,
+  2,
+  1,
+  0,
+  5
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -178,26 +209,46 @@
   }
  ],
  "budget": {
-  "lunch": [900, 2000],
-  "dinner": [2500, 6000],
-  "drink": [500, 900],
-  "cafe": [500, 1300]
+  "lunch": [
+   900,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1300
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
-    "min": 50,
-    "how_ja": "南海でなんば、地下鉄御堂筋線に乗り換え（または歩いて約10分）",
-    "how_en": "Nankai to Namba, then the Midosuji Line one stop (or about 10 min on foot)"
+    "min": 56,
+    "fare": 1160,
+    "how_ja": "南海線でなんばへ、地下鉄御堂筋線に乗り換え（約56分・1,160円）。特急ラピートなら約49分・1,860円",
+    "how_en": "Nankai Line to Namba, then the Midosuji Line (about 56 min, ¥1,160); about 49 min and ¥1,860 with the Rapi:t limited express",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5130/st-5436"
+    ]
    },
    {
     "from_ja": "伊丹空港",
     "from_en": "Itami Airport",
-    "min": 35,
-    "how_ja": "空港リムジンバスでなんば、地下鉄に乗り換え",
-    "how_en": "Limousine bus to Namba, then the subway"
+    "min": 47,
+    "fare": 680,
+    "how_ja": "大阪モノレールで蛍池へ、阪急で梅田を経て地下鉄へ（約47分・680円）。空港リムジンバスもあります",
+    "how_en": "Osaka Monorail to Hotarugaike, Hankyu to Umeda, then the subway (about 47 min, ¥680); airport limousine buses also run",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5009/st-5436"
+    ]
    }
   ],
   "terminal": [
@@ -205,18 +256,50 @@
     "from_ja": "新大阪駅（新幹線）",
     "from_en": "Shin-Osaka (bullet train)",
     "min": 13,
-    "how_ja": "地下鉄御堂筋線（乗り換えなし）",
-    "how_en": "Midosuji Line, no change"
+    "fare": 240,
+    "how_ja": "地下鉄御堂筋線（乗り換えなし、約13分・240円）",
+    "how_en": "Midosuji Line, no change (about 13 min, ¥240)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5429/st-5436"
+    ]
    }
   ],
   "walk_ja": "心斎橋筋・大丸・御堂筋は駅の上、アメリカ村は西へ約5分、道頓堀は南へ約5分、堀江は約10分です。",
   "walk_en": "The arcade, Daimaru and Midosuji are right above the station; Amerikamura is about 5 min west, Dotonbori about 5 min south and Horie about 10 min."
  },
  "from_here": [
-  {"to_ja": "なんば", "to_en": "Namba", "min": 2, "how_ja": "地下鉄御堂筋線で1駅、または歩いて約10分", "how_en": "One stop on the Midosuji Line, or about 10 min on foot", "area": "namba"},
-  {"to_ja": "梅田（大阪駅）", "to_en": "Umeda (Osaka Station)", "min": 7, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "umeda"},
-  {"to_ja": "大阪城", "to_en": "Osaka Castle", "min": 15, "how_ja": "地下鉄長堀鶴見緑地線で森ノ宮・大阪ビジネスパーク方面", "how_en": "Nagahori Tsurumi-ryokuchi Line towards Morinomiya", "area": "kyobashi"},
-  {"to_ja": "天王寺", "to_en": "Tennoji", "min": 8, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "tennoji"}
+  {
+   "to_ja": "なんば",
+   "to_en": "Namba",
+   "min": 2,
+   "how_ja": "地下鉄御堂筋線で1駅、または歩いて約10分",
+   "how_en": "One stop on the Midosuji Line, or about 10 min on foot",
+   "area": "namba"
+  },
+  {
+   "to_ja": "梅田（大阪駅）",
+   "to_en": "Umeda (Osaka Station)",
+   "min": 7,
+   "how_ja": "地下鉄御堂筋線",
+   "how_en": "Midosuji Line",
+   "area": "umeda"
+  },
+  {
+   "to_ja": "大阪城",
+   "to_en": "Osaka Castle",
+   "min": 15,
+   "how_ja": "地下鉄長堀鶴見緑地線で森ノ宮・大阪ビジネスパーク方面",
+   "how_en": "Nagahori Tsurumi-ryokuchi Line towards Morinomiya",
+   "area": "kyobashi"
+  },
+  {
+   "to_ja": "天王寺",
+   "to_en": "Tennoji",
+   "min": 8,
+   "how_ja": "地下鉄御堂筋線",
+   "how_en": "Midosuji Line",
+   "area": "tennoji"
+  }
  ],
  "local_take_ja": "地元の人は、混む心斎橋筋より、アメリカ村や堀江の裏通りの店を回ります。御堂筋のイチョウが色づく11月下旬は、並木道を歩くのが楽しみです。",
  "local_take_en": "Locals skip the crowded arcade for the back streets of Amerikamura and Horie, and look forward to walking Midosuji when the ginkgoes turn gold in late November.",

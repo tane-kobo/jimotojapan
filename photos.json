@@ -1954,6 +1954,24 @@
     "license": "CC BY-SA 3.0",
     "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "title": "File:Koutoudai Park3.jpg"
+   },
+   {
+    "for": "area",
+    "title": "File:Site of Shimizumon Gate, Sendai Castle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Site_of_Shimizumon_Gate,_Sendai_Castle.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/0/01/Site_of_Shimizumon_Gate%2C_Sendai_Castle.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Site_of_Shimizumon_Gate%2C_Sendai_Castle.jpg/960px-Site_of_Shimizumon_Gate%2C_Sendai_Castle.jpg",
+    "w": 6000,
+    "h": 4000,
+    "author": "掬茶",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "commons_tier": "-",
+    "desc": "日本語: 仙台城清水門跡",
+    "found": "2026-12-30",
+    "approved": false,
+    "reviewed": null,
+    "subject_ok": null
    }
   ],
   "matsushima": [
@@ -4064,7 +4082,26 @@
     "subject_ok": null
    }
   ],
-  "biei": [],
+  "biei": [
+   {
+    "for": "area",
+    "title": "File:新栄の丘展望公園（The Hill of Shinei Outlook park） - panoramio.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E6%A0%84%E3%81%AE%E4%B8%98%E5%B1%95%E6%9C%9B%E5%85%AC%E5%9C%92%EF%BC%88The_Hill_of_Shinei_Outlook_park%EF%BC%89_-_panoramio.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/%E6%96%B0%E6%A0%84%E3%81%AE%E4%B8%98%E5%B1%95%E6%9C%9B%E5%85%AC%E5%9C%92%EF%BC%88The_Hill_of_Shinei_Outlook_park%EF%BC%89_-_panoramio.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/%E6%96%B0%E6%A0%84%E3%81%AE%E4%B8%98%E5%B1%95%E6%9C%9B%E5%85%AC%E5%9C%92%EF%BC%88The_Hill_of_Shinei_Outlook_park%EF%BC%89_-_panoramio.jpg/960px-%E6%96%B0%E6%A0%84%E3%81%AE%E4%B8%98%E5%B1%95%E6%9C%9B%E5%85%AC%E5%9C%92%EF%BC%88The_Hill_of_Shinei_Outlook_park%EF%BC%89_-_panoramio.jpg",
+    "w": 3024,
+    "h": 2016,
+    "author": "t-konno",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "commons_tier": "-",
+    "desc": "新栄の丘展望公園（The Hill of Shinei Outlook park）",
+    "found": "2026-12-30",
+    "approved": false,
+    "reviewed": null,
+    "subject_ok": null
+   }
+  ],
   "iwaki": [],
   "ikebukuro": [
    {
@@ -5965,7 +6002,10 @@
    }
   ],
   "gujo": [],
-  "shizuoka": []
+  "shizuoka": [],
+  "hamamatsu": [],
+  "atami": [],
+  "ito": []
  },
  "cities": {
   "tokyo": [

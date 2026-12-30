@@ -810,7 +810,8 @@
     "published": "",
     "why_ja": "新幹線の改札内からJR各線への乗り換えを地図つきで案内しています。",
     "why_en": "A mapped guide from the shinkansen concourse to the JR lines.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shinagawa Station: shinkansen gates and JR transfers, with map (4K)"
    },
    {
     "id": "Ksg40GrZ4kc",
@@ -819,7 +820,8 @@
     "published": "",
     "why_ja": "京急線の改札から高輪口への道順が分かります。",
     "why_en": "The route from the Keikyu gates to the Takanawa exit.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Shinagawa Station: detailed route from the Keikyu gates to the Takanawa exit"
    }
   ],
   "articles": []

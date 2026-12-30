@@ -3,7 +3,13 @@
  "tagline_en": "Hakata Station, 5 min from the airport — tonkotsu ramen, food stalls and old temples",
  "intro_ja": "博多は、九州の玄関口・博多駅を中心とした福岡の東側の地区です。福岡空港から地下鉄でわずか約5分で、新幹線も発着します。駅の西の那珂川沿いの中洲には夜になると屋台が並び、駅との間に櫛田神社や日本最初の禅寺・聖福寺など、古い商人の町の寺社が残ります。",
  "intro_en": "The eastern half of central Fukuoka, centred on Hakata Station, Kyushu's main rail gateway — just 5 min by subway from Fukuoka Airport, with shinkansen services too. After dark food stalls line the Naka River at Nakasu, west of the station, and in between stand the shrines and temples of the old merchant town, including Kushida Shrine and Shofuku-ji, Japan's first Zen temple.",
- "known_for": ["dining", "street-food", "nightlife", "temples-shrines", "shopping"],
+ "known_for": [
+  "dining",
+  "street-food",
+  "nightlife",
+  "temples-shrines",
+  "shopping"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -49,7 +55,9 @@
     "Stalls may not open in rain or strong wind, or on their own days off",
     "Some stalls are cash-only"
    ],
-   "tags": ["night"],
+   "tags": [
+    "night"
+   ],
    "commons_query": "Nakasu yatai Fukuoka night",
    "wikipedia_en": "Yatai (food cart)",
    "lat": 33.5918,
@@ -68,12 +76,16 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Kushida Shrine Hakata Yamakasa float",
    "wikipedia_en": "Kushida Shrine",
    "lat": 33.5931,
    "lon": 130.4106,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.city.fukuoka.lg.jp/hakataku/t-shinko/luw/kushida.html"
   },
   {
    "id": "canalcity",
@@ -84,12 +96,17 @@
    "desc_en": "A large mall built around an artificial canal, with regular fountain shows and Ramen Stadium, a floor of ramen shops from around Japan.",
    "mins": 90,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Canal City Hakata",
    "wikipedia_en": "Canal City Hakata",
    "lat": 33.5897,
    "lon": 130.4108,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://canalcity.co.jp/"
   },
   {
    "id": "shofukuji",
@@ -102,7 +119,9 @@
    "cost_ja": "境内は無料",
    "cost_en": "Grounds free",
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Shofukuji Fukuoka",
    "wikipedia_en": "Shōfuku-ji (Fukuoka)",
    "lat": 33.5965,
@@ -118,7 +137,11 @@
    "desc_en": "An old covered arcade running north from Kushida Shrine, with Hakata craft shops and traditional sweet makers.",
    "mins": 30,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Kawabata shopping arcade Fukuoka",
    "wikipedia_en": "Hakata-ku, Fukuoka",
    "lat": 33.5945,
@@ -126,7 +149,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [3, 1, 4, 0],
+ "half_day": [
+  3,
+  1,
+  4,
+  0
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -166,10 +194,22 @@
   }
  ],
  "budget": {
-  "lunch": [800, 2000],
-  "dinner": [2500, 6000],
-  "drink": [500, 900],
-  "cafe": [450, 1100]
+  "lunch": [
+   800,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   450,
+   1100
+  ]
  },
  "access": {
   "airports": [
@@ -177,18 +217,64 @@
     "from_ja": "福岡空港",
     "from_en": "Fukuoka Airport",
     "min": 5,
-    "how_ja": "地下鉄空港線（国内線ターミナルから。国際線ターミナルからは連絡バスかバス）",
-    "how_en": "Subway Airport Line (from the domestic terminal; from the international terminal take the shuttle or a bus)"
+    "fare": 260,
+    "how_ja": "地下鉄空港線（国内線ターミナルから乗り換えなし、約5分・260円。国際線ターミナルからは連絡バスかバス）",
+    "how_en": "Subway Airport Line (no change from the domestic terminal, about 5 min, ¥260; from the international terminal take the shuttle or a bus)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-8026/st-7930"
+    ]
    }
   ],
   "walk_ja": "櫛田神社・キャナルシティ・川端商店街は博多駅から歩いて10〜15分、中洲の屋台へは約15分です。",
-  "walk_en": "Kushida Shrine, Canal City and the Kawabata arcade are 10–15 min on foot from Hakata Station, and the Nakasu stalls about 15 min."
+  "walk_en": "Kushida Shrine, Canal City and the Kawabata arcade are 10–15 min on foot from Hakata Station, and the Nakasu stalls about 15 min.",
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 150,
+    "fare": 14750,
+    "how_ja": "山陽新幹線のぞみで博多（約2時間28〜31分、自由席14,750円）",
+    "how_en": "Sanyo Shinkansen Nozomi to Hakata (about 2 h 28–31 min; unreserved ¥14,750)",
+    "src": [
+     "https://ekitan.com/transit/shinkansen/section/sf-5429/st-7930/nozomi",
+     "https://ekitan.com/transit/fare/sf-5429/st-7930"
+    ]
+   }
+  ]
  },
  "from_here": [
-  {"to_ja": "天神", "to_en": "Tenjin", "min": 5, "how_ja": "地下鉄空港線", "how_en": "Subway Airport Line", "area": "tenjin"},
-  {"to_ja": "太宰府", "to_en": "Dazaifu", "min": 40, "how_ja": "西鉄バス「旅人」（博多バスターミナルから）", "how_en": "Nishitetsu 'Tabito' bus from Hakata Bus Terminal", "area": "dazaifu"},
-  {"to_ja": "小倉", "to_en": "Kokura", "min": 15, "how_ja": "新幹線", "how_en": "Shinkansen", "area": "kokura"},
-  {"to_ja": "長崎", "to_en": "Nagasaki", "min": 90, "how_ja": "JR特急リレーかもめで武雄温泉、西九州新幹線に乗り換え", "how_en": "JR Relay Kamome to Takeo-Onsen, then the Nishi-Kyushu Shinkansen", "area": "nagasaki"}
+  {
+   "to_ja": "天神",
+   "to_en": "Tenjin",
+   "min": 5,
+   "how_ja": "地下鉄空港線",
+   "how_en": "Subway Airport Line",
+   "area": "tenjin"
+  },
+  {
+   "to_ja": "太宰府",
+   "to_en": "Dazaifu",
+   "min": 40,
+   "how_ja": "西鉄バス「旅人」（博多バスターミナルから）",
+   "how_en": "Nishitetsu 'Tabito' bus from Hakata Bus Terminal",
+   "area": "dazaifu"
+  },
+  {
+   "to_ja": "小倉",
+   "to_en": "Kokura",
+   "min": 15,
+   "how_ja": "新幹線",
+   "how_en": "Shinkansen",
+   "area": "kokura"
+  },
+  {
+   "to_ja": "長崎",
+   "to_en": "Nagasaki",
+   "min": 90,
+   "how_ja": "JR特急リレーかもめで武雄温泉、西九州新幹線に乗り換え",
+   "how_en": "JR Relay Kamome to Takeo-Onsen, then the Nishi-Kyushu Shinkansen",
+   "area": "nagasaki"
+  }
  ],
  "local_take_ja": "地元の人は、観光客の多い中洲の屋台より、少し離れた屋台や、昔からのラーメン店に行きます。飲んだ後はラーメンで締めるのが博多の定番です。",
  "local_take_en": "Locals often pass on the busiest Nakasu stalls for quieter ones or long-standing ramen shops, and a night out traditionally ends with a bowl of ramen.",

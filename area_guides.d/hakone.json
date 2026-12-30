@@ -3,7 +3,12 @@
  "tagline_en": "Hot-spring inns, Lake Ashi and Owakudani's volcanic vents — a mountain loop by train, cable car, ropeway and boat",
  "intro_ja": "箱根は、東京から約1時間半の山の温泉地です。玄関口の箱根湯本から、登山電車・ケーブルカー・ロープウェイ・芦ノ湖の遊覧船を乗り継いで一周でき、途中に美術館、噴煙の上がる大涌谷、湖畔の箱根神社があります。晴れた日は富士山が見えます。",
  "intro_en": "A mountain hot-spring resort about 90 min from Tokyo. From the gateway town of Hakone-Yumoto, a loop by mountain railway, cable car, ropeway and Lake Ashi sightseeing boat passes art museums, the steaming volcanic valley of Owakudani and Hakone Shrine on the lakeshore. Mt Fuji appears on clear days.",
- "known_for": ["onsen", "nature", "views", "museums"],
+ "known_for": [
+  "onsen",
+  "nature",
+  "views",
+  "museums"
+ ],
  "feel": {
   "price": 3,
   "pace": "lively",
@@ -45,14 +50,17 @@
     "Volcanic gas levels or strong winds can suspend the ropeway or close the area",
     "Visitors with asthma or heart conditions should be cautious of the volcanic gas"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "箱根ロープウェイの大涌谷駅",
    "access_en": "Owakudani Station on the Hakone Ropeway",
    "commons_query": "Owakudani Hakone",
    "wikipedia_en": "Ōwakudani",
    "lat": 35.2436,
    "lon": 139.0198,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.hakonenavi.jp/hakone-ropeway/"
   },
   {
    "id": "lakeashi",
@@ -63,14 +71,18 @@
    "desc_en": "Pirate-ship-styled cruise boats cross Lake Ashi, with Mt Fuji rising beyond the water on clear days.",
    "mins": 40,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "access_ja": "桃源台港（ロープウェイの終点）・箱根町港・元箱根港",
    "access_en": "Togendai port (end of the ropeway), Hakone-machi or Moto-Hakone ports",
    "commons_query": "Lake Ashi pirate ship Mount Fuji",
    "wikipedia_en": "Lake Ashi",
    "lat": 35.205,
    "lon": 139.025,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.hakonenavi.jp/hakone-kankosen/"
   },
   {
    "id": "hakonejinja",
@@ -92,7 +104,9 @@
    "pitfalls_en": [
     "The queue to photograph the lakeside torii gets long by midday"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "元箱根港から歩いて約10分",
    "access_en": "About 10 min on foot from Moto-Hakone port",
    "commons_query": "Hakone Shrine Peace Torii",
@@ -110,14 +124,18 @@
    "desc_en": "Modern and contemporary sculpture set across landscaped hillside lawns, with a Picasso pavilion and a foot bath.",
    "mins": 120,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "access_ja": "箱根登山電車の彫刻の森駅から歩いて約2分",
    "access_en": "About 2 min on foot from Chokoku-no-Mori Station (Hakone Tozan Railway)",
    "commons_query": "Hakone Open-Air Museum",
    "wikipedia_en": "Hakone Open-Air Museum",
    "lat": 35.2446,
    "lon": 139.051,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.hakone-oam.or.jp/"
   },
   {
    "id": "yumoto",
@@ -134,7 +152,10 @@
    "pitfalls_en": [
     "Many baths refuse guests with tattoos"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "commons_query": "Hakone Yumoto onsen town",
    "wikipedia_en": "Hakone-Yumoto Station",
    "lat": 35.2328,
@@ -169,10 +190,22 @@
   }
  ],
  "budget": {
-  "lunch": [1200, 3000],
-  "dinner": [3000, 8000],
-  "drink": [600, 1000],
-  "cafe": [700, 1500]
+  "lunch": [
+   1200,
+   3000
+  ],
+  "dinner": [
+   3000,
+   8000
+  ],
+  "drink": [
+   600,
+   1000
+  ],
+  "cafe": [
+   700,
+   1500
+  ]
  },
  "access": {
   "terminal": [
@@ -180,8 +213,12 @@
     "from_ja": "新宿駅",
     "from_en": "Shinjuku Station",
     "min": 85,
-    "how_ja": "小田急 特急ロマンスカー（全席指定、乗り換えなし）",
-    "how_en": "Odakyu Romancecar limited express (reserved seats, no change)"
+    "fare": 2470,
+    "how_ja": "小田急 特急ロマンスカー（全席指定、乗り換えなし、約1時間25分・2,470円）",
+    "how_en": "Odakyu Romancecar limited express (reserved seats, no change, about 1 h 25 min, ¥2,470)",
+    "src": [
+     "https://skyticket.jp/guide/518898/"
+    ]
    },
    {
     "from_ja": "小田原駅（新幹線）",
@@ -192,12 +229,45 @@
    }
   ],
   "walk_ja": "箱根の中は、登山電車・ケーブルカー・ロープウェイ・船・バスを乗り継いで回ります。湯本から芦ノ湖まで一周すると半日以上かかります。",
-  "walk_en": "Getting around means linking the mountain railway, cable car, ropeway, boats and buses. The full loop from Yumoto to Lake Ashi takes at least half a day."
+  "walk_en": "Getting around means linking the mountain railway, cable car, ropeway, boats and buses. The full loop from Yumoto to Lake Ashi takes at least half a day.",
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 150,
+    "how_ja": "高速バスで約2時間30分。電車なら京急で品川へ出て東海道新幹線で小田原、箱根登山電車に乗り換え",
+    "how_en": "Highway bus, about 2 h 30 min; by train, Keikyu to Shinagawa, the Tokaido Shinkansen to Odawara, then the Hakone Tozan Railway",
+    "src": [
+     "https://www.gotokyo.org/jp/destinations/beyond-tokyo/hakone.html"
+    ]
+   }
+  ]
  },
  "from_here": [
-  {"to_ja": "小田原", "to_en": "Odawara", "min": 15, "how_ja": "箱根登山線", "how_en": "Hakone Tozan Line", "area": "odawara"},
-  {"to_ja": "新宿", "to_en": "Shinjuku", "min": 85, "how_ja": "小田急 特急ロマンスカー", "how_en": "Odakyu Romancecar", "area": "shinjuku"},
-  {"to_ja": "鎌倉", "to_en": "Kamakura", "min": 90, "how_ja": "小田原・藤沢経由（JR・小田急・江ノ電）", "how_en": "Via Odawara and Fujisawa (JR, Odakyu, Enoden)", "area": "kamakura"}
+  {
+   "to_ja": "小田原",
+   "to_en": "Odawara",
+   "min": 15,
+   "how_ja": "箱根登山線",
+   "how_en": "Hakone Tozan Line",
+   "area": "odawara"
+  },
+  {
+   "to_ja": "新宿",
+   "to_en": "Shinjuku",
+   "min": 85,
+   "how_ja": "小田急 特急ロマンスカー",
+   "how_en": "Odakyu Romancecar",
+   "area": "shinjuku"
+  },
+  {
+   "to_ja": "鎌倉",
+   "to_en": "Kamakura",
+   "min": 90,
+   "how_ja": "小田原・藤沢経由（JR・小田急・江ノ電）",
+   "how_en": "Via Odawara and Fujisawa (JR, Odakyu, Enoden)",
+   "area": "kamakura"
+  }
  ],
  "local_take_ja": "箱根に慣れた人は、混む週末を避けて平日に泊まり、大涌谷やロープウェイは朝のうちに回ります。荷物は箱根湯本駅や宿への配送サービスに預け、身軽に一周します。",
  "local_take_en": "Regulars stay midweek to avoid weekend crowds and do Owakudani and the ropeway early. They send luggage ahead from Hakone-Yumoto to the inn and do the loop travelling light.",

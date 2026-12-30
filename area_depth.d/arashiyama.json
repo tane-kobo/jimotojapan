@@ -1331,5 +1331,219 @@
     "https://www.city.kameoka.kyoto.jp/site/english/2284.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "渡月橋・天龍寺・竹林の小径が歩ける範囲に並ぶ、京都の西の山と川の地区です。夕方以降は閉まる店が多く、泊まると人の少ない朝と夜に歩けます。京都駅からはJR嵯峨野線で嵯峨嵐山駅まで約16〜17分・240円です。",
+ "hook_en": "Kyoto's western hills and river, with Togetsukyo Bridge, Tenryu-ji and the Bamboo Grove within walking distance. Many shops close by evening, so staying lets you walk in the quiet early morning and evening. Saga-Arashiyama is about 16–17 min and ¥240 from Kyoto Station on the JR Sagano Line.",
+ "who_ja": "竹林や渡月橋を、人の少ない朝と夜に歩きたい人。温泉のある旅館で静かに過ごしたい人",
+ "who_en": "Those wanting the Bamboo Grove and Togetsukyo in the quiet morning and evening, and a calm ryokan with a hot spring",
+ "only_here": [
+  {
+   "text_ja": "天龍寺の曹源池庭園（8:30〜17:00、高校生以上500円）は、夢窓国師が作った当時の面影を残す庭です。竹林の小径は嵐電嵐山駅から徒歩10分",
+   "text_en": "Tenryu-ji's Sogenchi garden (8:30–17:00, ¥500 for age 16+) keeps the look of Muso Soseki's original design; the Bamboo Grove path is 10 min on foot from Randen Arashiyama",
+   "src": [
+    "https://www.tenryuji.com/visit/",
+    "https://fun-japan.jp/jp/articles/10453",
+    "https://ja.kyoto.travel/tourism/single01.php?tourism_id=2683"
+   ]
+  },
+  {
+   "text_ja": "嵐山モンキーパークいわたやまで、約120頭のニホンザルを見る（入口から約20分の山登り）",
+   "text_en": "See about 120 Japanese macaques at Arashiyama Monkey Park Iwatayama (about a 20-minute climb from the entrance)",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R2-01466.html",
+    "https://www.city.kyoto.lg.jp/nisikyo/cmsfiles/contents/0000280/280184/03_ArashiyamaMokeyParkIwatayama.pdf"
+   ]
+  },
+  {
+   "text_ja": "嵐山温泉の宿で、渡月橋の夕景のあとに温泉に入る（貸切風呂が無料の宿もあります）",
+   "text_en": "Soak in an Arashiyama hot-spring inn after seeing Togetsukyo at dusk (some inns offer free private baths)",
+   "src": [
+    "https://my-best.com/18792"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "京都駅から（JR嵯峨野線）",
+   "label_en": "From Kyoto Station (JR Sagano Line)",
+   "value_ja": "約16〜17分・240円",
+   "value_en": "about 16–17 min · ¥240",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5198/st-5320"
+   ]
+  },
+  {
+   "label_ja": "関西空港から（はるか）",
+   "label_en": "From Kansai Airport (Haruka)",
+   "value_ja": "約1時間37〜45分・3,300円",
+   "value_en": "about 1 h 37–45 min · ¥3,300",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5130/st-5320"
+   ]
+  },
+  {
+   "label_ja": "天龍寺 庭園（高校生以上）",
+   "label_en": "Tenryu-ji garden (age 16+)",
+   "value_ja": "500円・8:30〜17:00",
+   "value_en": "¥500 · 8:30–17:00",
+   "src": [
+    "https://www.tenryuji.com/visit/"
+   ]
+  },
+  {
+   "label_ja": "嵐電（1回）",
+   "label_en": "Randen (single ride)",
+   "value_ja": "大人250円均一",
+   "value_en": "¥250 flat",
+   "src": [
+    "https://www.veltra.com/jp/japan/kyoto/a/171764"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "togetsukyo",
+   "name_ja": "渡月橋・嵐電嵐山駅の周り",
+   "name_en": "Around Togetsukyo / Randen Arashiyama",
+   "text_ja": "渡月橋の夕景や、嵐電嵐山駅のキモノ・フォレストのライトアップまで歩ける側で、嵐山温泉の宿が多くあります。",
+   "text_en": "Within walking distance of Togetsukyo at dusk and the lit-up Kimono Forest at Randen Arashiyama, with many Arashiyama hot-spring inns.",
+   "exit_ja": "嵐電嵐山駅・阪急嵐山駅（川の南）",
+   "exit_en": "Randen Arashiyama, Hankyu Arashiyama (south of the river)",
+   "walk_ja": "嵐電嵐山駅から徒歩5分・阪急嵐山駅から徒歩15分の宿の例",
+   "walk_en": "e.g. 5 min from Randen Arashiyama, 15 min from Hankyu Arashiyama",
+   "fits_ja": "朝と夜の渡月橋・竹林を歩きたい人、温泉の宿に泊まりたい人",
+   "fits_en": "Morning and evening walks, and hot-spring inns",
+   "avoid_ja": "夜に食べ歩き・飲み歩きをしたい場合（夕方以降は閉まる店が多いです）",
+   "avoid_en": "Evening food and drink: many shops close by evening",
+   "src": [
+    "https://my-best.com/18792"
+   ]
+  },
+  {
+   "id": "saga",
+   "name_ja": "JR嵯峨嵐山駅・嵯峨野の側（北）",
+   "name_en": "JR Saga-Arashiyama / Sagano side (north)",
+   "text_ja": "JRで京都駅へ乗り換えなしで出られる側で、嵯峨野寄りは静かです。JR嵯峨嵐山駅から渡月橋の方の宿へは徒歩15分ほどかかることが多いです。",
+   "text_en": "The side with a no-change JR ride to Kyoto Station; quieter towards Sagano. Inns near Togetsukyo are often about 15 min on foot from JR Saga-Arashiyama.",
+   "exit_ja": "JR嵯峨嵐山駅",
+   "exit_en": "JR Saga-Arashiyama",
+   "walk_ja": "JR嵯峨嵐山駅から徒歩15分ほどの宿が多い",
+   "walk_en": "many inns about 15 min from JR Saga-Arashiyama",
+   "fits_ja": "京都駅や京都の中心へJRで出る人",
+   "fits_en": "JR trips to Kyoto Station and the centre",
+   "avoid_ja": "夜遅くに着く場合（駅から歩く距離を確かめます）",
+   "avoid_en": "Late arrivals: check the walk from the station",
+   "src": [
+    "https://my-best.com/18792",
+    "https://ekitan.com/transit/fare/sf-5198/st-5320"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "kyoto1day",
+   "name_ja": "地下鉄・バス1日券（京都市交通局）",
+   "name_en": "Subway & Bus One-Day Pass (Kyoto City Transportation Bureau)",
+   "text_ja": "大人1,100円。京都市営地下鉄と市バスの全線、京都バス・京阪バス・JRバス（一部路線を除く）に1日乗れ、土日祝の観光特急バスにも乗れます。地下鉄だけの1日券は800円。",
+   "text_en": "¥1,100 (adult). Unlimited rides for the day on all Kyoto City subway and bus lines, plus Kyoto Bus, Keihan Bus and JR Bus (some routes excluded), including the weekend/holiday sightseeing express buses. A subway-only day pass costs ¥800.",
+   "yen": 1100,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12172/",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000329/329184/202412_kyoto_A4pamphlet_jpn_fix.pdf"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "京都駅へ戻るJRの最終は、出発前に終電検索で確かめます。夕方以降は閉まる店が多くあります。",
+   "text_en": "Check the last JR train back to Kyoto Station with a last-train search; many shops close by evening.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-5198/st-5320",
+    "https://my-best.com/18792"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大きな荷物は京都駅で預けるか、京都駅の当日配送（宿へ届ける）を使うと、嵐山を手ぶらで歩けます。",
+   "text_en": "Leave big bags at Kyoto Station, or use same-day hotel delivery from Kyoto Station, and walk Arashiyama hands-free.",
+   "src": [
+    "https://btimes.jp/kyoto/spot/3005/",
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/baggage-service-kyoto/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "嵯峨野トロッコ列車は2026年12月29日で今の車両が引退し、2027年3月1日の新車両まで走りません。宝厳院の庭は春と秋だけ公開です。",
+   "text_en": "The Sagano Romantic Train's current cars retired on 29 Dec 2026; no service until the new train from 1 Mar 2027. Hogon-in's garden opens only in spring and autumn.",
+   "src": [
+    "https://www.westjr.co.jp/press/article/2026/11/25/items/261125_00_press_saganotorokko_lastrun.pdf",
+    "https://allabout.co.jp/gm/gc/479469/"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "西芳寺（苔寺）は事前申込だけで、当日行っても入れません。",
+   "text_en": "Saiho-ji (Moss Temple) is by advance application only; you can't enter on the day.",
+   "src": [
+    "https://www.mlit.go.jp/tagengo-db/R1-00443.html"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "紅葉は例年11月中旬〜12月上旬が見頃で、11月下旬が特に混みます。2026年は10月31日〜11月29日の土日祝の10:00〜17:00に、嵯峨・嵐山の周りで臨時の交通規制がありました。",
+   "text_en": "Autumn leaves usually peak mid-November to early December, with late November the most crowded. In 2026, temporary traffic restrictions applied around Saga and Arashiyama on weekends and holidays from 31 Oct to 29 Nov, 10:00–17:00.",
+   "src": [
+    "https://aumo.jp/articles/58350",
+    "https://www.pref.kyoto.jp/fukei/kotu/kisei_k/rinji_kisei/documents/r8-sagaarashiyama.pdf"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "ZRv_7CUHwbE",
+    "title": "2025年4月24日 外国人観光客で賑わい始める京都嵐山を歩く Walking around Arashiyama, Kyoto 【4K】",
+    "title_en": "Walk: Arashiyama as the crowds build (24 Apr 2025, 4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "外国人観光客で混み始める嵐山の様子が分かります。",
+    "why_en": "Arashiyama as visitor crowds build.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "6PpHZbWFYD4",
+    "title": "4/29(火祝)GWの京都散歩 嵐山竹林の小径〜渡月橋を歩く【4K】Kyoto Arashiyama Walk",
+    "title_en": "Walk: Bamboo Grove to Togetsukyo in Golden Week (29 Apr, 4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "竹林の小径から渡月橋への道と、大型連休の混み具合が分かります。",
+    "why_en": "The route from the Bamboo Grove to Togetsukyo, and holiday crowds.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

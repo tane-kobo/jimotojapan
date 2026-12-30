@@ -718,5 +718,210 @@
     "https://www.tour.ne.jp/j_spot/1325402/"
    ]
   }
- ]
+ ],
+ "hook_ja": "横浜の玄関口の横浜駅の周りです。東口はみなとみらいへの入口、西口は百貨店と駅ビルの側です。羽田空港から京急で約23〜30分・370〜400円、新横浜駅から地下鉄ブルーラインで乗り換えなし、約11〜12分・250円です。",
+ "hook_en": "The area around Yokohama Station, the city's gateway: the east side leads to Minato Mirai, the west side is department stores and station malls. Haneda Airport is about 23–30 min and ¥370–400 by Keikyu, and Shin-Yokohama about 11–12 min and ¥250 on the Blue Line with no change.",
+ "who_ja": "羽田空港・新横浜駅との行き来が多い人。東京とみなとみらい・中華街の両方に出たい人",
+ "who_en": "Those making frequent trips to Haneda or Shin-Yokohama, and anyone splitting time between Tokyo and Minato Mirai or Chinatown",
+ "only_here": [
+  {
+   "text_ja": "市営地下鉄ブルーラインの横浜〜吉野町と新横浜に1日乗れる「みなとぶらりチケットワイド」（大人750円）",
+   "text_en": "The Minato Burari Ticket Wide (¥750) covers the Blue Line between Yokohama and Yoshinocho plus Shin-Yokohama for a day",
+   "src": [
+    "https://www.city.yokohama.lg.jp/kotsu/bus/unchin/minatoburari.html"
+   ]
+  },
+  {
+   "text_ja": "崎陽軒のシウマイ弁当は2027年2月1日から1,210円（1,180円から値上げ）",
+   "text_en": "Kiyoken's Shiumai Bento rises to ¥1,210 from ¥1,180 on 1 February 2027",
+   "src": [
+    "https://news.allabout.co.jp/articles/o/136699/"
+   ]
+  },
+  {
+   "text_ja": "東口の駅ビルとペデストリアンデッキで直結するホテルがあり、雨の日も濡れずに着けます",
+   "text_en": "A hotel links to the station by pedestrian deck, so you arrive dry on rainy days",
+   "src": [
+    "https://tour.l-tike.com/contents/media/article20260227.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "羽田空港から（京急）",
+   "label_en": "From Haneda (Keikyu)",
+   "value_ja": "約23〜30分・370〜400円",
+   "value_en": "about 23–30 min · ¥370–400",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-3260",
+    "https://ekitan.com/transit/fare/sf-9624/st-3260"
+   ]
+  },
+  {
+   "label_ja": "新横浜から（ブルーライン）",
+   "label_en": "From Shin-Yokohama (Blue Line)",
+   "value_ja": "約11〜12分・250円",
+   "value_en": "about 11–12 min · ¥250",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2370/st-3260"
+   ]
+  },
+  {
+   "label_ja": "東京から横浜への最終（東海道線）",
+   "label_en": "Last Tokaido Line train from Tokyo",
+   "value_ja": "23:54発・0:21着",
+   "value_en": "23:54 → 0:21",
+   "src": [
+    "https://ekitan.com/transit/last/sf-2590/st-3260"
+   ]
+  },
+  {
+   "label_ja": "みなとぶらりチケット（大人）",
+   "label_en": "Minato Burari Ticket (adult)",
+   "value_ja": "700円（ワイド750円）",
+   "value_en": "¥700 (Wide ¥750)",
+   "src": [
+    "https://www.city.yokohama.lg.jp/kotsu/bus/unchin/minatoburari.html"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "east",
+   "name_ja": "横浜駅の東口の側",
+   "name_en": "Yokohama Station east side",
+   "text_ja": "比較的新しい商業施設が多く、みなとみらいへの入口になる側です。京急の駅にも近く、羽田空港へ出やすくなります。",
+   "text_en": "Newer shopping complexes and the gateway to Minato Mirai; close to Keikyu for Haneda.",
+   "exit_ja": "横浜駅 きた東口A",
+   "exit_en": "Yokohama Station, Kita-higashi exit A",
+   "walk_ja": "きた東口Aから徒歩2分のホテルの例",
+   "walk_en": "e.g. 2 min from Kita-higashi exit A",
+   "fits_ja": "みなとみらいへ歩く人、羽田空港と行き来する人",
+   "fits_en": "Walking to Minato Mirai; Haneda runs",
+   "avoid_ja": "中華街・山下公園の近くに泊まりたい場合（関内・日本大通りの側が近い）",
+   "avoid_en": "Staying near Chinatown and Yamashita Park: the Kannai side is closer",
+   "src": [
+    "https://allabout.co.jp/gm/gc/5095/",
+    "https://tour.l-tike.com/contents/media/article20260227.html"
+   ]
+  },
+  {
+   "id": "west",
+   "name_ja": "横浜駅の西口の側",
+   "name_en": "Yokohama Station west side",
+   "text_ja": "横浜高島屋と相鉄ジョイナスを中心とする百貨店と飲食店の側です。在来線の乗り換えが多い人に向きます。",
+   "text_en": "The department-store side around Takashimaya and Sotetsu Joinus, with many restaurants; good for frequent train changes.",
+   "exit_ja": "横浜駅 西口",
+   "exit_en": "Yokohama Station west exit",
+   "walk_ja": "西口からみなとみらい・中華街へ電車で8分とするホテルの例",
+   "walk_en": "e.g. a hotel listing Minato Mirai and Chinatown 8 min by train from the west exit",
+   "fits_ja": "買い物・食事、在来線の乗り換え",
+   "fits_en": "Shopping, dining and train changes",
+   "avoid_ja": "みなとみらいへ歩きたい場合（東口の側が近い）",
+   "avoid_en": "Walking to Minato Mirai: the east side is closer",
+   "src": [
+    "https://allabout.co.jp/gm/gc/5095/",
+    "https://tour.l-tike.com/contents/media/article20260227.html"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "minatoburari",
+   "name_ja": "みなとぶらりチケット（横浜市交通局）",
+   "name_en": "Minato Burari Ticket (Yokohama City)",
+   "text_ja": "大人700円・小児350円。ブルーラインの横浜〜吉野町に1日乗れます。新横浜駅も乗り降りできる「ワイド」は大人750円。みなとみらい線は含まれません。",
+   "text_en": "¥700 adult, ¥350 child: a day on the Blue Line between Yokohama and Yoshinocho. The Wide version (¥750) adds Shin-Yokohama. The Minatomirai Line is not included.",
+   "yen": 700,
+   "src": [
+    "https://www.city.yokohama.lg.jp/kotsu/bus/unchin/minatoburari.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "東京から横浜への最終は東海道線で23:54発・0:21着、京浜東北線で23:57発・0:37着（530円）。出発前に終電検索で確かめます。",
+   "text_en": "The last train from Tokyo to Yokohama is the Tokaido Line 23:54 → 0:21, or the Keihin-Tohoku Line 23:57 → 0:37 (¥530); confirm with a last-train search.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-2590/st-3260"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "JR横浜駅の中央南改札の中の「SOUTH COURT」で、土日祝に荷物を預かります（10:00〜20:00、預けは17:00まで。改札の中なので切符か入場券が要ります）。休日はロッカーが午前中に埋まることがあります。東急東横線の正面改札の横には大型・特大のロッカーがあります（交通系ICカードだけ）。",
+   "text_en": "JR Yokohama's SOUTH COURT inside the central south gate stores bags on weekends and holidays (10:00–20:00, drop-off until 17:00; inside the gates, so you need a ticket or platform ticket). Lockers can fill by midday on holidays. Large and extra-large lockers sit beside the Tokyu Toyoko Line main gate (IC cards only).",
+   "official_url": "https://media.jreast.co.jp/articles/2719",
+   "src": [
+    "https://media.jreast.co.jp/articles/2719",
+    "https://media.jreast.co.jp/articles/4631",
+    "https://www.tokyu.co.jp/area/yokohama/article/arti-01KGKFWPPZ0VQZRWVKH3ACNW3X/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "吉村家は月曜、センターグリルは月曜と第1・3火曜、野毛山動物園は月曜が休み。",
+   "text_en": "Yoshimuraya closes Mondays; Center Grill Mondays and the 1st/3rd Tuesday; Nogeyama Zoo Mondays.",
+   "src": [
+    "https://skyticket.jp/guide/431226/",
+    "https://retty.me/restaurant/100000013562/",
+    "https://www.welcome.city.yokohama.jp/spot/details.php?bbid=112"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "ヨコハマエアキャビンは夜も列ができます。チケットはネットで先に買います。",
+   "text_en": "The Yokohama Air Cabin queues even at night; buy tickets online in advance.",
+   "src": [
+    "https://activityjapan.com/product/124708?page=8",
+    "https://www.tour.ne.jp/j_spot/1325402/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "tTUxVCxeF_o",
+    "title": "【横浜駅東口からみなとみらいを散歩1】カフェも豊富にあるグランモール公園までの徒歩ルート",
+    "title_en": "Walk from Yokohama Station east exit to Grand Mall Park, Minato Mirai",
+    "channel": "",
+    "published": "",
+    "why_ja": "横浜駅東口からみなとみらいのグランモール公園まで歩く道が分かります。",
+    "why_en": "The walk from the east exit to Grand Mall Park in Minato Mirai.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "reQo3NPoZGI",
+    "title": "【4K.横浜駅】横浜ポルタ地下街を全部まわる‼︎MAP付きでぐるっとご案内‼︎【横浜駅地下街ガイド|そごう|みなとみらい】",
+    "title_en": "Yokohama Station: a full tour of the Porta underground mall (4K, with map)",
+    "channel": "",
+    "published": "",
+    "why_ja": "東口のポルタ地下街の通りと出口が地図つきで分かり、雨の日の移動に役立ちます。",
+    "why_en": "The east-side Porta mall's passages and exits, with a map; useful on rainy days.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

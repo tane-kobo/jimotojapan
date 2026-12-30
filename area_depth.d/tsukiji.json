@@ -700,5 +700,216 @@
     "https://www.gotokyo.org/jp/spot/ev051/index.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "日比谷線の築地駅と大江戸線の築地市場駅の間に、食に関わる約460店の築地場外市場が広がります。駅の上の築地本願寺は古代インド・アジアの仏教様式の本堂で、南に浜離宮恩賜庭園。上野から日比谷線で乗り換えなし13分・180円、銀座へは1駅です。",
+ "hook_en": "Between Tsukiji Station (Hibiya Line) and Tsukijishijo Station (Oedo Line) lies the Tsukiji Outer Market, about 460 food-related shops. Tsukiji Hongwanji above the station has a main hall in ancient Indian and Asian Buddhist style, and Hama-rikyu Gardens lie to the south. Ueno is 13 min and ¥180 away on the Hibiya Line with no change, and Ginza is one stop.",
+ "who_ja": "朝の市場を開店直後に歩きたい人。銀座に歩ける静かな宿がいい人",
+ "who_en": "Those wanting to walk the market as it opens, and a quiet base within walking distance of Ginza",
+ "only_here": [
+  {
+   "text_ja": "築地本願寺は明暦の大火の後、海を埋め立てて本堂を建てたのが「築地」の名の由来とされます。今の本堂は伊東忠太の設計で1934年に再建され、2014年に国の重要文化財になりました",
+   "text_en": "After the Great Meireki Fire, Tsukiji Hongwanji was rebuilt on land reclaimed from the sea, which is said to be the origin of the name Tsukiji ('built land'). The present hall, designed by Ito Chuta, dates from 1934 and became an Important Cultural Property in 2014",
+   "src": [
+    "https://tsukijihongwanji.jp/info/history/"
+   ]
+  },
+  {
+   "text_ja": "場外市場で、大正末期創業の丸武などの玉子焼を食べ比べる",
+   "text_en": "Compare tamagoyaki at the Outer Market, including Marutake, founded in the 1920s",
+   "src": [
+    "https://matcha-jp.com/jp/7556"
+   ]
+  },
+  {
+   "text_ja": "浜離宮恩賜庭園の潮入の池の向こうに都心の高層ビルを見る（浅草からの水上バスは浜離宮の発着場で降りられます）",
+   "text_en": "See the city towers across Hama-rikyu's tidal pond (water buses from Asakusa stop at the garden's own pier)",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/20"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "上野から（日比谷線）",
+   "label_en": "From Ueno (Hibiya Line)",
+   "value_ja": "13分・180円",
+   "value_en": "13 min · ¥180",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-1627/st-2554"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（電車）",
+   "label_en": "From Haneda (train)",
+   "value_ja": "約40〜44分・660円",
+   "value_en": "about 40–44 min · ¥660",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-2554",
+    "https://ekitan.com/transit/fare/sf-2554/st-2821"
+   ]
+  },
+  {
+   "label_ja": "築地場外市場の店",
+   "label_en": "Shops in the Outer Market",
+   "value_ja": "約460店",
+   "value_en": "about 460",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585"
+   ]
+  },
+  {
+   "label_ja": "浜離宮恩賜庭園（一般）",
+   "label_en": "Hama-rikyu Gardens (adult)",
+   "value_ja": "300円",
+   "value_en": "¥300",
+   "src": [
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "tsukiji-st",
+   "name_ja": "築地駅の3・4番出口の側（本願寺の向かい）",
+   "name_en": "Tsukiji Station exits 3–4 (opposite Hongwanji)",
+   "text_ja": "日比谷線の築地駅と有楽町線の新富町駅の間で、場外市場へも銀座へも歩ける側です。",
+   "text_en": "Between Tsukiji (Hibiya Line) and Shintomicho (Yurakucho Line), within walking distance of both the market and Ginza.",
+   "exit_ja": "日比谷線 築地駅 3・4番出口・有楽町線 新富町駅 4番出口",
+   "exit_en": "Tsukiji Station exits 3–4 (Hibiya Line), Shintomicho exit 4 (Yurakucho Line)",
+   "walk_ja": "築地駅3・4番出口・新富町駅4番出口から徒歩約1分のホテルの例",
+   "walk_en": "e.g. a hotel about 1 min from Tsukiji exits 3–4 and Shintomicho exit 4",
+   "fits_ja": "朝いちばんに場外市場へ歩きたい人",
+   "fits_en": "Walking to the market first thing in the morning",
+   "avoid_ja": "夜も遅くまで飲み歩きたい場合（市場の周りは夕方に静かになります）",
+   "avoid_en": "Late-night bar-hopping: the market streets go quiet by evening",
+   "src": [
+    "https://yado.knt.co.jp/st/S130015/"
+   ]
+  },
+  {
+   "id": "shintomicho",
+   "name_ja": "新富町駅の前（銀座寄り）",
+   "name_en": "In front of Shintomicho Station (Ginza side)",
+   "text_ja": "有楽町線の新富町駅のすぐ前で、銀座・有楽町へ出やすい側です。築地駅へも歩けます。",
+   "text_en": "Right by Shintomicho Station on the Yurakucho Line, handy for Ginza and Yurakucho, with Tsukiji Station also walkable.",
+   "exit_ja": "有楽町線 新富町駅・日比谷線 築地駅",
+   "exit_en": "Shintomicho (Yurakucho Line), Tsukiji (Hibiya Line)",
+   "walk_ja": "新富町駅から徒歩1分・築地駅から徒歩5分のホテルの例",
+   "walk_en": "e.g. a hotel 1 min from Shintomicho and 5 min from Tsukiji",
+   "fits_ja": "銀座での買い物や有楽町線での移動が多い人",
+   "fits_en": "Shopping in Ginza and travel on the Yurakucho Line",
+   "avoid_ja": "日比谷線を毎日使う場合（築地駅まで少し歩きます）",
+   "avoid_en": "Daily Hibiya Line use: a short walk to Tsukiji Station",
+   "src": [
+    "https://skyticket.jp/hotel/detail/property_14251/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "日比谷線・大江戸線・有楽町線の最終は0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last Hibiya, Oedo and Yurakucho Line trains leave after midnight; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "築地駅・場外市場のコインロッカーの場所と大きさは公式の案内で確かめられませんでした。大きな荷物はホテルに預けるか、場外市場の近くの荷物預かりのサービス（掲載あり）を使います。",
+   "text_en": "We couldn't confirm the location or sizes of coin lockers at Tsukiji Station or the Outer Market from official sources. Leave big bags at your hotel, or use a luggage-storage service listed near the market.",
+   "src": [
+    "https://bounce.com/a/tokyo/tsukiji-outer-market"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "場外市場は水・日・祝に休む店が多く、開いている日でも多くの店は昼過ぎに閉まります。浜離宮恩賜庭園は12月29日〜1月1日休園、最終入園16:30。",
+   "text_en": "Many Outer Market shops close on Wednesdays, Sundays and holidays, and most shut by early afternoon even on open days. Hama-rikyu Gardens close 29 Dec–1 Jan; last entry 16:30.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585",
+    "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260819_08_02"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "場外市場は平日の朝9時〜13時ごろが歩きやすい時間です。マグロのせりは築地ではなく豊洲市場（2018年に移転）。",
+   "text_en": "The Outer Market is easiest to walk on weekday mornings from about 9:00 to 13:00. The tuna auction is at Toyosu Market, not Tsukiji (it moved in 2018).",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80010585",
+    "https://www.gotokyo.org/jp/spot/65/index.html"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "IvRCtRsnNhM",
+    "title": "【4K/東京散歩】東京都中央区築地場外市場を街歩き Walking around Tsukiji outer market,Tokyo,Japan,2024",
+    "title_en": "Walking around Tsukiji Outer Market (4K, 2024)",
+    "channel": "",
+    "published": "",
+    "why_ja": "場外市場の通りの様子が分かります（2024年）。",
+    "why_en": "The Outer Market's streets (2024).",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "_0u3GUJLRgs",
+    "title": "[4K] Tsukiji Fish Market→GINZA, Tokyo 🐧 Nonstop Walking Tour / 築地→銀座 東京 散歩",
+    "title_en": "Tsukiji to Ginza walking tour (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "築地から銀座まで歩く道が分かります。",
+    "why_en": "The walk from Tsukiji to Ginza.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": [
+   {
+    "url": "https://www.gotokyo.org/jp/spot/65/index.html",
+    "title": "築地場外市場",
+    "site": "GO TOKYO（東京の観光公式サイト）",
+    "type": "media",
+    "why_ja": "東京都の観光公式サイトの場外市場の案内です。",
+    "why_en": "Tokyo's official tourism site on the Outer Market.",
+    "checked": "2026-12-30",
+    "title_en": "Tsukiji Outer Market"
+   }
+  ]
+ }
 }

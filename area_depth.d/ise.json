@@ -674,7 +674,8 @@
     "type": "media",
     "why_ja": "バスと電車だけで外宮・内宮・夫婦岩を回る順路と所要時間がまとまっています。",
     "why_en": "A public-transport route through Geku, Naiku and the Wedded Rocks with timings.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Ise Grand Shrine and Meoto Iwa by public transport: route and food"
    },
    {
     "url": "https://www.kankomie.or.jp/season/article/176",
@@ -683,7 +684,8 @@
     "type": "media",
     "why_ja": "伊勢うどんの店を10軒、所在地と特徴つきで比較できます。",
     "why_en": "Ten Ise udon shops compared with locations and features.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Ise udon: 10 recommended shops"
    },
    {
     "url": "https://www.walkerplus.com/article/135286/",
@@ -692,7 +694,8 @@
     "type": "media",
     "why_ja": "宇治山田駅前の老舗「ちとせ」の取材記事。",
     "why_en": "A feature on Chitose, the veteran shop by Ujiyamada station.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Chitose, a long-established Ise udon shop"
    }
   ]
  },

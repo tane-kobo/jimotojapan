@@ -110,7 +110,8 @@
    "wikipedia_en": "Caretta Shiodome",
    "lat": 35.6645,
    "lon": 139.7625,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.caretta.jp/"
   },
   {
    "id": "admt",
@@ -142,7 +143,8 @@
    "wikipedia_en": "Advertising Museum Tokyo",
    "lat": 35.6643,
    "lon": 139.7627,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.admt.jp/"
   },
   {
    "id": "tsukiji",
@@ -170,7 +172,8 @@
    "wikipedia_en": "Tsukiji fish market",
    "lat": 35.6655,
    "lon": 139.7707,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.tsukiji.or.jp/"
   }
  ],
  "half_day": [
@@ -234,25 +237,37 @@
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 25,
-    "how_ja": "京急線・都営浅草線の直通（乗り換えなし）",
-    "how_en": "Keikyu Line through-train on the Toei Asakusa Line, no change"
+    "min": 32,
+    "fare": 550,
+    "how_ja": "京急線・都営浅草線の直通（乗り換えなし、約27〜32分・550円）",
+    "how_en": "Keikyu Line through-train on the Toei Asakusa Line, no change (about 27–32 min, ¥550)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-2354"
+    ]
    },
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
-    "min": 75,
-    "how_ja": "京成線・都営浅草線の直通（アクセス特急）",
-    "how_en": "Keisei Access Express through on the Toei Asakusa Line"
+    "min": 81,
+    "fare": 1420,
+    "how_ja": "京成線・都営浅草線の直通（乗り換えなし、約1時間21分・1,420円）",
+    "how_en": "Keisei/Toei Asakusa Line through-train, no change (about 1 h 21 min, ¥1,420)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2692/st-2354"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
-    "min": 4,
-    "how_ja": "JR山手線・京浜東北線・東海道線",
-    "how_en": "JR Yamanote, Keihin-Tohoku or Tokaido Line"
+    "min": 3,
+    "fare": 160,
+    "how_ja": "JR東海道線・山手線・京浜東北線（約3分・160円）",
+    "how_en": "JR Tokaido, Yamanote or Keihin-Tohoku Line (about 3 min, ¥160)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-2354"
+    ]
    }
   ],
   "walk_ja": "西側（烏森口・日比谷口）に飲み屋街、東側（汐留口）に高層ビルがあります。銀座へは歩いて約5分、築地場外市場へは約15分です。",

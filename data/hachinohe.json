@@ -15,7 +15,7 @@
  "taxi_fare": null,
  "base_station": {
   "name_ja": "八戸",
-  "name_en": "八戸",
+  "name_en": "Hachinohe",
   "lat": 40.50924,
   "lon": 141.43125,
   "operators": [

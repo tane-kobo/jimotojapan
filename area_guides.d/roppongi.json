@@ -3,7 +3,13 @@
  "tagline_en": "Art museums, city views and Tokyo Tower by day; bars and clubs by night",
  "intro_ja": "六本木は、六本木ヒルズ・東京ミッドタウン・麻布台ヒルズの3つの大きな複合施設に、美術館・展望台・レストランが集まる街です。国立新美術館や森美術館、チームラボボーダレスを歩いて回れ、東京タワーも近くにあります。夜は外国人の多いバーやクラブでにぎわいます。",
  "intro_en": "Roppongi is built around three big complexes — Roppongi Hills, Tokyo Midtown and Azabudai Hills — housing art museums, observation decks and restaurants. The National Art Center, Mori Art Museum and teamLab Borderless are all walkable, with Tokyo Tower close by. At night the bars and clubs fill with an international crowd.",
- "known_for": ["museums", "views", "nightlife", "dining", "luxury"],
+ "known_for": [
+  "museums",
+  "views",
+  "nightlife",
+  "dining",
+  "luxury"
+ ],
  "feel": {
   "price": 3,
   "pace": "lively",
@@ -49,14 +55,18 @@
     "The open-air rooftop Sky Deck remains closed",
     "The Mori Art Museum closes between exhibitions"
    ],
-   "tags": ["rainy_day", "stroller_ok"],
+   "tags": [
+    "rainy_day",
+    "stroller_ok"
+   ],
    "access_ja": "六本木駅（日比谷線）の1C出口から直結",
    "access_en": "Connected to Exit 1C of Roppongi Station (Hibiya Line)",
    "commons_query": "Roppongi Hills Mori Tower",
    "wikipedia_en": "Mori Art Museum",
    "lat": 35.6604,
    "lon": 139.7292,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://art-view.roppongihills.com/jp/info/"
   },
   {
    "id": "nact",
@@ -77,14 +87,18 @@
    "pitfalls_en": [
     "Closed on Tuesdays (the next weekday if Tuesday is a holiday)"
    ],
-   "tags": ["rainy_day", "stroller_ok"],
+   "tags": [
+    "rainy_day",
+    "stroller_ok"
+   ],
    "access_ja": "乃木坂駅（千代田線）の6出口から直結",
    "access_en": "Connected to Exit 6 of Nogizaka Station (Chiyoda Line)",
    "commons_query": "National Art Center Tokyo facade",
    "wikipedia_en": "National Art Center, Tokyo",
    "lat": 35.6653,
    "lon": 139.7263,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.nact.jp/"
   },
   {
    "id": "borderless",
@@ -108,7 +122,10 @@
     "Timed tickets often sell out, especially at weekends",
     "Tickets bought on site cost more"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "access_ja": "神谷町駅（日比谷線）から地下で直結",
    "access_en": "Connected underground to Kamiyacho Station (Hibiya Line)",
    "commons_query": "teamLab Borderless Azabudai",
@@ -136,14 +153,18 @@
    "pitfalls_en": [
     "The Top Deck Tour is by timed reservation"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "access_ja": "赤羽橋駅（大江戸線）から徒歩約5分、神谷町駅から約7分",
    "access_en": "About 5 min on foot from Akabanebashi (Oedo Line), 7 min from Kamiyacho",
    "commons_query": "Tokyo Tower night",
    "wikipedia_en": "Tokyo Tower",
    "lat": 35.6586,
    "lon": 139.7454,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.tokyotower.co.jp/fee/"
   },
   {
    "id": "midtown",
@@ -154,7 +175,11 @@
    "desc_en": "A complex of design shops and restaurants, the Suntory Museum of Art and the 21_21 DESIGN SIGHT gallery, with a lawn park behind it.",
    "mins": 60,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "六本木駅（大江戸線）の8出口から直結",
    "access_en": "Connected to Exit 8 of Roppongi Station (Oedo Line)",
    "commons_query": "Tokyo Midtown Roppongi",
@@ -164,7 +189,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [1, 4, 0, 3],
+ "half_day": [
+  1,
+  4,
+  0,
+  3
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -179,8 +209,8 @@
    "kind": "eat",
    "name_ja": "麻布十番の商店街",
    "name_en": "Azabu-Juban shopping street",
-   "desc_ja": "六本木から歩いて約10分の、老舗の鯛焼き・せんべい・そば店が残る商店街です。",
-   "desc_en": "About 10 min on foot from Roppongi: a shopping street of long-established taiyaki, rice-cracker and soba shops."
+   "desc_ja": "老舗の鯛焼き・せんべい・そば店が残る商店街です。六本木からは坂を下って歩けます。",
+   "desc_en": "A shopping street of long-established taiyaki, rice-cracker and soba shops, downhill on foot from Roppongi."
   },
   {
    "id": "e3",
@@ -192,28 +222,48 @@
   }
  ],
  "budget": {
-  "lunch": [1200, 3500],
-  "dinner": [4000, 12000],
-  "drink": [800, 1800],
-  "cafe": [700, 1500]
+  "lunch": [
+   1200,
+   3500
+  ],
+  "dinner": [
+   4000,
+   12000
+  ],
+  "drink": [
+   800,
+   1800
+  ],
+  "cafe": [
+   700,
+   1500
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 40,
-    "how_ja": "空港リムジンバス、または京急線と地下鉄の乗り継ぎ",
-    "how_en": "Airport limousine bus, or Keikyu Line and subway"
+    "min": 38,
+    "fare": 590,
+    "how_ja": "京急線・都営浅草線の直通で東銀座へ、日比谷線に乗り換え（約38分・590円）。空港リムジンバスもあります",
+    "how_en": "Keikyu/Toei Asakusa through-train to Higashi-Ginza, then Hibiya Line (about 38 min, ¥590); airport limousine buses also run",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-3289"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
-    "min": 20,
-    "how_ja": "丸ノ内線で銀座へ、日比谷線に乗り換え",
-    "how_en": "Marunouchi Line to Ginza, then Hibiya Line"
+    "min": 17,
+    "fare": 180,
+    "how_ja": "丸ノ内線で銀座へ、日比谷線に乗り換え（約17分・180円）",
+    "how_en": "Marunouchi Line to Ginza, then Hibiya Line (about 17 min, ¥180)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-3289"
+    ]
    }
   ],
   "walk_ja": "六本木ヒルズ・国立新美術館・ミッドタウンは歩いて10分ほどの範囲にあります。麻布台ヒルズと東京タワーへは歩いて約15分です。",

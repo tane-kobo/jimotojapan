@@ -3,7 +3,13 @@
  "tagline_en": "Harbour, Western merchants' houses, Chinatown and Kobe beef — a port city between hills and sea",
  "intro_ja": "三宮は、神戸の街の中心です。北の山の斜面には明治時代の外国人の邸宅「異人館」が残り、南へ歩くと中華街・南京町、港のメリケンパークとハーバーランドに出ます。神戸牛の鉄板焼きと洋菓子の店が多く、大阪へはJRで約20分です。",
  "intro_en": "The centre of Kobe. Up the hillside to the north are the Ijinkan, 19th-century homes of foreign merchants; walk south and you reach Nankinmachi Chinatown, Meriken Park and the Harborland waterfront. The city is known for Kobe-beef teppanyaki and Western-style patisseries, and Osaka is about 20 min by JR.",
- "known_for": ["waterfront", "dining", "history", "shopping", "views"],
+ "known_for": [
+  "waterfront",
+  "dining",
+  "history",
+  "shopping",
+  "views"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -45,7 +51,9 @@
    "pitfalls_en": [
     "Steep slopes throughout — hard going with a stroller or limited mobility"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "三宮駅から北へ坂道を歩いて約15分",
    "access_en": "About 15 min uphill on foot from Sannomiya",
    "commons_query": "Weathercock House Kitano Kobe",
@@ -69,14 +77,17 @@
    "pitfalls_en": [
     "The famous pork-bun shops have long queues at weekend lunchtimes"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "JR・阪神の元町駅から歩いて約5分",
    "access_en": "About 5 min on foot from Motomachi Station (JR, Hanshin)",
    "commons_query": "Nankinmachi Kobe Chinatown",
    "wikipedia_en": "Nankinmachi",
    "lat": 34.6881,
    "lon": 135.1873,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.nankinmachi.or.jp/"
   },
   {
    "id": "meriken",
@@ -91,12 +102,16 @@
    "when_ja": "日没後",
    "when_en": "After dark",
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Kobe Port Tower Meriken Park",
    "wikipedia_en": "Kobe Port Tower",
    "lat": 34.6826,
    "lon": 135.1866,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.kobe-port-tower.com/"
   },
   {
    "id": "harborland",
@@ -107,7 +122,11 @@
    "desc_en": "A waterfront shopping complex with harbourside terraces and a big Ferris wheel. At night the lit Port Tower and Maritime Museum reflect in the water opposite.",
    "mins": 90,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "JR神戸駅から歩いて約5分",
    "access_en": "About 5 min on foot from JR Kobe Station",
    "commons_query": "Kobe Harborland Mosaic night",
@@ -128,12 +147,16 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Ikuta Shrine Kobe",
    "wikipedia_en": "Ikuta Shrine",
    "lat": 34.6956,
    "lon": 135.1921,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.ikutajinja.or.jp/"
   },
   {
    "id": "nunobiki",
@@ -146,7 +169,9 @@
    "cost_ja": "滝は無料。ロープウェイ・ハーブ園は有料",
    "cost_en": "Falls free; the ropeway and herb gardens charge",
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "新幹線の新神戸駅から（三宮から地下鉄で約2分）",
    "access_en": "From Shin-Kobe Station (about 2 min by subway from Sannomiya)",
    "commons_query": "Nunobiki Falls Kobe",
@@ -156,7 +181,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [0, 4, 1, 2],
+ "half_day": [
+  0,
+  4,
+  1,
+  2
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -198,26 +228,46 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 3000],
-  "dinner": [3000, 10000],
-  "drink": [500, 1000],
-  "cafe": [600, 1500]
+  "lunch": [
+   1000,
+   3000
+  ],
+  "dinner": [
+   3000,
+   10000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   600,
+   1500
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "神戸空港",
     "from_en": "Kobe Airport",
-    "min": 20,
-    "how_ja": "ポートライナー（乗り換えなし）",
-    "how_en": "Port Liner, no change"
+    "min": 18,
+    "fare": 340,
+    "how_ja": "ポートライナーで三宮（乗り換えなし、約17〜18分・340円）",
+    "how_en": "Port Liner to Sannomiya (no change, about 17–18 min, ¥340)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-9517/st-5351"
+    ]
    },
    {
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
-    "min": 65,
-    "how_ja": "空港リムジンバス。高速船で神戸空港（約30分）、ポートライナーに乗り換えでも",
-    "how_en": "Airport limousine bus; or the high-speed ferry to Kobe Airport (about 30 min), then the Port Liner"
+    "min": 70,
+    "fare": 2200,
+    "how_ja": "空港リムジンバスで神戸三宮（2,200円）。道路の混み具合で時間が変わります",
+    "how_en": "Airport limousine bus to Kobe-Sannomiya (¥2,200); journey time depends on traffic",
+    "src": [
+     "https://www.hankyu-kankobus.co.jp/limousine/uploads/be/news/osirase_20250927kix-kob.pdf"
+    ]
    }
   ],
   "terminal": [
@@ -225,18 +275,61 @@
     "from_ja": "新神戸駅（新幹線）",
     "from_en": "Shin-Kobe (bullet train)",
     "min": 2,
-    "how_ja": "地下鉄西神・山手線で1駅",
-    "how_en": "One stop on the Seishin-Yamate subway line"
+    "fare": 210,
+    "how_ja": "地下鉄西神・山手線で1駅（約2分・210円）",
+    "how_en": "One stop on the Seishin-Yamate subway line (about 2 min, ¥210)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5435/st-5350"
+    ]
+   },
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 29,
+    "fare": 580,
+    "how_ja": "JR神戸線の新快速で三ノ宮（乗り換えなし、約27〜29分・580円）",
+    "how_en": "JR Kobe Line Special Rapid to Sannomiya (no change, about 27–29 min, ¥580)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5429/st-5347"
+    ]
    }
   ],
   "walk_ja": "三宮から北野へ坂道を約15分、南京町へ約10分、メリケンパークへ約15分。ハーバーランドはメリケンパークから約10分です。",
   "walk_en": "From Sannomiya: Kitano about 15 min uphill, Nankinmachi about 10 min, Meriken Park about 15 min. Harborland is about 10 min beyond Meriken Park."
  },
  "from_here": [
-  {"to_ja": "大阪（梅田）", "to_en": "Osaka (Umeda)", "min": 25, "how_ja": "JR新快速。阪急・阪神でも", "how_en": "JR Special Rapid; Hankyu and Hanshin also run", "area": "umeda"},
-  {"to_ja": "有馬温泉", "to_en": "Arima Onsen", "min": 35, "how_ja": "バス（三宮から）", "how_en": "Bus from Sannomiya", "area": "arima"},
-  {"to_ja": "姫路", "to_en": "Himeji", "min": 40, "how_ja": "JR新快速", "how_en": "JR Special Rapid", "area": "himeji"},
-  {"to_ja": "京都", "to_en": "Kyoto", "min": 50, "how_ja": "JR新快速", "how_en": "JR Special Rapid", "area": "kyoto-station"}
+  {
+   "to_ja": "大阪（梅田）",
+   "to_en": "Osaka (Umeda)",
+   "min": 25,
+   "how_ja": "JR新快速。阪急・阪神でも",
+   "how_en": "JR Special Rapid; Hankyu and Hanshin also run",
+   "area": "umeda"
+  },
+  {
+   "to_ja": "有馬温泉",
+   "to_en": "Arima Onsen",
+   "min": 35,
+   "how_ja": "バス（三宮から）",
+   "how_en": "Bus from Sannomiya",
+   "area": "arima"
+  },
+  {
+   "to_ja": "姫路",
+   "to_en": "Himeji",
+   "min": 40,
+   "how_ja": "JR新快速",
+   "how_en": "JR Special Rapid",
+   "area": "himeji"
+  },
+  {
+   "to_ja": "京都",
+   "to_en": "Kyoto",
+   "min": 50,
+   "how_ja": "JR新快速",
+   "how_en": "JR Special Rapid",
+   "area": "kyoto-station"
+  }
  ],
  "local_take_ja": "地元の人は、休日に元町の商店街や旧居留地の洋館の店を歩き、夜はハーバーランドから港の夜景を眺めます。神戸牛は、記念日の昼に食べる人が多いです。",
  "local_take_en": "On days off locals browse the Motomachi arcade and the shops in the old foreign-settlement buildings, then watch the harbour lights from Harborland. Kobe beef is usually a special-occasion lunch.",

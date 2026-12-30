@@ -63,7 +63,8 @@
    "wikipedia_en": "Tokyo Skytree",
    "lat": 35.7101,
    "lon": 139.8107,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.tokyo-skytree.jp/"
   },
   {
    "id": "solamachi",
@@ -83,7 +84,8 @@
    "wikipedia_en": "Tokyo Skytree",
    "lat": 35.7102,
    "lon": 139.8095,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.tokyo-solamachi.jp/"
   },
   {
    "id": "aquarium",
@@ -108,7 +110,8 @@
    "wikipedia_en": "Sumida Aquarium",
    "lat": 35.7099,
    "lon": 139.8099,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.sumida-aquarium.com/"
   },
   {
    "id": "riverwalk",
@@ -189,9 +192,14 @@
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
-    "min": 60,
-    "how_ja": "京成線の直通（アクセス特急）",
-    "how_en": "Keisei Access Express, no change"
+    "min": 69,
+    "fare": 1170,
+    "how_ja": "京成線のアクセス特急で乗り換えなし（1,170円、ICは1,162円）。スカイライナーと在来線を乗り継ぐと最速45分ほど",
+    "how_en": "Keisei Access Express with no change (¥1,170, ¥1,162 by IC card); the Skyliner plus a local train takes about 45 min at fastest",
+    "src": [
+     "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/express_fares.php",
+     "https://www.sakigake.jp/news/article/20250831CO0086/"
+    ]
    }
   ],
   "terminal": [
@@ -199,8 +207,12 @@
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
     "min": 20,
-    "how_ja": "半蔵門線で大手町から押上へ",
-    "how_en": "Hanzomon Line from Otemachi"
+    "fare": 210,
+    "how_ja": "大手町駅まで歩き、半蔵門線で押上へ（大手町から乗り換えなし15分・210円）",
+    "how_en": "Walk to Otemachi Station, then the Hanzomon Line to Oshiage (15 min and ¥210 from Otemachi, no change)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-1709/st-1752"
+    ]
    }
   ],
   "walk_ja": "押上駅とスカイツリーは直結しています。浅草へは隅田川を渡って歩いて約20分です。",

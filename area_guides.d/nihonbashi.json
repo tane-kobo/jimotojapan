@@ -3,7 +3,12 @@
  "tagline_en": "Edo's merchant quarter: the bridge where Japan's roads begin, and historic department stores",
  "intro_ja": "日本橋は、江戸時代から続く商人の街です。日本の道路の起点である日本橋のまわりに、三越本店や髙島屋などの百貨店と、刃物・海苔・鰹節・和紙の老舗が残ります。東京駅から歩いて行け、平日はオフィス街、週末は落ち着いた買い物の街になります。",
  "intro_en": "Nihonbashi has been Tokyo's merchant quarter since the Edo period. Around the bridge from which Japan's road distances are measured stand the Mitsukoshi and Takashimaya department stores and old shops selling knives, nori, bonito flakes and washi paper. It's walkable from Tokyo Station — offices on weekdays, unhurried shopping at weekends.",
- "known_for": ["history", "shopping", "dining", "business"],
+ "known_for": [
+  "history",
+  "shopping",
+  "dining",
+  "business"
+ ],
  "feel": {
   "price": 2,
   "pace": "calm",
@@ -40,7 +45,10 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Nihonbashi bridge kirin statue",
    "wikipedia_en": "Nihonbashi (bridge)",
    "lat": 35.684,
@@ -56,14 +64,18 @@
    "desc_en": "Japan's first department store, descended from a kimono shop founded in 1673. Its atrium is dominated by a towering carved statue of a celestial maiden — the building itself is worth seeing.",
    "mins": 45,
    "book": "no",
-   "tags": ["stroller_ok", "rainy_day"],
+   "tags": [
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "三越前駅（銀座線・半蔵門線）から直結",
    "access_en": "Connected to Mitsukoshimae Station (Ginza and Hanzomon lines)",
    "commons_query": "Mitsukoshi Nihombashi main store",
    "wikipedia_en": "Mitsukoshi",
    "lat": 35.6857,
    "lon": 139.7732,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.mitsukoshi.mistore.jp/nihombashi.html"
   },
   {
    "id": "takashimaya",
@@ -74,14 +86,18 @@
    "desc_en": "Its 1933 main building was the first department store to be designated an Important Cultural Property. Attendants still operate the vintage elevators with hand-drawn gates.",
    "mins": 45,
    "book": "no",
-   "tags": ["stroller_ok", "rainy_day"],
+   "tags": [
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "日本橋駅（銀座線・東西線・都営浅草線）から直結",
    "access_en": "Connected to Nihombashi Station (Ginza, Tozai and Toei Asakusa lines)",
    "commons_query": "Takashimaya Nihombashi building",
    "wikipedia_en": "Takashimaya",
    "lat": 35.6809,
    "lon": 139.774,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.takashimaya.co.jp/nihombashi/departmentstore/businesshours/"
   },
   {
    "id": "muromachi",
@@ -92,15 +108,24 @@
    "desc_en": "A complex of established Japanese restaurants and regional specialty shops. Tiny Fukutoku Shrine, tucked between the buildings, is known as a shrine where lotteries were permitted in the Edo period.",
    "mins": 45,
    "book": "no",
-   "tags": ["stroller_ok", "rainy_day"],
+   "tags": [
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Fukutoku Shrine Nihonbashi",
    "wikipedia_en": "Nihonbashi, Tokyo",
    "lat": 35.687,
    "lon": 139.7735,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://mitsui-shopping-park.com/urban/muromachi/floorguide.html"
   }
  ],
- "half_day": [3, 1, 0, 2],
+ "half_day": [
+  3,
+  1,
+  0,
+  2
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -130,35 +155,59 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 3000],
-  "dinner": [3000, 10000],
-  "drink": [700, 1500],
-  "cafe": [600, 1300]
+  "lunch": [
+   1000,
+   3000
+  ],
+  "dinner": [
+   3000,
+   10000
+  ],
+  "drink": [
+   700,
+   1500
+  ],
+  "cafe": [
+   600,
+   1300
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 30,
-    "how_ja": "京急線・都営浅草線の直通で日本橋へ",
-    "how_en": "Keikyu Line through-train on the Toei Asakusa Line to Nihombashi"
+    "min": 42,
+    "fare": 590,
+    "how_ja": "京急線・都営浅草線の直通で日本橋へ（乗り換えなし、約31〜42分・590円）",
+    "how_en": "Keikyu through-train on the Toei Asakusa Line to Nihombashi (no change, about 31–42 min, ¥590)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-2757"
+    ]
    },
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
-    "min": 70,
-    "how_ja": "京成線・都営浅草線の直通（アクセス特急）",
-    "how_en": "Keisei Access Express through on the Toei Asakusa Line"
+    "min": 79,
+    "fare": 1420,
+    "how_ja": "京成線・都営浅草線の直通のアクセス特急（乗り換えなし、約1時間12〜19分・1,420円）",
+    "how_en": "Keisei Access Express through on the Toei Asakusa Line (no change, about 1 h 12–19 min, ¥1,420)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2692/st-2757"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
-    "min": 10,
-    "how_ja": "八重洲口から歩いて約10分",
-    "how_en": "About 10 min on foot from the Yaesu exit"
+    "min": 9,
+    "fare": 180,
+    "how_ja": "大手町から東京メトロ東西線（約9分・180円）。八重洲北口から歩くこともできます",
+    "how_en": "Tokyo Metro Tozai Line from Otemachi (about 9 min, ¥180); you can also walk from the Yaesu North exit",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-2757"
+    ]
    }
   ],
   "walk_ja": "日本橋・三越・コレド室町は歩いて5分ほどの範囲です。銀座へは中央通りをまっすぐ歩いて約20分です。",

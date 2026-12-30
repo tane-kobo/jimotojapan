@@ -614,7 +614,8 @@
     "type": "media",
     "why_ja": "四番町スクエアの成り立ちと店の案内。",
     "why_en": "Background and shops of Yonbancho Square.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Yonbancho Square"
    },
    {
     "url": "https://matcha-jp.com/jp/24191",
@@ -623,7 +624,8 @@
     "type": "media",
     "why_ja": "城・城下・ご当地グルメを1ページで把握できます。",
     "why_en": "Castle, town and local food on one page.",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "title_en": "Hikone: 11 sights and local foods"
    }
   ]
  },

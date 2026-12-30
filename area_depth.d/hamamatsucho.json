@@ -779,5 +779,221 @@
     "https://www.kensetsu.metro.tokyo.lg.jp/content/000007668.pdf"
    ]
   }
- ]
+ ],
+ "hook_ja": "羽田空港へ東京モノレールで乗り換えなしの浜松町駅と、都営浅草線・大江戸線の大門駅が隣り合う地区です。増上寺と東京タワーへは大門から西へ、浜離宮恩賜庭園へは東へ歩けます。モノレールは羽田空港第1ターミナルから約17分・520円です。",
+ "hook_en": "Hamamatsucho, with the no-change Tokyo Monorail to Haneda, sits next to Daimon on the Toei Asakusa and Oedo lines. Zojoji and Tokyo Tower are a walk west from Daimon, Hama-rikyu Gardens a walk east. The monorail from Haneda Terminal 1 takes about 17 min for ¥520.",
+ "who_ja": "羽田空港へモノレールで乗り換えなしで行きたい人。東京タワー・増上寺・浜離宮へ歩きたい人。成田へも都営浅草線で乗り換えなしで行きたい人",
+ "who_en": "Those wanting the no-change monorail to Haneda, walks to Tokyo Tower, Zojoji and Hama-rikyu, and a no-change Asakusa Line train to Narita",
+ "only_here": [
+  {
+   "text_ja": "増上寺の境内から、大殿の後ろの東京タワーを見上げる（境内は無料）",
+   "text_en": "From Zojoji's grounds, look up at Tokyo Tower behind the main hall (grounds free)",
+   "src": [
+    "https://www.zojoji.or.jp/takara/files/tokugawa_chirashi.pdf",
+    "https://www.walkerplus.com/spot/ar0313s386193/data.html"
+   ]
+  },
+  {
+   "text_ja": "浜離宮恩賜庭園（一般300円、9:00〜17:00）の池の中島の御茶屋で抹茶を飲む",
+   "text_en": "Drink matcha at the teahouse on the pond island in Hama-rikyu Gardens (¥300, 9:00–17:00)",
+   "src": [
+    "https://www.tokyo-park.or.jp/park/hama-rikyu/index.html",
+    "https://www.kensetsu.metro.tokyo.lg.jp/content/000007662.pdf"
+   ]
+  },
+  {
+   "text_ja": "芝公園の周りのホテルには、部屋の窓から東京タワーが見える宿があります",
+   "text_en": "Some hotels around Shiba Park have rooms with Tokyo Tower in the window",
+   "src": [
+    "https://aumo.jp/articles/26366"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "羽田空港から（モノレール）",
+   "label_en": "From Haneda (monorail)",
+   "value_ja": "約17分・520円",
+   "value_en": "about 17 min · ¥520",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-9452/st-2827"
+   ]
+  },
+  {
+   "label_ja": "東京駅から（JR）",
+   "label_en": "From Tokyo Station (JR)",
+   "value_ja": "約4〜6分・200円",
+   "value_en": "about 4–6 min · ¥200",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-2827"
+   ]
+  },
+  {
+   "label_ja": "浜離宮恩賜庭園",
+   "label_en": "Hama-rikyu Gardens",
+   "value_ja": "一般300円・9:00〜17:00",
+   "value_en": "¥300 · 9:00–17:00",
+   "src": [
+    "https://www.tokyo-park.or.jp/park/hama-rikyu/index.html"
+   ]
+  },
+  {
+   "label_ja": "東京タワー メインデッキ（大人）",
+   "label_en": "Tokyo Tower Main Deck (adult)",
+   "value_ja": "1,500円",
+   "value_en": "¥1,500",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/4/index.html"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "daimon",
+   "name_ja": "浜松町駅・大門駅の周り",
+   "name_en": "Around Hamamatsucho / Daimon stations",
+   "text_ja": "JR・モノレール・地下鉄がそろうオフィス街で、手ごろなビジネスホテルが多い側です。夜は静かです。",
+   "text_en": "An office district with JR, the monorail and the subway, and many reasonably priced business hotels; quiet at night.",
+   "exit_ja": "大門駅A3出口・浜松町駅南口",
+   "exit_en": "Daimon exit A3, Hamamatsucho south exit",
+   "walk_ja": "大門駅A3出口から徒歩2分・浜松町駅南口から徒歩5分のホテルの例",
+   "walk_en": "e.g. 2 min from Daimon A3, 5 min from Hamamatsucho south exit",
+   "fits_ja": "早朝・深夜の羽田便を使う人",
+   "fits_en": "Early or late Haneda flights",
+   "avoid_ja": "夜の街歩きを楽しみたい場合",
+   "avoid_en": "Evening strolls and nightlife",
+   "src": [
+    "https://my-best.com/18455",
+    "https://aumo.jp/articles/26366"
+   ]
+  },
+  {
+   "id": "shibakoen",
+   "name_ja": "芝公園・御成門の側（東京タワーの近く）",
+   "name_en": "Shiba Park / Onarimon side (near Tokyo Tower)",
+   "text_ja": "増上寺と東京タワーに近い、緑の多い側です。窓から東京タワーが見えるホテルがあります。",
+   "text_en": "Greener and close to Zojoji and Tokyo Tower; some hotels have tower views.",
+   "exit_ja": "御成門駅（都営三田線）・大門駅",
+   "exit_en": "Onarimon (Toei Mita Line), Daimon",
+   "walk_ja": "御成門駅から徒歩2分・大門駅から徒歩4分のホテルの例",
+   "walk_en": "e.g. 2 min from Onarimon, 4 min from Daimon",
+   "fits_ja": "東京タワーの夜景を近くで見たい人",
+   "fits_en": "Tokyo Tower night views up close",
+   "avoid_ja": "毎日モノレールを使う場合（浜松町まで歩きます）",
+   "avoid_en": "Daily monorail use: you walk to Hamamatsucho",
+   "src": [
+    "https://my-best.com/18455",
+    "https://aumo.jp/articles/26366"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "夜は静かなオフィス街です。最終電車は路線ごとに0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "A quiet office district at night. Last trains leave around midnight depending on the line; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://my-best.com/18455",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大江戸線大門駅の地下3階、改札の外（B4出口の近くのエレベーター前）に時間制ロッカーがあり、大型は30分100円・12時間ごとに最大700円（2022年の案内）。",
+   "text_en": "Time-based lockers sit outside the Oedo Line gates on B3 at Daimon (by the lift near exit B4): large ¥100 per 30 min, max ¥700 per 12 h (2022 notice).",
+   "src": [
+    "https://www.kotsu.metro.tokyo.jp/pickup_information/news/others/2022/otr_i_2022042810443_h.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "浜離宮恩賜庭園は12月29日〜1月1日休園（2027年1月2・3日は9:00〜17:00に開園）。増上寺の宝物展示室と徳川将軍家墓所は火曜休み（祝日は開く）。",
+   "text_en": "Hama-rikyu Gardens close 29 Dec–1 Jan (open 9:00–17:00 on 2–3 Jan 2027). Zojoji's treasure gallery and Tokugawa mausoleum close on Tuesdays (open on holidays).",
+   "src": [
+    "https://www.tokyo-park.or.jp/park/hama-rikyu/index.html",
+    "https://www.tokyo-park.or.jp/association/assets/8gardens_newyear_pressrelease20261125.pdf",
+    "https://www.walkerplus.com/spot/ar0313s119407/data.html"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "増上寺の宝物展示室（一般700円）と徳川将軍家墓所（500円）は共通券1,000円。",
+   "text_en": "Zojoji's treasure gallery (¥700) and Tokugawa mausoleum (¥500) share a ¥1,000 combined ticket.",
+   "src": [
+    "https://www.zojoji.or.jp/takara/files/tokugawa_chirashi.pdf"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "K-n0QZDmSEQ",
+    "title": "【東京タワー】浜松町・大門→増上寺(行き方,道順)東京観光",
+    "channel": "",
+    "published": "",
+    "why_ja": "浜松町駅から大門駅の出口を通って増上寺・東京タワーへの道順が分かります。",
+    "why_en": "The route from Hamamatsucho via Daimon to Zojoji and Tokyo Tower.",
+    "checked": "2026-12-30",
+    "title_en": "Route: Hamamatsucho/Daimon to Zojoji and Tokyo Tower"
+   },
+   {
+    "id": "d_en2GSjk4c",
+    "title": "Tokyo JAPAN - Tokyo Tower & Zojoji Temple 東京タワー 増上寺 2025 4K Walking Tour",
+    "channel": "",
+    "published": "",
+    "why_ja": "増上寺・芝公園・東京タワーの位置関係が分かります。",
+    "why_en": "How Zojoji, Shiba Park and Tokyo Tower fit together.",
+    "checked": "2026-12-30",
+    "title_en": "Tokyo Tower & Zojoji Temple 2025 4K walking tour"
+   }
+  ],
+  "articles": []
+ }
 }

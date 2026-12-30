@@ -860,5 +860,218 @@
     "https://getnavi.jp/gourmet/444722/"
    ]
   }
- ]
+ ],
+ "hook_ja": "六本木ヒルズの森美術館・東京シティビュー、国立新美術館、東京ミッドタウンのサントリー美術館が歩いて回れる範囲に集まる地区です。駅は東京メトロ日比谷線と都営大江戸線で、JRの駅はありません。東京駅からは丸ノ内線と日比谷線で約17分・180円です。",
+ "hook_en": "Mori Art Museum and Tokyo City View at Roppongi Hills, the National Art Center and Suntory Museum of Art at Tokyo Midtown are all within walking distance of each other. The stations are on the Tokyo Metro Hibiya Line and Toei Oedo Line; there is no JR station. Tokyo Station is about 17 min and ¥180 away via the Marunouchi and Hibiya lines.",
+ "who_ja": "美術館めぐりと夜景を両方楽しみたい人。外国語の通じるレストランやバーで夜を過ごしたい人",
+ "who_en": "Those combining art museums with night views, and anyone wanting restaurants and bars used to foreign visitors",
+ "only_here": [
+  {
+   "text_ja": "六本木ヒルズ森タワーの上階で、森美術館の展示と東京シティビューの展望をセット券で回る（セット券は通常より最大700円安い）",
+   "text_en": "See Mori Art Museum and the Tokyo City View observation deck at the top of Roppongi Hills Mori Tower on one combined ticket (up to ¥700 cheaper)",
+   "src": [
+    "https://art-view.roppongihills.com/jp/info/"
+   ]
+  },
+  {
+   "text_ja": "国立新美術館で企画展を見る。開館は10:00〜18:00で、企画展の会期中の金・土は20:00まで",
+   "text_en": "See a special exhibition at the National Art Center: open 10:00–18:00, to 20:00 on Fridays and Saturdays during special exhibitions",
+   "src": [
+    "https://www.nact.jp/information/inquiry/"
+   ]
+  },
+  {
+   "text_ja": "増上寺の大殿の後ろに東京タワーがそびえる構図を、境内から見る（境内は9:00〜17:00）",
+   "text_en": "See Tokyo Tower rising behind Zojoji's main hall from the temple grounds (grounds 9:00–17:00)",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s386193/data.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "森美術館（一般・平日）",
+   "label_en": "Mori Art Museum (adult, weekday)",
+   "value_ja": "2,400円（土日祝2,600円）",
+   "value_en": "¥2,400 (¥2,600 weekends)",
+   "src": [
+    "https://art-view.roppongihills.com/jp/info/"
+   ]
+  },
+  {
+   "label_ja": "国立新美術館の休館日",
+   "label_en": "National Art Center closed",
+   "value_ja": "火曜（祝日なら翌平日）",
+   "value_en": "Tuesdays (next weekday if a holiday)",
+   "src": [
+    "https://www.nact.jp/information/inquiry/"
+   ]
+  },
+  {
+   "label_ja": "東京駅から（地下鉄）",
+   "label_en": "From Tokyo Station (subway)",
+   "value_ja": "約17分・180円",
+   "value_en": "about 17 min · ¥180",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-3289"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（電車）",
+   "label_en": "From Haneda (train)",
+   "value_ja": "約38分・590円",
+   "value_en": "about 38 min · ¥590",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-3289"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "station",
+   "name_ja": "六本木駅の周り（ヒルズ・ミッドタウンの間）",
+   "name_en": "Around Roppongi Station (between Hills and Midtown)",
+   "text_ja": "六本木ヒルズと東京ミッドタウンに駅から直接行ける、観光と買い物の起点になる側です。交差点の周りは週末の深夜までにぎやかです。",
+   "text_en": "Direct links from the station to Roppongi Hills and Tokyo Midtown make this the base for sightseeing and shopping. Around the crossing it stays busy late at weekends.",
+   "exit_ja": "六本木駅（日比谷線・大江戸線）",
+   "exit_en": "Roppongi Station (Hibiya / Oedo lines)",
+   "walk_ja": "駅から徒歩1〜2分のホテルがあります",
+   "walk_en": "hotels from about 1–2 min from the station",
+   "fits_ja": "美術館と夜景を歩いて回りたい人",
+   "fits_en": "Walking between museums and night views",
+   "avoid_ja": "静かな夜を求める場合",
+   "avoid_en": "Quiet nights",
+   "src": [
+    "https://skyticket.jp/hotel/tokyo/st_130398/",
+    "https://www.jtb.co.jp/ranking/kokunai/roppongi/"
+   ]
+  },
+  {
+   "id": "azabujuban",
+   "name_ja": "麻布十番の側",
+   "name_en": "Azabu-Juban side",
+   "text_ja": "麻布十番商店街に沿った、六本木の交差点より落ち着いた側です。六本木は台地の上にあり、麻布十番からは上り坂です。",
+   "text_en": "Along the Azabu-Juban shopping street, calmer than the Roppongi crossing. Roppongi sits on higher ground, so it's uphill from Azabu-Juban.",
+   "exit_ja": "麻布十番駅（南北線・大江戸線）",
+   "exit_en": "Azabu-Juban Station (Namboku / Oedo lines)",
+   "walk_ja": "麻布十番駅から徒歩約5分のホテルの例",
+   "walk_en": "e.g. hotels about 5 min from Azabu-Juban Station",
+   "fits_ja": "商店街の食べ歩きと静かな夜を両方ほしい人",
+   "fits_en": "Local shopping-street food with quieter nights",
+   "avoid_ja": "毎晩六本木で遅くまで過ごす場合（帰りは坂と乗り換え）",
+   "avoid_en": "Late nights in Roppongi every day (hill and a train each way)",
+   "src": [
+    "https://www.jtb.co.jp/kokunai_hotel/list/1310309/",
+    "https://serai.jp/gourmet/230132"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "森美術館は火曜以外22:00まで開いています。最終電車は路線ごとに0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Mori Art Museum stays open to 22:00 except on Tuesdays. Last trains leave around midnight depending on the line; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/37/index.html",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大江戸線六本木駅の地下1階、改札の外に大型のあるロッカーが2か所（日比谷線・六本木ヒルズの方に大型4個、東京ミッドタウン連絡口のエレベーター横に大型7個）。",
+   "text_en": "Two locker banks with large lockers sit outside the Oedo Line gates on B1 at Roppongi: 4 large on the Hibiya Line / Roppongi Hills side and 7 large by the lift at the Tokyo Midtown connection.",
+   "src": [
+    "https://www.kotsu.metro.tokyo.jp/other/kanren/stores/roppongi.html"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "火曜はサントリー美術館・21_21 DESIGN SIGHT・国立新美術館が休み。国立新美術館は2026年12月28日〜2027年1月5日も年末年始の休館です。",
+   "text_en": "Suntory Museum of Art, 21_21 DESIGN SIGHT and the National Art Center close on Tuesdays; the National Art Center also closes from 28 Dec 2026 to 5 Jan 2027.",
+   "src": [
+    "https://www.museum.or.jp/museum/13940",
+    "https://nact.jp/news/2026/1106_006652.html"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "チームラボボーダレスは日時指定・変動料金で、当日窓口は200円高い。",
+   "text_en": "teamLab Borderless uses timed tickets with variable prices; the same-day counter costs ¥200 more.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s491843/price.html"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "BCOXmmqCSD0",
+    "title": "【4K】六本木 六本木ヒルズや東京ミッドタウンを散歩 (Feb. 2025)",
+    "channel": "",
+    "published": "",
+    "why_ja": "ヒルズとミッドタウンの間の道と距離感が分かります。",
+    "why_en": "Shows the walk between Roppongi Hills and Tokyo Midtown.",
+    "checked": "2026-12-30",
+    "title_en": "Walk: Roppongi Hills and Tokyo Midtown (Feb. 2025, 4K)"
+   },
+   {
+    "id": "7vhvGUH2rC4",
+    "title": "【東京】麻布台から六本木。夕暮れから夜への絶景散歩 4K HDR",
+    "channel": "",
+    "published": "",
+    "why_ja": "麻布台ヒルズから六本木ヒルズへの夕方の道が分かります。",
+    "why_en": "The evening walk from Azabudai Hills to Roppongi Hills.",
+    "checked": "2026-12-30",
+    "title_en": "Walk: Azabudai to Roppongi from dusk to night (4K HDR)"
+   }
+  ],
+  "articles": []
+ }
 }

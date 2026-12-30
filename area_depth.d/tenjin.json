@@ -590,7 +590,8 @@
    "text_en": "Nagahama fish market opens to the public on just six Saturday mornings a year (none Jul–Sep or Jan–Mar); otherwise it is trade-only.",
    "src": [
     "https://www.city.fukuoka.lg.jp/nosui/sengyo/charm/sengyo_shiminkansya_day_june.html"
-   ]
+   ],
+   "official_url": "https://www.city.fukuoka.lg.jp/nosui/sengyo/charm/sengyo_shiminkansya_day_june.html"
   }
  ],
  "routes": [
@@ -827,5 +828,206 @@
     "https://www.crossroadfukuoka.jp/feature/yanagawa-kawakudari"
    ]
   }
- ]
+ ],
+ "hook_ja": "九州最大の繁華街です。天神駅の周りに百貨店と地下街が集まり、西へ大名・今泉の路地の店、さらに西に福岡城跡と大濠公園があります。福岡空港から地下鉄で乗り換えなし、約10〜12分・260円です。",
+ "hook_en": "Kyushu's biggest shopping district. Department stores and the underground mall surround Tenjin Station, with the back-street shops of Daimyo and Imaizumi to the west and the Fukuoka Castle ruins and Ohori Park beyond. Fukuoka Airport is about 10–12 min and ¥260 by subway with no change.",
+ "who_ja": "買い物と夜の食事を宿の近くで楽しみたい人。西鉄で太宰府・柳川へ日帰りする人",
+ "who_en": "Those wanting shopping and dinner near the hotel, and day trips to Dazaifu or Yanagawa on Nishitetsu",
+ "only_here": [
+  {
+   "text_ja": "大濠公園は福岡城の外堀として整えられた池で、周りに約2kmの周遊道があります",
+   "text_en": "Ohori Park's lake was shaped as Fukuoka Castle's outer moat, with a loop path of about 2 km",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13298/"
+   ]
+  },
+  {
+   "text_ja": "福岡城は黒田孝高・長政が1601年から7年かけて築いた城で、今は大天守台が展望台です",
+   "text_en": "Fukuoka Castle was built over seven years from 1601 by Kuroda Yoshitaka and Nagamasa; the main keep base is now a lookout",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12447/"
+   ]
+  },
+  {
+   "text_ja": "長浜鮮魚市場が一般に開くのは年6回の土曜の朝だけです",
+   "text_en": "Nagahama Fish Market opens to the public only on six Saturday mornings a year",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/nosui/sengyo/charm/sengyo_shiminkansya_day_june.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "福岡空港から（地下鉄）",
+   "label_en": "From Fukuoka Airport (subway)",
+   "value_ja": "約10〜12分・260円",
+   "value_en": "about 10–12 min · ¥260",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-8026/st-7824"
+   ]
+  },
+  {
+   "label_ja": "博多駅から（地下鉄）",
+   "label_en": "From Hakata Station (subway)",
+   "value_ja": "約5分・210円",
+   "value_en": "about 5 min · ¥210",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-7930/st-7824"
+   ]
+  },
+  {
+   "label_ja": "地下鉄1日乗車券（大人）",
+   "label_en": "Subway day ticket (adult)",
+   "value_ja": "640円",
+   "value_en": "¥640",
+   "src": [
+    "https://monomoney-living.com/fukuoka-subway-1day-pass-2026/",
+    "https://fun-japan.jp/jp/articles/13679"
+   ]
+  },
+  {
+   "label_ja": "大濠公園の周遊道",
+   "label_en": "Ohori Park loop path",
+   "value_ja": "約2km",
+   "value_en": "about 2 km",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13298/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "tenjin-st",
+   "name_ja": "天神駅・天神南駅の周り",
+   "name_en": "Around Tenjin / Tenjin-minami stations",
+   "text_ja": "博多駅・福岡空港へ地下鉄で出やすく、買い物や食事に困らない側です。天神南・渡辺通の寄りは飲食店が多く、春吉にも近くなります。",
+   "text_en": "Easy subway trips to Hakata and the airport, with shopping and dining on hand; towards Tenjin-minami and Watanabe-dori there are more restaurants and Haruyoshi is close.",
+   "exit_ja": "地下鉄天神駅 西1番出口・天神南駅",
+   "exit_en": "Tenjin Station west exit 1, Tenjin-minami Station",
+   "walk_ja": "天神駅西1番出口から徒歩1分・天神南駅から徒歩2〜4分のホテルの例",
+   "walk_en": "e.g. 1 min from Tenjin west exit 1, 2–4 min from Tenjin-minami",
+   "fits_ja": "初めての福岡、買い物と屋台",
+   "fits_en": "A first visit; shopping and food stalls",
+   "avoid_ja": "静かな夜を求める場合",
+   "avoid_en": "Quiet nights",
+   "src": [
+    "https://my-best.com/19057",
+    "https://matcha-jp.com/jp/28093"
+   ]
+  },
+  {
+   "id": "nakasu",
+   "name_ja": "中洲川端の側（東）",
+   "name_en": "Nakasu-Kawabata side (east)",
+   "text_ja": "那珂川沿いの屋台と川端の商店街に近い側です。天神駅からは離れているので、実際の歩く距離を確かめます。",
+   "text_en": "Close to the riverside stalls and the Kawabata arcade; it's some way from Tenjin Station, so check the actual walk.",
+   "exit_ja": "地下鉄 中洲川端駅 1番出口",
+   "exit_en": "Nakasu-Kawabata Station exit 1",
+   "walk_ja": "中洲川端駅1番出口から徒歩1分のホテルの例",
+   "walk_en": "e.g. 1 min from Nakasu-Kawabata exit 1",
+   "fits_ja": "屋台と川沿いの散歩、博多駅にも天神にも1本で出たい人",
+   "fits_en": "Stalls and river walks, one ride to both Hakata and Tenjin",
+   "avoid_ja": "天神の百貨店の近くに泊まりたい場合",
+   "avoid_en": "Staying beside the Tenjin department stores",
+   "src": [
+    "https://matcha-jp.com/jp/28093"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "fksubway1day",
+   "name_ja": "福岡市地下鉄 1日乗車券",
+   "name_en": "Fukuoka City Subway one-day ticket",
+   "text_ja": "大人640円（小児320円）。空港線・箱崎線・七隈線の全線に、使った日の始発から終電まで乗れます。タッチ決済にも1日640円の上限があります。",
+   "text_en": "¥640 adult (¥320 child) for all three lines from first to last train on the day used; contactless payment is also capped at ¥640 a day.",
+   "yen": 640,
+   "src": [
+    "https://monomoney-living.com/fukuoka-subway-1day-pass-2026/",
+    "https://fun-japan.jp/jp/articles/13679"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "博多から天神への地下鉄の最終は空港線で0:40発・0:45着、七隈線は0:30発・0:43着の便が載っています。出発前に終電検索で確かめます。",
+   "text_en": "The last subway from Hakata to Tenjin is listed at 0:40 → 0:45 on the Airport Line and 0:30 → 0:43 on the Nanakuma Line; confirm with a last-train search.",
+   "src": [
+    "https://ekitan.com/transit/last/sf-7930/st-7824"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "天神駅・博多駅のコインロッカーには空き状況を調べられる2次元コードがあります。",
+   "text_en": "Coin lockers at Tenjin and Hakata stations carry a QR code for checking availability.",
+   "official_url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2025/documents/coinlocker250519.pdf",
+   "src": [
+    "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2025/documents/coinlocker250519.pdf"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "元祖本吉屋（柳川）は月曜休み、ShinShin天神本店は日曜休みの掲載があります。",
+   "text_en": "Ganso Motoyoshiya (Yanagawa) closes Mondays; ShinShin's Tenjin main shop is listed as closed Sundays.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/10646",
+    "https://www.funliday.com/pois/27418328?hl=ja"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "柳川の乗合のどんこ舟は14:40まで。午後に天神を出ると間に合わないため、朝に出ます。",
+   "text_en": "Yanagawa's shared punt boats run until 14:40; leave Tenjin in the morning to make it.",
+   "src": [
+    "https://www.crossroadfukuoka.jp/spot/10846"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "Nxy8A3lY8ho",
+    "title": "福岡天神南から大名を歩く4k virtual Fukuoka japan walking tour from Tenjin to Daimyo area",
+    "title_en": "Fukuoka: walking from Tenjin-minami to Daimyo (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "天神南駅から大名の路地への道が分かります（2023年9月）。",
+    "why_en": "The way from Tenjin-minami Station into Daimyo's lanes (Sep 2023).",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "FHGkWh2juM8",
+    "title": "4K【Fukuoka Walking Tour／福岡博多】24 天神地下街春の散歩2024｜Tenjin Underground Mall｜Japan｜Kyushu｜九州｜旅行｜観光｜街歩き",
+    "title_en": "Fukuoka: Tenjin underground mall walk, spring 2024 (4K)",
+    "channel": "",
+    "published": "",
+    "why_ja": "天神地下街の通りと出口の並びが分かります。",
+    "why_en": "The underground mall's passages and exits.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

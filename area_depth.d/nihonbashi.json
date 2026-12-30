@@ -708,5 +708,220 @@
     "https://san-tatsu.jp/articles/520885/"
    ]
   }
- ]
+ ],
+ "hook_ja": "江戸の五街道の起点だった日本橋を中心に、三越本店・髙島屋・コレド室町が並ぶ地区です。都営浅草線の日本橋駅は羽田空港と成田空港の両方へ乗り換えなしの電車があり、東京駅からは地下鉄で約9分・180円。宿は銀座・東京駅の周りより手ごろな傾向です。",
+ "hook_en": "Centred on Nihonbashi bridge, with Mitsukoshi, Takashimaya and Coredo Muromachi along the main street. Nihombashi Station on the Toei Asakusa Line has direct trains to both Haneda and Narita, and Tokyo Station is about 9 min and ¥180 away by subway. Hotels tend to cost less than around Ginza or Tokyo Station.",
+ "who_ja": "東京駅に近く、空港へ乗り換えなしで行きたい人。百貨店と老舗の食を楽しみ、夜は静かに過ごしたい人",
+ "who_en": "Those wanting Tokyo Station nearby and a direct train to the airports, with department stores, long-established food shops and quiet nights",
+ "only_here": [
+  {
+   "text_ja": "日本橋三越本店のデパ地下と、髙島屋の本館を歩いて比べる（12月30日は三越が10:00〜19:00、髙島屋本館が10:00〜19:30）",
+   "text_en": "Compare the Mitsukoshi food hall with Takashimaya's main building on foot (on 30 Dec Mitsukoshi opens 10:00–19:00, Takashimaya main building 10:00–19:30)",
+   "src": [
+    "https://mitsukoshi.mistore.jp/store/nihombashi/access/",
+    "https://www.takashimaya.co.jp/nihombashi/departmentstore/businesshours/"
+   ]
+  },
+  {
+   "text_ja": "コレド室町のにんべん「日本橋だし場」で、削りたての本枯鰹節のだしをその場で飲む",
+   "text_en": "Drink freshly shaved katsuobushi dashi at Ninben's Nihonbashi Dashi Bar in Coredo Muromachi",
+   "src": [
+    "https://www.timeout.jp/tokyo/ja/レストラン/nihonbashi-dashi-honten"
+   ]
+  },
+  {
+   "text_ja": "10月19・20日のべったら市（約10万人）で、べったら漬けの屋台が小伝馬町の方まで並ぶ",
+   "text_en": "At the Bettara-ichi fair on 19–20 October (about 100,000 visitors), pickled-radish stalls stretch towards Kodenmacho",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev137/index.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "羽田空港から（乗り換えなし）",
+   "label_en": "From Haneda (no change)",
+   "value_ja": "約31〜42分・590円",
+   "value_en": "about 31–42 min · ¥590",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2821/st-2757"
+   ]
+  },
+  {
+   "label_ja": "成田空港から（アクセス特急）",
+   "label_en": "From Narita (Access Express)",
+   "value_ja": "約1時間12〜19分・1,420円",
+   "value_en": "about 1 h 12–19 min · ¥1,420",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2692/st-2757"
+   ]
+  },
+  {
+   "label_ja": "東京駅から（地下鉄）",
+   "label_en": "From Tokyo Station (subway)",
+   "value_ja": "約9分・180円",
+   "value_en": "about 9 min · ¥180",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-2757"
+   ]
+  },
+  {
+   "label_ja": "宿の価格の傾向",
+   "label_en": "Hotel price tendency",
+   "value_ja": "銀座・東京駅の周りより手ごろ",
+   "value_en": "Lower than around Ginza / Tokyo Station",
+   "src": [
+    "https://my-best.com/18547"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "muromachi",
+   "name_ja": "日本橋・室町（三越・コレドの周り）",
+   "name_en": "Nihonbashi / Muromachi (around Mitsukoshi and Coredo)",
+   "text_ja": "老舗の路地と高層ビルが混ざる中心の側です。オフィス街のため、週末の夜は早く静かになります。",
+   "text_en": "The central side, mixing old lanes and towers. As an office district it goes quiet early on weekend evenings.",
+   "exit_ja": "日本橋駅（銀座線・東西線・浅草線）・三越前駅",
+   "exit_en": "Nihombashi Station (Ginza / Tozai / Asakusa lines), Mitsukoshimae Station",
+   "walk_ja": "日本橋駅B3出口から徒歩約2分の施設の例",
+   "walk_en": "e.g. about 2 min from Nihombashi Station exit B3",
+   "fits_ja": "東京駅と空港の両方を近くに置きたい人",
+   "fits_en": "Keeping both Tokyo Station and the airports close",
+   "avoid_ja": "夜遅くまで遊びたい場合",
+   "avoid_en": "Late nights out",
+   "src": [
+    "https://my-best.com/18547",
+    "https://map.yahoo.co.jp/v3/place/kK3lGFE716s"
+   ]
+  },
+  {
+   "id": "ningyocho",
+   "name_ja": "人形町・小伝馬町の側",
+   "name_en": "Ningyocho / Kodenmacho side",
+   "text_ja": "下町の雰囲気の残る側で、ビジネスホテルが多くあります。都営浅草線の人形町駅も空港へ乗り換えなしです。",
+   "text_en": "The side with an older-town feel and many business hotels. Ningyocho on the Toei Asakusa Line also has direct airport trains.",
+   "exit_ja": "人形町駅（日比谷線・浅草線）A5出口など",
+   "exit_en": "Ningyocho Station (Hibiya / Asakusa lines), exit A5 and others",
+   "walk_ja": "人形町駅A5出口から徒歩約4分のホテルの例",
+   "walk_en": "e.g. hotels about 4 min from Ningyocho exit A5",
+   "fits_ja": "宿代を抑えたい人、下町の食べ歩きをしたい人",
+   "fits_en": "Lower rates and old-town food",
+   "avoid_ja": "毎日銀座・渋谷の方へ出る場合（乗り換えが増えます）",
+   "avoid_en": "Daily trips to Ginza or Shibuya: more changes",
+   "src": [
+    "https://my-best.com/18547",
+    "https://www.mapple.net/region/a0303010313/hotel/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "オフィス街のため、週末の夜は店が早く閉まります。最終電車は路線ごとに0時台で、時刻表で確かめます。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "As an office district, shops close early at weekends. Last trains leave around midnight depending on the line; check the timetable. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://my-best.com/18547",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大型のロッカーを探すなら、改札の近くに多い東京駅が候補です（東京駅の周りの大型は700円または800円が相場）。",
+   "text_en": "For large lockers, Tokyo Station has many near its gates (large lockers around Tokyo Station typically cost ¥700 or ¥800).",
+   "src": [
+    "https://livejapan.com/ja/article/a0000274",
+    "https://travel.willer.co.jp/willer-colle/16406/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "日本橋三越本店は12月31日が10:00〜17:00。髙島屋の一部の飲食店は2027年1月1・2日が休み。",
+   "text_en": "Mitsukoshi opens 10:00–17:00 on 31 Dec; some restaurants in Takashimaya close on 1–2 Jan 2027.",
+   "src": [
+    "https://mitsukoshi.mistore.jp/store/nihombashi/access/",
+    "https://www.takashimaya.co.jp/nihombashi/departmentstore/businesshours/"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "べったら市（10月19・20日）は約10万人で、夜は小伝馬町まで混み合います。",
+   "text_en": "Bettara-ichi (19–20 Oct) draws about 100,000 people and is crowded as far as Kodenmacho in the evening.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/ev137/index.html"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "5flXAZa_nVc",
+    "title": "【4K】東京駅から日本橋室町へ15分の東京旅【行き方|散歩|コレド|三越|東京観光】",
+    "channel": "",
+    "published": "",
+    "why_ja": "東京駅の八重洲口から日本橋・室町までの道が分かります。",
+    "why_en": "The walk from Tokyo Station's Yaesu side to Nihonbashi and Muromachi.",
+    "checked": "2026-12-30",
+    "title_en": "Walk: Tokyo Station to Nihonbashi-Muromachi in 15 min (4K)"
+   },
+   {
+    "id": "KsarAuVlHCI",
+    "title": "夜の日本橋を散歩【4K東京街歩き】",
+    "channel": "",
+    "published": "",
+    "why_ja": "夜の福徳神社とコレドの周りの様子が分かります。",
+    "why_en": "Fukutoku Shrine and the Coredo area at night.",
+    "checked": "2026-12-30",
+    "title_en": "Night walk: Nihonbashi (4K)"
+   }
+  ],
+  "articles": []
+ }
 }

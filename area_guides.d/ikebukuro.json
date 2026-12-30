@@ -109,7 +109,8 @@
    "wikipedia_en": "Pokémon Center",
    "lat": 35.7288,
    "lon": 139.7185,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://shop.pokemon.co.jp/en/shop/pokemoncenter-megatokyo/"
   },
   {
    "id": "otome",
@@ -208,27 +209,40 @@
  "access": {
   "airports": [
    {
-    "from_ja": "成田空港",
-    "from_en": "Narita Airport",
-    "min": 90,
-    "how_ja": "JR 成田エクスプレス（一部の列車）、または空港リムジンバス",
-    "how_en": "JR Narita Express (some trains) or airport limousine bus"
-   },
-   {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
+    "min": 54,
+    "fare": 680,
+    "how_ja": "京急線で品川へ、JR山手線に乗り換え（約54分・680円）。空港リムジンバスもあります",
+    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line (about 54 min, ¥680); airport limousine buses also run",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-1541",
+     "https://www.jalan.net/130000/spt_guide000000225751/"
+    ]
+   },
+   {
+    "from_ja": "成田空港",
+    "from_en": "Narita Airport",
     "min": 60,
-    "how_ja": "京急線で品川へ、JR山手線に乗り換え。空港リムジンバスもあります",
-    "how_en": "Keikyu Line to Shinagawa, then JR Yamanote Line; airport limousine buses also run"
+    "fare": 2790,
+    "how_ja": "京成スカイライナーで日暮里へ、JR山手線に乗り換え（約1時間・2,790円）",
+    "how_en": "Keisei Skyliner to Nippori, then JR Yamanote Line (about 1 h, ¥2,790)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2692/st-1541"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
-    "min": 20,
-    "how_ja": "丸ノ内線（乗り換えなし）",
-    "how_en": "Marunouchi Line, no change"
+    "min": 16,
+    "fare": 210,
+    "how_ja": "丸ノ内線（乗り換えなし、約16分・210円）",
+    "how_en": "Marunouchi Line, no change (about 16 min, ¥210)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-1541"
+    ]
    }
   ],
   "walk_ja": "サンシャインシティは東口から歩いて約10分、立教大学は西口から約7分です。駅の中を東西に抜ける通路は地下にあります。",

@@ -46,7 +46,8 @@
    "commons_query": "Tsukiji Outer Market",
    "wikipedia_en": "Tsukiji fish market",
    "lat": 35.6654,
-   "lon": 139.7707
+   "lon": 139.7707,
+   "official_url": "https://www.tsukiji.or.jp/"
   },
   {
    "id": "hongwanji",
@@ -64,7 +65,8 @@
    "commons_query": "Tsukiji Hongwanji",
    "wikipedia_en": "Tsukiji Hongan-ji",
    "lat": 35.6665,
-   "lon": 139.772
+   "lon": 139.772,
+   "official_url": "https://tsukijihongwanji.jp/"
   },
   {
    "id": "hamarikyu",
@@ -86,7 +88,8 @@
    "commons_query": "Hama-rikyu Gardens",
    "wikipedia_en": "Hama Rikyu Gardens",
    "lat": 35.66,
-   "lon": 139.7631
+   "lon": 139.7631,
+   "official_url": "https://www.tokyo-park.or.jp/park/hama-rikyu/"
   },
   {
    "id": "namiyoke",
@@ -149,5 +152,34 @@
   "https://www.gotokyo.org/jp/spot/ev051/index.html"
  ],
  "checked": "2026-12-30",
- "status": "verified"
+ "status": "verified",
+ "access": {
+  "airports": [
+   {
+    "from_ja": "羽田空港",
+    "from_en": "Haneda Airport",
+    "min": 44,
+    "fare": 660,
+    "how_ja": "京急線・都営浅草線の直通で東銀座へ、日比谷線に乗り換えて築地へ（乗り換え1回、約40〜44分・660円）",
+    "how_en": "Keikyu/Toei Asakusa through-train to Higashi-ginza, then the Hibiya Line to Tsukiji (one change, about 40–44 min, ¥660)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2821/st-2554",
+     "https://ekitan.com/transit/fare/sf-2554/st-2821"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "上野駅（新幹線）",
+    "from_en": "Ueno Station (bullet train)",
+    "min": 13,
+    "fare": 180,
+    "how_ja": "日比谷線（乗り換えなし、13分・180円）",
+    "how_en": "Hibiya Line, no change (13 min, ¥180)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-1627/st-2554"
+    ]
+   }
+  ]
+ }
 }

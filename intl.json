@@ -229,16 +229,25 @@
    "id": "money",
    "s": {
     "ja": "お金・ATM",
-    "en": "Money & ATMs"
+    "en": "Money & ATMs",
+    "ko": "돈·ATM",
+    "zh-Hant": "現金與 ATM",
+    "zh-Hans": "现金与 ATM"
    },
    "icon": "atm",
    "h": {
     "ja": "お金：カード・ICカード・ATM",
-    "en": "Money: cards, IC cards, ATMs"
+    "en": "Money: cards, IC cards, ATMs",
+    "ko": "돈: 카드·교통카드·ATM",
+    "zh-Hant": "付款：信用卡、IC 卡、ATM",
+    "zh-Hans": "支付：银行卡、交通卡、ATM"
    },
    "key": {
     "ja": "カードの使えない店がまだあります。現金を少し持ち、円はセブン銀行かゆうちょ銀行のATMで引き出します。",
-    "en": "Some places still don't take cards. Carry some cash and withdraw yen at Seven Bank or Japan Post Bank ATMs."
+    "en": "Some places still don't take cards. Carry some cash and withdraw yen at Seven Bank or Japan Post Bank ATMs.",
+    "ko": "아직 카드를 안 받는 곳도 있습니다. 현금을 조금 가지고 다니고, 엔화는 세븐은행이나 유초은행 ATM에서 찾으세요.",
+    "zh-Hant": "仍有店家不收信用卡。身上帶點現金，日圓可在 Seven Bank 或郵局（JP Bank）的 ATM 提領。",
+    "zh-Hans": "仍有店家不收银行卡。身上带点现金，日元可在 Seven 银行或日本邮政银行的 ATM 提取。"
    },
    "facts": [
     {
@@ -246,7 +255,10 @@
      "en": "Seven Bank ATMs accept overseas cards bearing Visa, Plus, Mastercard, Maestro, Cirrus, UnionPay, American Express, JCB, Discover or Diners Club marks (some cards may not work). Overseas cards can withdraw up to ¥100,000 per transaction, or ¥30,000 for magnetic-stripe cards.",
      "src": [
       "https://www.sevenbank.co.jp/intlcard/card2.html"
-     ]
+     ],
+     "ko": "세븐은행 ATM은 Visa·Plus·Mastercard·Maestro·Cirrus·UnionPay·American Express·JCB·Discover·Diners Club 마크가 있는 해외 카드를 받습니다（안 되는 카드도 있음）. 해외 카드는 1회 10만 엔, 마그네틱 카드는 3만 엔까지.",
+     "zh-Hant": "Seven Bank ATM 接受印有 Visa、Plus、Mastercard、Maestro、Cirrus、銀聯、American Express、JCB、Discover、Diners Club 標誌的海外卡（部分卡片無法使用）。海外卡每次最多提領 10 萬日圓，磁條卡為 3 萬日圓。",
+     "zh-Hans": "Seven 银行 ATM 接受印有 Visa、Plus、Mastercard、Maestro、Cirrus、银联、American Express、JCB、Discover、Diners Club 标志的海外卡（部分卡无法使用）。海外卡每次最多取 10 万日元，磁条卡为 3 万日元。"
     }
    ],
    "ready": [
@@ -260,7 +272,10 @@
      "href": "https://www.sevenbank.co.jp/intlcard/card2.html",
      "t": {
       "ja": "セブン銀行：海外発行のカード（公式）",
-      "en": "Seven Bank: overseas cards (official)"
+      "en": "Seven Bank: overseas cards (official)",
+      "ko": "세븐은행: 해외 카드（공식）",
+      "zh-Hant": "Seven Bank：海外卡（官方）",
+      "zh-Hans": "Seven 银行：海外卡（官方）"
      }
     }
    ]
@@ -269,16 +284,25 @@
    "id": "taxfree",
    "s": {
     "ja": "免税",
-    "en": "Tax-free"
+    "en": "Tax-free",
+    "ko": "면세",
+    "zh-Hant": "免稅",
+    "zh-Hans": "免税"
    },
    "icon": "store",
    "h": {
     "ja": "免税で買う（2026年11月から返金の方式）",
-    "en": "Tax-free shopping (refund system from November 2026)"
+    "en": "Tax-free shopping (refund system from November 2026)",
+    "ko": "면세 쇼핑（2026년 11월부터 환급 방식）",
+    "zh-Hant": "免稅購物（2026 年 11 月起改為退稅制）",
+    "zh-Hans": "免税购物（2026 年 11 月起改为退税制）"
    },
    "key": {
     "ja": "2026年11月1日の購入分から、店では税込で払い、出国の時に返金を受ける方式です。",
-    "en": "From purchases on 1 November 2026, you pay tax-included prices and get the tax back after departure checks."
+    "en": "From purchases on 1 November 2026, you pay tax-included prices and get the tax back after departure checks.",
+    "ko": "2026년 11월 1일 구매분부터 세금 포함 가격으로 사고, 출국 때 확인을 받은 뒤 세금을 돌려받습니다.",
+    "zh-Hant": "2026 年 11 月 1 日起的購物，先以含稅價格購買，出境時經確認後再退還消費稅。",
+    "zh-Hans": "2026 年 11 月 1 日起的购物，先按含税价格购买，出境时经确认后再退还消费税。"
    },
    "facts": [],
    "ready": [
@@ -291,16 +315,25 @@
    "id": "connect",
    "s": {
     "ja": "スマホの通信",
-    "en": "Data & Wi-Fi"
+    "en": "Data & Wi-Fi",
+    "ko": "데이터·Wi-Fi",
+    "zh-Hant": "網路與 Wi-Fi",
+    "zh-Hans": "上网与 Wi-Fi"
    },
    "icon": "apps",
    "h": {
     "ja": "スマホの通信（eSIM・SIM・Wi-Fi）",
-    "en": "Staying connected (eSIM, SIM, Wi-Fi)"
+    "en": "Staying connected (eSIM, SIM, Wi-Fi)",
+    "ko": "인터넷（eSIM·유심·Wi-Fi）",
+    "zh-Hant": "上網（eSIM、SIM 卡、Wi-Fi）",
+    "zh-Hans": "上网（eSIM、SIM 卡、Wi-Fi）"
    },
    "key": {
     "ja": "地図・翻訳・乗換案内に通信は欠かせません。着く前に方法を決めます。",
-    "en": "Maps, translation and route apps all need data — decide how before you land."
+    "en": "Maps, translation and route apps all need data — decide how before you land.",
+    "ko": "지도·번역·길찾기 앱은 모두 데이터가 필요합니다. 도착 전에 방법을 정해 두세요.",
+    "zh-Hant": "地圖、翻譯、轉乘 App 都需要網路，抵達前先決定上網方式。",
+    "zh-Hans": "地图、翻译、换乘 App 都需要流量，抵达前先决定上网方式。"
    },
    "facts": [
     {
@@ -308,7 +341,10 @@
      "en": "According to JNTO, major international airports offer free Wi-Fi in their terminals, and SoftBank's Free Wi-Fi Passport gives foreign phones two weeks' access to about 400,000 hotspots nationwide.",
      "src": [
       "https://www.japan.travel/en/plan/wifi-and-connectivity/"
-     ]
+     ],
+     "ko": "JNTO에 따르면 주요 국제공항 터미널에는 무료 Wi-Fi가 있고, 소프트뱅크의 Free Wi-Fi Passport로 해외 휴대폰은 2주 동안 전국 약 40만 곳의 핫스폿을 쓸 수 있습니다.",
+     "zh-Hant": "據 JNTO，主要國際機場航廈有免費 Wi-Fi；SoftBank 的 Free Wi-Fi Passport 可讓海外手機在兩週內使用全國約 40 萬個熱點。",
+     "zh-Hans": "据 JNTO，主要国际机场航站楼有免费 Wi-Fi；软银的 Free Wi-Fi Passport 可让海外手机在两周内使用全国约 40 万个热点。"
     }
    ],
    "ready": [
@@ -320,7 +356,10 @@
      "href": "https://www.japan.travel/en/plan/wifi-and-connectivity/",
      "t": {
       "ja": "JNTO Wi-Fi と通信の案内",
-      "en": "JNTO Wi-Fi & connectivity guide"
+      "en": "JNTO Wi-Fi & connectivity guide",
+      "ko": "JNTO Wi-Fi·인터넷 안내（영어）",
+      "zh-Hant": "JNTO Wi-Fi 與上網指南（英文）",
+      "zh-Hans": "JNTO Wi-Fi 与上网指南（英文）"
      },
      "langs": [
       "en",
@@ -389,16 +428,25 @@
    "id": "onsen",
    "s": {
     "ja": "入れ墨と温泉",
-    "en": "Tattoos & onsen"
+    "en": "Tattoos & onsen",
+    "ko": "문신·온천",
+    "zh-Hant": "刺青與溫泉",
+    "zh-Hans": "纹身与温泉"
    },
    "icon": "info",
    "h": {
     "ja": "入れ墨と温泉・銭湯",
-    "en": "Tattoos at onsen and sento"
+    "en": "Tattoos at onsen and sento",
+    "ko": "온천·대중목욕탕의 문신 규칙",
+    "zh-Hant": "溫泉、錢湯的刺青規定",
+    "zh-Hans": "温泉、钱汤的纹身规定"
    },
    "key": {
     "ja": "入れ墨の扱いは施設ごとに違います。行く前に施設の案内で確かめ、貸切風呂も考えます。",
-    "en": "Tattoo rules differ by facility — check each one beforehand and consider a private bath."
+    "en": "Tattoo rules differ by facility — check each one beforehand and consider a private bath.",
+    "ko": "문신 규칙은 시설마다 다릅니다. 미리 확인하고, 전세탕（가시키리）도 생각해 보세요.",
+    "zh-Hant": "刺青規定依設施而異，請事先確認，也可考慮包租浴池。",
+    "zh-Hans": "纹身规定因设施而异，请提前确认，也可考虑包场浴池。"
    },
    "facts": [
     {
@@ -406,7 +454,10 @@
      "en": "JNTO notes that more and more onsen declare themselves tattoo-friendly, lists seven examples, and advises checking each facility's official site. One of them, Dōgo Onsen in Ehime, is described as welcoming all visitors at its three bathhouses.",
      "src": [
       "https://www.japan.travel/en/au/story/7-tattoo-friendly-onsen-japan"
-     ]
+     ],
+     "ko": "JNTO는 문신을 허용하는 온천이 늘고 있다며 7곳을 소개하고, 시설별 공식 사이트에서 확인하라고 안내합니다. 그중 에히메의 도고온천은 세 목욕탕 모두 누구나 환영한다고 소개됩니다.",
+     "zh-Hant": "JNTO 指出標明歡迎刺青的溫泉越來越多，介紹了 7 處，並建議到各設施官網確認。其中愛媛的道後溫泉，三座浴場皆歡迎所有人。",
+     "zh-Hans": "JNTO 指出明确欢迎纹身的温泉越来越多，介绍了 7 处，并建议到各设施官网确认。其中爱媛的道后温泉，三座浴场均欢迎所有人。"
     }
    ],
    "ready": [
@@ -433,16 +484,25 @@
    "id": "smoking",
    "s": {
     "ja": "たばこ・お酒",
-    "en": "Smoking & drinking"
+    "en": "Smoking & drinking",
+    "ko": "흡연·음주",
+    "zh-Hant": "吸菸與飲酒",
+    "zh-Hans": "吸烟与饮酒"
    },
    "icon": "warn",
    "h": {
     "ja": "たばこ・お酒の決まり",
-    "en": "Smoking and drinking rules"
+    "en": "Smoking and drinking rules",
+    "ko": "흡연·음주 규칙",
+    "zh-Hant": "吸菸與飲酒的規定",
+    "zh-Hans": "吸烟与饮酒的规定"
    },
    "key": {
     "ja": "東京では、従業員のいる飲食店の店内は原則禁煙です。渋谷駅の周りは夜の路上飲酒が通年禁止です。",
-    "en": "In Tokyo, restaurants with employees are smoke-free indoors; around Shibuya Station, drinking on the street at night is banned all year."
+    "en": "In Tokyo, restaurants with employees are smoke-free indoors; around Shibuya Station, drinking on the street at night is banned all year.",
+    "ko": "도쿄에서는 직원이 있는 음식점은 실내 금연입니다. 시부야역 주변은 연중 밤에 길거리 음주가 금지됩니다.",
+    "zh-Hant": "東京有員工的餐廳室內禁菸；澀谷車站周邊全年夜間禁止在路上飲酒。",
+    "zh-Hans": "东京有员工的餐厅室内禁烟；涩谷站周边全年夜间禁止在路上饮酒。"
    },
    "facts": [
     {
@@ -451,7 +511,10 @@
      "src": [
       "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/tokyo/eng/kangaekata_public.html",
       "https://www.hokeniryo1.metro.tokyo.lg.jp/kensui/kitsuen/leaflet/shisetsukanrihandbook.files/judoukituen_pamphlet_EN.pdf"
-     ]
+     ],
+     "ko": "도쿄도의 간접흡연 방지 조례는 2020년 4월 1일 전면 시행되었습니다. 직원이 있는 음식점은 실내 흡연을 할 수 없습니다（직원이 없는 가게는 신고하면 가능）.",
+     "zh-Hant": "東京都防止二手菸條例於 2020 年 4 月 1 日全面施行：有員工的餐廳不得讓客人在室內吸菸（沒有員工的店申報後可以）。",
+     "zh-Hans": "东京都防止二手烟条例于 2020 年 4 月 1 日全面施行：有员工的餐厅不得在室内吸烟（没有员工的店申报后可以）。"
     },
     {
      "ja": "渋谷区は2024年10月から、渋谷駅周辺の路上・公園での飲酒を通年で18時〜翌5時に禁止しています（罰則なし）。",
@@ -459,7 +522,10 @@
      "src": [
       "https://www.travelvoice.jp/20240618-155832",
       "https://sp.m.jiji.com/english/show/33669"
-     ]
+     ],
+     "ko": "2024년 10월부터 시부야구는 시부야역 주변의 길과 공원에서 18:00〜05:00 음주를 연중 금지하고 있습니다（벌칙 없음）.",
+     "zh-Hant": "自 2024 年 10 月起，澀谷區全年禁止在澀谷車站周邊的道路與公園 18:00〜05:00 飲酒（無罰則）。",
+     "zh-Hans": "自 2024 年 10 月起，涩谷区全年禁止在涩谷站周边的道路和公园 18:00〜05:00 饮酒（无罚则）。"
     }
    ],
    "links": [
@@ -482,16 +548,25 @@
    "id": "manners",
    "s": {
     "ja": "ごみ・マナー",
-    "en": "Rubbish & etiquette"
+    "en": "Rubbish & etiquette",
+    "ko": "쓰레기·매너",
+    "zh-Hant": "垃圾與禮儀",
+    "zh-Hans": "垃圾与礼仪"
    },
    "icon": "check",
    "h": {
     "ja": "ごみ・マナー・チップ",
-    "en": "Rubbish, etiquette and tipping"
+    "en": "Rubbish, etiquette and tipping",
+    "ko": "쓰레기·매너·팁",
+    "zh-Hant": "垃圾、禮儀與小費",
+    "zh-Hans": "垃圾、礼仪与小费"
    },
    "key": {
     "ja": "ごみ箱が少ないので、小さな袋を持ち歩きます。訪日客の困りごとの1位でした。",
-    "en": "Bins are scarce, so carry a small bag — the most common difficulty visitors report."
+    "en": "Bins are scarce, so carry a small bag — the most common difficulty visitors report.",
+    "ko": "쓰레기통이 적으니 작은 봉투를 가지고 다니세요. 여행자가 가장 많이 꼽은 불편입니다.",
+    "zh-Hant": "垃圾桶很少，隨身帶個小袋子吧——這是旅客最常提到的不便。",
+    "zh-Hans": "垃圾桶很少，随身带个小袋子吧——这是游客最常提到的不便。"
    },
    "facts": [],
    "ready": [
@@ -520,16 +595,25 @@
    "id": "health",
    "s": {
     "ja": "体調・緊急",
-    "en": "Health & emergencies"
+    "en": "Health & emergencies",
+    "ko": "건강·긴급",
+    "zh-Hant": "健康與緊急",
+    "zh-Hans": "健康与紧急"
    },
    "icon": "medical",
    "h": {
     "ja": "体調・緊急（ほかの言語で）",
-    "en": "Health and emergencies (in other languages)"
+    "en": "Health and emergencies (in other languages)",
+    "ko": "건강과 긴급 상황（외국어 지원）",
+    "zh-Hant": "健康與緊急狀況（外語支援）",
+    "zh-Hans": "健康与紧急情况（外语支持）"
    },
    "key": {
     "ja": "110は警察、119は救急・消防。JNTOの24時間の窓口は英語・中国語・韓国語で話せます。",
-    "en": "Police 110, ambulance and fire 119. JNTO's 24-hour hotline speaks English, Chinese and Korean."
+    "en": "Police 110, ambulance and fire 119. JNTO's 24-hour hotline speaks English, Chinese and Korean.",
+    "ko": "경찰 110, 구급차·소방 119. JNTO의 24시간 핫라인은 영어·중국어·한국어로 상담합니다.",
+    "zh-Hant": "報警 110，救護車與消防 119。JNTO 的 24 小時熱線可用英文、中文、韓文諮詢。",
+    "zh-Hans": "报警 110，救护车与消防 119。JNTO 的 24 小时热线可用英语、中文、韩语咨询。"
    },
    "facts": [
     {
@@ -537,14 +621,20 @@
      "en": "Tokyo Fire Department's 119 line provides simultaneous interpretation through an interpreting centre in English, Chinese, Korean, Portuguese and Spanish (not Inagi City or the islands).",
      "src": [
       "https://www.tfd.metro.tokyo.lg.jp/ts/sa/info_center.html"
-     ]
+     ],
+     "ko": "도쿄소방청의 119는 통역 센터를 통해 영어·중국어·한국어·포르투갈어·스페인어 동시통역을 제공합니다（이나기시·섬 지역 제외）.",
+     "zh-Hant": "東京消防廳的 119 透過口譯中心提供英文、中文、韓文、葡萄牙文、西班牙文的同步口譯（稻城市與島嶼地區除外）。",
+     "zh-Hans": "东京消防厅的 119 通过口译中心提供英语、中文、韩语、葡萄牙语、西班牙语的同声传译（稻城市和岛屿地区除外）。"
     },
     {
      "ja": "警視庁の総合相談センター（03-3501-0110）は、日本語・英語・中国語・韓国語で受けると案内しています。緊急のときは110です。",
      "en": "The Tokyo Metropolitan Police general consultation line (03-3501-0110) lists Japanese, English, Chinese and Korean. For emergencies, dial 110.",
      "src": [
       "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
-     ]
+     ],
+     "ko": "경시청 상담 창구（03-3501-0110）는 일본어·영어·중국어·한국어를 지원합니다. 긴급할 때는 110.",
+     "zh-Hant": "東京警視廳的諮詢窗口（03-3501-0110）可用日文、英文、中文、韓文。緊急時請撥 110。",
+     "zh-Hans": "东京警视厅的咨询窗口（03-3501-0110）可用日语、英语、中文、韩语。紧急情况请拨 110。"
     }
    ],
    "ready": [
@@ -560,14 +650,20 @@
      "href": "talk/medical.html",
      "t": {
       "ja": "病院・薬局で見せるカード",
-      "en": "Cards for hospitals and pharmacies"
+      "en": "Cards for hospitals and pharmacies",
+      "ko": "병원·약국에서 보여 주는 카드",
+      "zh-Hant": "在醫院、藥局出示的卡片",
+      "zh-Hans": "在医院、药店出示的卡片"
      }
     },
     {
      "href": "https://www.tfd.metro.tokyo.lg.jp/ts/sa/info_center.html",
      "t": {
       "ja": "東京消防庁 119番の外国語対応",
-      "en": "Tokyo Fire Dept: 119 in other languages"
+      "en": "Tokyo Fire Dept: 119 in other languages",
+      "ko": "도쿄소방청: 외국어 119（공식）",
+      "zh-Hant": "東京消防廳：外語 119（官方）",
+      "zh-Hans": "东京消防厅：外语 119（官方）"
      },
      "langs": [
       "en",
@@ -648,16 +744,25 @@
    "id": "crowds",
    "s": {
     "ja": "混む時期",
-    "en": "Busy seasons"
+    "en": "Busy seasons",
+    "ko": "혼잡 시기",
+    "zh-Hant": "旺季",
+    "zh-Hans": "旺季"
    },
    "icon": "clock",
    "h": {
     "ja": "混む時期・休みの日",
-    "en": "Crowded seasons and holidays"
+    "en": "Crowded seasons and holidays",
+    "ko": "붐비는 시기와 연휴",
+    "zh-Hant": "擁擠的時期與連假",
+    "zh-Hans": "拥挤的时期与假期"
    },
    "key": {
     "ja": "ゴールデンウィーク（4月29日・5月3〜5日の祝日）と年末年始は、宿と新幹線が早く埋まります。",
-    "en": "Golden Week (holidays on 29 April and 3–5 May) and the New Year period fill hotels and bullet trains early."
+    "en": "Golden Week (holidays on 29 April and 3–5 May) and the New Year period fill hotels and bullet trains early.",
+    "ko": "골든위크（4월 29일, 5월 3〜5일 공휴일）와 연말연시는 호텔과 신칸센이 일찍 찹니다.",
+    "zh-Hant": "黃金週（4 月 29 日與 5 月 3〜5 日的國定假日）和年末年初，飯店與新幹線很早就客滿。",
+    "zh-Hans": "黄金周（4 月 29 日和 5 月 3〜5 日的法定假日）和年末年初，酒店与新干线很早就满。"
    },
    "facts": [
     {
@@ -665,7 +770,10 @@
      "en": "National holidays: 29 April Shōwa Day, 3 May Constitution Day, 4 May Greenery Day, 5 May Children's Day (Cabinet Office).",
      "src": [
       "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
-     ]
+     ],
+     "ko": "공휴일: 4월 29일 쇼와의 날, 5월 3일 헌법기념일, 5월 4일 녹색의 날, 5월 5일 어린이날（내각부）.",
+     "zh-Hant": "國定假日：4 月 29 日昭和之日、5 月 3 日憲法紀念日、5 月 4 日綠之日、5 月 5 日兒童節（內閣府）。",
+     "zh-Hans": "法定假日：4 月 29 日昭和之日、5 月 3 日宪法纪念日、5 月 4 日绿之日、5 月 5 日儿童节（内阁府）。"
     }
    ],
    "ready": [
@@ -806,6 +914,554 @@
       "https://www.pref.nara.lg.jp/documents/6506/20260526105513.pdf"
      ],
      "topic": "manners"
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "kr",
+   "langs": [
+    "ko"
+   ],
+   "vp": "韓国",
+   "name": {
+    "ja": "韓国から",
+    "en": "From South Korea",
+    "ko": "한국에서 오신 분",
+    "zh-Hant": "來自韓國",
+    "zh-Hans": "来自韩国"
+   },
+   "key": {
+    "ja": "PayPay の加盟店で NAVER Pay・Toss が使えます。",
+    "en": "NAVER Pay and Toss work at PayPay merchants.",
+    "ko": "PayPay 가맹점에서 네이버페이·토스를 쓸 수 있습니다.",
+    "zh-Hant": "在 PayPay 加盟店可用 NAVER Pay、Toss。",
+    "zh-Hans": "在 PayPay 加盟店可用 NAVER Pay、Toss。"
+   },
+   "pay": [
+    {
+     "t": {
+      "ja": "NAVER Pay・Toss で払える店",
+      "en": "Where NAVER Pay and Toss work",
+      "ko": "네이버페이·토스로 결제할 수 있는 곳",
+      "zh-Hant": "可用 NAVER Pay、Toss 付款的店",
+      "zh-Hans": "可用 NAVER Pay、Toss 付款的店"
+     },
+     "d": {
+      "ja": "2024年1月29日から、Alipay+ に対応した PayPay の加盟店で使えます。店のQRコードを自分のアプリで読み取って払う方式です（使えるかは店ごとに違います）。",
+      "en": "Since 29 January 2024 they work at PayPay merchants that accept Alipay+: scan the shop's QR code with your app (each shop decides whether to accept it).",
+      "ko": "2024년 1월 29일부터 Alipay+를 받는 PayPay 가맹점에서 쓸 수 있습니다. 가게의 QR 코드를 내 앱으로 찍어서 결제합니다（가게마다 다름）.",
+      "zh-Hant": "2024 年 1 月 29 日起，可在支援 Alipay+ 的 PayPay 加盟店使用：用自己的 App 掃描店家的 QR Code 付款（是否可用依店家而定）。",
+      "zh-Hans": "2024 年 1 月 29 日起，可在支持 Alipay+ 的 PayPay 加盟店使用：用自己的 App 扫描店铺的二维码付款（是否可用因店而异）。"
+     },
+     "src": [
+      "https://about.paypay.ne.jp/en/pr/20240129/01/",
+      "https://about.paypay.ne.jp/en/pr/20260629/01/"
+     ]
+    },
+    {
+     "t": {
+      "ja": "セブン銀行のATM（セブン-イレブンの中など）",
+      "en": "Seven Bank ATMs (in 7-Eleven stores and elsewhere)",
+      "ko": "세븐은행 ATM（세븐일레븐 안 등）",
+      "zh-Hant": "Seven Bank（7-ELEVEN 等）的 ATM",
+      "zh-Hans": "Seven 银行 ATM（7-11 便利店内等）"
+     },
+     "d": {
+      "ja": "Visa・Mastercard・JCB・UnionPay などの海外のカードで円を引き出せます（使えないカードもあります）。海外のカードは1回10万円まで。画面は中国語・韓国語を含む12言語。",
+      "en": "Withdraw yen with overseas Visa, Mastercard, JCB, UnionPay and other cards (some cards may not work); up to ¥100,000 per withdrawal. Screens in 12 languages including Chinese and Korean.",
+      "ko": "Visa·Mastercard·JCB·UnionPay 등 해외 카드로 엔화를 찾을 수 있습니다（안 되는 카드도 있음）. 해외 카드는 1회 10만 엔까지. 화면은 한국어 등 12개 언어.",
+      "zh-Hant": "可用 Visa、Mastercard、JCB、銀聯等海外卡提領日圓（部分卡片無法使用）。海外卡每次最多 10 萬日圓，畫面有繁體中文等 12 種語言。",
+      "zh-Hans": "可用银联、Visa、Mastercard、JCB 等海外卡提取日元（部分卡无法使用）。银联卡可用时间为 0:10–23:50，海外卡每次最多 10 万日元，屏幕有中文等 12 种语言。"
+     },
+     "src": [
+      "https://www.sevenbank.co.jp/intlcard/card2.html",
+      "https://www.ana.co.jp/zh/hk/japan-travel-planner/information/atm"
+     ]
+    }
+   ],
+   "apps": [
+    {
+     "t": {
+      "ja": "Kakao T（タクシー）",
+      "en": "Kakao T (taxis)",
+      "ko": "카카오 T（택시）",
+      "zh-Hant": "Kakao T（計程車）",
+      "zh-Hans": "Kakao T（出租车）"
+     },
+     "d": {
+      "ja": "アプリの説明では、日本でもタクシーを呼べます（呼ぶ料金がかかることがあります。地域と料金はアプリで確かめてください）。",
+      "en": "Its app listing says you can call taxis in Japan too (a booking fee may apply; check areas and fees in the app).",
+      "ko": "앱 설명에 따르면 일본에서도 택시를 부를 수 있습니다（호출료가 붙을 수 있으니 지역과 요금은 앱에서 확인하세요）.",
+      "zh-Hant": "App 說明表示在日本也能叫車（可能另收叫車費，地區與費用請在 App 內確認）。",
+      "zh-Hans": "App 说明表示在日本也能叫车（可能另收叫车费，地区和费用请在 App 内确认）。"
+     },
+     "src": [
+      "https://apps.apple.com/app/id981110422"
+     ]
+    },
+    {
+     "t": {
+      "ja": "災害の通知アプリ Safety tips（観光庁）",
+      "en": "Safety tips disaster-alert app (Japan Tourism Agency)",
+      "ko": "재해 알림 앱 Safety tips（일본 관광청）",
+      "zh-Hant": "災害通知 App「Safety tips」（日本觀光廳）",
+      "zh-Hans": "灾害提醒 App「Safety tips」（日本观光厅）"
+     },
+     "d": {
+      "ja": "地震・津波・大雨などの警報を、中国語（簡体字・繁体字）・韓国語を含む言語で通知します。",
+      "en": "Sends earthquake, tsunami and heavy-rain alerts in languages including Chinese (Simplified and Traditional) and Korean.",
+      "ko": "지진·쓰나미·호우 경보를 한국어 등으로 알려 줍니다.",
+      "zh-Hant": "以繁體中文等語言推播地震、海嘯、豪雨等警報。",
+      "zh-Hans": "用简体中文等语言推送地震、海啸、暴雨等警报。"
+     },
+     "src": [
+      "https://www.jnto.go.jp/safety-tips/eng/app.html"
+     ]
+    }
+   ],
+   "help": [
+    {
+     "t": {
+      "ja": "韓国外交部 領事コールセンター（24時間・有料）",
+      "en": "Korean Ministry of Foreign Affairs consular call centre (24 h, charged)",
+      "ko": "외교부 영사콜센터（24시간·유료）",
+      "zh-Hant": "韓國外交部領事客服中心（24 小時・付費）",
+      "zh-Hans": "韩国外交部领事呼叫中心（24 小时・收费）"
+     },
+     "tel": "+82-2-3210-0404",
+     "d": {
+      "ja": "事件・事故のとき。アプリ「영사콜센터」からも。",
+      "en": "For incidents and accidents; also through the 영사콜센터 app.",
+      "ko": "사건·사고 때. 「영사콜센터」 앱으로도 연결됩니다.",
+      "zh-Hant": "遇到事件或事故時；也可用 App「영사콜센터」。",
+      "zh-Hans": "遇到事件或事故时；也可用 App「영사콜센터」。"
+     },
+     "src": [
+      "https://overseas.mofa.go.kr/jp-osaka-ko/brd/m_20923/index.do",
+      "https://overseas.mofa.go.kr/jp-fukuoka-ko/brd/m_29790/index.do"
+     ]
+    },
+    {
+     "t": {
+      "ja": "警視庁の相談窓口（東京）",
+      "en": "Tokyo Metropolitan Police consultation line",
+      "ko": "경시청 상담 창구（도쿄）",
+      "zh-Hant": "東京警視廳諮詢窗口",
+      "zh-Hans": "东京警视厅咨询窗口"
+     },
+     "tel": "03-3501-0110",
+     "d": {
+      "ja": "日本語・英語・中国語・韓国語。緊急のときは110番。",
+      "en": "Japanese, English, Chinese and Korean. In an emergency, dial 110.",
+      "ko": "일본어·영어·중국어·한국어. 긴급할 때는 110.",
+      "zh-Hant": "可用日語、英語、中文、韓語。緊急時請撥 110。",
+      "zh-Hans": "可用日语、英语、中文、韩语。紧急情况请拨 110。"
+     },
+     "src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn",
+   "langs": [
+    "zh-Hans"
+   ],
+   "vp": "中国",
+   "name": {
+    "ja": "中国本土から",
+    "en": "From mainland China",
+    "ko": "중국 본토에서 오신 분",
+    "zh-Hant": "來自中國大陸",
+    "zh-Hans": "来自中国大陆"
+   },
+   "key": {
+    "ja": "PayPay の加盟店で Alipay・WeChat Pay が使えます。地図は Apple マップ・高徳地図でも開けます。",
+    "en": "Alipay and WeChat Pay work at PayPay merchants; map links on this site also open in Apple Maps or Amap.",
+    "zh-Hant": "在 PayPay 加盟店可用支付寶、微信支付；本站的地圖連結也能用 Apple 地圖或高德地圖開啟。",
+    "zh-Hans": "在 PayPay 加盟店可用支付宝、微信支付；本站的地图链接也能用 Apple 地图或高德地图打开。"
+   },
+   "pay": [
+    {
+     "t": {
+      "ja": "Alipay（支付宝）で払える店",
+      "en": "Where Alipay works",
+      "ko": "알리페이를 쓸 수 있는 곳",
+      "zh-Hant": "可用支付寶付款的店",
+      "zh-Hans": "可用支付宝付款的店"
+     },
+     "d": {
+      "ja": "Alipay+ に対応した PayPay の加盟店で使えます。店のQRコードを自分のアプリで読み取って払います（使えるかは店ごとに違います）。",
+      "en": "At PayPay merchants that accept Alipay+: scan the shop's QR code with your app (each shop decides).",
+      "zh-Hant": "可在支援 Alipay+ 的 PayPay 加盟店使用：用支付寶掃描店家的 QR Code 付款（依店家而定）。",
+      "zh-Hans": "可在支持 Alipay+ 的 PayPay 加盟店使用：用支付宝扫描店铺的二维码付款（是否可用因店而异）。"
+     },
+     "src": [
+      "https://paypay.ne.jp/help-merchant/b0076/",
+      "https://about.paypay.ne.jp/en/pr/20260629/01/"
+     ]
+    },
+    {
+     "t": {
+      "ja": "WeChat Pay（微信支付）で払える店",
+      "en": "Where WeChat Pay works",
+      "zh-Hant": "可用微信支付的店",
+      "zh-Hans": "可用微信支付的店"
+     },
+     "d": {
+      "ja": "2025年9月中旬から、PayPay の加盟店で使えます。ただし、店のQRコードを利用者が読み取る方式の店だけです。",
+      "en": "Since mid-September 2025 at PayPay merchants, but only those where you scan the shop's QR code.",
+      "zh-Hant": "2025 年 9 月中旬起可在 PayPay 加盟店使用，但僅限由顧客掃描店家 QR Code 的店。",
+      "zh-Hans": "2025 年 9 月中旬起可在 PayPay 加盟店使用，但仅限由顾客扫描店铺二维码的店。"
+     },
+     "src": [
+      "https://about.paypay.ne.jp/en/pr/20250904/01/"
+     ]
+    },
+    {
+     "t": {
+      "ja": "セブン銀行のATM（セブン-イレブンの中など）",
+      "en": "Seven Bank ATMs (in 7-Eleven stores and elsewhere)",
+      "ko": "세븐은행 ATM（세븐일레븐 안 등）",
+      "zh-Hant": "Seven Bank（7-ELEVEN 等）的 ATM",
+      "zh-Hans": "Seven 银行 ATM（7-11 便利店内等）"
+     },
+     "d": {
+      "ja": "Visa・Mastercard・JCB・UnionPay などの海外のカードで円を引き出せます（使えないカードもあります）。海外のカードは1回10万円まで。画面は中国語・韓国語を含む12言語。",
+      "en": "Withdraw yen with overseas Visa, Mastercard, JCB, UnionPay and other cards (some cards may not work); up to ¥100,000 per withdrawal. Screens in 12 languages including Chinese and Korean.",
+      "ko": "Visa·Mastercard·JCB·UnionPay 등 해외 카드로 엔화를 찾을 수 있습니다（안 되는 카드도 있음）. 해외 카드는 1회 10만 엔까지. 화면은 한국어 등 12개 언어.",
+      "zh-Hant": "可用 Visa、Mastercard、JCB、銀聯等海外卡提領日圓（部分卡片無法使用）。海外卡每次最多 10 萬日圓，畫面有繁體中文等 12 種語言。",
+      "zh-Hans": "可用银联、Visa、Mastercard、JCB 等海外卡提取日元（部分卡无法使用）。银联卡可用时间为 0:10–23:50，海外卡每次最多 10 万日元，屏幕有中文等 12 种语言。"
+     },
+     "src": [
+      "https://www.sevenbank.co.jp/intlcard/card2.html",
+      "https://www.ana.co.jp/zh/hk/japan-travel-planner/information/atm"
+     ]
+    }
+   ],
+   "apps": [
+    {
+     "t": {
+      "ja": "地図アプリ",
+      "en": "Map apps",
+      "zh-Hant": "地圖 App",
+      "zh-Hans": "地图 App"
+     },
+     "d": {
+      "ja": "このサイトの地図のリンクは、Google マップのほか Apple マップ・高徳地図（座標のある場所）でも開けます。ページの下の「地図アプリ」で選べます。高徳地図は2026年に海外200以上の国・地域の地図に対応したと報じられています。",
+      "en": "Map links on this site open in Apple Maps or Amap (for places with coordinates) as well as Google Maps; choose under 'Map app' at the bottom of each page. Amap's world map was reported in 2026 to cover more than 200 countries and regions.",
+      "zh-Hant": "本站的地圖連結除了 Google 地圖，也能用 Apple 地圖或高德地圖（有座標的地點）開啟，可在頁面下方「地圖 App」選擇。據 2026 年報導，高德地圖的世界地圖涵蓋 200 多個國家和地區。",
+      "zh-Hans": "本站的地图链接除了 Google 地图，也能用 Apple 地图或高德地图（有坐标的地点）打开，可在页面底部「地图 App」选择。据 2026 年报道，高德地图的世界地图覆盖 200 多个国家和地区。"
+     },
+     "src": [
+      "https://finance.sina.com.cn/tob/2026-07-07/doc-inifyzkw5093066.shtml"
+     ]
+    },
+    {
+     "t": {
+      "ja": "災害の通知アプリ Safety tips（観光庁）",
+      "en": "Safety tips disaster-alert app (Japan Tourism Agency)",
+      "ko": "재해 알림 앱 Safety tips（일본 관광청）",
+      "zh-Hant": "災害通知 App「Safety tips」（日本觀光廳）",
+      "zh-Hans": "灾害提醒 App「Safety tips」（日本观光厅）"
+     },
+     "d": {
+      "ja": "地震・津波・大雨などの警報を、中国語（簡体字・繁体字）・韓国語を含む言語で通知します。",
+      "en": "Sends earthquake, tsunami and heavy-rain alerts in languages including Chinese (Simplified and Traditional) and Korean.",
+      "ko": "지진·쓰나미·호우 경보를 한국어 등으로 알려 줍니다.",
+      "zh-Hant": "以繁體中文等語言推播地震、海嘯、豪雨等警報。",
+      "zh-Hans": "用简体中文等语言推送地震、海啸、暴雨等警报。"
+     },
+     "src": [
+      "https://www.jnto.go.jp/safety-tips/eng/app.html"
+     ]
+    }
+   ],
+   "help": [
+    {
+     "t": {
+      "ja": "中国外交部 全球領事保護・サービス緊急ホットライン（24時間）",
+      "en": "China MFA global consular protection hotline (24 h)",
+      "zh-Hant": "中國外交部全球領事保護與服務應急熱線（24 小時）",
+      "zh-Hans": "外交部全球领事保护与服务应急热线（24 小时）"
+     },
+     "tel": "+86-10-12308",
+     "d": {
+      "ja": "つながらないときは +86-10-65612308。",
+      "en": "If busy, +86-10-65612308.",
+      "zh-Hant": "打不通時可撥 +86-10-65612308。",
+      "zh-Hans": "打不通时可拨 +86-10-65612308。"
+     },
+     "src": [
+      "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202308/t20230804_11122297.html"
+     ]
+    },
+    {
+     "t": {
+      "ja": "在日本中国大使館 領事保護・協助",
+      "en": "Chinese Embassy in Japan: consular protection",
+      "zh-Hant": "中國駐日本大使館領事保護與協助",
+      "zh-Hans": "驻日本使馆领事保护与协助"
+     },
+     "tel": "+81-3-6450-2195",
+     "d": {
+      "ja": "大阪・福岡・札幌・名古屋・長崎・新潟にも総領事館があります。",
+      "en": "Consulates-general also in Osaka, Fukuoka, Sapporo, Nagoya, Nagasaki and Niigata.",
+      "zh-Hant": "大阪、福岡、札幌、名古屋、長崎、新潟另有總領事館。",
+      "zh-Hans": "大阪、福冈、札幌、名古屋、长崎、新潟另有总领馆。"
+     },
+     "src": [
+      "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202411/t20241108_11523318.html",
+      "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202308/t20230804_11122297.html"
+     ]
+    },
+    {
+     "t": {
+      "ja": "警視庁の相談窓口（東京）",
+      "en": "Tokyo Metropolitan Police consultation line",
+      "ko": "경시청 상담 창구（도쿄）",
+      "zh-Hant": "東京警視廳諮詢窗口",
+      "zh-Hans": "东京警视厅咨询窗口"
+     },
+     "tel": "03-3501-0110",
+     "d": {
+      "ja": "日本語・英語・中国語・韓国語。緊急のときは110番。",
+      "en": "Japanese, English, Chinese and Korean. In an emergency, dial 110.",
+      "ko": "일본어·영어·중국어·한국어. 긴급할 때는 110.",
+      "zh-Hant": "可用日語、英語、中文、韓語。緊急時請撥 110。",
+      "zh-Hans": "可用日语、英语、中文、韩语。紧急情况请拨 110。"
+     },
+     "src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tw",
+   "langs": [
+    "zh-Hant"
+   ],
+   "vp": "台湾",
+   "name": {
+    "ja": "台湾から",
+    "en": "From Taiwan",
+    "ko": "대만에서 오신 분",
+    "zh-Hant": "來自台灣",
+    "zh-Hans": "来自台湾"
+   },
+   "key": {
+    "ja": "ATM は海外のカードが使えるセブン銀行が便利。困ったときは台北駐日経済文化代表処へ。",
+    "en": "Seven Bank ATMs take overseas cards; for emergencies, contact the Taipei Economic and Cultural Representative Office.",
+    "zh-Hant": "提款用 Seven Bank 的 ATM 最方便；遇到急難請聯絡台北駐日經濟文化代表處。",
+    "zh-Hans": "取现用 Seven 银行 ATM 最方便；遇到紧急情况请联系台北驻日经济文化代表处。"
+   },
+   "pay": [
+    {
+     "t": {
+      "ja": "セブン銀行のATM（セブン-イレブンの中など）",
+      "en": "Seven Bank ATMs (in 7-Eleven stores and elsewhere)",
+      "ko": "세븐은행 ATM（세븐일레븐 안 등）",
+      "zh-Hant": "Seven Bank（7-ELEVEN 等）的 ATM",
+      "zh-Hans": "Seven 银行 ATM（7-11 便利店内等）"
+     },
+     "d": {
+      "ja": "Visa・Mastercard・JCB・UnionPay などの海外のカードで円を引き出せます（使えないカードもあります）。海外のカードは1回10万円まで。画面は中国語・韓国語を含む12言語。",
+      "en": "Withdraw yen with overseas Visa, Mastercard, JCB, UnionPay and other cards (some cards may not work); up to ¥100,000 per withdrawal. Screens in 12 languages including Chinese and Korean.",
+      "ko": "Visa·Mastercard·JCB·UnionPay 등 해외 카드로 엔화를 찾을 수 있습니다（안 되는 카드도 있음）. 해외 카드는 1회 10만 엔까지. 화면은 한국어 등 12개 언어.",
+      "zh-Hant": "可用 Visa、Mastercard、JCB、銀聯等海外卡提領日圓（部分卡片無法使用）。海外卡每次最多 10 萬日圓，畫面有繁體中文等 12 種語言。",
+      "zh-Hans": "可用银联、Visa、Mastercard、JCB 等海外卡提取日元（部分卡无法使用）。银联卡可用时间为 0:10–23:50，海外卡每次最多 10 万日元，屏幕有中文等 12 种语言。"
+     },
+     "src": [
+      "https://www.sevenbank.co.jp/intlcard/card2.html",
+      "https://www.ana.co.jp/zh/hk/japan-travel-planner/information/atm"
+     ]
+    }
+   ],
+   "apps": [
+    {
+     "t": {
+      "ja": "災害の通知アプリ Safety tips（観光庁）",
+      "en": "Safety tips disaster-alert app (Japan Tourism Agency)",
+      "ko": "재해 알림 앱 Safety tips（일본 관광청）",
+      "zh-Hant": "災害通知 App「Safety tips」（日本觀光廳）",
+      "zh-Hans": "灾害提醒 App「Safety tips」（日本观光厅）"
+     },
+     "d": {
+      "ja": "地震・津波・大雨などの警報を、中国語（簡体字・繁体字）・韓国語を含む言語で通知します。",
+      "en": "Sends earthquake, tsunami and heavy-rain alerts in languages including Chinese (Simplified and Traditional) and Korean.",
+      "ko": "지진·쓰나미·호우 경보를 한국어 등으로 알려 줍니다.",
+      "zh-Hant": "以繁體中文等語言推播地震、海嘯、豪雨等警報。",
+      "zh-Hans": "用简体中文等语言推送地震、海啸、暴雨等警报。"
+     },
+     "src": [
+      "https://www.jnto.go.jp/safety-tips/eng/app.html"
+     ]
+    }
+   ],
+   "help": [
+    {
+     "t": {
+      "ja": "台北駐日経済文化代表処（東京）24時間の専用電話",
+      "en": "Taipei Economic and Cultural Representative Office (Tokyo), 24-hour line",
+      "zh-Hant": "台北駐日經濟文化代表處（東京）24 小時專線",
+      "zh-Hans": "台北驻日经济文化代表处（东京）24 小时专线"
+     },
+     "tel": "+81-3-3280-7917",
+     "d": {
+      "ja": "急難のとき（逮捕・重大な犯罪の被害・緊急の受診など）。日本の中からの携帯：080-1009-7179・080-1009-7436。旅券などの手続きは平日の事務所へ。",
+      "en": "For emergencies (arrest, serious crime, urgent medical care). Mobile within Japan: 080-1009-7179 or 080-1009-7436. Passport matters go to the office on weekdays.",
+      "zh-Hant": "限急難求助（遭逮捕、重大犯罪受害、緊急就醫等）。在日本境內可撥行動電話 080-1009-7179、080-1009-7436。護照等一般事務請於上班時間洽辦公室。",
+      "zh-Hans": "仅限紧急求助（被捕、遭遇重大犯罪、紧急就医等）。在日本境内可拨手机 080-1009-7179、080-1009-7436。"
+     },
+     "src": [
+      "https://www.boca.gov.tw/sp-foof-countrycp-03-29-77969-03-1.html",
+      "https://www.roc-taiwan.org/jp/post/26.html"
+     ]
+    },
+    {
+     "t": {
+      "ja": "警視庁の相談窓口（東京）",
+      "en": "Tokyo Metropolitan Police consultation line",
+      "ko": "경시청 상담 창구（도쿄）",
+      "zh-Hant": "東京警視廳諮詢窗口",
+      "zh-Hans": "东京警视厅咨询窗口"
+     },
+     "tel": "03-3501-0110",
+     "d": {
+      "ja": "日本語・英語・中国語・韓国語。緊急のときは110番。",
+      "en": "Japanese, English, Chinese and Korean. In an emergency, dial 110.",
+      "ko": "일본어·영어·중국어·한국어. 긴급할 때는 110.",
+      "zh-Hant": "可用日語、英語、中文、韓語。緊急時請撥 110。",
+      "zh-Hans": "可用日语、英语、中文、韩语。紧急情况请拨 110。"
+     },
+     "src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hk",
+   "langs": [
+    "zh-Hant"
+   ],
+   "vp": "香港",
+   "name": {
+    "ja": "香港から",
+    "en": "From Hong Kong",
+    "ko": "홍콩에서 오신 분",
+    "zh-Hant": "來自香港",
+    "zh-Hans": "来自香港"
+   },
+   "key": {
+    "ja": "AlipayHK は PayPay の加盟店（Alipay+ 対応）で使えます。困ったときは入境事務処 1868。",
+    "en": "AlipayHK works at PayPay merchants that accept Alipay+; for emergencies, the Immigration Department's 1868.",
+    "zh-Hant": "AlipayHK 可在支援 Alipay+ 的 PayPay 加盟店使用；遇到困難請找入境處 1868。",
+    "zh-Hans": "AlipayHK 可在支持 Alipay+ 的 PayPay 加盟店使用；遇到困难请找入境处 1868。"
+   },
+   "pay": [
+    {
+     "t": {
+      "ja": "AlipayHK で払える店",
+      "en": "Where AlipayHK works",
+      "zh-Hant": "可用 AlipayHK 付款的店",
+      "zh-Hans": "可用 AlipayHK 付款的店"
+     },
+     "d": {
+      "ja": "Alipay+ に対応した PayPay の加盟店で、店のQRコードを読み取って払います（使えるかは店ごとに違います）。",
+      "en": "At PayPay merchants that accept Alipay+: scan the shop's QR code (each shop decides).",
+      "zh-Hant": "在支援 Alipay+ 的 PayPay 加盟店，用 App 掃描店家的 QR Code 付款（依店家而定）。",
+      "zh-Hans": "在支持 Alipay+ 的 PayPay 加盟店，用 App 扫描店铺的二维码付款（因店而异）。"
+     },
+     "src": [
+      "https://paypay.ne.jp/help-merchant/b0076/"
+     ]
+    },
+    {
+     "t": {
+      "ja": "セブン銀行のATM（セブン-イレブンの中など）",
+      "en": "Seven Bank ATMs (in 7-Eleven stores and elsewhere)",
+      "ko": "세븐은행 ATM（세븐일레븐 안 등）",
+      "zh-Hant": "Seven Bank（7-ELEVEN 等）的 ATM",
+      "zh-Hans": "Seven 银行 ATM（7-11 便利店内等）"
+     },
+     "d": {
+      "ja": "Visa・Mastercard・JCB・UnionPay などの海外のカードで円を引き出せます（使えないカードもあります）。海外のカードは1回10万円まで。画面は中国語・韓国語を含む12言語。",
+      "en": "Withdraw yen with overseas Visa, Mastercard, JCB, UnionPay and other cards (some cards may not work); up to ¥100,000 per withdrawal. Screens in 12 languages including Chinese and Korean.",
+      "ko": "Visa·Mastercard·JCB·UnionPay 등 해외 카드로 엔화를 찾을 수 있습니다（안 되는 카드도 있음）. 해외 카드는 1회 10만 엔까지. 화면은 한국어 등 12개 언어.",
+      "zh-Hant": "可用 Visa、Mastercard、JCB、銀聯等海外卡提領日圓（部分卡片無法使用）。海外卡每次最多 10 萬日圓，畫面有繁體中文等 12 種語言。",
+      "zh-Hans": "可用银联、Visa、Mastercard、JCB 等海外卡提取日元（部分卡无法使用）。银联卡可用时间为 0:10–23:50，海外卡每次最多 10 万日元，屏幕有中文等 12 种语言。"
+     },
+     "src": [
+      "https://www.sevenbank.co.jp/intlcard/card2.html",
+      "https://www.ana.co.jp/zh/hk/japan-travel-planner/information/atm"
+     ]
+    }
+   ],
+   "apps": [
+    {
+     "t": {
+      "ja": "災害の通知アプリ Safety tips（観光庁）",
+      "en": "Safety tips disaster-alert app (Japan Tourism Agency)",
+      "ko": "재해 알림 앱 Safety tips（일본 관광청）",
+      "zh-Hant": "災害通知 App「Safety tips」（日本觀光廳）",
+      "zh-Hans": "灾害提醒 App「Safety tips」（日本观光厅）"
+     },
+     "d": {
+      "ja": "地震・津波・大雨などの警報を、中国語（簡体字・繁体字）・韓国語を含む言語で通知します。",
+      "en": "Sends earthquake, tsunami and heavy-rain alerts in languages including Chinese (Simplified and Traditional) and Korean.",
+      "ko": "지진·쓰나미·호우 경보를 한국어 등으로 알려 줍니다.",
+      "zh-Hant": "以繁體中文等語言推播地震、海嘯、豪雨等警報。",
+      "zh-Hans": "用简体中文等语言推送地震、海啸、暴雨等警报。"
+     },
+     "src": [
+      "https://www.jnto.go.jp/safety-tips/eng/app.html"
+     ]
+    }
+   ],
+   "help": [
+    {
+     "t": {
+      "ja": "香港入境事務処「在外香港居民援助」1868（24時間）",
+      "en": "Hong Kong Immigration Department: Assistance to Hong Kong Residents Outside Hong Kong, 1868 (24 h)",
+      "zh-Hant": "香港入境事務處「協助在外香港居民小組」1868（24 小時）",
+      "zh-Hans": "香港入境事务处「协助在外香港居民小组」1868（24 小时）"
+     },
+     "tel": "+852-1868",
+     "d": {
+      "ja": "1868 の WhatsApp・WeChat、入境事務処のアプリからデータ通信でも連絡できます（ローミングの通信料に注意）。",
+      "en": "Also via 1868 WhatsApp or WeChat, or a data call from the Immigration Department app (watch roaming charges).",
+      "zh-Hant": "也可透過 1868 WhatsApp、1868 微信，或入境處流動應用程式以網絡數據致電（留意漫遊數據費用）。",
+      "zh-Hans": "也可通过 1868 WhatsApp、1868 微信，或入境处手机应用以网络数据致电（注意漫游流量费用）。"
+     },
+     "src": [
+      "https://www.immd.gov.hk/hkt/faq/1868.html",
+      "https://www.immd.gov.hk/hkt/services/Assistance_Outside_Hong_Kong.html"
+     ]
+    },
+    {
+     "t": {
+      "ja": "警視庁の相談窓口（東京）",
+      "en": "Tokyo Metropolitan Police consultation line",
+      "ko": "경시청 상담 창구（도쿄）",
+      "zh-Hant": "東京警視廳諮詢窗口",
+      "zh-Hans": "东京警视厅咨询窗口"
+     },
+     "tel": "03-3501-0110",
+     "d": {
+      "ja": "日本語・英語・中国語・韓国語。緊急のときは110番。",
+      "en": "Japanese, English, Chinese and Korean. In an emergency, dial 110.",
+      "ko": "일본어·영어·중국어·한국어. 긴급할 때는 110.",
+      "zh-Hant": "可用日語、英語、中文、韓語。緊急時請撥 110。",
+      "zh-Hans": "可用日语、英语、中文、韩语。紧急情况请拨 110。"
+     },
+     "src": [
+      "https://www.keishicho.metro.tokyo.lg.jp/multilingual/chinese/finding_services/help_desk/hotline_info.html"
+     ]
     }
    ]
   }
