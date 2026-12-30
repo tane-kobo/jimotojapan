@@ -267,24 +267,36 @@
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
     "min": 100,
-    "how_ja": "JR特急はるかで京都駅（約75分）、タクシーかバスに乗り換え",
-    "how_en": "JR Haruka to Kyoto Station (about 75 min), then a taxi or bus"
+    "how_ja": "JR特急はるかで京都駅（約1時間20分）、京阪・JRかタクシーに乗り換え",
+    "how_en": "JR Haruka to Kyoto Station (about 1 h 20 min), then Keihan/JR or a taxi",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5198/st-5130",
+     "https://ekitan.com/transit/fare/sf-5198/st-5378"
+    ]
    },
    {
     "from_ja": "伊丹空港",
     "from_en": "Itami Airport",
-    "min": 60,
-    "how_ja": "空港リムジンバス（四条河原町方面の便）",
-    "how_en": "Airport limousine bus (services to Shijo-Kawaramachi)"
+    "min": 85,
+    "how_ja": "大阪モノレールで蛍池、阪急で京都河原町へ（乗り換え2回、約84〜90分）。京都駅八条口行きのバスは約50分",
+    "how_en": "Osaka Monorail to Hotarugaike, then Hankyu to Kyoto-Kawaramachi (two changes, about 84–90 min); buses to Kyoto Station's Hachijo exit take about 50 min",
+    "src": [
+     "https://travelist.jp/airport_ITM/guide/posts/p533",
+     "https://www.airtrip.jp/travel-column/5157"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "京都駅（新幹線）",
     "from_en": "Kyoto Station (bullet train)",
-    "min": 15,
-    "how_ja": "タクシー。地下鉄烏丸線で四条まで行き、歩いて約10分でも行けます",
-    "how_en": "Taxi; or the Karasuma Line to Shijo, then about 10 min on foot"
+    "min": 20,
+    "fare": 330,
+    "how_ja": "JR奈良線で東福寺、京阪に乗り換えて祇園四条（約20分・330円）。タクシーでも行けます",
+    "how_en": "JR Nara Line to Tofukuji, then Keihan to Gion-Shijo (about 20 min, ¥330); taxis also run",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5198/st-5378"
+    ]
    }
   ],
   "walk_ja": "八坂神社・花見小路・先斗町・錦市場は四条通沿いに歩いて回れます。清水寺へは坂道を歩いて約25分。",

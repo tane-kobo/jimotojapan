@@ -3,7 +3,11 @@
  "tagline_en": "Tokyo's southern gateway for bullet trains and Haneda, with the 47 Ronin's temple",
  "intro_ja": "品川は、東海道新幹線の全列車が止まり、羽田空港へ京急線で約15分の、移動に便利なターミナルです。駅の周りは大きなホテルとオフィスビルが中心で、ホテルの中の水族館や、赤穂浪士（四十七士）の墓がある泉岳寺に歩いて行けます。",
  "intro_en": "Shinagawa is a transport hub: every Tokaido Shinkansen train stops here, and Haneda Airport is about 15 min away on the Keikyu Line. Big hotels and office towers surround the station, with an aquarium inside a hotel and Sengaku-ji, burial place of the 47 Ronin, within walking distance.",
- "known_for": ["business", "history", "family"],
+ "known_for": [
+  "business",
+  "history",
+  "family"
+ ],
  "feel": {
   "price": 2,
   "pace": "lively",
@@ -12,12 +16,12 @@
   "best_time_en": "Arrival and departure days"
  },
  "stay_if_ja": [
-  "羽田空港への移動を短くしたい（京急線で約15分）",
+  "羽田空港への移動を短くしたい（京急線で14分）",
   "京都・大阪へ新幹線で移動する日がある",
   "大きなホテルで落ち着いて泊まりたい"
  ],
  "stay_if_en": [
-  "A short hop to Haneda Airport (about 15 min on the Keikyu Line)",
+  "A short hop to Haneda Airport (14 min on the Keikyu Line)",
   "Bullet-train trips to Kyoto or Osaka",
   "Large, quiet hotels"
  ],
@@ -44,7 +48,9 @@
    "book": "no",
    "tip_ja": "墓地の入口で線香を買って供えられます。",
    "tip_en": "Incense to offer at the graves is sold at the entrance to the cemetery.",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "泉岳寺駅（都営浅草線・京急線）からすぐ。高輪ゲートウェイ駅から徒歩約10分",
    "access_en": "Steps from Sengakuji Station (Toei Asakusa and Keikyu lines); about 10 min on foot from Takanawa Gateway",
    "commons_query": "Sengakuji 47 ronin graves",
@@ -62,7 +68,11 @@
    "desc_en": "An aquarium inside the Shinagawa Prince Hotel, best known for dolphin shows with light and sound effects. Often open into the evening, and a good rainy-day option.",
    "mins": 90,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "品川駅の高輪口から徒歩約2分",
    "access_en": "About 2 min on foot from the Takanawa Exit of Shinagawa Station",
    "commons_query": "Maxell Aqua Park Shinagawa",
@@ -80,12 +90,16 @@
    "desc_en": "Shops inside the ticket gates selling bento, sweets and deli food — handy for an ekiben or gifts before the bullet train.",
    "mins": 30,
    "book": "no",
-   "tags": ["stroller_ok", "rainy_day"],
+   "tags": [
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "ecute Shinagawa",
    "wikipedia_en": "Shinagawa Station",
    "lat": 35.6285,
    "lon": 139.7388,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=788"
   }
  ],
  "half_day": [],
@@ -112,30 +126,64 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 2500],
-  "dinner": [3000, 7000],
-  "drink": [600, 1200],
-  "cafe": [600, 1200]
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   600,
+   1200
+  ],
+  "cafe": [
+   600,
+   1200
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 15,
-    "how_ja": "京急線（快特・エアポート急行、乗り換えなし）",
-    "how_en": "Keikyu Line (Rapid Limited Express or Airport Express), no change"
+    "min": 14,
+    "fare": 330,
+    "how_ja": "京急線（乗り換えなし、14分・330円）",
+    "how_en": "Keikyu Line, no change (14 min, ¥330)",
+    "src": [
+     "https://www.keikyu.co.jp/visit/haneda-airport/access/train.html",
+     "https://ekitan.com/transit/fare/sf-9624/st-2236"
+    ]
    },
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
-    "min": 75,
-    "how_ja": "JR 成田エクスプレス（全席指定）、または京成線と京急線の直通",
-    "how_en": "JR Narita Express (reserved seats), or Keisei/Keikyu through-trains"
+    "min": 68,
+    "fare": 3330,
+    "how_ja": "JR成田エクスプレス（全席指定、約1時間8分・3,330円）。京成線経由なら約1時間36分・1,290円",
+    "how_en": "JR Narita Express (all reserved, about 1 h 8 min, ¥3,330); via Keisei about 1 h 36 min, ¥1,290",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2692/st-2236"
+    ]
    }
   ],
   "walk_ja": "駅の西側（高輪口）にホテルと水族館、東側（港南口）にオフィスビルがあります。東西は駅の中の自由通路でつながっています。",
-  "walk_en": "Hotels and the aquarium are on the west (Takanawa) side; offices on the east (Konan) side. A free passage through the station links the two."
+  "walk_en": "Hotels and the aquarium are on the west (Takanawa) side; offices on the east (Konan) side. A free passage through the station links the two.",
+  "terminal": [
+   {
+    "from_ja": "東京駅",
+    "from_en": "Tokyo Station",
+    "min": 7,
+    "fare": 210,
+    "how_ja": "JR山手線・東海道線・横須賀線（7〜14分・210円）。東海道新幹線は品川にも止まります",
+    "how_en": "JR Yamanote, Tokaido or Yokosuka Line (7–14 min, ¥210); Tokaido Shinkansen trains also stop at Shinagawa",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2236/st-2590"
+    ]
+   }
+  ]
  },
  "from_here": [
   {

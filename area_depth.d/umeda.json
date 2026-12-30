@@ -23,7 +23,8 @@
     "https://osaka-info.jp/spot/umeda-sky-building/",
     "https://www.walkerplus.com/spot/ar0727s03877/data.html",
     "https://www.trvlogue.com/ja/umeda-sky-building-observatory-tickets"
-   ]
+   ],
+   "official_url": "https://www.skybldg.co.jp/observatory/"
   },
   "umekita": {
    "tip_ja": "2024年9月に芝生広場から先行開園し、2026年11月20日に北側の「うめきたの森」が開園、南北を結ぶ歩行者デッキも全面開通しました。スカイビル側の残りは2027年春ごろ開園の予定です。",
@@ -65,7 +66,8 @@
    "src": [
     "https://www.gltjp.com/ja/directory/item/15290/",
     "https://www.daily.co.jp/leisure/kansai/2026/07/03/0020548329.shtml"
-   ]
+   ],
+   "official_url": "https://www.hanshin-dept.jp/hshonten/restaurantguide/snackpark/"
   }
  },
  "nearby": [
@@ -648,7 +650,8 @@
    "src": [
     "https://www.gltjp.com/ja/directory/item/15290/",
     "https://retty.me/restaurant/100000020611/"
-   ]
+   ],
+   "official_url": "https://www.hanshin-dept.jp/hshonten/floor/floorb1.html"
   },
   {
    "id": "kiji",
@@ -1242,5 +1245,213 @@
     "https://travel.rakuten.co.jp/mytrip/howto/mino-guide"
    ]
   }
- ]
+ ],
+ "hook_ja": "JRの大阪駅、阪急・阪神の大阪梅田駅、Osaka Metroの梅田・東梅田・西梅田駅が地下街でつながる大阪の北の玄関です。新大阪へはJRで約4分。関西空港へは大阪駅の地下ホームから特急はるかで約50分です。地上173mの梅田スカイビル空中庭園展望台は22時30分まで開いています。",
+ "hook_en": "Osaka's northern gateway, where JR Osaka, Hankyu and Hanshin Osaka-Umeda, and the Umeda, Higashi-Umeda and Nishi-Umeda subway stations are linked by underground malls. Shin-Osaka is about 4 min away by JR. The Haruka reaches Kansai Airport in about 50 min from Osaka Station's underground platforms. The Umeda Sky Building's 173 m open-air observatory stays open until 22:30.",
+ "who_ja": "京都・神戸・奈良へ日帰りで出かける日が多い人（JR・阪急・阪神が発着）。百貨店の食品売り場や新梅田食道街で食べ、夜景を見たい人",
+ "who_en": "Those making day trips to Kyoto, Kobe or Nara (JR, Hankyu and Hanshin all start here), eating in department-store food halls and Shin-Umeda Shokudogai, and taking in the night view",
+ "only_here": [
+  {
+   "text_ja": "地上173m、360度屋外の梅田スカイビル空中庭園展望台から夜景を見る（9:30〜22:30、最終入場22:00）",
+   "text_en": "Night views from the Umeda Sky Building's 173 m open-air rooftop (9:30–22:30, last entry 22:00)",
+   "src": [
+    "https://www.skybldg.co.jp/observatory/information/",
+    "https://www.skybldg.co.jp/observatory/"
+   ]
+  },
+  {
+   "text_ja": "阪神梅田本店の地下1階スナックパークで、1957年から続く「阪神名物いか焼き」",
+   "text_en": "Hanshin's signature ika-yaki (squid pancake), sold since 1957, in the B1 Snack Park of Hanshin Umeda",
+   "src": [
+    "https://www.hanshin-dept.jp/hshonten/restaurantguide/snackpark/",
+    "https://www.gltjp.com/ja/directory/item/15290/"
+   ]
+  },
+  {
+   "text_ja": "1950年に18店で始まり、今は約100店の新梅田食道街で、立ち飲みの串カツ",
+   "text_en": "Standing-bar kushikatsu in Shin-Umeda Shokudogai, which opened with 18 shops in 1950 and now has about 100",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15288/"
+   ]
+  },
+  {
+   "text_ja": "天神橋1丁目から7丁目まで約2.6km、約600〜800店の天神橋筋商店街を歩く",
+   "text_en": "Walk Tenjinbashi-suji, about 2.6 km and 600–800 shops from 1-chome to 7-chome",
+   "src": [
+    "https://rurubu.jp/andmore/article/9492",
+    "https://co-trip.jp/article/607836"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "新大阪から（JR）",
+   "label_en": "From Shin-Osaka (JR)",
+   "value_ja": "約4分・180円",
+   "value_en": "about 4 min · ¥180",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5429/st-5006"
+   ]
+  },
+  {
+   "label_ja": "関西空港から（特急はるか）",
+   "label_en": "From Kansai Airport (Haruka)",
+   "value_ja": "約50分",
+   "value_en": "about 50 min",
+   "src": [
+    "https://ekitan.com/transit/article/access/sta5006_air30"
+   ]
+  },
+  {
+   "label_ja": "空中庭園展望台",
+   "label_en": "Floating Garden Observatory",
+   "value_ja": "地上173m・大人2,000円",
+   "value_en": "173 m · adult ¥2,000",
+   "src": [
+    "https://www.skybldg.co.jp/observatory/information/"
+   ]
+  },
+  {
+   "label_ja": "新梅田食道街",
+   "label_en": "Shin-Umeda Shokudogai",
+   "value_ja": "約100店",
+   "value_en": "about 100 shops",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/15288/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "nishiumeda",
+   "name_ja": "西梅田・北新地の側（大阪駅の南西）",
+   "name_en": "Nishi-Umeda / Kitashinchi side (south-west of Osaka Station)",
+   "text_ja": "地下街で各線の駅から直結する高級ホテルが多い側。北新地駅から徒歩1分ほど・大阪駅から徒歩5分ほどのホテルもあり、夜は北新地の飲食店街が近くにあります。",
+   "text_en": "Upscale hotels linked underground to the stations; some are about 1 min from Kitashinchi Station and 5 min from Osaka Station, close to Kitashinchi's restaurant streets.",
+   "exit_ja": "JR北新地駅・Osaka Metro西梅田駅の各出口（地下街から直結の宿も）",
+   "exit_en": "JR Kitashinchi and Osaka Metro Nishi-Umeda exits (some hotels connect underground)",
+   "walk_ja": "北新地駅から徒歩約1分、大阪駅から約5分",
+   "walk_en": "about 1 min from Kitashinchi; about 5 min from Osaka Station",
+   "fits_ja": "雨の日も地下を歩いて駅へ出たい人、JR東西線で移動する人",
+   "fits_en": "Reaching trains underground in any weather, and JR Tozai Line trips",
+   "avoid_ja": "宿代を抑えたい場合（高級ホテルが中心）",
+   "avoid_en": "Tight budgets: mostly upscale",
+   "src": [
+    "https://aumo.jp/articles/122395",
+    "https://www.travelbook.co.jp/topic/63335"
+   ]
+  },
+  {
+   "id": "chayamachi",
+   "name_ja": "茶屋町・中津の側（大阪駅の北東）",
+   "name_en": "Chayamachi / Nakatsu side (north-east of Osaka Station)",
+   "text_ja": "阪急大阪梅田駅の北側。御堂筋線で梅田から1駅の中津駅の4番出口から徒歩2分ほどの宿があり、梅田の中心より手頃な宿が見つかりやすい側です。",
+   "text_en": "North of Hankyu Osaka-Umeda. Some hotels are about 2 min from exit 4 of Nakatsu, one Midosuji Line stop from Umeda, and prices tend to be lower than in central Umeda.",
+   "exit_ja": "Osaka Metro中津駅4番出口・阪急大阪梅田駅の茶屋町口など",
+   "exit_en": "Nakatsu exit 4 (Osaka Metro), Hankyu Osaka-Umeda Chayamachi exit and others",
+   "walk_ja": "中津駅から徒歩約2分",
+   "walk_en": "about 2 min from Nakatsu Station",
+   "fits_ja": "阪急で京都・神戸・宝塚へ出る人、御堂筋線でなんば・新大阪へ出る人",
+   "fits_en": "Hankyu trips to Kyoto, Kobe or Takarazuka, and the Midosuji Line to Namba or Shin-Osaka",
+   "avoid_ja": "JRの特急はるかを毎回使う場合（大阪駅の地下ホームまで歩きます）",
+   "avoid_en": "Frequent Haruka use: it's a walk to Osaka Station's underground platforms",
+   "src": [
+    "https://aumo.jp/hotel/areas/527",
+    "https://aumo.jp/articles/122395"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "enjoyeco",
+   "name_ja": "エンジョイエコカード（Osaka Metro・大阪シティバスの1日乗車券）",
+   "name_en": "Enjoy Eco Card (one-day pass for Osaka Metro and Osaka City Bus)",
+   "text_ja": "平日820円、土日祝620円（大人）。Osaka Metro全線（夢洲駅を除く）と大阪シティバスに1日乗れ、当日は市内の観光施設の割引もあります。デジタル版もあります。",
+   "text_en": "¥820 on weekdays, ¥620 at weekends and on holidays (adult). Unlimited Osaka Metro (except Yumeshima) and Osaka City Bus rides for the day, with same-day discounts at city sights; a digital version is also sold.",
+   "yen": 820,
+   "src": [
+    "https://subway.osakametro.co.jp/guide/page/enjoy-eco.php"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時前後で、時刻表で確かめます。空中庭園展望台は22:30まで（最終入場22:00）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. The Sky Building observatory is open to 22:30 (last entry 22:00).",
+   "src": [
+    "https://www.skybldg.co.jp/observatory/information/"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "梅田・大阪駅の周りには3,000個以上のコインロッカーがあり、大阪駅御堂筋北口には大型が22個（2025年10月時点）。有人の荷物預かり「Crosta大阪」は9:00〜20:00、1個1,000円です。",
+   "text_en": "There are over 3,000 lockers around Umeda and Osaka Station, with 22 large ones at the Midosuji north exit (Oct 2025). The staffed Crosta Osaka keeps bags 9:00–20:00 for ¥1,000 each.",
+   "src": [
+    "https://travel.willer.co.jp/willer-colle/16128/",
+    "https://osaka-info.jp/handsfreetravel-osaka/sightseeing-from-osaka-station"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "造幣局の桜の通り抜けは事前申し込み制で、受付は3月中旬に始まります。太陽の塔の内部は予約優先で、当日券は空きがあるときだけ。",
+   "text_en": "The Mint's cherry-blossom walk-through requires advance application, opening in mid-March. Tower of the Sun interior visits are booking-first, with same-day tickets only if space remains.",
+   "src": [
+    "https://kumanichi.com/articles/1966401",
+    "https://www.gltjp.com/ja/directory/item/13039/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "宝塚の手塚治虫記念館は2026年12月1日〜2027年3月4日まで設備更新で休館です。",
+   "text_en": "The Osamu Tezuka Manga Museum in Takarazuka is closed for equipment upgrades from 1 December 2026 to 4 March 2027.",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0728s591043/data.html"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "Iwotk0ZBBcw",
+    "title": "グラングリーン大阪 ひらめきの道から芝生広場 2025.08.07 【4K】",
+    "channel": "",
+    "published": "",
+    "why_ja": "大阪駅の北のうめきた公園の芝生広場までの道の様子が分かります。",
+    "why_en": "Shows the route to the lawn of Umekita Park north of Osaka Station.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "-LqHQ_exYRA",
+    "title": "グラングリーン大阪 夜の北館から南館 2025.04.17 【4K】",
+    "channel": "",
+    "published": "",
+    "why_ja": "夜のグラングリーン大阪の北館から南館、イノゲート大阪までの様子が分かります。",
+    "why_en": "Grand Green Osaka at night, from the north building to the south building and Innogate Osaka.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

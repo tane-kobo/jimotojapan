@@ -20,7 +20,8 @@
    "src": [
     "https://www.westjr.co.jp/press/article/items/251017_00_press_sagano_nara.pdf",
     "https://www.jr-odekake.net/eki/premises?id=0610116"
-   ]
+   ],
+   "official_url": "https://inari.jp/"
   },
   "toji": {
    "tip_ja": "毎月21日の「弘法市」は7:00〜15:30ごろで、1000店以上が並びます。1月は初弘法、12月は終い弘法でとくに混みます。",
@@ -32,7 +33,8 @@
     "https://ja.kyoto.travel/event/single.php?event_id=5128",
     "https://www.veltra.com/jp/yokka/article/higashidera/",
     "https://hoshinoresorts.com/ja/hotels/omo3kyototoji/sp/lightup_spring/"
-   ]
+   ],
+   "official_url": "https://toji.or.jp/"
   },
   "sanjusangendo": {
    "tip_ja": "拝観は4月1日〜11月15日が8:30〜17:00、11月16日〜3月31日が9:00〜16:00（受付は30分前まで）。大人600円。",
@@ -42,7 +44,8 @@
    "src": [
     "https://www.veltra.com/jp/yokka/article/sanjusangen-do/",
     "https://www.walkerplus.com/spot/ar0726s580252/price.html"
-   ]
+   ],
+   "official_url": "https://www.sanjusangendo.jp/"
   },
   "honganji": {
    "tip_ja": "御影堂は京都最大の木造建築とされます。門は5:50に開き、3〜10月は17:30、11〜2月は16:30に閉まります。",
@@ -1426,5 +1429,223 @@
     "https://www.mapple.net/original/558922/"
    ]
   }
- ]
+ ],
+ "hook_ja": "新幹線・JR・近鉄・地下鉄が集まる京都の玄関で、関西空港へは特急はるかが乗り換えなしで約1時間20分。伏見稲荷大社へはJR奈良線の普通で稲荷駅へ、東寺と三十三間堂へも歩いて行けます。駅ビルの大階段は171段、屋上の大空広場は6時から23時まで無料です。",
+ "hook_en": "Kyoto's gateway, where the shinkansen, JR, Kintetsu and the subway meet; the Haruka runs to Kansai Airport without a change in about 1 h 20 min. Local trains on the JR Nara Line serve Inari for Fushimi Inari, and To-ji and Sanjusangen-do are walkable. The station building's Grand Staircase has 171 steps, and its rooftop Sky Plaza is free from 6:00 to 23:00.",
+ "who_ja": "新幹線・関西空港・奈良への移動が多く、大きな荷物を持って駅から近い宿にしたい人。東寺・伏見稲荷・三十三間堂を朝から回りたい人",
+ "who_en": "Those moving often by shinkansen, to Kansai Airport or to Nara who want a hotel close to the station with big luggage, and who plan early starts at To-ji, Fushimi Inari and Sanjusangen-do",
+ "only_here": [
+  {
+   "text_ja": "毎月21日の東寺の「弘法市」（7:00〜15:30ごろ、1000店以上）",
+   "text_en": "To-ji's Kobo-ichi market on the 21st of each month (about 7:00–15:30, 1,000+ stalls)",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=9231"
+   ]
+  },
+  {
+   "text_ja": "駅ビルの171段の大階段を上り、屋上の大空広場（6:00〜23:00・無料）から京都タワーを見る",
+   "text_en": "Climb the station building's 171-step Grand Staircase to the free rooftop Sky Plaza (6:00–23:00) facing Kyoto Tower",
+   "src": [
+    "https://skyticket.jp/guide/345089/",
+    "https://www.walkerplus.com/article/1455250/"
+   ]
+  },
+  {
+   "text_ja": "朝6時の開店前から列ができる本家第一旭たかばし本店と、隣の新福菜館本店で京都ラーメン",
+   "text_en": "Kyoto ramen at Honke Daiichi-Asahi Takabashi, queued for before its 6 am opening, and Shinpuku Saikan next door",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80027047"
+   ]
+  },
+  {
+   "text_ja": "三十三間堂の千体の千手観音立像を見る（大人600円）",
+   "text_en": "See the 1,000 standing Kannon statues of Sanjusangen-do (adults ¥600)",
+   "src": [
+    "https://www.sanjusangendo.jp/statue/sentaisenju/",
+    "https://www.walkerplus.com/spot/ar0726s580252/price.html"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "関西空港から（特急はるか）",
+   "label_en": "From Kansai Airport (Haruka)",
+   "value_ja": "約1時間20分・3,060円（自由席）",
+   "value_en": "about 1 h 20 min · ¥3,060 (unreserved)",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5198/st-5130"
+   ]
+  },
+  {
+   "label_ja": "駅ビルの大階段",
+   "label_en": "Grand Staircase",
+   "value_ja": "171段",
+   "value_en": "171 steps",
+   "src": [
+    "https://skyticket.jp/guide/345089/"
+   ]
+  },
+  {
+   "label_ja": "東寺の弘法市",
+   "label_en": "To-ji Kobo-ichi",
+   "value_ja": "毎月21日・1000店以上",
+   "value_en": "21st monthly · 1,000+ stalls",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=9231"
+   ]
+  },
+  {
+   "label_ja": "三十三間堂（大人）",
+   "label_en": "Sanjusangen-do (adult)",
+   "value_ja": "600円",
+   "value_en": "¥600",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0726s580252/price.html"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "karasuma",
+   "name_ja": "烏丸口（北側・京都タワーの側）",
+   "name_en": "Karasuma exit (north side, Kyoto Tower)",
+   "text_ja": "駅に直結するホテル（ホテルグランヴィア京都など）や、中央口から徒歩2分ほどのホテルがある側。市バスのターミナルとタクシー乗り場もこちらです。",
+   "text_en": "Home to hotels built into the station (such as Hotel Granvia Kyoto) and others about 2 min from the central exit, plus the city-bus terminal and taxi rank.",
+   "exit_ja": "JR京都駅中央口（烏丸口）",
+   "exit_en": "JR Kyoto central (Karasuma) exit",
+   "walk_ja": "中央口から徒歩0分（直結）〜約2分",
+   "walk_en": "0 min (connected) to about 2 min from the central exit",
+   "fits_ja": "市バスで清水寺・祇園・金閣寺方面へ出る人、雨の日も濡れずに駅へ出たい人",
+   "fits_en": "City buses to Kiyomizu, Gion or Kinkaku-ji, and staying dry on the way to trains",
+   "avoid_ja": "宿代を抑えたい場合（直結のホテルは高めです）",
+   "avoid_en": "Tight budgets: station-connected hotels cost more",
+   "src": [
+    "https://my-best.com/18097",
+    "https://www.nta.co.jp/media/tripa/articles/u7sIn.amp"
+   ]
+  },
+  {
+   "id": "hachijo",
+   "name_ja": "八条口（南側・新幹線の側）",
+   "name_en": "Hachijo exit (south side, shinkansen)",
+   "text_ja": "新幹線の改札と近鉄の乗り場に近い南側。商業施設が多く、東寺・伏見稲荷へも出やすい側です。地下鉄九条駅から徒歩3分ほどのホテルもあります。大浴場つきの宿も複数あります。",
+   "text_en": "The south side by the shinkansen gates and Kintetsu platforms, with shopping malls and easy access to To-ji and Fushimi Inari. Some hotels are about 3 min from Kujo subway station, and several have large public baths.",
+   "exit_ja": "JR京都駅八条口・地下鉄九条駅",
+   "exit_en": "JR Kyoto Hachijo exit / Kujo subway station",
+   "walk_ja": "八条口から徒歩数分、九条駅から約3分",
+   "walk_en": "a few minutes from the Hachijo exit; about 3 min from Kujo",
+   "fits_ja": "新幹線・近鉄（奈良）・空港バスを使う人",
+   "fits_en": "Shinkansen, Kintetsu (Nara) and airport-bus users",
+   "avoid_ja": "市バスを毎日使う場合（バスターミナルは北側の烏丸口）",
+   "avoid_en": "Daily city-bus use: the bus terminal is on the north side",
+   "src": [
+    "https://my-best.com/18097",
+    "https://www.keihan.co.jp/inkyoto_onkeihan/kyoto_smart_style/hachijoguchi/"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "kyoto1day",
+   "name_ja": "地下鉄・バス1日券（京都市交通局）",
+   "name_en": "Subway & Bus One-Day Pass (Kyoto City Transportation Bureau)",
+   "text_ja": "大人1,100円。京都市営地下鉄と市バスの全線、京都バス・京阪バス・JRバス（一部路線を除く）に1日乗れ、土日祝の観光特急バスにも乗れます。地下鉄だけの1日券は800円。",
+   "text_en": "¥1,100 (adult). Unlimited rides for the day on all Kyoto City subway and bus lines, plus Kyoto Bus, Keihan Bus and JR Bus (some routes excluded), including the weekend/holiday sightseeing express buses. A subway-only day pass costs ¥800.",
+   "yen": 1100,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12172/",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000329/329184/202412_kyoto_A4pamphlet_jpn_fix.pdf"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "関西空港へのはるかの最終は20:30発（駅探の検索例）。最終電車は路線ごとに異なり、時刻表で確かめます。駅ビルの大空広場は23時まで。",
+   "text_en": "The last Haruka to Kansai Airport leaves at 20:30 (per an Ekitan search). Last trains differ by line; check the timetable. The Sky Plaza closes at 23:00.",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5198/st-5130",
+    "https://skyticket.jp/guide/345089/"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "大型のロッカーは数が限られ、紅葉や桜の時期は朝から埋まる日があります。京都市の多機能ロッカー「マルチエキューブ」（72口、うちLサイズ40口）は事前予約と市内の宿への当日配送ができます。",
+   "text_en": "Large lockers are limited and can be full from the morning in the autumn-leaf and cherry-blossom seasons. The city's 'Multi Ecube' lockers (72, including 40 large) can be booked ahead and deliver to city hotels the same day.",
+   "src": [
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000342/342659/R070612_multifunctional_locker.pdf",
+    "https://www.fun-japan.jp/jp/articles/14242"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "年末年始（12月25日〜1月5日）の「のぞみ」は全席指定で自由席がありません。",
+   "text_en": "Over New Year (25 Dec–5 Jan) every Nozomi seat is reserved; there are no unreserved cars.",
+   "src": [
+    "https://jr-central.co.jp/news/release/_pdf/000046246.pdf"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "京都鉄道博物館は水曜休館（祝日と春休み・夏休みは開館）、12月30日〜1月1日も休み。新福菜館本店は水曜休み。",
+   "text_en": "The Kyoto Railway Museum closes Wednesdays (open on holidays and in spring and summer school breaks) and 30 Dec–1 Jan. Shinpuku Saikan's main shop closes Wednesdays.",
+   "src": [
+    "https://www.museum.or.jp/museum/17634",
+    "https://rurubu.jp/andmore/spot/80027047"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "JR奈良線（伏見稲荷・宇治・奈良）は8〜10番、嵯峨野線（嵐山）は31〜33番のりばで、駅の東西の端に離れています。",
+   "text_en": "JR Nara Line trains (Fushimi Inari, Uji, Nara) use platforms 8–10 and the Sagano Line (Arashiyama) 31–33, at opposite ends of the station.",
+   "src": [
+    "https://www.jr-odekake.net/eki/premises?id=0610116"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "E-h2C5KYWEw",
+    "title": "【JR京都駅・構内案内】博多・山口・広島・岡山・神戸・大阪方面から来た方へ。新幹線ホームから京都タワー、中央口・バスのりば・タクシーのりばまで",
+    "channel": "",
+    "published": "",
+    "why_ja": "新幹線のホームから中央口のバス・タクシーのりばまでの道順が分かります。",
+    "why_en": "The route from the shinkansen platforms to the central-exit bus and taxi stands.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "9PGzGY3sLTA",
+    "title": "12/30(火)京都散歩 年末の京都玄関口 京都駅前〜新幹線ホーム〜八条口を歩く【4K】",
+    "channel": "",
+    "published": "",
+    "why_ja": "年末の京都駅前から八条口までの混み方が分かります。",
+    "why_en": "Shows year-end crowds from the station front to the Hachijo exit.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

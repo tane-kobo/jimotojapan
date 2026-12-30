@@ -213,6 +213,7 @@
   function areaById(id) { return S.meta.areas.find(a => a.id === id); }
   function nearestArea(a, o) { let b = null, bd = Infinity; for (const x of S.meta.areas) { const d = dist(a, o, x.base.lat, x.base.lon); if (d < bd) { bd = d; b = x; } } return [b, bd]; }
   function fillAreas(reg, sel) {
+    if (S.ap) { $("area").value = sel; return; }   // 打って選ぶ欄（areapick.js）では全エリアが入っている
     const as = S.meta.areas.filter(a => a.r === reg);
     $("area").innerHTML = as.map(a => `<option value="${a.id}">${esc(L === "ja" ? a.ja : a.en)}</option>`).join("");
     if (sel) $("area").value = sel;
@@ -322,7 +323,7 @@
     const baseName = stName(S.area.base.n, S.area.base.ops[0]);
     if (delta >= 10) cons.push(fmt(U.c_add, { min: mins(delta), base: baseName }));
     if (spread >= 8) cons.push(fmt(U.c_range, { min: mins(spread) }));
-    const trips = Math.max(1, +$("trips").value || 3), nights = Math.max(1, +$("nights").value || 2), rate = 0;
+    const trips = Math.max(1, +$("trips").value || 2), nights = Math.max(1, +$("nights").value || 2), rate = 0;
     const ranged = S.pin.r > 0 && dMax - dMin >= 1;
     const dTxt = ranged ? fmtRange(Math.max(0, dMin), Math.max(0, dMax)) : fmtMin(Math.max(0, delta));
     const hrs = x => (Math.max(0, x) * trips * nights / 60).toFixed(1);
@@ -468,6 +469,11 @@
     $("res").innerHTML = `<p class="empty">${esc(U.loading)}</p>`;
     const [meta, rail] = await Promise.all([fetch("data/meta.json").then(r => r.json()), fetch("data/rail.json").then(r => r.json())]);
     S.meta = meta; S.rail = rail; S.g = prepGraph(rail);
+    if (window.AreaPick) {   // 地方→エリアの長い選択をやめ、打って選ぶ欄にする（サイト共通の部品）
+      const rn = Object.fromEntries(meta.regions.map(r => [r.id, r[L] || r.en]));
+      $("area").innerHTML = meta.areas.map(a => `<option value="${a.id}" data-s="${esc(rn[a.r] || "")}" data-ll="${a.base.lat},${a.base.lon}" data-k="${esc(a.k || [a.ja, a.en, a.base.n, a.id].map(AreaPick.norm).join("|"))}">${esc(L === "ja" ? a.ja : a.en)}</option>`).join("");
+      $("reg").closest("label").hidden = true; S.ap = AreaPick.enhance($("area"), { chips: false });
+    }
     const q = new URLSearchParams(location.search);
     S.mode = q.get("mode") === "rental" ? "rental" : "hotel";
     S.short = (q.get("areas") || "").split(",").filter(id => areaById(id)).slice(0, 5);
@@ -478,7 +484,9 @@
     if (!areaById(aid)) aid = Number.isFinite(lat) && Number.isFinite(lon) ? nearestArea(lat, lon)[0].id : (L === "ja" ? "namba" : "namba");
     if ([250, 500].includes(r)) document.querySelector(`input[name=unc][value="${r}"]`).checked = true;
     await setArea(aid, false);
-    if (Number.isFinite(lat) && Number.isFinite(lon)) { S.pin = { lat, lon, r: [0, 250, 500].includes(r) ? r : 0 }; S.touched = true; drawMap(); run(); }
+    const nq = parseInt(q.get("n") || "0", 10); if (nq >= 1 && nq <= 60) $("nights").value = nq;   // 宿探し（stay.html）から泊数を引き継ぐ
+    setTab("st");   // 予約ページに書いてある「〇〇駅 徒歩N分」から入れるのがいちばん早い
+    if (Number.isFinite(lat) && Number.isFinite(lon)) { setTab("map"); S.pin = { lat, lon, r: [0, 250, 500].includes(r) ? r : 0 }; S.touched = true; drawMap(); run(); }
     drawRoom();
   }
   $("reg").addEventListener("change", e => { const a = S.meta.areas.find(x => x.r === e.target.value); if (a) setArea(a.id, false); });
@@ -493,12 +501,15 @@
   document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => setTab(b.dataset.t)));
   const doLink = () => {
     const p = parseLoc($("lk").value); $("lkerr").hidden = !!p;
+    if (!p) $("lk").focus();
     if (p) { S.method = "link"; S.st = null; setPin(p[0], p[1], true); }
   };
   $("lkb").addEventListener("click", doLink);
   $("lk").addEventListener("keydown", e => { if (e.key === "Enter") doLink(); });
   const doSt = () => {
-    if (!S.g) return;
+    if (!$("stn").value.trim()) { $("sterr").textContent = U.st_empty; $("sterr").hidden = false; $("stn").focus(); return; }
+    $("sterr").textContent = U.st_none;
+    if (!S.g) { $("res").innerHTML = `<p class="empty">${esc(U.loading)}</p>`; return; }
     const n = lookupStation($("stn").value); $("sterr").hidden = n !== null;
     if (n === null) return;
     const nm = S.rail.names[S.g.name[n]], m = Math.max(0, Math.min(60, +$("stm").value || 0));

@@ -3,7 +3,9 @@
 .ck legend{font-weight:800;font-size:15px;margin-bottom:8px;padding:0}
 .ckf{display:grid;gap:18px}
 .row2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:end}
-.ar{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+.ar .lab{grid-column:1/-1;font-size:13px;font-weight:700;color:var(--sub)}
+.adv summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
 .segs{display:flex;flex-wrap:wrap;gap:8px}
 .seg{position:relative;margin:0;font-size:15px;font-weight:600;color:var(--ink)}
 .seg input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
@@ -91,3 +93,5 @@ svg .arr{fill:#d6336c}
 .dec dd.chk{color:var(--sub)}
 .dec dd.chk:before{content:"→ "}
 @media(max-width:600px){.tbl th:nth-child(3),.tbl td:nth-child(3){display:none}.ar{grid-template-columns:1fr}}
+.cknext{display:flex;flex-direction:column;gap:4px;min-height:44px;margin:18px 0 8px;padding:14px 16px;text-decoration:none}
+.cknext small{color:var(--sub);font-weight:400}

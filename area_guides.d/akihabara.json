@@ -3,7 +3,12 @@
  "tagline_en": "Electric Town: electronics, anime, games — and a car-free main street on Sundays",
  "intro_ja": "秋葉原は、家電の店から始まり、いまはアニメ・漫画・ゲーム・フィギュアの店が集まる街です。中央通りの両側に大型店や専門店のビルが並び、ビルの上の階に小さな専門店が入っています。日曜日の午後は中央通りが歩行者天国になります。",
  "intro_en": "Akihabara began as an electronics district and is now the centre of anime, manga, games and figures. Big stores and multi-storey speciality shops line Chuo-dori, with small specialists tucked onto upper floors. On Sunday afternoons the main street closes to cars.",
- "known_for": ["anime-pop", "shopping", "temples-shrines", "local-life"],
+ "known_for": [
+  "anime-pop",
+  "shopping",
+  "temples-shrines",
+  "local-life"
+ ],
  "feel": {
   "price": 1,
   "pace": "lively",
@@ -49,7 +54,10 @@
     "The car-free hours may be cancelled for weather or events",
     "If a maid-café promoter approaches you on the street, check the prices before going in"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "access_ja": "JR秋葉原駅の電気街口を出てすぐ",
    "access_en": "Right outside the Electric Town Exit of JR Akihabara Station",
    "commons_query": "Akihabara Chuo-dori Electric Town",
@@ -70,7 +78,9 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "JR秋葉原駅の電気街口から徒歩約7分、御茶ノ水駅の聖橋口から徒歩約5分",
    "access_en": "About 7 min on foot from the Electric Town Exit of JR Akihabara, 5 min from the Hijiribashi Exit of Ochanomizu",
    "commons_query": "Kanda Myojin shrine gate",
@@ -90,7 +100,9 @@
    "book": "no",
    "tip_ja": "海外で遊ぶ場合、ゲーム機の地域の設定や電圧が合うかを店で確かめましょう。",
    "tip_en": "If you plan to play at home, ask whether the console's region lock and voltage will work there.",
-   "tags": ["rainy_day"],
+   "tags": [
+    "rainy_day"
+   ],
    "commons_query": "Akihabara retro game shop",
    "wikipedia_en": "Akihabara",
    "lat": 35.7005,
@@ -106,7 +118,11 @@
    "desc_en": "Shops and cafés in the red-brick arches of the former Manseibashi Station. A deck on the old platform puts you right beside passing Chuo Line trains.",
    "mins": 30,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "mAAch ecute Kanda Manseibashi",
    "wikipedia_en": "Manseibashi Station",
    "lat": 35.6977,
@@ -122,17 +138,27 @@
    "desc_en": "A huge electronics store on the east side of the station, with cameras, computers, earphones and toys under one roof, and tax-free service.",
    "mins": 60,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "JR秋葉原駅の昭和通り口からすぐ",
    "access_en": "Next to the Showa-dori Exit of JR Akihabara Station",
    "commons_query": "Yodobashi Akiba building",
    "wikipedia_en": "Yodobashi Camera",
    "lat": 35.6987,
    "lon": 139.7745,
-   "walk_min_from_base": null
+   "walk_min_from_base": null,
+   "official_url": "https://www.yodobashi-akiba.com/"
   }
  ],
- "half_day": [1, 0, 2, 3],
+ "half_day": [
+  1,
+  0,
+  2,
+  3
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -164,26 +190,46 @@
   }
  ],
  "budget": {
-  "lunch": [900, 1800],
-  "dinner": [1500, 4000],
-  "drink": [500, 900],
-  "cafe": [500, 1000]
+  "lunch": [
+   900,
+   1800
+  ],
+  "dinner": [
+   1500,
+   4000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1000
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "羽田空港",
     "from_en": "Haneda Airport",
-    "min": 35,
-    "how_ja": "東京モノレールで浜松町へ、JR山手線・京浜東北線に乗り換え",
-    "how_en": "Tokyo Monorail to Hamamatsucho, then JR Yamanote or Keihin-Tohoku Line"
+    "min": 32,
+    "fare": 720,
+    "how_ja": "東京モノレールで浜松町へ、JR山手線・京浜東北線に乗り換え（約31〜33分・720円）",
+    "how_en": "Tokyo Monorail to Hamamatsucho, then JR Yamanote or Keihin-Tohoku Line (about 31–33 min, ¥720)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-9452/st-1483"
+    ]
    },
    {
     "from_ja": "成田空港",
     "from_en": "Narita Airport",
-    "min": 55,
-    "how_ja": "京成スカイライナーで日暮里へ、JR山手線・京浜東北線に乗り換え",
-    "how_en": "Keisei Skyliner to Nippori, then JR Yamanote or Keihin-Tohoku Line"
+    "min": 53,
+    "fare": 2780,
+    "how_ja": "京成スカイライナーで日暮里へ、JR山手線・京浜東北線に乗り換え（約53分・2,780円）",
+    "how_en": "Keisei Skyliner to Nippori, then JR Yamanote or Keihin-Tohoku Line (about 53 min, ¥2,780)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2692/st-1483"
+    ]
    }
   ],
   "terminal": [
@@ -191,8 +237,12 @@
     "from_ja": "東京駅（新幹線）",
     "from_en": "Tokyo Station (bullet train)",
     "min": 4,
-    "how_ja": "JR山手線・京浜東北線",
-    "how_en": "JR Yamanote or Keihin-Tohoku Line"
+    "fare": 160,
+    "how_ja": "JR山手線・京浜東北線（4分・160円）",
+    "how_en": "JR Yamanote or Keihin-Tohoku Line (4 min, ¥160)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-2590/st-1483"
+    ]
    }
   ],
   "walk_ja": "電気街は駅の西側の中央通りに集まり、歩いて回れます。上野までは歩いて約20分、神田明神へは約7分です。",

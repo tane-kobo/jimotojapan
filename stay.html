@@ -1,0 +1,292 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宿探し：条件に合う泊まるエリアと宿｜Jimoto Japan</title><meta name="description" content="行き先（例：有馬温泉・姫路城・USJ）と、だれと・したいこと・予算を選ぶだけ。泊まるとよいエリアを理由つきで1〜3か所と、そのエリアの宿の探し方を出します。計算は端末の中だけ。"><link rel="canonical" href="https://jimotojapan.jp/stay.html"><link rel="alternate" hreflang="ja" href="https://jimotojapan.jp/stay.html"><link rel="alternate" hreflang="en" href="https://jimotojapan.jp/en/stay.html"><link rel="alternate" hreflang="x-default" href="https://jimotojapan.jp/en/stay.html">
+<meta property="og:title" content="宿探し：条件に合う泊まるエリアと宿｜Jimoto Japan"><meta property="og:description" content="行き先（例：有馬温泉・姫路城・USJ）と、だれと・したいこと・予算を選ぶだけ。泊まるとよいエリアを理由つきで1〜3か所と、そのエリアの宿の探し方を出します。計算は端末の中だけ。"><meta property="og:type" content="website"><meta property="og:site_name" content="Jimoto Japan">
+<link rel="stylesheet" href="style.css"><script src="vp.js"></script><script src="profile.js"></script><script src="ui.js" defer></script><script src="save.js" defer></script><script src="search.js" defer></script><!--seo--><meta property="og:url" content="https://jimotojapan.jp/stay.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://jimotojapan.jp/index.html"}, {"@type": "ListItem", "position": 2, "name": "宿探し：条件に合う泊まるエリアと宿"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "宿探し：条件に合う泊まるエリアと宿", "description": "行き先（例：有馬温泉・姫路城・USJ）と、だれと・したいこと・予算を選ぶだけ。泊まるとよいエリアを理由つきで1〜3か所と、そのエリアの宿の探し方を出します。計算は端末の中だけ。", "url": "https://jimotojapan.jp/stay.html", "inLanguage": "ja", "isPartOf": {"@type": "WebSite", "name": "Jimoto Japan", "url": "https://jimotojapan.jp/index.html"}}</script><!--/seo-->
+</head><body class="trip">
+<header class="bar"><div class="in"><a class="site" href="index.html" aria-label="Jimoto Japan"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--brand)"/><path d="M16 25s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="14" r="2.3" fill="var(--accent)"/></svg><span class="wm">Jimoto<b>Japan</b></span></a><nav class="mainnav" aria-label="メイン"><a href="stay.html" data-door="stay" aria-current="page">泊まる場所</a><a href="prepare.html" data-door="prep">準備</a><a href="now.html" data-door="now">滞在中</a></nav><div class="tools-r"><details class="lang"><summary aria-label="言語"><svg class="ic" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>日本語</span></summary><div><a href="stay.html" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="en/stay.html" hreflang="en" lang="en">English</a></div></details><span id="pfslot"></span><a class="sos" href="now.html#emg" aria-label="緊急：救急車・警察・医療カード" data-door="sos"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h3.5l1.5 4-2 1.5a11 11 0 006.5 6.5L16 14l4 1.5V19a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg><span>緊急</span></a></div></div></header>
+<main class="narrow sf" id="sf">
+<h1>宿探し</h1><p class="lead">4つの質問に答えると、泊まるとよいエリアと宿の候補を出します。分からない質問はとばせます。</p>
+<section class="sf-step" data-s="1"><p class="sf-stepno">質問 1 / 4</p><div class="sf-bar" aria-hidden="true"><i style="width:25%"></i></div><h2>どこへ行きますか？</h2><p class="sf-help">地名・駅・名所のどれでも。例：有馬温泉、姫路城、USJ、新宿</p>
+<div class="sf-q"><select id="sf-dest" aria-label="どこへ行きますか？"><option value=""></option></select></div>
+<p class="sf-err" id="sf-err" hidden>行き先を1つ選んでください（候補を押すと決まります）</p>
+<div id="sf-popw"><p class="pl">よく選ばれる行き先</p><div class="sf-chips" id="sf-pop"></div></div>
+<div class="sf-nav"><button type="button" class="sf-next" data-go="2">次へ</button></div><p class="sf-skip"><button type="button" class="sf-link" data-go="r">とばして結果を見る</button></p></section>
+<section class="sf-step" data-s="2" hidden><p class="sf-stepno">質問 2 / 4</p><div class="sf-bar" aria-hidden="true"><i style="width:50%"></i></div><h2>だれと行きますか？</h2><p class="sf-help">いちばん近いものを1つ。</p><div class="sf-chips" data-n="w" data-m="0" role="group"><button type="button" class="sf-chip" data-v="solo" aria-pressed="false">ひとり</button><button type="button" class="sf-chip" data-v="couple" aria-pressed="false">ふたり</button><button type="button" class="sf-chip" data-v="friends" aria-pressed="false">友人と</button><button type="button" class="sf-chip" data-v="family" aria-pressed="false">子ども連れ</button><button type="button" class="sf-chip" data-v="seniors" aria-pressed="false">高齢の方と</button></div>
+<p class="pl">あてはまれば（いくつでも）</p><div class="sf-chips" data-n="x" data-m="1" role="group"><button type="button" class="sf-chip" data-v="wheel" aria-pressed="false">車いす・ベビーカー</button><button type="button" class="sf-chip" data-v="car" aria-pressed="false">車で回る（レンタカーなど）</button></div>
+<div class="sf-num"><span class="pl">人数</span><button type="button" class="sf-pm" data-k="n" data-d="-1" aria-label="1人へらす">−</button><output id="sf-n">2</output><button type="button" class="sf-pm" data-k="n" data-d="1" aria-label="1人ふやす">＋</button></div>
+<div class="sf-nav"><button type="button" class="sf-back" data-go="1">戻る</button><button type="button" class="sf-next" data-go="3">次へ</button></div><p class="sf-skip"><button type="button" class="sf-link" data-go="r">とばして結果を見る</button></p></section>
+<section class="sf-step" data-s="3" hidden><p class="sf-stepno">質問 3 / 4</p><div class="sf-bar" aria-hidden="true"><i style="width:75%"></i></div><h2>旅でしたいことは？</h2><p class="sf-help">いくつでも。なければとばしてください。</p><div class="sf-chips" data-n="s" data-m="1" role="group"><button type="button" class="sf-chip" data-v="sight" aria-pressed="false">観光をたくさん</button><button type="button" class="sf-chip" data-v="food" aria-pressed="false">食べ歩き</button><button type="button" class="sf-chip" data-v="onsen" aria-pressed="false">温泉でのんびり</button><button type="button" class="sf-chip" data-v="theme" aria-pressed="false">テーマパーク</button><button type="button" class="sf-chip" data-v="night" aria-pressed="false">夜遅くまで遊ぶ</button><button type="button" class="sf-chip" data-v="early" aria-pressed="false">朝早く出発する（次の町・空港へ）</button></div><div class="sf-nav"><button type="button" class="sf-back" data-go="2">戻る</button><button type="button" class="sf-next" data-go="4">次へ</button></div><p class="sf-skip"><button type="button" class="sf-link" data-go="r">とばして結果を見る</button></p></section>
+<section class="sf-step" data-s="4" hidden><p class="sf-stepno">質問 4 / 4</p><div class="sf-bar" aria-hidden="true"><i style="width:100%"></i></div><h2>宿で大事なことは？</h2>
+<p class="pl">1泊1部屋の予算</p><div class="sf-chips" data-n="b" data-m="0" role="group"><button type="button" class="sf-chip" data-v="1" aria-pressed="false">1万円まで</button><button type="button" class="sf-chip" data-v="2" aria-pressed="false">1〜2万円</button><button type="button" class="sf-chip" data-v="3" aria-pressed="false">2万円以上</button><button type="button" class="sf-chip" data-v="0" aria-pressed="false">決めていない</button></div>
+<p class="pl">大事なこと（いくつでも）</p><div class="sf-chips" data-n="p" data-m="1" role="group"><button type="button" class="sf-chip" data-v="station" aria-pressed="false">駅に近い</button><button type="button" class="sf-chip" data-v="quiet" aria-pressed="false">夜が静か</button><button type="button" class="sf-chip" data-v="cheap" aria-pressed="false">安さ</button><button type="button" class="sf-chip" data-v="view" aria-pressed="false">景色</button></div>
+<p class="pl">日程（決まっていれば）</p><div class="sf-dates"><label>泊まる日<input type="date" id="sf-in"></label>
+<div class="sf-num"><span class="pl">泊数</span><button type="button" class="sf-pm" data-k="ni" data-d="-1" aria-label="1泊へらす">−</button><output id="sf-ni">1</output><button type="button" class="sf-pm" data-k="ni" data-d="1" aria-label="1泊ふやす">＋</button></div></div>
+<div class="sf-nav"><button type="button" class="sf-back" data-go="3">戻る</button><button type="button" class="sf-next" data-go="r">おすすめを見る</button></div></section>
+<section class="sf-res" id="sf-res" hidden aria-live="polite"></section>
+<p class="fine">選んだ内容はこの端末の中だけで使い、送りません（どの段まで進んだかを匿名で数えるだけです）。</p>
+<a class="tool sf-more" href="cities.html"><span><b>地図や一覧から探す</b><small>都市ごとのエリアの一覧・日本地図</small></span></a>
+</main><script src="areapick.js"></script><script>const SF_UI = {"h1": "宿探し", "lead": "4つの質問に答えると、泊まるとよいエリアと宿の候補を出します。分からない質問はとばせます。", "step": "質問 {i} / 4", "next": "次へ", "back": "戻る", "skip": "とばして結果を見る", "see": "おすすめを見る", "q1": "どこへ行きますか？", "q1_h": "地名・駅・名所のどれでも。例：有馬温泉、姫路城、USJ、新宿", "q1_ph": "例：有馬温泉", "q1_pop": "よく選ばれる行き先", "q1_none": "見つかりません。ひらがなや別の言い方（例：「ゆにば」→「ユニバーサル」）でも試せます。", "q1_need": "行き先を1つ選んでください（候補を押すと決まります）", "q1_sel": "選んだ行き先", "q1_change": "変える", "k_city": "都市", "k_area": "エリア", "k_sight": "名所", "q2": "だれと行きますか？", "q2_h": "いちばん近いものを1つ。", "w": {"solo": "ひとり", "couple": "ふたり", "friends": "友人と", "family": "子ども連れ", "seniors": "高齢の方と"}, "q2_x": "あてはまれば（いくつでも）", "x": {"wheel": "車いす・ベビーカー", "car": "車で回る（レンタカーなど）"}, "q2_n": "人数", "minus": "1人へらす", "plus": "1人ふやす", "q3": "旅でしたいことは？", "q3_h": "いくつでも。なければとばしてください。", "s": {"sight": "観光をたくさん", "food": "食べ歩き", "onsen": "温泉でのんびり", "theme": "テーマパーク", "night": "夜遅くまで遊ぶ", "early": "朝早く出発する（次の町・空港へ）"}, "q4": "宿で大事なことは？", "q4_b": "1泊1部屋の予算", "b": {"1": "1万円まで", "2": "1〜2万円", "3": "2万円以上", "0": "決めていない"}, "q4_p": "大事なこと（いくつでも）", "p": {"station": "駅に近い", "quiet": "夜が静か", "cheap": "安さ", "view": "景色"}, "q4_d": "日程（決まっていれば）", "q4_in": "泊まる日", "q4_ni": "泊数", "nights": "{n}泊", "minus_n": "1泊へらす", "plus_n": "1泊ふやす", "r_h": "{dest}で泊まるなら", "r_edit": "条件を変える（押すとその質問に戻ります）", "r_best": "いちばんのおすすめ", "r_2": "次の候補", "r_why": "選んだ理由", "r_watch": "気をつける点", "r_guide": "このエリアの案内を見る", "r_none": "条件に合うエリアが見つかりませんでした。行き先を変えてみてください。", "r_only": "近くに、ほかに泊まれるエリアの案内はまだありません。", "r_how": "選び方：行き先までの近さ（直線距離からの目安）を一番重くし、宿の価格帯・夜のにぎやかさ・温泉・乗れる路線の数・案内の「こんな人に」を条件に合わせて足し引きしています。広告の有無で順番は変えません。", "d_self": "行き先そのもの", "d_stn": "{dest}の最寄り駅（{st}駅）", "d_walk_o": "{dest}まで駅から徒歩約{min}分（公式の案内）", "d_same": "{dest}の最寄り駅（{st}駅）がこのエリアの駅", "d_walk": "{dest}まで徒歩約{min}分（直線からの目安）", "d_ride": "{dest}まで約{km}km（電車・バスで）", "d_city": "{dest}の名所まで平均約{km}km", "f_st": "{st}駅", "f_lines": "徒歩10分以内に{n}路線", "f_px": "宿の価格帯 {px}", "f_hp": "駅の近くの宿 1泊 {lo}〜{hi}", "why": {"onsen": "温泉街に泊まれる", "night": "夜遅くまで店が開いている", "quiet": "夜は静か", "cheap": "宿代が手頃なエリア", "lux": "上質な宿が多いエリア", "early": "新幹線・空港へ出やすい", "lines": "乗れる路線が多く、移動が楽", "theme": "テーマパークの近く", "food": "飲食店が多い", "view": "景色の良い場所がある", "calm": "人混みが少なく落ち着いている", "car": "車で動きやすい（都心ほど駐車場が高くない）", "kids": "子ども連れの回り方の案内がある", "step": "段差・エレベーターの案内がある", "carok": "車で回るのが便利な地方"}, "h_h": "宿の候補", "h_pr": "広告", "h_a": "宿の一覧はまだ準備中です。代わりに、このエリアの駅のまわりの宿を、日付と人数を入れた状態で予約サイトで開きます。", "h_rk": "楽天トラベルで探す", "h_bk": "Booking.com で探す", "h_gm": "Google マップで近くの宿を見る", "h_dates": "日付と人数は予約サイトの画面で選んでください。", "h_dates_on": "{date}から{n}泊・{p}人で開きます（楽天トラベルは、開いた画面で日付を選びます）。", "h_b": "条件に合う順（楽天トラベルの宿から）", "h_rate": "評価 {r}（{n}件）", "h_walk": "{st}駅から徒歩約{min}分", "h_park": "駐車場あり", "h_nopark": "駐車場の記載なし", "h_pos": {"1": "このエリアでは安め", "2": "このエリアでふつうの値段", "3": "このエリアでは高め"}, "h_jp": "", "chk": "便利さを確かめる", "chk_h": "気になる宿の場所を入れると、駅や名所までの時間と、気をつける点が分かります。", "wheel_note": "車いす・ベビーカー：駅のエレベーターと宿の段差・部屋の広さは、駅と宿の公式で確かめてください（このページでは確かめていません）。駅からの距離が短い宿を上に出します。", "car_note": "車で回る場合：駐車場が「あり」の宿を上に出します（料金・予約の要否は宿で確認）。都心は駐車場が高く少ないので、電車の方が楽なこともあります。", "car_link": "レンタカーの借り方・注意点", "g_seniors": "高齢の方との旅のガイド", "g_family": "子ども連れの旅のガイド", "g_young": "若い人・ひとり旅のガイド", "g_access": "車いす・ベビーカーのガイド", "g_taxi": "タクシー・ハイヤー", "g_night": "夜遊びのガイド", "young_note": "ひとり・友人と：安い宿の選び方や、夜遅くまで動ける街は、ガイドにまとめています。", "night_note": "夜遅くまで遊ぶ：終電の時刻と、帰りの足（タクシー）も確かめておくと安心です。", "kids_note": "子ども連れ：添い寝の条件と、子どもの料金は宿ごとに違います。予約の画面で人数に子どもを入れて確かめてください。", "seniors_note": "高齢の方と：駅から近く、乗り換えの少ない場所を上に出します。坂や階段の多い温泉街もあるので、宿の送迎の有無も確かめると安心です。", "privacy": "選んだ内容はこの端末の中だけで使い、送りません（どの段まで進んだかを匿名で数えるだけです）。", "more": "地図や一覧から探す", "more_d": "都市ごとのエリアの一覧・日本地図", "rakuten_cr": "宿の一覧：楽天トラベル（{date}時点）"}, SF_CFG = {"lang": "ja", "up": "", "data": "finder/ja.json", "check": "check/ja.html", "area": "area/", "aff": "5baa1727.3ab74cad.5baa1728.231a791e", "pop": ["c:tokyo", "c:osaka", "c:kyoto", "a:arima", "s:himeji:0", "a:usj", "c:sapporo", "c:fukuoka", "a:hakone", "c:hiroshima"], "move": "move.html", "g": {"seniors": "who/seniors.html", "family": "who/family.html", "wheel": "who/access.html", "young": "who/young.html", "night": "who/nightlife.html", "car": "move/rentacar.html", "taxi": "move/taxi.html"}, "rkja": true, "rkok": true, "credit": "https://developers.rakuten.com/"};</script><script>
+(() => {
+  const U = SF_UI, C = SF_CFG, L = C.lang, $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fmt = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => o[k] != null ? o[k] : m);
+  const norm = s => String(s).toLowerCase().replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60)).replace(/[\s\-・･'’.,()（）ー]/g, "")
+    .replace(/([おこそとのほもよろごぞどぼぽょ])[うお]|([うくすつぬふむゆるぐずづぶぷゅ])う|([えけせてねへめれげぜでべぺ])い/g, (m, a, b, c) => a || b || c);
+  const sig = (k, v) => { try { if (typeof signal === "function") signal(k, v); } catch (e) {} };
+  const yen = n => L === "ja" ? n.toLocaleString("ja-JP") + "円" : "¥" + n.toLocaleString("en-US");
+  const km = (a, o, b, p) => { const k = Math.cos((a + b) / 2 * Math.PI / 180); return Math.hypot((a - b) * 111.32, (o - p) * 111.32 * k); };
+  let D = null, A = {}, S = { d: "", w: "", x: [], n: 2, s: [], b: "", p: [], in: "", ni: 1 }, step = 1;
+  const K = "jtt_finder_v1";
+
+  // ---------- 状態 ↔ URL（戻るボタンで前の質問へ） ----------
+  function toQ() {
+    const q = new URLSearchParams();
+    if (S.d) q.set("d", S.d); if (S.w) q.set("w", S.w); if (S.x.length) q.set("x", S.x.join(",")); if (S.n !== 2) q.set("n", S.n);
+    if (S.s.length) q.set("s", S.s.join(",")); if (S.b) q.set("b", S.b); if (S.p.length) q.set("p", S.p.join(","));
+    if (S.in) q.set("in", S.in); if (S.ni !== 1) q.set("ni", S.ni); q.set("step", step);
+    return "?" + q;
+  }
+  function fromQ(q) {
+    const L1 = k => (q.get(k) || "").split(",").filter(Boolean);
+    if (q.get("d")) S.d = q.get("d"); if (q.get("w")) S.w = q.get("w"); if (q.has("x")) S.x = L1("x"); if (q.get("n")) S.n = Math.min(20, Math.max(1, +q.get("n") || 2));
+    if (q.has("s")) S.s = L1("s"); if (q.get("b")) S.b = q.get("b"); if (q.has("p")) S.p = L1("p");
+    if (q.get("in")) S.in = q.get("in"); if (q.get("ni")) S.ni = Math.min(14, Math.max(1, +q.get("ni") || 1));
+  }
+  function save() { try { localStorage.setItem(K, JSON.stringify(S)); } catch (e) {} }
+
+  // ---------- 来た文脈：URL → 直前に見ていたエリアのページ → 旅の条件 ----------
+  function prefill() {
+    const q = new URLSearchParams(location.search);
+    if (!q.toString()) {
+      const m = document.referrer.match(/\/area\/([a-z0-9-]+)\.html/), mc = document.referrer.match(/\/city\/([a-z0-9-]+)\.html/);
+      if (m && A[m[1]]) S.d = "a:" + m[1]; else if (mc && D.cities.some(x => x.i === mc[1])) S.d = "c:" + mc[1];
+      const P = typeof PROFILE !== "undefined" ? PROFILE.get() : null;
+      if (P) {
+        const W = { solo: "solo", couple: "couple", friends: "friends", family: "family", seniors: "seniors", business: "solo" };
+        if (W[P.party]) S.w = W[P.party];
+        if (S.w === "solo") S.n = 1; else if (S.w === "family") S.n = 3;
+        const I = { onsen: "onsen", food: "food", nightlife: "night", theme: "theme", history: "sight" };
+        S.s = [...new Set((P.interests || []).map(k => I[k]).filter(Boolean))];
+      }
+    }
+    fromQ(q);
+    const st = q.get("step");
+    step = st === "r" ? "r" : Math.min(4, Math.max(1, +st || 1));
+    if (S.d && !destOf(S.d)) S.d = "";
+    if (step !== 1 && !S.d) step = 1;
+  }
+
+  // ---------- 行き先 ----------
+  function destOf(d) { return D.dests.find(x => x.d === d); }
+  function destName(d) { const x = destOf(d); return x ? x.n : ""; }
+  const kindOf = d => d[0] === "c" ? U.k_city : d[0] === "a" ? U.k_area : U.k_sight;
+  function showSel() {   // 行き先の欄（AreaPick：サイト共通の「打って選ぶ欄」、data/design/hotel-total-areapick.js）
+    const sel = $("sf-dest");
+    if (sel.value !== S.d) sel.value = S.d && destOf(S.d) ? S.d : "";
+    $("sf-popw").hidden = !!S.d; if (S.d) $("sf-err").hidden = true;
+  }
+  function pick(d) { if (!destOf(d)) return; S.d = d; showSel(); sig("finder", "dest-" + d.split(":")[0]); go(2); }
+
+  // ---------- 札（チップ） ----------
+  function syncChips() {
+    document.querySelectorAll(".sf-chips[data-n]").forEach(g => {
+      const n = g.dataset.n, v = S[n];
+      g.querySelectorAll(".sf-chip").forEach(b => b.setAttribute("aria-pressed", String(Array.isArray(v) ? v.includes(b.dataset.v) : v === b.dataset.v)));
+    });
+    $("sf-n").textContent = S.n; $("sf-ni").textContent = S.ni; $("sf-in").value = S.in || "";
+  }
+
+  // ---------- 画面の切り替え ----------
+  function render() {
+    document.querySelectorAll(".sf-step").forEach(s => { s.hidden = String(step) !== s.dataset.s; });
+    $("sf-res").hidden = step !== "r";
+    document.querySelector("#sf > .lead").hidden = step === "r";
+    if (step === "r") results();
+    syncChips(); showSel();
+  }
+  function go(to, push = true) {
+    if (to !== 1 && !destOf(S.d)) { S.d = ""; step = 1; render(); $("sf-err").hidden = false; const i = document.querySelector("#sf .ap input"); if (i) i.focus(); return; }
+    step = to; save();
+    try { history[push ? "pushState" : "replaceState"]({ step }, "", toQ()); } catch (e) {}
+    render(); sig("finder", "step-" + to);
+    const t = step === "r" ? $("sf-res") : document.querySelector(`.sf-step[data-s="${step}"] h2`);
+    if (t) { t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true }); }
+    window.scrollTo({ top: Math.max(0, $("sf").offsetTop - 70), behavior: "smooth" });
+  }
+
+  // ---------- エリアの選び方 ----------
+  function target() {
+    const [k, id, i] = S.d.split(":");
+    if (k === "a" && A[id]) return { k, a: A[id], la: A[id].la, lo: A[id].lo, n: A[id].n };
+    if (k === "s" || k === "h") { const x = destOf(S.d); if (x) return { k: "s", la: x.la, lo: x.lo, n: x.n, home: id, o: x.o, on: x.on, wm: x.wm }; }
+    if (k === "c") { const ci = D.cities.find(x => x.i === id); if (ci) return { k, ci, n: ci.n }; }
+    return null;
+  }
+  function candidates(T) {
+    const all = D.areas;
+    if (T.k === "c") return all.filter(a => T.ci.a.includes(a.i));
+    const R = T.k === "a" ? (T.a.cm ? 6 : 8) : 15;
+    let c = all.filter(a => km(T.la, T.lo, a.la, a.lo) <= R && (T.k !== "a" || a.i === T.a.i || !T.a.c || a.c === T.a.c || km(T.la, T.lo, a.la, a.lo) <= 3));
+    if (c.length < 2 && T.k === "s") c = all.slice().sort((x, y) => km(T.la, T.lo, x.la, x.lo) - km(T.la, T.lo, y.la, y.lo)).slice(0, 3);
+    return c;
+  }
+  const walkMin = m => Math.max(1, Math.round(m));   // エリアのページと同じ式（直線×1.3÷80m/分）
+  function has(a, t) { return a.k === t || (a.t || []).includes(t); }
+  function score(a, T) {
+    const why = [], s = new Set(S.s), p = new Set(S.p), x = new Set(S.x);
+    let v = 0, dtxt = "";
+    if (T.k === "a") { if (a.i === T.a.i) { v += 4.5; dtxt = U.d_self; } else { const d = km(T.la, T.lo, a.la, a.lo); v += 3 - d / 2; dtxt = d * 1000 / (80 / 1.3) <= 25 ? fmt(U.d_walk, { dest: T.n, min: walkMin(d * 1000 / (80 / 1.3)) }) : fmt(U.d_ride, { dest: T.n, km: d < 10 ? d.toFixed(1) : Math.round(d) }); } }
+    else if (T.k === "s") { const d = km(T.la, T.lo, a.la, a.lo), m = d * 1000 / (80 / 1.3); v += d <= 1.5 ? 5 : 5 - (d - 1.5) / 2.5; if (a.i === T.home) v += 0.5;
+      const dn = T.o ? fmt(U.d_stn, { dest: T.n, st: T.on }) : T.n;
+      dtxt = T.wm && a.i === T.home ? fmt(U.d_walk_o, { dest: T.n, min: T.wm }) : T.o && d < 0.3 ? fmt(U.d_same, { dest: T.n, st: T.on }) : m <= 25 ? fmt(U.d_walk, { dest: dn, min: walkMin(m) }) : fmt(U.d_ride, { dest: dn, km: d < 10 ? d.toFixed(1) : Math.round(d) }); }
+    else { v += a.sk ? 3 - Math.min(3, a.sk / 3) : 1; if (a.sk) dtxt = fmt(U.d_city, { dest: T.n, km: a.sk < 10 ? a.sk : Math.round(a.sk) }); if (s.has("sight") || !S.s.length) v += a.sk ? 1.5 - Math.min(1.5, a.sk / 4) : 0; }
+    const night = a.ni || (a.v ? (a.v[0] >= 0.8 ? "busy" : a.v[0] <= 0.3 ? "quiet" : "moderate") : "");
+    const add = (n, k) => { v += n; if (n > 0 && k && !why.includes(k)) why.push(k); };
+    // 予算・安さ
+    const bud = +S.b || 0;
+    if (bud && a.p) add(a.p === bud ? 1.2 : Math.abs(a.p - bud) === 1 ? 0 : -1.8, a.p === bud ? (bud === 1 ? "cheap" : bud === 3 ? "lux" : "") : "");
+    if (p.has("cheap") && a.p) add(a.p === 1 ? 1.5 : a.p === 3 ? -1.5 : 0, "cheap");
+    // したいこと
+    if (s.has("onsen")) add(has(a, "onsen") ? 3 : -0.8, "onsen");
+    if (s.has("night")) add(night === "busy" ? 2 : night === "quiet" ? -2 : 0.3, "night");
+    if (s.has("food")) add((a.v && a.v[1] >= 0.7) || night === "busy" ? 1.2 : night === "quiet" ? -0.8 : 0, "food");
+    if (s.has("early")) add((has(a, "shinkansen") || has(a, "airport") ? 2 : 0) + (a.l >= 4 ? 0.6 : 0), has(a, "shinkansen") || has(a, "airport") ? "early" : "lines");
+    if (s.has("theme")) add(has(a, "theme") ? 1.5 : 0, "theme");
+    if (s.has("sight")) add(a.l >= 4 ? 0.6 : 0, "lines");
+    // だれと
+    if (S.w === "seniors" || x.has("wheel")) add((a.pc === "calm" ? 0.8 : a.pc === "very-busy" ? -0.8 : 0) + (a.l >= 3 ? 0.4 : 0), a.pc === "calm" ? "calm" : "");
+    if (S.w === "family") add((night === "busy" ? -0.6 : 0) + (has(a, "theme") ? 0.6 : 0), "");
+    if (S.w === "solo" || S.w === "friends") add(a.p === 1 ? 0.4 : 0, "");
+    const wf = new Set(a.wf || []);
+    if (s.has("night") && wf.has("nightlife")) add(0.8, "night");
+    if (S.w === "family" && wf.has("kids")) add(0.6, "kids");
+    if ((S.w === "seniors" || x.has("wheel")) && wf.has("step")) add(0.3, "step");
+    if (x.has("car") && wf.has("car")) add(0.8, "carok");
+    if (x.has("car")) add(a.k === "city_district" ? -0.8 : ["resort", "onsen", "nature"].includes(a.k) ? 0.6 : 0, ["resort", "onsen", "nature"].includes(a.k) ? "car" : "");
+    // 大事なこと
+    if (p.has("quiet")) add(night === "quiet" ? 2 : night === "busy" ? -2 : 0, "quiet");
+    if (p.has("station")) add(a.l >= 3 ? 0.6 : 0, "lines");
+    if (p.has("view")) add(a.vw ? 1.2 : 0, "view");
+    return { a, v, why, dtxt };
+  }
+
+  // ---------- 宿の候補 ----------
+  function hotelScore(h, a, T) {
+    const x = new Set(S.x), p = new Set(S.p);
+    let v = (h.ra || 3.5) * Math.log10((h.rc || 0) + 10);         // 評価 × 件数（件数が少ない高評価を上げすぎない）
+    const near = p.has("station") || S.w === "seniors" || x.has("wheel");
+    v -= (h.ws || 10) * (near ? 0.35 : 0.15);
+    if (T && T.la && T.k !== "c") v -= km(T.la, T.lo, h.la, h.lo) * 0.6;
+    const bud = +S.b || 0;
+    if (h.pt) { if (bud === 1 || p.has("cheap")) v += (2 - h.pt) * 1.2; else if (bud === 3) v += (h.pt - 2) * 0.8; }
+    if (x.has("car")) v += h.pk === true ? 3 : h.pk === false ? -3 : -0.5;
+    return v;
+  }
+  function addDays(s, n) { const d = new Date(s + "T00:00:00"); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  function aff(u) { return C.aff ? "https://hb.afl.rakuten.co.jp/hgc/" + encodeURIComponent(C.aff) + "/?pc=" + encodeURIComponent(u) + "&m=" + encodeURIComponent(u) : u; }
+  function chkUrl(a, h) { if (!C.check) return ""; const q = new URLSearchParams({ area: a.i }); if (h) { q.set("lat", h.la); q.set("lon", h.lo); } q.set("n", S.ni); return C.check + "?" + q; }
+  function hotelsHtml(a, T) {
+    let o = `<div class="sf-h"><h4>${esc(U.h_h)}</h4>`;
+    if (a.h && a.h.length) {
+      const hs = a.h.map(h => [hotelScore(h, a, T), h]).sort((x, y) => y[0] - x[0]).slice(0, 3).map(x => x[1]);
+      o += `<p class="fine">${esc(U.h_b)}</p><ol class="sf-hl">` + hs.map(h => {
+        const bits = [fmt(U.h_walk, { st: h.sn, min: h.ws })];
+        if (h.ra) bits.push(fmt(U.h_rate, { r: h.ra.toFixed(2), n: (h.rc || 0).toLocaleString() }));
+        if (h.pt) bits.push(U.h_pos[h.pt]);
+        if (S.x.includes("car")) bits.push(h.pk === true ? U.h_park : U.h_nopark);
+        const ck = chkUrl(a, h);
+        return `<li><a class="sf-hn" href="${esc(h.u)}" target="_blank" rel="nofollow sponsored noopener" data-goatcounter-click="/hotel-total/out/finder-rakuten-hotel"><span class="ad-tag">${esc(U.h_pr)}</span> ${esc(h.n)}${U.h_jp ? ` <small>(${esc(U.h_jp)})</small>` : ""}</a>`
+          + `<p class="sf-hw">${esc(bits.join(" · "))}</p>${ck ? `<a class="sf-ck" href="${esc(ck)}">${esc(U.chk)} →</a>` : ""}</li>`;
+      }).join("") + `</ol><p class="fine hp-cr">${esc(fmt(U.rakuten_cr, { date: D.hdate }))} · <a href="${esc(C.credit)}" target="_blank" rel="nofollow noopener">Supported by Rakuten Developers</a></p>`;
+    } else {
+      o += `<p class="fine">${esc(U.h_a)}</p><div class="sf-bk">`;
+      const ci = S.in, co = ci ? addDays(ci, S.ni) : "";
+      if (L === "ja") {
+        const ru = "https://kw.travel.rakuten.co.jp/keyword/Search.do?charset=utf-8&f_query=" + encodeURIComponent(a.q);
+        o += `<a class="btn" href="${esc(aff(ru))}" target="_blank" rel="nofollow sponsored noopener" data-goatcounter-click="/hotel-total/out/finder-rakuten"><span class="ad-tag">${esc(U.h_pr)}</span> ${esc(U.h_rk)}</a>`;
+      }
+      const bq = new URLSearchParams({ ss: a.bq, group_adults: String(S.n), no_rooms: "1" });
+      if (ci) { bq.set("checkin", ci); bq.set("checkout", co); }
+      o += `<a class="btn ghost" href="https://www.booking.com/searchresults${L === "ja" ? ".ja" : ""}.html?${bq}" target="_blank" rel="nofollow noopener" data-goatcounter-click="/hotel-total/out/finder-booking">${esc(U.h_bk)}</a>`;
+      o += `<a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((L === "ja" ? "ホテル " : "hotels near ") + a.bq)}" target="_blank" rel="nofollow noopener" data-goatcounter-click="/hotel-total/out/finder-gmaps">${esc(U.h_gm)}</a></div>`;
+      o += `<p class="fine">${esc(ci ? fmt(U.h_dates_on, { date: ci, n: S.ni, p: S.n }) : U.h_dates)}</p>`;
+      const ck = chkUrl(a);
+      if (ck) o += `<a class="sf-ck" href="${esc(ck)}">${esc(U.chk)} →</a><p class="fine">${esc(U.chk_h)}</p>`;
+    }
+    return o + "</div>";
+  }
+
+  function results() {
+    const T = target(), box = $("sf-res");
+    if (!T) { box.innerHTML = `<p>${esc(U.r_none)}</p>`; return; }
+    const R = candidates(T).map(a => score(a, T)).sort((x, y) => y.v - x.v);
+    const top = R.slice(0, 3).filter((r, i) => i === 0 || r.v > R[0].v - 6);
+    // 条件の札（押すとその質問へ）
+    const tags = [[1, destName(S.d)], [2, [S.w ? U.w[S.w] : "", ...S.x.map(k => U.x[k]), S.n + (L === "ja" ? "人" : (S.n > 1 ? " people" : " person"))].filter(Boolean).join("・")],
+      [3, S.s.map(k => U.s[k]).join("・")], [4, [S.b && S.b !== "0" ? U.b[S.b] : "", ...S.p.map(k => U.p[k]), S.in ? S.in + " " + fmt(U.nights, { n: S.ni }) : ""].filter(Boolean).join("・")]];
+    let o = `<h2>${esc(fmt(U.r_h, { dest: T.n }))}</h2><p class="pl">${esc(U.r_edit)}</p><div class="sf-tags">` +
+      tags.map(([i, s]) => `<button type="button" class="sf-tag" data-go="${i}">${esc(s || "—")}<span aria-hidden="true">✎</span></button>`).join("") + "</div>";
+    if (!top.length) { box.innerHTML = o + `<p>${esc(U.r_none)}</p>`; return; }
+    const notes = [];
+    const gl = (k, t) => C.g && C.g[k] ? ` <a href="${esc(C.g[k])}">${esc(t)} →</a>` : "";
+    if (S.w === "seniors") notes.push(esc(U.seniors_note) + gl("seniors", U.g_seniors));
+    if (S.w === "family") notes.push(esc(U.kids_note) + gl("family", U.g_family));
+    if (S.w === "solo" || S.w === "friends") { const y = gl("young", U.g_young); if (y) notes.push(esc(U.young_note) + y); }
+    if (S.x.includes("wheel")) notes.push(esc(U.wheel_note) + gl("wheel", U.g_access));
+    if (S.x.includes("car")) notes.push(esc(U.car_note) + (gl("car", U.car_link) || (C.move ? ` <a href="${esc(C.move)}">${esc(U.car_link)}</a>` : "")) + gl("taxi", U.g_taxi));
+    if (S.s.includes("night")) { const n = gl("night", U.g_night); if (n) notes.push(esc(U.night_note) + n); }
+    o += top.map((r, i) => {
+      const a = r.a, facts = [fmt(U.f_st, { st: a.st }), a.l ? fmt(U.f_lines, { n: a.l }) : "", a.hb ? fmt(U.f_hp, { lo: yen(a.hb[0]), hi: yen(a.hb[1]) }) : a.p ? fmt(U.f_px, { px: "¥".repeat(a.p) }) : ""].filter(Boolean);
+      const why = [r.dtxt, ...r.why.slice(0, 2).map(k => U.why[k])].filter(Boolean);
+      const fit = (a.si || [])[0];
+      return `<article class="sf-card${i === 0 ? " sf-top" : ""}"><p class="sf-rank">${esc(i === 0 ? U.r_best : U.r_2)}</p>`
+        + `<h3>${esc(a.n)}</h3><p class="sf-why"><b>${esc(U.r_why)}${L === "ja" ? "：" : ": "}</b>${esc(L === "ja" ? why.join("。") + "。" : why.join(". ") + ".")}${fit ? `<br><span class="sf-fit">${esc(fit)}</span>` : ""}</p>`
+        + `<p class="sf-facts">${esc(facts.join(" · "))}</p>`
+        + ((a.sx || [])[0] ? `<p class="sf-watch"><b>${esc(U.r_watch)}${L === "ja" ? "：" : ": "}</b>${esc(a.sx[0])}</p>` : "")
+        + hotelsHtml(a, T)
+        + `<a class="sf-guide" href="${esc(C.area + a.i + ".html")}">${esc(U.r_guide)} →</a></article>`;
+    }).join("");
+    if (top.length === 1) o += `<p class="fine">${esc(U.r_only)}</p>`;
+    if (notes.length) o += `<div class="sf-notes">` + notes.map(n => `<p>${n}</p>`).join("") + "</div>";
+    o += `<p class="fine">${esc(U.r_how)}</p>`;
+    box.innerHTML = o;
+    sig("finder", "result-" + top[0].a.i);
+  }
+
+  // ---------- 操作 ----------
+  document.addEventListener("click", e => {
+    const g = e.target.closest("[data-go]");
+    if (g && e.target.closest("#sf")) { const v = g.dataset.go; go(v === "r" ? "r" : +v); return; }
+    const sg = e.target.closest("#sf-pop button");
+    if (sg) { pick(sg.dataset.d); return; }
+    const ch = e.target.closest(".sf-chips[data-n] .sf-chip");
+    if (ch) {
+      const grp = ch.closest(".sf-chips"), n = grp.dataset.n, v = ch.dataset.v;
+      if (grp.dataset.m === "1") S[n] = S[n].includes(v) ? S[n].filter(x => x !== v) : [...S[n], v];
+      else S[n] = S[n] === v ? "" : v;
+      if (n === "w") { if (S.w === "solo") S.n = 1; else if (S.w === "couple") S.n = 2; else if (S.w === "family" && S.n < 3) S.n = 3; }
+      syncChips(); save(); return;
+    }
+    const pm = e.target.closest(".sf-pm");
+    if (pm) { const k = pm.dataset.k, mx = k === "n" ? 20 : 14; S[k] = Math.min(mx, Math.max(1, S[k] + +pm.dataset.d)); syncChips(); save(); return; }
+  });
+  $("sf-dest").addEventListener("change", e => { if (e.target.value) pick(e.target.value); else { S.d = ""; save(); $("sf-popw").hidden = false; } });
+  $("sf-in").addEventListener("change", e => { S.in = e.target.value; save(); });
+  window.addEventListener("popstate", () => { const q = new URLSearchParams(location.search); fromQ(q); const st = q.get("step"); step = st === "r" ? "r" : Math.min(4, Math.max(1, +st || 1)); if (!S.d) step = 1; render(); });
+
+  fetch(C.data).then(r => r.json()).then(d => {
+    D = d; D.areas.forEach(a => { A[a.i] = a; });
+    const sel = $("sf-dest");
+    sel.insertAdjacentHTML("beforeend", D.dests.map(x => `<option value="${esc(x.d)}" data-k="${esc(x.k)}" data-s="${esc(kindOf(x.d) + (x.s && x.d[0] !== "c" ? " · " + x.s : ""))}"${x.la ? ` data-ll="${x.la},${x.lo}"` : ""}>${esc(x.n)}</option>`).join(""));
+    if (window.AreaPick) AreaPick.enhance(sel, { ph: U.q1_ph, chips: false });
+    $("sf-pop").innerHTML = C.pop.map(k => destOf(k)).filter(Boolean).map(x => `<button type="button" class="sf-chip" data-d="${esc(x.d)}">${esc(x.n)}</button>`).join("");
+    const t0 = new Date(); t0.setDate(t0.getDate()); $("sf-in").min = t0.toISOString().slice(0, 10);
+    prefill();
+    try { history.replaceState({ step }, "", toQ()); } catch (e) {}
+    render();
+  }).catch(e => { $("sf-res").hidden = false; $("sf-res").textContent = String(e); });
+})();
+</script><footer class="ft"><div class="in"><div class="fbrand"><a class="site" href="index.html"><svg class="mark" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--brand)"/><path d="M16 25s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="14" r="2.3" fill="var(--accent)"/></svg><span class="wm">Jimoto<b>Japan</b></span></a><p>地元の人が教える、日本の泊まり方・動き方</p><div class="flang"><svg class="ic" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><a href="index.html" lang="ja" hreflang="ja">日本語</a><a href="en/index.html" lang="en" hreflang="en">English</a></div></div><div class="fc"><b>旅行先</b><a href="city/tokyo.html">東京</a><a href="city/osaka.html">大阪</a><a href="city/kyoto.html">京都</a><a href="city/sapporo.html">札幌</a><a href="city/fukuoka.html">福岡</a><a href="city/hiroshima.html">広島</a><a href="city/nagoya.html">名古屋</a><a href="city/okinawa.html">沖縄</a><a href="cities.html">すべての旅行先</a><a href="themes.html">テーマで探す</a></div><div class="fc"><b><a href="prepare.html">準備</a></b><a href="check/ja.html">宿の立地を確かめる</a><a href="ready/ja.html">出発前チェックリスト</a><a href="who.html">だれと行く</a><a href="move.html">移動手段</a><a href="compare.html">2軒の宿を比較</a><a href="card.html">宿向け行き方カード</a><a href="mytrip.html">旅のメモ</a></div><div class="fc"><b><a href="now.html">滞在中</a></b><a href="talk/index.html">食事・医療カード</a><a href="signs/ja.html">掲示の意味</a><a href="apps/ja.html">便利なアプリ</a><a href="luggage.html">荷物</a><a href="intl.html">外国からの旅行者へ</a></div><div class="fc"><b>このサイトについて</b><a href="references.html">参考リンク・出典</a><a href="privacy.html">プライバシーと計測</a></div></div><div class="fbot"><p>予約サイト・鉄道会社・タクシー会社とは関係のない、独立した旅行ガイドです。情報は変わることがあるため、出発前に公式の案内をご確認ください。</p><p>© 2026 Jimoto Japan</p></div><!--op--><p class="op">運営：<a href="https://reed-field.com/about.html">Reed Field</a> ・ <a href="https://reed-field.com/privacy.html">プライバシーポリシー</a> ・ <a href="https://reed-field.com/contact.html">お問い合わせ</a></p><!--/op--></footer>
+<script>document.addEventListener("click",e=>{for(const d of document.querySelectorAll("details.lang[open]"))if(!d.contains(e.target))d.open=false;const j=e.target.closest("[data-door]");if(j&&typeof signal==="function")signal("journey",j.dataset.door)});const _hb=()=>document.documentElement.style.setProperty("--barh",(document.querySelector("header.bar")||{offsetHeight:0}).offsetHeight+"px");_hb();addEventListener("resize",_hb);</script>
+<script src="signal.js"></script><!--gcpath--><script>window.goatcounter=window.goatcounter||{};window.goatcounter.path=function(p){return "/seed-sites/hotel-total"+(p.charAt(0)==="/"?p:"/"+p)};</script><script data-goatcounter="https://tane-kobo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

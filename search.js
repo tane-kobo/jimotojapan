@@ -15,13 +15,35 @@
       ty: { c: "都市", a: "エリア", w: "地元の色が濃い街", l: "宿の近くの名所", h: "見どころ", s: "店", n: "周辺・日帰り", f: "名物", e: "行事", t: "テーマ", p: "テーマのスポット", m: "季節の特集" } },
     en: { btn: "Search", ph: "Search places, sights, shops, food", close: "Close", all: "See all results", none: "No results.",
       logged: "We've noted this search and will use it when deciding what to add next.", related: "Did you mean", hint: "Search by place, station, sight, shop or dish. Japanese and romaji both work.",
-      loading: "Loading…", n: "{n} results",
+      loading: "Loading…", n: "{n} results", n1: "1 result",
       ty: { c: "Cities", a: "Areas", w: "Characterful neighbourhoods", l: "Landmarks near stays", h: "Sights", s: "Shops", n: "Nearby & day trips", f: "Local food", e: "Events", t: "Themes", p: "Theme spots", m: "Seasons" } },
   };
-  const T = TX[LANG], ORDER = ["c", "a", "w", "l", "h", "s", "n", "f", "e", "t", "p", "m"];
-  const TYN = { c: "city", a: "area", w: "town", l: "landmark", h: "sight", s: "shop", n: "nearby", f: "food", e: "event", t: "theme", p: "themespot", m: "season" };
+  const T = TX[LANG], ORDER = ["x", "c", "a", "w", "l", "h", "s", "n", "f", "e", "t", "p", "m"];
+  TX.ja.ty.x = "困ったとき"; TX.en.ty.x = "Help";
+  // 困ったときの言葉（落とし物・病気・アレルギー・荷物など）は、地名の索引に無くても助けになるページへ案内する
+  const P = JA ? "" : "en/";
+  const HELP = [
+    [/財布|さいふ|なくし|無くし|失くし|紛失|落とし物|おとしもの|忘れ物|わすれもの|盗|スリ|ひったくり|警察|交番|lost|wallet|stolen|theft|thief|pickpocket|forgot|left (it|my)|police|koban/i,
+      JA ? ["落とし物・盗難・警察", "警察110・近くの交番を地図で・訪日外国人向けの相談窓口（24時間）"] : ["Lost or stolen items, police", "Police 110, nearest police box (koban) on a map, 24-hour visitor hotline"], P + "now.html#emg"],
+    [/パスポート|大使館|領事館|passport|embassy|consulate/i,
+      JA ? ["パスポートをなくした・困ったときの相談", "警察110・訪日外国人向けの相談窓口（24時間・英語など）"] : ["Lost passport and other trouble", "Police 110 and the 24-hour visitor hotline (English and more)"], P + "now.html#emg"],
+    [/病院|医者|医師|けが|怪我|ケガ|発熱|熱が|痛|薬|救急|具合|hospital|doctor|clinic|sick|\bill\b|injur|hurt|pain|fever|pharmacy|ambulance|medicine/i,
+      JA ? ["病気・けが（医療カード・救急119）", "症状を医師に見せて伝えるカード"] : ["Sick or injured (medical card, ambulance 119)", "Show your symptoms to a doctor in Japanese"], "talk/medical.html"],
+    [/アレルギー|ベジ|ヴィーガン|ビーガン|ハラール|グルテン|食べられない|allerg|vegan|vegetarian|halal|gluten|kosher/i,
+      JA ? ["食事・アレルギーのカード", "食べられない物を店員に見せて伝える"] : ["Food restrictions and allergy card", "Show staff what you can't eat"], "talk/food.html"],
+    [/荷物|ロッカー|預け|手荷物|スーツケース|luggage|locker|baggage|suitcase/i,
+      JA ? ["荷物を預けたい", "近くのロッカー・駅の窓口・宿や空港へ送る"] : ["Store or send luggage", "Lockers, station counters, delivery to hotel or airport"], P + "luggage.html"],
+    [/ATM|お金|現金|両替|トイレ|コンビニ|money|cash|exchange|toilet|restroom|bathroom|convenience/i,
+      JA ? ["いまいる所の近く（ATM・トイレ・コンビニ・交番）", "Google マップで近くを探す"] : ["Near me: ATM, toilets, convenience stores, police box", "Find the nearest on Google Maps"], P + "now.html"],
+    [/地震|台風|津波|災害|避難|earthquake|typhoon|tsunami|disaster|evacuat/i,
+      JA ? ["災害・緊急のとき", "救急119・警察110・訪日外国人向けの相談窓口（24時間）"] : ["Disasters and emergencies", "Ambulance 119, police 110, 24-hour visitor hotline"], P + "now.html#emg"],
+    [/掲示|看板|表示|読めない|\bsigns?\b|notice|what does .* mean/i,
+      JA ? ["掲示・表示の意味", "駅や店の掲示を日英で"] : ["What does this sign mean?", "Common signs in stations and shops"], JA ? "signs/ja.html" : "signs/index.html"],
+  ];
+  const helpHits = q => { const t = String(q || "").normalize("NFKC"); const out = []; for (const [re, [n, s2], u] of HELP) if (re.test(t) && !out.some(x => x.u === u && x.n === n)) out.push({ t: "x", n, s: s2, u }); return out; };
+  const TYN = { x: "help", c: "city", a: "area", w: "town", l: "landmark", h: "sight", s: "shop", n: "nearby", f: "food", e: "event", t: "theme", p: "themespot", m: "season" };
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const f = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
+  const f = (s, o) => String(s === T.n && o.n === 1 && T.n1 ? T.n1 : s).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
   // build_trip.norm と同じ正規化
   const LONG = /([おこそとのほもよろごぞどぼぽょ])[うお]|([うくすつぬふむゆるぐずづぶぷゅ])う|([えけせてねへめれげぜでべぺ])い/g;
   const norm = s => String(s || "").normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g, c => String.fromCharCode(c.charCodeAt(0) - 0x60))
@@ -34,15 +56,18 @@
     if (!wait[part]) wait[part] = fetch(ROOT + "search/" + LANG + "-" + part + ".json").then(r => r.ok ? r.json() : []).catch(() => []).then(xs => (IDX[part] = (xs || []).map(x => ({ t: x[0], n: x[1], s: x[2], u: x[3], k: String(x[4] || "").split("|") }))));
     return wait[part];
   }
+  const score1 = (x, v) => { let s = 0; for (const k of x.k) { if (!k) continue; if (k === v) return 4; if (k.startsWith(v)) s = Math.max(s, 3); else if (k.includes(v)) s = Math.max(s, v.length >= 2 ? 2 : 1); } return s; };
+  // 2語以上：どの言葉も、名前・読み・場所（補足の欄）のどれかに含むもの
+  const scoreAll = (x, vs) => { let m = 9; for (const v of vs) { let s = score1(x, v); if (!s && (norm(x.n).includes(v) || norm(x.s).includes(v))) s = 1; if (!s) return 0; m = Math.min(m, s); } return m; };
   function find(q, per) {
     const v = norm(q); if (!v) return { v, groups: [], total: 0 };
     const all = (IDX.core || []).concat(IDX.deep || []);
-    const hit = [];
-    for (const x of all) {
-      let s = 0;
-      for (const k of x.k) { if (!k) continue; if (k === v) { s = 4; break; } if (k.startsWith(v)) s = Math.max(s, 3); else if (k.includes(v)) s = Math.max(s, v.length >= 2 ? 2 : 1); }
-      if (s) hit.push([s, x]);
-    }
+    let hit = [];
+    for (const x of all) { const s = score1(x, v); if (s) hit.push([s, x]); }
+    let vs = String(q).normalize("NFKC").trim().split(/\s+/).map(norm).filter(Boolean);
+    if (vs.length < 2 && !hit.length) vs = String(q).normalize("NFKC").trim().split(/[のでにへ](?=[^のでにへ]{2})/).map(norm).filter(w => w.length >= 2);
+    if (vs.length >= 2) for (const x of all) { const s = scoreAll(x, vs); if (s) hit.push([s, x]); }
+    for (const h of helpHits(q)) hit.push([5, h]);
     hit.sort((a, b) => b[0] - a[0] || ORDER.indexOf(a[1].t) - ORDER.indexOf(b[1].t) || a[1].n.length - b[1].n.length);
     const seen = new Set(), by = {};
     for (const [, x] of hit) { const id = x.t + x.u; if (seen.has(id)) continue; seen.add(id); (by[x.t] = by[x.t] || []).push(x); }
@@ -59,7 +84,8 @@
       for (const k of x.k) { if (!k || Math.abs(k.length - v.length) > 6) continue; const b = bg(k); let n = 0; a.forEach(g => { if (b.has(g)) n++; }); best = Math.max(best, (2 * n) / (a.size + b.size || 1)); }
       if (best >= 0.4) out.push([best, x]);
     }
-    return out.sort((p, q2) => q2[0] - p[0]).slice(0, 5).map(p => p[1]);
+    const seen = new Set();
+    return out.sort((p, q2) => q2[0] - p[0]).map(p => p[1]).filter(x => !seen.has(x.n) && seen.add(x.n)).slice(0, 5);
   }
 
   // ---------- 匿名の記録 ----------
@@ -79,7 +105,7 @@
   const pick = t => { if (!dnt() && typeof signal === "function") signal("search_pick", TYN[t] || "x"); };
 
   // ---------- 描く ----------
-  const href = u => LROOT + u;
+  const href = u => (/^(en\/|talk\/|signs\/)/.test(u) ? ROOT : LROOT) + u;
   function groupsHtml(r, more) {
     return r.groups.map(g => `<section class="js-g"><h3>${esc(T.ty[g.t] || g.t)}${more && g.n > g.xs.length ? ` <small>${esc(f(T.n, { n: g.n }))}</small>` : ""}</h3><ul>`
       + g.xs.map(x => `<li><a href="${esc(href(x.u))}" data-t="${esc(x.t)}"><b>${esc(x.n)}</b>${x.s ? `<span>${esc(x.s)}</span>` : ""}</a></li>`).join("") + "</ul></section>").join("");
@@ -87,7 +113,7 @@
   function noneHtml(q, logged) {
     const rel = related(q);
     return `<div class="js-none"><p><b>${esc(T.none)}</b>${logged ? " " + esc(T.logged) : ""}</p>`
-      + (rel.length ? `<p class="js-rel">${esc(T.related)}：` + rel.map(x => `<a href="${esc(href(x.u))}" data-t="${esc(x.t)}">${esc(x.n)}</a>`).join("") + "</p>" : "") + "</div>";
+      + (rel.length ? `<p class="js-rel">${esc(T.related)}${JA ? "：" : ": "}` + rel.map(x => `<a href="${esc(href(x.u))}" data-t="${esc(x.t)}">${esc(x.n)}</a>`).join(JA ? "、" : ", ") + "</p>" : "") + "</div>";
   }
 
   // ---------- ヘッダーの検索 ----------

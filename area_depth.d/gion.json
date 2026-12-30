@@ -21,7 +21,8 @@
     "https://ja.kyoto.travel/event/single.php?event_id=5148",
     "https://www.walkerplus.com/event/ar0726e573293/",
     "https://ja.kyoto.travel/event/major/gion/"
-   ]
+   ],
+   "official_url": "https://www.yasaka-jinja.or.jp/"
   },
   "hanamikoji": {
    "tip_ja": "花見小路通そのものは公道ですが、そこから入る石畳の私道は進入・撮影禁止で、2024年5月に「無断で入ると1万円」の立て札が立ちました。",
@@ -42,7 +43,8 @@
     "https://ja.kyoto.travel/event/single.php?event_id=4709",
     "https://ja.kyoto.travel/event/single.php?event_id=4608",
     "https://www.gltjp.com/ja/directory/item/17413/"
-   ]
+   ],
+   "official_url": "https://www.kiyomizudera.or.jp/"
   },
   "pontocho": {
    "tip_ja": "鴨川納涼床は5月1日〜10月15日。昼の床は5月と9月だけの店が多く、昼3,000〜3,500円前後、夜7,000円前後からが目安です。",
@@ -64,7 +66,8 @@
     "https://rurubu.jp/andmore/article/18632",
     "https://www.kyoto-nishiki.or.jp/en/stores/mikikeiran/",
     "https://www.funliday.com/posts/kyoto-tabearuki/"
-   ]
+   ],
+   "official_url": "https://www.kyoto-nishiki.or.jp/"
   }
  },
  "nearby": [
@@ -1322,5 +1325,226 @@
     "https://kyoto.travel/tw/info/transportation/kurama_kibune.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "全国の祇園社の総本社・八坂神社の門前町で、7月1日から31日まで祇園祭が続きます。四条通に沿って花見小路・先斗町・錦市場（約390mに約130店）が並び、鴨川の納涼床は5月1日から10月15日まで。京都駅からは京阪・JRで約20分、阪急で大阪梅田へ乗り換えなしで出られます。",
+ "hook_en": "The shrine town of Yasaka Shrine, head shrine of Japan's Gion shrines, whose Gion Matsuri runs from 1 to 31 July. Along Shijo-dori lie Hanamikoji, Pontocho and Nishiki Market (about 130 shops in 390 m), and the Kamo riverside dining platforms open from 1 May to 15 October. Kyoto Station is about 20 min away by Keihan and JR, and Hankyu runs direct to Osaka-Umeda.",
+ "who_ja": "八坂神社・花見小路・先斗町・錦市場に歩いて行き、老舗の甘味や鯖寿司を食べたい人。阪急で大阪（梅田）へ乗り換えなしで出たい人",
+ "who_en": "Those who want to walk to Yasaka Shrine, Hanamikoji, Pontocho and Nishiki Market and eat at old sweet and saba-zushi shops, with a no-change Hankyu ride to Osaka-Umeda",
+ "only_here": [
+  {
+   "text_ja": "7月の祇園祭（1日〜31日、八坂神社の祭礼）",
+   "text_en": "The Gion Matsuri in July (1–31 July, Yasaka Shrine's festival)",
+   "src": [
+    "https://www.yasaka-jinja.or.jp/event/"
+   ]
+  },
+  {
+   "text_ja": "大晦日の八坂神社の「をけら詣り」で、をけら火を火縄に移して持ち帰る",
+   "text_en": "Okera-mairi at Yasaka Shrine on New Year's Eve, carrying home the sacred fire on a rope",
+   "src": [
+    "https://www.yasaka-jinja.or.jp/event/shougatsu/",
+    "https://ja.kyoto.travel/event/single.php?event_id=5148"
+   ]
+  },
+  {
+   "text_ja": "5月1日〜10月15日、先斗町の鴨川納涼床で食事（昼の床は5月と9月だけの店が多い）",
+   "text_en": "Dine on a Pontocho riverside platform, 1 May–15 October (lunch platforms mostly only in May and September)",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4902",
+    "https://www.walkerplus.com/article/154066/"
+   ]
+  },
+  {
+   "text_ja": "鍵善良房 四条本店の奥の茶房で、名物のくずきり",
+   "text_en": "The signature kuzukiri in the back tearoom of Kagizen Yoshifusa's Shijo main shop",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026852",
+    "https://co-trip.jp/article/657637"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "祇園祭",
+   "label_en": "Gion Matsuri",
+   "value_ja": "7月1日〜31日",
+   "value_en": "1–31 July",
+   "src": [
+    "https://www.yasaka-jinja.or.jp/event/"
+   ]
+  },
+  {
+   "label_ja": "錦市場",
+   "label_en": "Nishiki Market",
+   "value_ja": "約390mに約130店",
+   "value_en": "about 130 shops in 390 m",
+   "src": [
+    "https://rurubu.jp/andmore/article/18632"
+   ]
+  },
+  {
+   "label_ja": "京都駅から（JR・京阪）",
+   "label_en": "From Kyoto Station (JR + Keihan)",
+   "value_ja": "約20分・330円",
+   "value_en": "about 20 min · ¥330",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5198/st-5378"
+   ]
+  },
+  {
+   "label_ja": "鴨川納涼床",
+   "label_en": "Kamo riverside platforms",
+   "value_ja": "5月1日〜10月15日",
+   "value_en": "1 May–15 Oct",
+   "src": [
+    "https://ja.kyoto.travel/event/single.php?event_id=4902"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "gionshijo",
+   "name_ja": "祇園四条駅の周り（鴨川の東）",
+   "name_en": "Around Gion-Shijo Station (east of the Kamo River)",
+   "text_ja": "四条通の鴨川から東、八坂神社を中心とした一帯。京阪の祇園四条駅から徒歩2分ほどの宿があります。八坂神社や東山へも歩いて行けます。",
+   "text_en": "East of the Kamo along Shijo-dori, centred on Yasaka Shrine. Some inns are about 2 min from Keihan Gion-Shijo Station. Yasaka Shrine and Higashiyama are within walking distance.",
+   "exit_ja": "京阪祇園四条駅の各出口",
+   "exit_en": "Keihan Gion-Shijo exits",
+   "walk_ja": "祇園四条駅から徒歩約2分〜",
+   "walk_en": "from about 2 min from Gion-Shijo",
+   "fits_ja": "朝夕の静かな東山を歩きたい人、京阪で伏見稲荷・宇治へ出る人",
+   "fits_en": "Quiet early or late walks in Higashiyama, and Keihan trips to Fushimi Inari or Uji",
+   "avoid_ja": "大きな荷物で京都駅から移動する場合（乗り換えがあります）",
+   "avoid_en": "Heavy luggage from Kyoto Station: the train trip needs a change",
+   "src": [
+    "https://www.ekitan.com/local-info/lodging/hotel/station-5378",
+    "https://tour.l-tike.com/contents/hotel/area/kyoto/gion.html"
+   ]
+  },
+  {
+   "id": "kawaramachi",
+   "name_ja": "四条河原町の側（鴨川の西）",
+   "name_en": "Shijo-Kawaramachi side (west of the Kamo River)",
+   "text_ja": "京都随一の繁華街で、商業施設と飲食店が集まります。阪急の京都河原町駅、京阪・地下鉄の駅も近く、祇園や八坂神社へも歩けます。",
+   "text_en": "Kyoto's busiest shopping and dining district, close to Hankyu Kyoto-Kawaramachi and Keihan and subway stations, and within walking distance of Gion and Yasaka Shrine.",
+   "exit_ja": "阪急京都河原町駅の各出口",
+   "exit_en": "Hankyu Kyoto-Kawaramachi exits",
+   "walk_ja": "京都河原町駅から徒歩1〜7分ほどの宿が多い",
+   "walk_en": "many hotels 1–7 min from Kyoto-Kawaramachi",
+   "fits_ja": "阪急で大阪へ出る人、夜も食事や買い物をしたい人",
+   "fits_en": "Hankyu trips to Osaka, and evening dining and shopping",
+   "avoid_ja": "静かな夜を求める場合（繁華街の中心です）",
+   "avoid_en": "Quiet nights: this is the centre of the nightlife",
+   "src": [
+    "https://tour.l-tike.com/contents/hotel/area/kyoto/gion.html",
+    "https://www.ekitan.com/local-info/lodging/hotel/station-5378"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "kyoto1day",
+   "name_ja": "地下鉄・バス1日券（京都市交通局）",
+   "name_en": "Subway & Bus One-Day Pass (Kyoto City Transportation Bureau)",
+   "text_ja": "大人1,100円。京都市営地下鉄と市バスの全線、京都バス・京阪バス・JRバス（一部路線を除く）に1日乗れ、土日祝の観光特急バスにも乗れます。地下鉄だけの1日券は800円。",
+   "text_en": "¥1,100 (adult). Unlimited rides for the day on all Kyoto City subway and bus lines, plus Kyoto Bus, Keihan Bus and JR Bus (some routes excluded), including the weekend/holiday sightseeing express buses. A subway-only day pass costs ¥800.",
+   "yen": 1100,
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/12172/",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000329/329184/202412_kyoto_A4pamphlet_jpn_fix.pdf"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "京都駅へ戻る最終電車は、駅探の終電検索で出発前に確かめます。清水寺は18時閉門（7・8月は18:30）。",
+   "text_en": "Check the last train back to Kyoto Station with a last-train search before you go out. Kiyomizu-dera closes at 18:00 (18:30 in July and August).",
+   "src": [
+    "https://ekitan.com/transit/last/sf-5378/st-5198",
+    "https://www.kiyomizudera.or.jp/news/open-hour.php"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "祇園四条・河原町の駅では大型ロッカーの情報が少ないため、大きな荷物は京都駅で預けるか、阪急京都観光案内所・河原町の当日配送（宿へ届ける）を使います。",
+   "text_en": "Large-locker information is scarce at Gion-Shijo and Kawaramachi, so leave big bags at Kyoto Station or use the same-day hotel delivery at the Hankyu Kyoto Tourist Information Kawaramachi.",
+   "src": [
+    "https://btimes.jp/kyoto/spot/3005/",
+    "https://enjoy-osaka-kyoto-kobe.com/ja/article/a/baggage-service-kyoto/"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "清水寺・銀閣寺への観光特急バスEX100・EX101（大人500円）は土曜・休日だけ。平日は普通の市バスか、京阪・地下鉄と歩きで。",
+   "text_en": "The EX100/EX101 sightseeing express buses to Kiyomizu and Ginkaku-ji (adults ¥500) run only on Saturdays and holidays; on weekdays use regular city buses, or Keihan/subway plus walking.",
+   "src": [
+    "https://ja.kyoto.travel/news/format.php?id=585"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "いづうは火曜、喫茶ソワレは月曜、京極かねよは水曜と火曜の夜が休みです。",
+   "text_en": "Izuu closes Tuesdays, Kissa Soiree Mondays, and Kyogoku Kaneyo Wednesdays and Tuesday evenings.",
+   "src": [
+    "https://rurubu.jp/andmore/spot/80026989",
+    "https://rurubu.jp/andmore/spot/80027093",
+    "https://rurubu.jp/andmore/spot/80026535"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "花見小路から入る石畳の私道は進入も撮影も禁止です。錦市場は歩きながらの飲食が禁止で、買った店の前か中で食べます。",
+   "text_en": "The private stone lanes off Hanamikoji are closed to entry and photography. Nishiki Market bans eating while walking; eat at or in the shop where you bought it.",
+   "src": [
+    "https://www.bengo4.com/c_18/n_17525/",
+    "https://www.funliday.com/posts/kyoto-tabearuki/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "tEutGcWCi0I",
+    "title": "ゆっくりと冬晴れの京都祇園を歩く Walking around Gion, Kyoto 【4K】2025年1月13日",
+    "channel": "",
+    "published": "",
+    "why_ja": "花見小路から巽橋・祇園新橋・白川までの冬の道の様子が分かります。",
+    "why_en": "Winter walk from Hanamikoji to Tatsumi-bashi, Gion Shinbashi and Shirakawa.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "svZVNsJ_RbA",
+    "title": "4/5(土)桜満開の京都 大盛況の祇園白川を歩く【4K】",
+    "channel": "",
+    "published": "",
+    "why_ja": "桜の満開の週末の祇園白川の混み方が分かります。",
+    "why_en": "Shows how crowded Gion Shirakawa gets on a peak cherry-blossom weekend.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

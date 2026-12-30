@@ -43,7 +43,8 @@
    "src": [
     "https://www.city.osaka.lg.jp/kyoiku/cmsfiles/contents/0000674/674603/12.pdf",
     "https://tabi-mag.jp/os0336/"
-   ]
+   ],
+   "official_url": "https://nambayasaka.jp/"
   },
   "kuromon": {
    "tip_ja": "朝9時ごろから開く店が多く、平均で17時ごろには閉まります。日曜・祝日に休む店が多いので、平日の午前が確実です。",
@@ -1109,7 +1110,8 @@
    "src": [
     "https://www.walkerplus.com/article/116418/",
     "https://aumo.jp/articles/59447"
-   ]
+   ],
+   "official_url": "https://www.551horai.co.jp/shop/list/13/"
   }
  ],
  "calendar": [
@@ -1570,5 +1572,215 @@
     "https://www.nankai.co.jp/traffic/station/namba.html"
    ]
   }
- ]
+ ],
+ "hook_ja": "大阪の南の繁華街「ミナミ」の中心で、南海・近鉄・阪神・Osaka Metro・JRの「なんば」が別々の駅として集まります。南海の特急ラピートで関西空港まで約34分、新大阪へは御堂筋線で約16分。道頓堀・法善寺横丁・黒門市場は歩いて回れる範囲にまとまっています。",
+ "hook_en": "The heart of Minami, Osaka's southern nightlife district, where Nankai, Kintetsu, Hanshin, Osaka Metro and JR each run their own Namba station. The Nankai rapi:t reaches Kansai Airport in about 34 min, and the Midosuji Line reaches Shin-Osaka in about 16. Dotonbori, Hozenji Yokocho and Kuromon Market are all within walking distance of each other.",
+ "who_ja": "夜遅くまで道頓堀や裏なんばで食べ歩き・飲み歩きをしたい人。関西空港（南海）と奈良（近鉄）へ乗り換えなしで出たい人",
+ "who_en": "Those who want late nights eating and drinking around Dotonbori and Ura-Namba, with no-change trains to Kansai Airport (Nankai) and Nara (Kintetsu)",
+ "only_here": [
+  {
+   "text_ja": "とんぼりリバークルーズ（約20分）で、道頓堀の看板を川の上から見る",
+   "text_en": "See the Dotonbori signs from the water on the 20-minute Tombori River Cruise",
+   "src": [
+    "https://osaka-info.jp/spot/tombori-river-cruise/"
+   ]
+  },
+  {
+   "text_ja": "法善寺横丁の水掛不動の横、1883年からの「夫婦善哉」で、1人前を2つのお椀で出すぜんざい",
+   "text_en": "Zenzai served as one portion in two bowls at Meoto Zenzai (since 1883), beside the Mizukake Fudo in Hozenji Yokocho",
+   "src": [
+    "https://www.gltjp.com/ja/directory/item/13131/"
+   ]
+  },
+  {
+   "text_ja": "難波八阪神社の、獅子の頭の形の獅子殿を見る",
+   "text_en": "See the lion-head-shaped Shishiden hall at Namba Yasaka Shrine",
+   "src": [
+    "https://nambayasaka.jp/?page_id=19",
+    "https://osaka-info.jp/spot/nanbayasakajinja/"
+   ]
+  },
+  {
+   "text_ja": "なんばグランド花月で吉本新喜劇と漫才（通常公演は1階席5,000円・2階席4,500円）",
+   "text_en": "Yoshimoto Shinkigeki comedy and manzai at Namba Grand Kagetsu (regular shows ¥5,000 ground floor, ¥4,500 upstairs)",
+   "src": [
+    "https://ngk.yoshimoto.co.jp/ticket/"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "関西空港から（ラピート）",
+   "label_en": "From Kansai Airport (rapi:t)",
+   "value_ja": "約34分",
+   "value_en": "about 34 min",
+   "src": [
+    "https://www.nankai.co.jp/traffic/express/rapit.html",
+    "https://www.trvlogue.com/ja/osaka-kix-namba-train-guide"
+   ]
+  },
+  {
+   "label_ja": "新大阪から（御堂筋線）",
+   "label_en": "From Shin-Osaka (Midosuji Line)",
+   "value_ja": "約16分・290円",
+   "value_en": "about 16 min · ¥290",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-5429/st-5727"
+   ]
+  },
+  {
+   "label_ja": "千日前道具屋筋",
+   "label_en": "Sennichimae Doguyasuji",
+   "value_ja": "約150mに約50店",
+   "value_en": "about 50 shops in 150 m",
+   "src": [
+    "https://osaka-info.jp/spot/sennichimae-doguyasuji-shopping-street/",
+    "https://rurubu.jp/andmore/spot/80028545"
+   ]
+  },
+  {
+   "label_ja": "「なんば」の駅",
+   "label_en": "Stations called Namba",
+   "value_ja": "5社が別々の駅",
+   "value_en": "5 separate operators",
+   "src": [
+    "https://www.nankai.co.jp/traffic/station/namba.html"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "nankai",
+   "name_ja": "南海なんば駅・なんば駅の周り",
+   "name_en": "Around Nankai Namba and the Namba stations",
+   "text_ja": "南海なんば駅に直結するホテルがあり、関西空港へのラピートや空港急行にすぐ乗れます。地下鉄・近鉄・阪神の難波駅にも近く、京都・奈良へも出やすい側です。なんばの駅は路線ごとに離れているので、よく使う線の駅の近くを選びます。",
+   "text_en": "Some hotels connect directly to Nankai Namba for the rapi:t and Airport Express, close to the subway, Kintetsu and Hanshin stations too, which helps for Kyoto and Nara. The Namba stations are spread out, so pick a hotel near the line you'll use most.",
+   "exit_ja": "南海なんば駅・Osaka Metroなんば駅の各出口",
+   "exit_en": "Nankai Namba and Osaka Metro Namba exits",
+   "walk_ja": "南海なんば駅から徒歩0分（直結）〜各線の難波駅から約5分",
+   "walk_en": "0 min (connected) at Nankai Namba to about 5 min from the other Namba stations",
+   "fits_ja": "関西空港へ南海で出入りする人、奈良へ近鉄で行く人",
+   "fits_en": "Nankai trips to and from Kansai Airport, and Kintetsu trips to Nara",
+   "avoid_ja": "静かな夜を求める場合（道頓堀の周りは深夜まで人通りが多い）",
+   "avoid_en": "Quiet nights: the streets around Dotonbori stay busy late",
+   "src": [
+    "https://my-best.com/19096",
+    "https://www.nta.co.jp/media/tripa/articles/Q9fbQ"
+   ]
+  },
+  {
+   "id": "nippombashi",
+   "name_ja": "日本橋駅・黒門市場の側（東側）",
+   "name_en": "Nippombashi Station / Kuromon Market side (east)",
+   "text_ja": "黒門市場に近い東側。Osaka Metro・近鉄の日本橋駅から徒歩3分ほどのホテルがあり、堺筋線・千日前線も使えます。",
+   "text_en": "The east side, near Kuromon Market. Some hotels here are about 3 min from Nippombashi Station (Osaka Metro and Kintetsu), which is also served by the Sakaisuji and Sennichimae lines.",
+   "exit_ja": "日本橋駅D出口など",
+   "exit_en": "Nippombashi exit D and others",
+   "walk_ja": "日本橋駅から徒歩約3分、なんば駅から約5分",
+   "walk_en": "about 3 min from Nippombashi; about 5 min from Namba",
+   "fits_ja": "黒門市場で朝ごはんを食べたい人、近鉄で奈良へ行く人",
+   "fits_en": "Breakfast at Kuromon Market, and Kintetsu trips to Nara",
+   "avoid_ja": "南海で関西空港へ毎回出る場合（南海なんば駅まで歩きます）",
+   "avoid_en": "Frequent Nankai airport runs: Nankai Namba is a walk away",
+   "src": [
+    "https://my-best.com/19096",
+    "https://www.nta.co.jp/media/tripa/articles/Q9fbQ"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "enjoyeco",
+   "name_ja": "エンジョイエコカード（Osaka Metro・大阪シティバスの1日乗車券）",
+   "name_en": "Enjoy Eco Card (one-day pass for Osaka Metro and Osaka City Bus)",
+   "text_ja": "平日820円、土日祝620円（大人）。Osaka Metro全線（夢洲駅を除く）と大阪シティバスに1日乗れ、当日は市内の観光施設の割引もあります。デジタル版もあります。",
+   "text_en": "¥820 on weekdays, ¥620 at weekends and on holidays (adult). Unlimited Osaka Metro (except Yumeshima) and Osaka City Bus rides for the day, with same-day discounts at city sights; a digital version is also sold.",
+   "yen": 820,
+   "src": [
+    "https://subway.osakametro.co.jp/guide/page/enjoy-eco.php"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時前後で、時刻表で確かめます。裏なんばには深夜まで開く立ち飲み・居酒屋が集まります。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. Ura-Namba has standing bars and izakaya open late into the night.",
+   "src": [
+    "https://tabelog.com/matome/5600/",
+    "https://www.walkerplus.com/article/143378/"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "Osaka Metroなんば駅の中央改札の付近に大型のコインロッカーがまとまってあります（大阪観光局の案内では大型44個、2025年10月時点）。土日の午前中に埋まることがあります。",
+   "text_en": "Large lockers are grouped near the central gate of Osaka Metro Namba (44 large ones per the Osaka tourism bureau, Oct 2025); they can fill by weekend mornings.",
+   "src": [
+    "https://osaka-info.jp/handsfreetravel-osaka/sightseeing-from-namba-station",
+    "https://www.expo2025.fun/blog/kansai-luggage-storage-guide/"
+   ]
+  },
+  {
+   "id": "booking",
+   "kind": "booking",
+   "text_ja": "とんぼりリバークルーズの切符は当日だけで、10:00から売ります。夜の便は早くに売り切れます。なんばグランド花月は一般販売が公演の前々月1日から。",
+   "text_en": "Tombori River Cruise tickets are same-day only, from 10:00, and evening sailings sell out early. Namba Grand Kagetsu general sales open on the 1st of the month two months ahead.",
+   "src": [
+    "https://osaka-info.jp/spot/tombori-river-cruise/",
+    "https://ngk.yoshimoto.co.jp/ticket/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "黒門市場は平均で17時ごろに閉まり、日曜・祝日に休む店が多くあります。うさみ亭マツバヤは日曜・祝日、自由軒は月曜、今井は水曜が休み。",
+   "text_en": "Kuromon Market mostly closes around 17:00 and many stalls shut on Sundays and holidays. Usami-tei Matsubaya closes Sundays and holidays, Jiyuken Mondays and Imai Wednesdays.",
+   "src": [
+    "https://www.mapple.net/article/4562/",
+    "https://retty.me/restaurant/100000038898/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "K8W8fMwp9AU",
+    "title": "見ればわかる3連休のなんば道頓堀！心斎橋筋商店街/戎橋筋商店街/千日前商店街/道頓堀商店街『大阪ミナミぶらり歩き』南海電車なんば駅【4K】2025年",
+    "channel": "",
+    "published": "",
+    "why_ja": "南海なんば駅から商店街を通って道頓堀までの道と、連休の混み方が分かります。",
+    "why_en": "Follows the arcades from Nankai Namba to Dotonbori and shows holiday-weekend crowds.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "ekvoxR4CB6Q",
+    "title": "【4K/大阪夜散歩】大阪市中央区道頓堀を街歩き Night Walking around Dotonbori,Osaka,Japan,2025",
+    "channel": "",
+    "published": "",
+    "why_ja": "夜の道頓堀の看板と人通りの様子が分かります。",
+    "why_en": "Shows Dotonbori's signs and foot traffic at night.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }

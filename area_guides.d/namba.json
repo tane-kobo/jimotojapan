@@ -1,0 +1,355 @@
+{
+ "tagline_ja": "道頓堀のネオンと食べ歩き。大阪「ミナミ」の中心",
+ "tagline_en": "Osaka's neon-lit heart of street food and shopping",
+ "intro_ja": "なんばは、大阪の人が「ミナミ」と呼ぶ繁華街の中心です。道頓堀川沿いに巨大な看板と飲食店がひしめき、たこ焼き・お好み焼き・串カツを夜遅くまで食べ歩けます。にぎやかさを楽しみたい人に向いた街です。",
+ "intro_en": "The centre of Minami, Osaka's southern entertainment district. Giant signs and restaurants crowd the Dotonbori canal, and takoyaki, okonomiyaki and kushikatsu are served until late.",
+ "known_for": [
+  "street-food",
+  "nightlife",
+  "shopping",
+  "dining",
+  "anime-pop"
+ ],
+ "feel": {
+  "price": 2,
+  "pace": "very-busy",
+  "night": "busy",
+  "best_time_ja": "日没後（看板が点灯します）",
+  "best_time_en": "After dark, when the signs light up"
+ },
+ "stay_if_ja": [
+  "夜遅くまで食べ歩き・飲み歩きをしたい",
+  "関西空港（南海）と奈良（近鉄）へ乗り換えなしで行きたい"
+ ],
+ "stay_if_en": [
+  "Eating and drinking on foot until late",
+  "Direct trains to Kansai Airport (Nankai) and Nara (Kintetsu)"
+ ],
+ "skip_if_ja": [
+  "静かな夜を過ごしたい：道頓堀の周りは深夜まで人通りが多いです",
+  "京都・神戸へ毎日出かける：JRの乗り場がある梅田のほうが便利です"
+ ],
+ "skip_if_en": [
+  "Quiet nights: the Dotonbori area stays crowded past midnight",
+  "Daily trips to Kyoto or Kobe: Umeda is better connected"
+ ],
+ "highlights": [
+  {
+   "id": "dotonbori",
+   "name_ja": "道頓堀",
+   "name_en": "Dotonbori",
+   "type": "sight",
+   "desc_ja": "運河沿いに、グリコの看板や巨大なカニの立体看板が並ぶ大阪を代表する通りです。食べ歩きの中心地です。",
+   "desc_en": "Osaka's signature canal-side strip of giant mechanical crabs, pufferfish and the Glico running man, and the centre of the city's street-food scene.",
+   "mins": 90,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "when_ja": "18時以降",
+   "when_en": "From 18:00",
+   "book": "no",
+   "tip_ja": "グリコの看板は、戎橋の上から撮るのが定番です。",
+   "tip_en": "The classic Glico photo is taken from Ebisu-bashi bridge.",
+   "pitfalls_ja": [
+    "週末の夜は戎橋の上が非常に混みます。かばんは体の前に持ちましょう"
+   ],
+   "pitfalls_en": [
+    "Ebisu-bashi is extremely crowded on weekend nights; keep bags in front"
+   ],
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Dotonbori Glico sign night",
+   "wikipedia_en": "Dōtonbori",
+   "lat": 34.6687,
+   "lon": 135.5013,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "hozenji",
+   "name_ja": "法善寺横丁",
+   "name_en": "Hozenji Yokocho",
+   "type": "culture",
+   "desc_ja": "道頓堀から1本南の、石畳の細い路地です。苔に覆われた不動明王の像に、水をかけてお参りします。小さな料理屋が並ぶ、落ち着いた一角です。",
+   "desc_en": "A stone-paved alley one block south of Dotonbori, built around a moss-covered Fudo statue that visitors splash with water as they pray. Small restaurants, and much calmer.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "book": "no",
+   "tags": [
+    "kids_ok"
+   ],
+   "commons_query": "Hozenji Yokocho alley",
+   "wikipedia_en": "Hōzen-ji (Osaka)",
+   "lat": 34.6683,
+   "lon": 135.5021,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "yasaka",
+   "name_ja": "難波八阪神社",
+   "name_en": "Namba Yasaka Shrine",
+   "type": "sight",
+   "desc_ja": "高さ約12mの、口を大きく開けた獅子の頭の形をした舞台がある神社です。",
+   "desc_en": "A shrine whose stage is a 12 m lion's head with its jaws wide open — one of Osaka's most striking photos.",
+   "mins": 20,
+   "cost_ja": "無料",
+   "cost_en": "Free",
+   "fee": 0,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
+   "commons_query": "Namba Yasaka Shrine lion head",
+   "wikipedia_en": "Namba Yasaka Shrine",
+   "lat": 34.6614,
+   "lon": 135.4973,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "shinsaibashisuji",
+   "name_ja": "心斎橋筋商店街",
+   "name_en": "Shinsaibashi-suji",
+   "type": "shopping",
+   "desc_ja": "道頓堀から北へ続く屋根付きの商店街です。ドラッグストア・服の店・大丸百貨店が並び、雨の日でも濡れずに買い物できます。",
+   "desc_en": "A covered shopping arcade running north from Dotonbori — drugstores, fashion and the Daimaru department store, all dry on a rainy day.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Shinsaibashi-suji shopping arcade",
+   "wikipedia_en": "Shinsaibashi",
+   "lat": 34.673,
+   "lon": 135.5014,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "dendentown",
+   "name_ja": "でんでんタウン",
+   "name_en": "Den Den Town",
+   "type": "shopping",
+   "desc_ja": "日本橋の電気街で、アニメ・ゲーム・フィギュアの店が集まります。大阪版の秋葉原です。",
+   "desc_en": "Nippombashi's electronics district, packed with anime, game and figure shops — Osaka's answer to Akihabara.",
+   "mins": 60,
+   "book": "no",
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Den Den Town Nipponbashi Osaka",
+   "wikipedia_en": "Nipponbashi",
+   "lat": 34.6588,
+   "lon": 135.506,
+   "walk_min_from_base": null
+  },
+  {
+   "id": "ngk",
+   "name_ja": "なんばグランド花月",
+   "name_en": "Namba Grand Kagetsu",
+   "type": "experience",
+   "desc_ja": "吉本興業のお笑いの劇場で、漫才や新喜劇を毎日上演しています。大阪の笑いの文化を本場で体験できます。",
+   "desc_en": "Yoshimoto's comedy theatre, with manzai double acts and slapstick shinkigeki daily — Osaka comedy culture at its source.",
+   "mins": 120,
+   "book": "recommended",
+   "pitfalls_ja": [
+    "公演は日本語だけです"
+   ],
+   "pitfalls_en": [
+    "Shows are in Japanese only"
+   ],
+   "tags": [
+    "rainy_day"
+   ],
+   "commons_query": "Namba Grand Kagetsu theater",
+   "wikipedia_en": "Namba Grand Kagetsu",
+   "lat": 34.6655,
+   "lon": 135.5034,
+   "walk_min_from_base": null,
+   "official_url": "https://ngk.yoshimoto.co.jp/"
+  },
+  {
+   "id": "kuromon",
+   "name_ja": "黒門市場",
+   "name_en": "Kuromon Market",
+   "type": "dining",
+   "desc_ja": "約580mのアーケードに鮮魚・果物・和牛の店が並ぶ市場です。その場で焼いたり切ったりしてもらい、食べ歩けます。",
+   "desc_en": "A 580 m covered market of seafood, fruit and wagyu stalls that grill or slice to order for eating on the spot.",
+   "mins": 60,
+   "when_ja": "午前中",
+   "when_en": "Mornings",
+   "book": "no",
+   "pitfalls_ja": [
+    "店ごとに営業時間と休みの日が違い、夕方には閉まる店が多いです"
+   ],
+   "pitfalls_en": [
+    "Hours and closing days vary by stall, and many close by late afternoon"
+   ],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
+   "commons_query": "Kuromon Market Osaka",
+   "wikipedia_en": "Kuromon Market",
+   "lat": 34.6656,
+   "lon": 135.5066,
+   "walk_min_from_base": null
+  }
+ ],
+ "half_day": [
+  6,
+  1,
+  0,
+  3
+ ],
+ "eat_buy": [
+  {
+   "id": "e1",
+   "kind": "eat",
+   "name_ja": "たこ焼き",
+   "name_en": "Takoyaki",
+   "desc_ja": "道頓堀の店先で焼きたてを買えます。外はカリッと、中はとろりとしたのが大阪の形です。",
+   "desc_en": "Made fresh at street counters on Dotonbori — crisp outside, molten inside, the Osaka way.",
+   "price_ja": "6〜8個 500〜800円程度",
+   "price_en": "About ¥500–800 for 6–8"
+  },
+  {
+   "id": "e2",
+   "kind": "eat",
+   "name_ja": "お好み焼き",
+   "name_en": "Okonomiyaki",
+   "desc_ja": "具を生地に混ぜて鉄板で焼く大阪風。客席の鉄板で焼き上げる店が多くあります。",
+   "desc_en": "Osaka-style savoury pancake with the fillings mixed into the batter, often cooked on a griddle at the table.",
+   "price_ja": "1枚 1,000〜1,800円程度",
+   "price_en": "About ¥1,000–1,800"
+  },
+  {
+   "id": "e3",
+   "kind": "eat",
+   "name_ja": "串カツ",
+   "name_en": "Kushikatsu",
+   "desc_ja": "一口大の串揚げ。共用のソースへの「二度づけ」は禁止です。",
+   "desc_en": "Bite-size breaded skewers, deep-fried. Double-dipping in the shared sauce is not allowed.",
+   "price_ja": "1本 100〜300円程度",
+   "price_en": "About ¥100–300 a skewer"
+  },
+  {
+   "id": "e4",
+   "kind": "buy",
+   "name_ja": "ドラッグストアの化粧品",
+   "name_en": "Drugstore cosmetics",
+   "desc_ja": "心斎橋筋に大型店が集まり、免税で買える店が多いです。",
+   "desc_en": "Big drugstores cluster along Shinsaibashi-suji, most with tax-free shopping."
+  }
+ ],
+ "budget": {
+  "lunch": [
+   800,
+   2000
+  ],
+  "dinner": [
+   2500,
+   6000
+  ],
+  "drink": [
+   500,
+   900
+  ],
+  "cafe": [
+   500,
+   1200
+  ]
+ },
+ "access": {
+  "airports": [
+   {
+    "from_ja": "関西空港",
+    "from_en": "Kansai Airport",
+    "min": 34,
+    "how_ja": "南海 特急ラピート（全席指定、約34分。運賃に特急料金700円が加わります）。空港急行なら約45分・970円",
+    "how_en": "Nankai rapi:t (all seats reserved, about 34 min; ¥700 express fee on top of the fare). The Airport Express takes about 45 min, ¥970",
+    "src": [
+     "https://www.nankai.co.jp/traffic/express/rapit.html",
+     "https://www.trvlogue.com/ja/osaka-kix-namba-train-guide",
+     "https://ekitan.com/transit/fare/sf-5727/st-5130"
+    ]
+   },
+   {
+    "from_ja": "伊丹空港",
+    "from_en": "Itami Airport",
+    "min": 30,
+    "how_ja": "空港リムジンバスでなんば駅前（約25分）またはJR難波駅（OCAT、約35分）へ",
+    "how_en": "Airport limousine bus to Namba-ekimae (about 25 min) or JR Namba / OCAT (about 35 min)",
+    "src": [
+     "https://www.hankyu-kankobus.co.jp/limousine/uploads/be/news/osirase_20240717itm-nmb.pdf"
+    ]
+   }
+  ],
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 16,
+    "fare": 290,
+    "how_ja": "御堂筋線（乗り換えなし、約16分・290円）",
+    "how_en": "Midosuji Line, no change (about 16 min, ¥290)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5429/st-5727"
+    ]
+   }
+  ],
+  "walk_ja": "道頓堀・心斎橋・黒門市場・法善寺横丁は歩いて10分ほどの範囲にまとまっています。",
+  "walk_en": "Dotonbori, Shinsaibashi, Kuromon Market and Hozenji are all within about 10 min of each other on foot."
+ },
+ "from_here": [
+  {
+   "to_ja": "天王寺・新世界",
+   "to_en": "Tennoji & Shinsekai",
+   "min": 5,
+   "how_ja": "御堂筋線",
+   "how_en": "Midosuji Line",
+   "area": "tennoji"
+  },
+  {
+   "to_ja": "梅田（大阪駅）",
+   "to_en": "Umeda (Osaka Station)",
+   "min": 8,
+   "how_ja": "御堂筋線",
+   "how_en": "Midosuji Line",
+   "area": "umeda"
+  },
+  {
+   "to_ja": "大阪城",
+   "to_en": "Osaka Castle",
+   "min": 15,
+   "how_ja": "心斎橋で長堀鶴見緑地線に乗り換え",
+   "how_en": "Change at Shinsaibashi to the Nagahori Tsurumi-ryokuchi Line",
+   "area": "kyobashi"
+  },
+  {
+   "to_ja": "奈良",
+   "to_en": "Nara",
+   "min": 40,
+   "how_ja": "近鉄 快速急行（大阪難波から）",
+   "how_en": "Kintetsu rapid express from Osaka-Namba"
+  }
+ ],
+ "local_take_ja": "地元の人は道頓堀の大通りより、1本裏の法善寺横丁や「裏なんば」の小さな店で飲みます。",
+ "local_take_en": "Locals skip the main Dotonbori strip and drink in the little places of Hozenji Yokocho and 'Ura-Namba' a block or two back.",
+ "good_to_know_ja": [
+  "「なんば」の駅は南海・近鉄・地下鉄・JRで場所が違います。宿の「なんば徒歩◯分」がどの駅からかを確かめましょう",
+  "串カツ店では、共用のソースに一度かじった串を入れないのが決まりです"
+ ],
+ "good_to_know_en": [
+  "Nankai, Kintetsu, subway and JR Namba stations are in different places — check which one a hotel's 'X min from Namba' means",
+  "At kushikatsu counters, bitten skewers must not go back into the shared sauce"
+ ],
+ "sources": [
+  "https://www.japan-guide.com/e/e4031.html",
+  "https://www.osakatourism.org/osaka-food-guide/kuromon-market/",
+  "https://www.gltjp.com/en/article/item/20444/"
+ ],
+ "checked": "2026-12-29",
+ "status": "verified"
+}

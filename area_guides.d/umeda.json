@@ -3,7 +3,13 @@
  "tagline_en": "Osaka's northern hub of department stores, towers and underground malls",
  "intro_ja": "梅田は、大阪の人が「キタ」と呼ぶ地区の中心で、JR大阪駅と私鉄・地下鉄の梅田駅が集まっています。駅の周りに百貨店と商業ビルが並び、地下街が縦横につながっています。京都・神戸・関西空港へ乗り換えなしで行ける、関西の移動の拠点です。",
  "intro_en": "The heart of Kita, Osaka's northern district, where JR Osaka Station meets the private-railway and subway Umeda stations. Department stores and shopping towers ring the station, linked by a sprawling underground mall. Direct trains run to Kyoto, Kobe and Kansai Airport.",
- "known_for": ["shopping", "dining", "views", "business", "nightlife"],
+ "known_for": [
+  "shopping",
+  "dining",
+  "views",
+  "business",
+  "nightlife"
+ ],
  "feel": {
   "price": 2,
   "pace": "very-busy",
@@ -13,11 +19,11 @@
  },
  "stay_if_ja": [
   "京都・神戸・奈良へ日帰りで出かける日が多い（JR・阪急・阪神が発着します）",
-  "関西空港へ特急はるかで乗り換えなしで行きたい（約45分）"
+  "関西空港へ特急はるかで乗り換えなしで行きたい（約50分）"
  ],
  "stay_if_en": [
   "Day trips to Kyoto, Kobe or Nara (JR, Hankyu and Hanshin all start here)",
-  "A direct Haruka express to Kansai Airport, about 45 min"
+  "A direct Haruka express to Kansai Airport, about 50 min"
  ],
  "skip_if_ja": [
   "道頓堀のような食べ歩きの街を歩いて楽しみたい：なんばのほうが向いています",
@@ -52,7 +58,9 @@
     "Hours change at Christmas, New Year and on fireworks nights",
     "The open roof is windy and cold in winter"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "commons_query": "Umeda Sky Building",
    "wikipedia_en": "Umeda Sky Building",
    "lat": 34.7053,
@@ -71,7 +79,10 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "stroller_ok"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok"
+   ],
    "commons_query": "Grand Green Osaka Umekita Park",
    "wikipedia_en": "Umekita",
    "lat": 34.7065,
@@ -95,7 +106,10 @@
    "pitfalls_en": [
     "Very crowded in the early evening, and there is almost nowhere to sit"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "commons_query": "Hankyu Umeda Main Store",
    "wikipedia_en": "Hankyu Department Stores",
    "lat": 34.7035,
@@ -113,7 +127,10 @@
    "when_ja": "夜",
    "when_en": "Evening",
    "book": "no",
-   "tags": ["kids_ok", "night"],
+   "tags": [
+    "kids_ok",
+    "night"
+   ],
    "commons_query": "HEP FIVE Ferris wheel Umeda",
    "wikipedia_en": "HEP Five",
    "lat": 34.7038,
@@ -133,7 +150,11 @@
    "book": "no",
    "tip_ja": "全部歩くと約40分。天神橋筋六丁目駅から南へ歩き、南森町駅で切り上げると半分ほどです。",
    "tip_en": "The full length is about 40 min on foot. Starting at Tenjimbashisuji 6-chome and stopping at Minami-morimachi covers roughly half.",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "access_ja": "天神橋筋六丁目駅・扇町駅・南森町駅（地下鉄）、JR天満駅",
    "access_en": "Tenjimbashisuji 6-chome, Ogimachi or Minami-morimachi (subway); JR Temma",
    "commons_query": "Tenjinbashisuji shopping street",
@@ -159,7 +180,9 @@
    "pitfalls_en": [
     "Counters are cramped; hard with large bags or a stroller"
    ],
-   "tags": ["night"],
+   "tags": [
+    "night"
+   ],
    "commons_query": "Shin-Umeda Shokudogai",
    "wikipedia_en": "Umeda",
    "lat": 34.703,
@@ -167,7 +190,12 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [0, 1, 2, 5],
+ "half_day": [
+  0,
+  1,
+  2,
+  5
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -207,45 +235,97 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 2500],
-  "dinner": [3000, 7000],
-  "drink": [400, 900],
-  "cafe": [500, 1300]
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   3000,
+   7000
+  ],
+  "drink": [
+   400,
+   900
+  ],
+  "cafe": [
+   500,
+   1300
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
-    "min": 45,
-    "how_ja": "JR特急はるか（大阪駅の「うめきた」地下ホームに着きます）",
-    "how_en": "JR Haruka limited express (arrives at Osaka Station's underground Umekita platforms)"
+    "min": 50,
+    "how_ja": "JR特急はるか（約50分。大阪駅の地下の「うめきた」21〜24番のりばに着きます）。関空快速なら乗り換えなしで約70分",
+    "how_en": "JR Haruka (about 50 min, to Osaka Station's underground Umekita platforms 21–24); the Kanku Rapid runs through in about 70 min",
+    "src": [
+     "https://ekitan.com/transit/article/access/sta5006_air30",
+     "https://www.westjr.co.jp/press/article/items/230309_00_press_umekita%20.pdf"
+    ]
    },
    {
     "from_ja": "伊丹空港",
     "from_en": "Itami Airport",
     "min": 30,
-    "how_ja": "空港リムジンバス",
-    "how_en": "Airport limousine bus"
+    "how_ja": "空港リムジンバス（約30分）。2026年1月27日から大阪駅周辺の乗り場が「大阪マルビル」「ハービスOSAKA」「ホテル阪神」に変わりました",
+    "how_en": "Airport limousine bus (about 30 min). Since 27 January 2026 the Osaka Station-area stops are Osaka Maru Building, Herbis OSAKA and Hotel Hanshin",
+    "src": [
+     "https://ekitan.com/transit/article/access/sta5006_air29",
+     "https://www.hanshin.co.jp/press/docs/20251210_osakaareabus.pdf"
+    ]
    }
   ],
   "terminal": [
    {
     "from_ja": "新大阪駅（新幹線）",
     "from_en": "Shin-Osaka (bullet train)",
-    "min": 5,
-    "how_ja": "JR京都線で1駅。地下鉄御堂筋線でも梅田まで乗り換えなし",
-    "how_en": "One stop on the JR Kyoto Line, or the Midosuji Line to Umeda"
+    "min": 4,
+    "fare": 180,
+    "how_ja": "JR京都線で1駅（約4分・180円）。地下鉄御堂筋線でも梅田まで乗り換えなし",
+    "how_en": "One stop on the JR Kyoto Line (about 4 min, ¥180), or the Midosuji Line to Umeda",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5429/st-5006"
+    ]
    }
   ],
   "walk_ja": "大阪駅・百貨店・新梅田食道街・HEP FIVEは地下街でつながり、歩いて5〜10分の範囲です。スカイビルへは約10分。",
   "walk_en": "Osaka Station, the department stores, Shin-Umeda Shokudogai and HEP FIVE are linked underground within 5–10 min on foot. The Sky Building is about 10 min."
  },
  "from_here": [
-  {"to_ja": "なんば・心斎橋", "to_en": "Namba & Shinsaibashi", "min": 8, "how_ja": "地下鉄御堂筋線", "how_en": "Midosuji Line", "area": "namba"},
-  {"to_ja": "京都", "to_en": "Kyoto", "min": 30, "how_ja": "JR新快速（大阪駅から）。阪急なら京都河原町まで約45分", "how_en": "JR Special Rapid from Osaka; about 45 min to Kyoto-Kawaramachi by Hankyu", "area": "kyoto-station"},
-  {"to_ja": "神戸（三宮）", "to_en": "Kobe (Sannomiya)", "min": 25, "how_ja": "JR新快速。阪急・阪神でも行けます", "how_en": "JR Special Rapid; Hankyu and Hanshin also run there", "area": "kobe"},
-  {"to_ja": "ユニバーサル・スタジオ・ジャパン", "to_en": "Universal Studios Japan", "min": 15, "how_ja": "JRゆめ咲線（直通または西九条で乗り換え）", "how_en": "JR Yumesaki Line (direct, or change at Nishikujo)", "area": "usj"}
+  {
+   "to_ja": "なんば・心斎橋",
+   "to_en": "Namba & Shinsaibashi",
+   "min": 8,
+   "how_ja": "地下鉄御堂筋線",
+   "how_en": "Midosuji Line",
+   "area": "namba"
+  },
+  {
+   "to_ja": "京都",
+   "to_en": "Kyoto",
+   "min": 30,
+   "how_ja": "JR新快速（大阪駅から）。阪急なら京都河原町まで約45分",
+   "how_en": "JR Special Rapid from Osaka; about 45 min to Kyoto-Kawaramachi by Hankyu",
+   "area": "kyoto-station"
+  },
+  {
+   "to_ja": "神戸（三宮）",
+   "to_en": "Kobe (Sannomiya)",
+   "min": 25,
+   "how_ja": "JR新快速。阪急・阪神でも行けます",
+   "how_en": "JR Special Rapid; Hankyu and Hanshin also run there",
+   "area": "kobe"
+  },
+  {
+   "to_ja": "ユニバーサル・スタジオ・ジャパン",
+   "to_en": "Universal Studios Japan",
+   "min": 15,
+   "how_ja": "JRゆめ咲線（直通または西九条で乗り換え）",
+   "how_en": "JR Yumesaki Line (direct, or change at Nishikujo)",
+   "area": "usj"
+  }
  ],
  "local_take_ja": "地元の人は、駅前の大きな店より、天満や中崎町の小さな飲み屋とカフェに行きます。梅田で待ち合わせるときは、大阪駅の時空の広場や紀伊國屋書店の前など、場所を細かく決めます。",
  "local_take_en": "Locals head for the small bars of Temma and the cafés of Nakazakicho rather than the big station-front stores, and arrange meeting points in Umeda very precisely — the station is too big to just say 'Umeda'.",

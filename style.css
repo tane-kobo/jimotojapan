@@ -642,6 +642,16 @@ input.inl{display:inline-block;width:7em;min-height:38px;margin:0;padding:6px 10
 .dest.has-ph:hover .dest-ph img{transform:scale(1.03)}
 .dest-ph img{transition:transform .3s ease}
 .dest-ph{overflow:hidden}
+#sugg li.all a{color:var(--brand,#0f5c66);font-weight:600;border-top:1px solid #e3e7ea;margin-top:4px}
+/* 押す所は44px以上（docs/PRINCIPLES.md 6a。tools/ux_check.py が測る） */
+.trip .site{min-height:44px}
+.crumbs a{display:inline-block;padding:12px 2px;margin:-12px 0}
+.trip .bar nav.mainnav .jjs-b{min-width:44px}
+@media(max-width:760px){
+ .lang summary{min-height:44px;width:44px}
+ .trip .pfbtn{min-height:44px}
+ .sos,.trip .sos{min-height:44px;padding:0 10px}
+}
 
 /* エリアを打って選ぶ欄（areapick.js）。くらべる・滞在中・宿のカードで共通 */
 .trip select[data-ap-on]{display:none!important}
@@ -869,6 +879,70 @@ input.inl{display:inline-block;width:7em;min-height:38px;margin:0;padding:6px 10
 .xc.xh{display:none}
 .xr-more{display:block;width:100%;margin:8px 0 20px;min-height:44px;border:1px solid var(--line-strong,var(--line));border-radius:var(--r-s,8px);background:var(--surface,#fff);color:var(--brand);font:inherit;font-weight:700;cursor:pointer}
 .xr-more:hover{background:var(--surface-2)}
+
+/* 宿探し（stay.html、scripts/trip_finder.py）。1画面1つの質問、押すところは44px以上 */
+.sf button{margin:0;transition:none}
+.sf-why b,.sf-watch b{color:inherit;font-size:inherit;font-weight:700}
+.sf h2{margin:6px 0 4px;font-size:1.35rem}
+.sf h2:focus{outline:none}
+.sf .pl{margin:18px 0 8px;font-weight:700;font-size:.95rem}
+.sf-help{color:var(--sub);margin:0 0 12px}
+.sf-stepno{margin:14px 0 4px;font-size:.85rem;color:var(--sub);font-weight:700}
+.sf-bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.sf-bar i{display:block;height:100%;background:var(--ac);border-radius:3px}
+.sf-q{position:relative}
+.sf-q input{width:100%;box-sizing:border-box;min-height:52px;font-size:1.1rem;padding:0 14px;border:2px solid var(--fline);border-radius:12px;background:var(--field,var(--card));color:var(--ink)}
+.sf-q input:focus{border-color:var(--ac);outline:none}
+.sf-sug{list-style:none;margin:6px 0 0;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.sf-sug li+li{border-top:1px solid var(--line)}
+.sf-sug button{display:flex;flex-direction:column;align-items:flex-start;width:100%;min-height:52px;padding:8px 14px;border:0;background:none;color:var(--ink);text-align:left;font:inherit;cursor:pointer}
+.sf-sug li[aria-selected=true] button,.sf-sug button:hover{background:var(--soft)}
+.sf-sug b{font-size:1.05rem}.sf-sug span{font-size:.82rem;color:var(--sub)}
+.sf-sug .none{padding:12px 14px;color:var(--sub)}
+.sf-sel{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 14px;border:2px solid var(--ac);border-radius:12px;background:var(--card)}
+.sf-sel .pl{margin:0;width:100%;font-size:.8rem;color:var(--sub)}
+.sf-sel b{font-size:1.15rem}
+.sf-err{color:var(--warn);font-weight:700}
+.sf-chips{display:flex;flex-wrap:wrap;gap:8px}
+.sf-chip{min-height:46px;padding:0 16px;border:2px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.sf-chip[aria-pressed=true]{border-color:var(--ac);background:var(--ac);color:#fff}
+.sf-chip[aria-pressed=true]::before{content:"✓ "}
+.sf-num{display:flex;align-items:center;gap:10px;margin-top:6px}
+.sf-num .pl{margin:0 6px 0 0}
+.sf-pm{width:46px;height:46px;border:2px solid var(--line);border-radius:50%;background:var(--card);color:var(--ink);font-size:1.3rem;cursor:pointer}
+.sf-num output{min-width:2ch;text-align:center;font-size:1.25rem;font-weight:700}
+.sf-dates{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.sf-dates label{display:flex;flex-direction:column;font-size:.9rem;font-weight:600;gap:4px}
+.sf-dates input{min-height:46px;font-size:1rem;padding:0 10px;border:2px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.sf-nav{display:flex;gap:10px;margin-top:26px}
+.sf-next,.sf-back{min-height:52px;border-radius:12px;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}
+.sf-next{flex:1;border:0;background:var(--ac);color:#fff}
+.sf-back{padding:0 18px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+.sf-skip{text-align:center;margin:10px 0 0}
+.sf-link{min-height:44px;padding:0 8px;border:0;background:none;color:var(--ac);font:inherit;font-weight:600;text-decoration:underline;cursor:pointer}
+.sf-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.sf-tag{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer;text-align:left}
+.sf-tag span{margin-left:6px;color:var(--sub)}
+.sf-card{margin:14px 0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.sf-card.sf-top{border:2px solid var(--ac)}
+.sf-rank{margin:0;font-size:.8rem;font-weight:700;color:var(--ac)}
+.sf-card h3{margin:2px 0 8px;font-size:1.3rem}
+.sf-why{margin:0 0 6px}.sf-fit{color:var(--sub);font-size:.92rem}
+.sf-facts{margin:0 0 6px;font-size:.9rem;color:var(--sub)}
+.sf-watch{margin:0 0 8px;font-size:.92rem;padding:8px 10px;border-left:3px solid var(--warn);background:var(--soft);border-radius:0 8px 8px 0}
+.sf-h{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.sf-h h4{margin:0 0 4px;font-size:1rem}
+.sf-bk{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.sf-bk .btn{justify-content:center;min-height:48px;margin:0}
+.sf-hl{margin:6px 0;padding-left:1.3em}
+.sf-hl li{margin:0 0 12px}
+.sf-hn{font-weight:700;font-size:1.02rem}
+.sf-hw{margin:2px 0;font-size:.88rem;color:var(--sub)}
+.sf-ck,.sf-guide{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.sf-notes{margin:12px 0;padding:10px 14px;border-radius:12px;background:var(--soft);font-size:.92rem}
+.sf-notes p{margin:6px 0}
+.sf-more{margin-top:20px}
+@media (min-width:900px){.sf-bk{flex-direction:row;flex-wrap:wrap}.sf-bk .btn{flex:1}}
 
 /* エリアの案内（scripts/area_guide.py）：概要・見どころ・遊ぶ・食べる・予算・アクセスの要点・向いている人・地元の人の一言 */
 .trip .ic{width:20px;height:20px;flex:none}
@@ -1363,6 +1437,7 @@ body.has-slbar #sv-toast{bottom:calc(96px + env(safe-area-inset-bottom))}
 @media(max-width:760px){.trip .bar nav.mainnav:has(.jjs-b){grid-template-columns:repeat(3,1fr) auto auto}.trip .bar nav.mainnav:has(.jjs-b):not(:has(.sv-nav)){grid-template-columns:repeat(3,1fr) auto}
  .trip .bar nav.mainnav .jjs-b{justify-content:center;padding:0 12px}.jjs-bl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
 .jjs-f input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.js-rel a{display:inline-block;padding:10px 2px}
 
 /* その時期の特集（season/）と「今の時期」の帯。scripts/trip_season.py */
 .sn h1{margin:18px 0 6px;font-size:clamp(26px,4vw,34px)}
@@ -1679,3 +1754,14 @@ body.has-slbar #sv-toast{bottom:calc(96px + env(safe-area-inset-bottom))}
 .wouter .wauto{margin:var(--s1) 0}
 
 .whop p.more a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
+/* 押す所は44px以上・薄すぎる文字をなくす（docs/PRINCIPLES.md 6a。全サイト共通。build_pages.py が style.css の最後に足す。
+   tools/ux_check.py が測る）。見た目の大きさは変えず、押せる範囲だけを広げるものは padding と負の margin で */
+.chip,.xchip,button.chip,a.chip{min-height:44px}
+.bar .site,.bar a.site,.bar .brand,.bar a.lang,.sk-savedlink,.rf-lang{min-height:44px;display:inline-flex;align-items:center}
+.bar nav a{min-height:44px;display:inline-flex;align-items:center}
+.crumb a,.crumbs a{display:inline-block;padding:12px 2px;margin:-12px 0}
+.more-link a,a.more,.side-l a,.sh a,h3 > a,.rh a,.sn-a a{display:inline-block;padding-block:12px;margin-block:-12px}
+.fb button,.fb-r button,.sv-act button,.yn button,button.cp,.tabs button,.cq button{min-height:44px}
+.rf-mail a,li > a.ext{display:inline-block;padding-block:10px;margin-block:-10px}
+footer p,footer small,.fine{color:var(--sub,#5b6270)}

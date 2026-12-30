@@ -3,7 +3,12 @@
  "tagline_en": "Kyoto's rail gateway, close to Fushimi Inari, To-ji and Sanjusangen-do",
  "intro_ja": "京都駅は、新幹線・関西空港への特急はるか・奈良への近鉄が発着する京都の玄関口です。駅ビルに飲食店と土産物店が集まり、周りにホテルが多くあります。伏見稲荷大社へは電車で約5分、東寺・三十三間堂へは歩いても行けます。",
  "intro_en": "Kyoto's gateway, served by the shinkansen, the Haruka express to Kansai Airport and Kintetsu trains to Nara. The station building is packed with restaurants and souvenir shops, and hotels surround it. Fushimi Inari is about 5 min by train, and To-ji and Sanjusangen-do are within walking distance.",
- "known_for": ["temples-shrines", "history", "shopping", "dining"],
+ "known_for": [
+  "temples-shrines",
+  "history",
+  "shopping",
+  "dining"
+ ],
  "feel": {
   "price": 2,
   "pace": "very-busy",
@@ -50,7 +55,9 @@
    "pitfalls_en": [
     "The mountain path is long flights of steps; with a stroller only the lower grounds are practical"
    ],
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "JR奈良線の稲荷駅の目の前（京都駅から約5分）。京阪の伏見稲荷駅からは歩いて約5分",
    "access_en": "Right outside JR Inari Station (about 5 min from Kyoto on the Nara Line); about 5 min on foot from Keihan Fushimi-Inari",
    "commons_query": "Fushimi Inari Taisha Senbon Torii",
@@ -72,7 +79,9 @@
    "book": "no",
    "tip_ja": "毎月21日は境内に骨董・古着・食べ物の露店が並ぶ「弘法市」が開かれます。",
    "tip_en": "On the 21st of every month the Kobo-ichi market fills the grounds with antiques, vintage kimono and food stalls.",
-   "tags": ["kids_ok"],
+   "tags": [
+    "kids_ok"
+   ],
    "access_ja": "近鉄の東寺駅から歩いて約10分。京都駅八条口から歩いて約15分",
    "access_en": "About 10 min on foot from Kintetsu To-ji Station, or about 15 min from Kyoto Station's Hachijo exit",
    "commons_query": "To-ji five-storied pagoda Kyoto",
@@ -96,7 +105,10 @@
    "pitfalls_en": [
     "Photography is not allowed inside the hall"
    ],
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "access_ja": "京阪の七条駅から歩いて約7分",
    "access_en": "About 7 min on foot from Keihan Shichijo Station",
    "commons_query": "Sanjusangendo Kyoto hall exterior",
@@ -117,7 +129,10 @@
    "cost_en": "Free",
    "fee": 0,
    "book": "no",
-   "tags": ["kids_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "rainy_day"
+   ],
    "commons_query": "Higashi Honganji Goeido",
    "wikipedia_en": "Higashi Hongan-ji",
    "lat": 34.9912,
@@ -138,7 +153,11 @@
    "book": "no",
    "tip_ja": "10階の「京都拉麺小路」には、全国のラーメン店が集まっています。",
    "tip_en": "Kyoto Ramen Koji on the 10th floor gathers ramen shops from around Japan.",
-   "tags": ["kids_ok", "stroller_ok", "rainy_day"],
+   "tags": [
+    "kids_ok",
+    "stroller_ok",
+    "rainy_day"
+   ],
    "commons_query": "Kyoto Station building atrium staircase",
    "wikipedia_en": "Kyoto Station",
    "lat": 34.9858,
@@ -146,7 +165,11 @@
    "walk_min_from_base": null
   }
  ],
- "half_day": [4, 3, 2],
+ "half_day": [
+  4,
+  3,
+  2
+ ],
  "eat_buy": [
   {
    "id": "e1",
@@ -186,37 +209,103 @@
   }
  ],
  "budget": {
-  "lunch": [1000, 2500],
-  "dinner": [2500, 7000],
-  "drink": [500, 1000],
-  "cafe": [600, 1500]
+  "lunch": [
+   1000,
+   2500
+  ],
+  "dinner": [
+   2500,
+   7000
+  ],
+  "drink": [
+   500,
+   1000
+  ],
+  "cafe": [
+   600,
+   1500
+  ]
  },
  "access": {
   "airports": [
    {
     "from_ja": "関西空港",
     "from_en": "Kansai Airport",
-    "min": 75,
-    "how_ja": "JR特急はるか（乗り換えなし）",
-    "how_en": "JR Haruka limited express, no change"
+    "min": 80,
+    "fare": 3060,
+    "how_ja": "JR特急はるか（乗り換えなし、約1時間20分・自由席3,060円）",
+    "how_en": "JR Haruka, no change (about 1 h 20 min, ¥3,060 unreserved)",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5198/st-5130"
+    ]
    },
    {
     "from_ja": "伊丹空港",
     "from_en": "Itami Airport",
     "min": 55,
-    "how_ja": "空港リムジンバス",
-    "how_en": "Airport limousine bus"
+    "how_ja": "空港リムジンバスで京都駅八条口へ（約50〜55分）",
+    "how_en": "Airport limousine bus to the Hachijo exit (about 50–55 min)",
+    "src": [
+     "https://travelist.jp/airport_ITM/guide/posts/p533"
+    ]
    }
   ],
   "walk_ja": "東本願寺へは約7分、東寺へは約15分。三十三間堂は約20分、伏見稲荷はJRで約5分です。",
-  "walk_en": "Higashi Hongan-ji is about 7 min on foot, To-ji about 15 and Sanjusangen-do about 20; Fushimi Inari is about 5 min by JR."
+  "walk_en": "Higashi Hongan-ji is about 7 min on foot, To-ji about 15 and Sanjusangen-do about 20; Fushimi Inari is about 5 min by JR.",
+  "terminal": [
+   {
+    "from_ja": "新大阪駅（新幹線）",
+    "from_en": "Shin-Osaka (bullet train)",
+    "min": 14,
+    "fare": 1450,
+    "how_ja": "東海道新幹線で約14分（1,450円）。JR京都線の新快速なら約24分・580円",
+    "how_en": "About 14 min by Tokaido Shinkansen (¥1,450); about 24 min and ¥580 by JR Special Rapid",
+    "src": [
+     "https://ekitan.com/transit/fare/sf-5429/st-5198"
+    ]
+   }
+  ]
  },
  "from_here": [
-  {"to_ja": "伏見稲荷大社", "to_en": "Fushimi Inari Taisha", "min": 5, "how_ja": "JR奈良線で稲荷駅", "how_en": "JR Nara Line to Inari"},
-  {"to_ja": "河原町・祇園", "to_en": "Kawaramachi & Gion", "min": 15, "how_ja": "タクシー。地下鉄烏丸線で四条、歩いて約10分でも", "how_en": "Taxi; or the Karasuma Line to Shijo and about 10 min on foot", "area": "gion"},
-  {"to_ja": "嵐山", "to_en": "Arashiyama", "min": 15, "how_ja": "JR嵯峨野線で嵯峨嵐山", "how_en": "JR Sagano Line to Saga-Arashiyama", "area": "arashiyama"},
-  {"to_ja": "奈良", "to_en": "Nara", "min": 40, "how_ja": "近鉄 特急（乗り換えなし）", "how_en": "Kintetsu limited express, no change", "area": "nara"},
-  {"to_ja": "大阪（梅田）", "to_en": "Osaka (Umeda)", "min": 30, "how_ja": "JR新快速", "how_en": "JR Special Rapid", "area": "umeda"}
+  {
+   "to_ja": "伏見稲荷大社",
+   "to_en": "Fushimi Inari Taisha",
+   "min": 5,
+   "how_ja": "JR奈良線で稲荷駅",
+   "how_en": "JR Nara Line to Inari"
+  },
+  {
+   "to_ja": "河原町・祇園",
+   "to_en": "Kawaramachi & Gion",
+   "min": 15,
+   "how_ja": "タクシー。地下鉄烏丸線で四条、歩いて約10分でも",
+   "how_en": "Taxi; or the Karasuma Line to Shijo and about 10 min on foot",
+   "area": "gion"
+  },
+  {
+   "to_ja": "嵐山",
+   "to_en": "Arashiyama",
+   "min": 15,
+   "how_ja": "JR嵯峨野線で嵯峨嵐山",
+   "how_en": "JR Sagano Line to Saga-Arashiyama",
+   "area": "arashiyama"
+  },
+  {
+   "to_ja": "奈良",
+   "to_en": "Nara",
+   "min": 40,
+   "how_ja": "近鉄 特急（乗り換えなし）",
+   "how_en": "Kintetsu limited express, no change",
+   "area": "nara"
+  },
+  {
+   "to_ja": "大阪（梅田）",
+   "to_en": "Osaka (Umeda)",
+   "min": 30,
+   "how_ja": "JR新快速",
+   "how_en": "JR Special Rapid",
+   "area": "umeda"
+  }
  ],
  "local_take_ja": "地元の人は、京都駅前の市バス乗り場の長い列を避け、地下鉄やJRで近くまで行ってから歩きます。伏見稲荷は、昼間を避けて朝早くか夕方に行くのが定番です。",
  "local_take_en": "Locals skip the long queues at the station's city-bus terminal, taking the subway or JR as far as possible and walking the rest. Fushimi Inari is best early in the morning or towards evening.",

@@ -17,7 +17,8 @@
    "tip_en": "The pedestrian street runs Sundays 13:00–18:00 (to 17:00 Oct–Mar).",
    "src": [
     "https://akiba.or.jp/wp_en/pedestrianzone"
-   ]
+   ],
+   "official_url": "https://akiba.or.jp/"
   },
   "kandamyojin": {
    "tip_ja": "参拝は24時間・無料、授与所は9:00〜18:00。高さ6.6m・約30tの石造りのだいこく像。日曜・祝日の10時以降は混みます。",
@@ -27,7 +28,8 @@
    "src": [
     "https://www.gotokyo.org/jp/spot/17/index.html",
     "https://www.timesclub.jp/sp/tanomachi_ex/tokyo/kanda/001.html"
-   ]
+   ],
+   "official_url": "https://www.kandamyoujin.or.jp/"
   },
   "maach": {
    "tip_ja": "1943年に休止した旧万世橋駅のホームがガラス張りの展望デッキに。中央線の電車が目の前を通ります。デッキは11:00〜22:30（日祝20:30まで）。",
@@ -1090,5 +1092,230 @@
     "https://akiba.or.jp/wp_en/pedestrianzone"
    ]
   }
- ]
+ ],
+ "hook_ja": "中央通りの両側に家電・アニメ・ゲーム・フィギュアの店が並ぶ電気街で、日曜の午後は中央通りが歩行者天国になります。東京駅へはJR山手線で4分、羽田空港へは東京モノレール経由で約31〜33分。江戸の総鎮守の神田明神と、須田町の老舗のそば・あんこう・鳥すきの店が歩いて行ける範囲にあります。",
+ "hook_en": "An electronics, anime, game and figure district along both sides of Chuo-dori, which becomes a pedestrian zone on Sunday afternoons. Tokyo Station is 4 min away on the Yamanote Line, and Haneda about 31–33 min via the Tokyo Monorail. Kanda Myojin, guardian shrine of old Edo, and the long-established soba, monkfish and chicken-sukiyaki houses of Sudacho are within walking distance.",
+ "who_ja": "アニメ・ゲーム・フィギュアの店を何日もかけて回りたい人。山手線・総武線・日比谷線・つくばエクスプレスを使い分けたい人",
+ "who_en": "Those spending days in anime, game and figure shops, and wanting a choice of the Yamanote, Sobu, Hibiya and Tsukuba Express lines",
+ "only_here": [
+  {
+   "text_ja": "日曜13時から、歩行者天国になった中央通りを歩く（悪天候は中止）",
+   "text_en": "Walk Chuo-dori as a pedestrian zone from 13:00 on Sundays (cancelled in bad weather)",
+   "src": [
+    "https://akiba.or.jp/",
+    "https://akiba.or.jp/wp_en/pedestrianzone"
+   ]
+  },
+  {
+   "text_ja": "秋葉原を含む108の町会の氏神の神田明神に参る（参拝は24時間・無料）",
+   "text_en": "Visit Kanda Myojin, guardian shrine of 108 neighbourhoods including Akihabara (open 24 hours, free)",
+   "src": [
+    "https://www.kandamyoujin.or.jp/profile/",
+    "https://www.gotokyo.org/jp/spot/17/index.html"
+   ]
+  },
+  {
+   "text_ja": "1943年に休止した旧万世橋駅のホームの展望デッキで、中央線の電車を目の前に見る",
+   "text_en": "Watch Chuo Line trains pass right beside the deck built on the platform of the old Manseibashi Station, closed in 1943",
+   "src": [
+    "https://www.walkerplus.com/spot/ar0313s72414/map.html"
+   ]
+  },
+  {
+   "text_ja": "須田町の老舗のそば（神田まつや・かんだやぶそば）、あんこう鍋（いせ源）、鳥すき（ぼたん）",
+   "text_en": "Old Sudacho houses: soba at Kanda Matsuya and Kanda Yabu Soba, monkfish hotpot at Isegen, chicken sukiyaki at Botan",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/359",
+    "https://visit-chiyoda.tokyo/app/spot/detail/120",
+    "https://visit-chiyoda.tokyo/app/spot/detail/363"
+   ]
+  }
+ ],
+ "glance": [
+  {
+   "label_ja": "東京駅から（山手線）",
+   "label_en": "From Tokyo Station (Yamanote Line)",
+   "value_ja": "4分・160円",
+   "value_en": "4 min · ¥160",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2590/st-1483"
+   ]
+  },
+  {
+   "label_ja": "羽田空港から（モノレール経由）",
+   "label_en": "From Haneda (via monorail)",
+   "value_ja": "約31〜33分・720円",
+   "value_en": "about 31–33 min · ¥720",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-9452/st-1483"
+   ]
+  },
+  {
+   "label_ja": "成田空港から（スカイライナー経由）",
+   "label_en": "From Narita (via Skyliner)",
+   "value_ja": "約53分・2,780円",
+   "value_en": "about 53 min · ¥2,780",
+   "src": [
+    "https://ekitan.com/transit/fare/sf-2692/st-1483"
+   ]
+  },
+  {
+   "label_ja": "神田明神の氏子の町会",
+   "label_en": "Neighbourhoods served by Kanda Myojin",
+   "value_ja": "108",
+   "value_en": "108",
+   "src": [
+    "https://www.kandamyoujin.or.jp/profile/"
+   ]
+  }
+ ],
+ "stay_zones": [
+  {
+   "id": "denkigai",
+   "name_ja": "電気街口の側（西）",
+   "name_en": "Electric Town exit side (west)",
+   "text_ja": "電気街の中心に近い側。JR秋葉原駅の電気街口から徒歩3分ほど、銀座線の末広町駅から徒歩2分ほどのホテルがあります。",
+   "text_en": "Closest to the heart of Electric Town, with hotels about 3 min from JR Akihabara's Electric Town exit and 2 min from Suehirocho on the Ginza Line.",
+   "exit_ja": "JR秋葉原駅電気街口・銀座線末広町駅",
+   "exit_en": "JR Akihabara Electric Town exit / Suehirocho (Ginza Line)",
+   "walk_ja": "電気街口から徒歩約3分、末広町駅から約2分",
+   "walk_en": "about 3 min from the Electric Town exit; about 2 min from Suehirocho",
+   "fits_ja": "店を何日も回りたい人、銀座線で上野・浅草・銀座へ出る人",
+   "fits_en": "Days of shopping, and the Ginza Line to Ueno, Asakusa or Ginza",
+   "avoid_ja": "日比谷線・つくばエクスプレスを毎日使う場合（駅の反対の東側）",
+   "avoid_en": "Daily Hibiya Line or Tsukuba Express use: those stations are on the east side",
+   "src": [
+    "https://aumo.jp/articles/22043",
+    "https://www.jalan.net/yad396168/kankou/"
+   ]
+  },
+  {
+   "id": "showa",
+   "name_ja": "昭和通り口の側（東）",
+   "name_en": "Showa-dori exit side (east)",
+   "text_ja": "電気街の反対側。JR昭和通り口から徒歩2〜5分、日比谷線の出口から徒歩1〜2分ほどのホテルがあり、都営新宿線の岩本町駅も使えます。",
+   "text_en": "The opposite side from Electric Town, with hotels 2–5 min from JR's Showa-dori exit and 1–2 min from Hibiya Line exits; Iwamotocho on the Toei Shinjuku Line is also close.",
+   "exit_ja": "JR秋葉原駅昭和通り口・日比谷線4番出口など",
+   "exit_en": "JR Akihabara Showa-dori exit / Hibiya Line exit 4 and others",
+   "walk_ja": "昭和通り口から徒歩約2〜5分",
+   "walk_en": "about 2–5 min from the Showa-dori exit",
+   "fits_ja": "日比谷線で銀座・六本木へ、つくばエクスプレスで浅草へ出る人",
+   "fits_en": "The Hibiya Line to Ginza or Roppongi, and the Tsukuba Express to Asakusa",
+   "avoid_ja": "夜の電気街を宿のすぐ前で楽しみたい場合",
+   "avoid_en": "Wanting Electric Town's nightlife right outside the door",
+   "src": [
+    "https://aumo.jp/articles/22043",
+    "https://www.jalan.net/yad378422/kankou/",
+    "https://visit-chiyoda.tokyo/app/spot/detail/414"
+   ]
+  }
+ ],
+ "price_notes": [
+  {
+   "id": "adr",
+   "kind": "room",
+   "label_ja": "ホテルの客室単価（全国の上場ホテルの平均）",
+   "label_en": "Average room rate at listed hotel chains (nationwide)",
+   "value_ja": "1万7,818円（ビジネスホテル9ブランドは1万4,463円）",
+   "value_en": "¥17,818 (¥14,463 at nine business-hotel brands)",
+   "basis_ja": "東京商工リサーチが集計した上場ホテル12社13ブランドの2025年度（2025年4月〜2026年3月）の客室単価。1室1泊あたりで、都内だけの数字ではありません。実際の値段は日付で大きく変わるので、泊まる日で確かめます。",
+   "basis_en": "Tokyo Shoko Research's figure for 13 brands of 12 listed hotel companies, fiscal 2025 (Apr 2025–Mar 2026), per room per night, nationwide rather than Tokyo-only. Real prices swing by date, so check for your dates.",
+   "as_of": "2025年度",
+   "src": [
+    "https://www.travelvoice.jp/20260618-159994",
+    "https://honichi.com/news/2026/06/25/hotel-room-unit-price2026/"
+   ]
+  }
+ ],
+ "passes": [
+  {
+   "id": "tst",
+   "name_ja": "Tokyo Subway Ticket（東京メトロ・都営地下鉄の乗り放題）",
+   "name_en": "Tokyo Subway Ticket (Tokyo Metro + Toei Subway unlimited rides)",
+   "text_ja": "24時間1,000円・48時間1,500円・72時間2,000円（大人）。東京・神奈川・埼玉・千葉・茨城・栃木・群馬・山梨に住む人は買えません。2026年3月25日からQRコードの券も売り、買ってから90日以内の好きな日に使い始められます。JR線は使えません。",
+   "text_en": "24 h ¥1,000, 48 h ¥1,500, 72 h ¥2,000 (adult). Not sold to residents of Tokyo, Kanagawa, Saitama, Chiba, Ibaraki, Tochigi, Gunma or Yamanashi. Since 25 March 2026 it is also sold as a QR ticket that can be started on any day within 90 days of purchase. JR lines are not included.",
+   "yen": 1000,
+   "src": [
+    "https://www.tokyometro.jp/en/ticket/value/travel/",
+    "https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html"
+   ]
+  },
+  {
+   "id": "tokunai",
+   "name_ja": "都区内パス（JRの東京23区内の駅が1日乗り放題）",
+   "name_en": "Tokunai Pass (JR East, unlimited rides within Tokyo's 23 wards for a day)",
+   "text_ja": "2026年3月14日の運賃改定で760円から870円になりました。山手線・中央線（23区内）などJRだけで、地下鉄は使えません。",
+   "text_en": "Raised from ¥760 to ¥870 with JR East's fare revision on 14 March 2026. JR lines only (Yamanote, Chuo within the 23 wards and so on); subways are not included.",
+   "yen": 870,
+   "src": [
+    "https://travel.watch.impress.co.jp/docs/news/2081508.html",
+    "https://tabiris.com/archives/tokyo-freeticket2026/"
+   ]
+  }
+ ],
+ "practical": [
+  {
+   "id": "late",
+   "kind": "late",
+   "text_ja": "最終電車は路線ごとに0時台で、時刻表で確かめます。ヨドバシAkibaの8階レストランは23時まで。タクシーは22時〜翌5時が2割増（東京23区の運賃）。",
+   "text_en": "Last trains leave around midnight depending on the line; check the timetable. Yodobashi Akiba's 8th-floor restaurants stay open to 23:00. Taxis in the 23 wards add 20% from 22:00 to 5:00.",
+   "src": [
+    "https://www.yodobashi-akiba.com/information/",
+    "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+   ]
+  },
+  {
+   "id": "luggage",
+   "kind": "luggage",
+   "text_ja": "改札内1階のロッカー約170個のうち大型は約15個で、日中は空きが少なめ。改札内2階（総武線ホームの方）には約430個あり、より大きいサイズもあります。",
+   "text_en": "Of about 170 lockers inside the gates on the 1st floor, only about 15 are large and they fill by day; the 2nd floor (towards the Sobu Line platforms) has about 430, including larger sizes.",
+   "src": [
+    "https://en.akihabara-bc.jp/akihabara-coinlocker/"
+   ]
+  },
+  {
+   "id": "closed",
+   "kind": "closed",
+   "text_ja": "須田町の老舗は休みが店ごとに違います：まつや・ぼたんは日曜、いせ源は日・月曜、やぶそばは水曜。丸五は月・火曜休み。",
+   "text_en": "Sudacho's old houses close on different days: Matsuya and Botan on Sundays, Isegen on Sundays and Mondays, Yabu Soba on Wednesdays. Marugo closes Mondays and Tuesdays.",
+   "src": [
+    "https://visit-chiyoda.tokyo/app/spot/detail/359",
+    "https://visit-chiyoda.tokyo/app/spot/detail/382",
+    "https://tabelog.com/tokyo/A1310/A131001/13000379/"
+   ]
+  },
+  {
+   "id": "crowds",
+   "kind": "crowds",
+   "text_ja": "神田明神は日曜・祝日の10時以降に混みます。神田祭は2年に1度行われます。",
+   "text_en": "Kanda Myojin gets busy after 10:00 on Sundays and holidays. The Kanda Matsuri is held every two years.",
+   "src": [
+    "https://www.gotokyo.org/jp/spot/17/index.html",
+    "https://www.kandamyoujin.or.jp/profile/"
+   ]
+  }
+ ],
+ "media": {
+  "youtube": [
+   {
+    "id": "xPF8hL3R1V8",
+    "title": "【4K】秋葉原 電気街を散歩 (Feb. 2025)",
+    "channel": "",
+    "published": "",
+    "why_ja": "昼の電気街の店の並びと人通りが分かります。",
+    "why_en": "Shows the shopfronts and foot traffic of Electric Town by day.",
+    "checked": "2026-12-30"
+   },
+   {
+    "id": "f5gl13SKDFM",
+    "title": "4K60【神田祭 神輿天国！】秋葉原 祝祭に包まれる 2025 東京 Japan",
+    "channel": "",
+    "published": "",
+    "why_ja": "神田祭の日の秋葉原の神輿と歩行者天国の様子が分かります。",
+    "why_en": "Kanda Matsuri portable shrines in Akihabara's pedestrian zone.",
+    "checked": "2026-12-30"
+   }
+  ],
+  "articles": []
+ }
 }
