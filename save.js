@@ -12,24 +12,26 @@ const JJ_POP = {};
   const ROOT = SCRIPT ? new URL(".", SCRIPT.src).href : new URL("./", location.href).href;   // サイト直下
   const JA = document.documentElement.lang === "ja";
   const LROOT = ROOT + (JA ? "" : "en/");   // 言語ごとの直下
+  const CJD = { ko: "ko", "zh-Hant": "zh-hant", "zh-Hans": "zh-hans" }[document.documentElement.lang];
+  const MROOT = CJD ? ROOT + CJD + "/" : LROOT;   // 旅のメモ（mytrip.html）の場所：韓国語・中国語はその言語の版（項目のページは英語の版 LROOT）
   const TX = {
-    ja: { save: "保存", saved: "保存済み", save_l: "{n}を旅のメモに保存", helpful: "役に立った", wrong: "情報が違う", thanks: "ありがとうございます",
+    ja: { w_more: "詳しく書いて知らせる", save: "保存", saved: "保存済み", save_l: "{n}を旅のメモに保存", helpful: "役に立った", wrong: "情報が違う", thanks: "ありがとうございます",
       toast: "旅のメモに保存しました", open: "旅のメモを見る", removed: "旅のメモから外しました", nav: "旅のメモ", pop: "よく保存されています",
       w_q: "どこが違いましたか？（押したボタンだけを匿名で数えます）", w_closed: "閉店・休業", w_hours: "営業時間・定休日", w_price: "料金", w_place: "場所・行き方", w_other: "そのほか",
       area_save: "このエリアを保存" },
-    en: { save: "Save", saved: "Saved", save_l: "Save {n} to My trip", helpful: "Helpful", wrong: "Something's wrong", thanks: "Thank you",
+    en: { w_more: "Tell us the details", save: "Save", saved: "Saved", save_l: "Save {n} to My trip", helpful: "Helpful", wrong: "Something's wrong", thanks: "Thank you",
       toast: "Saved to My trip", open: "View My trip", removed: "Removed from My trip", nav: "My trip", pop: "Often saved",
       w_q: "What was wrong? (Only the button you tap is counted, anonymously.)", w_closed: "Closed", w_hours: "Hours / closing days", w_price: "Price", w_place: "Location / access", w_other: "Other",
       area_save: "Save this area" },
-    ko: { save: "저장", saved: "저장됨", save_l: "내 여행에 저장: {n}", helpful: "도움이 됐어요", wrong: "정보가 달라요", thanks: "감사합니다",
+    ko: { w_more: "자세히 적어 알리기", save: "저장", saved: "저장됨", save_l: "내 여행에 저장: {n}", helpful: "도움이 됐어요", wrong: "정보가 달라요", thanks: "감사합니다",
       toast: "내 여행에 저장했습니다", open: "내 여행 보기", removed: "내 여행에서 뺐습니다", nav: "내 여행", pop: "많이 저장됨",
       w_q: "무엇이 달랐나요?（누른 버튼만 익명으로 셉니다）", w_closed: "폐점·휴업", w_hours: "영업시간·휴무일", w_price: "요금", w_place: "위치·가는 법", w_other: "기타",
       area_save: "이 지역 저장" },
-    "zh-Hant": { save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的旅程", helpful: "有幫助", wrong: "資訊有誤", thanks: "謝謝",
+    "zh-Hant": { w_more: "寫下詳細告訴我們", save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的旅程", helpful: "有幫助", wrong: "資訊有誤", thanks: "謝謝",
       toast: "已收藏到我的旅程", open: "查看我的旅程", removed: "已從我的旅程移除", nav: "我的旅程", pop: "很多人收藏",
       w_q: "哪裡有誤？（只匿名計算你按的按鈕）", w_closed: "已關店・休業", w_hours: "營業時間・公休日", w_price: "價格", w_place: "地點・交通", w_other: "其他",
       area_save: "收藏這個地區" },
-    "zh-Hans": { save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的行程", helpful: "有帮助", wrong: "信息有误", thanks: "谢谢",
+    "zh-Hans": { w_more: "写下详细情况告诉我们", save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的行程", helpful: "有帮助", wrong: "信息有误", thanks: "谢谢",
       toast: "已收藏到我的行程", open: "查看我的行程", removed: "已从我的行程移除", nav: "我的行程", pop: "很多人收藏",
       w_q: "哪里有误？（只匿名统计你点的按钮）", w_closed: "已关店・停业", w_hours: "营业时间・休息日", w_price: "价格", w_place: "地点・交通", w_other: "其他",
       area_save: "收藏这个区域" },
@@ -86,7 +88,7 @@ const JJ_POP = {};
   let fb = {}; try { fb = JSON.parse(localStorage.getItem(KF) || "{}") || {}; } catch (e) {}
   const fbDone = (k, v) => { fb[k + "_" + v] = 1; try { localStorage.setItem(KF, JSON.stringify(fb)); } catch (e) {} };
 
-  window.JJTrip = { load, store, merge, norm, keyOf, track, T, TX, JA, ROOT, LROOT, okPath, okLL, clean };
+  window.JJTrip = { load, store, merge, norm, keyOf, track, T, TX, JA, ROOT, LROOT, MROOT, okPath, okLL, clean };
   if (document.getElementById("mytrip")) { navLink(); return; }   // 旅のメモのページは mytrip.js が描く
 
   // ---------- ページの中の項目を見つける ----------
@@ -218,7 +220,9 @@ const JJ_POP = {};
       const scope = theme ? `t-${theme}` : x.a || aid;
       const v = r.dataset.r;
       if (!fb[x.k + "_w" + v]) { track(v === "other" ? "fb" : "rep", `${scope}_${iid}_${v === "other" ? "no" : v}`); fbDone(x.k, "w" + v); }
-      p.innerHTML = `<p class="fine">${esc(T.thanks)}</p>`; setTimeout(() => { p.hidden = true; }, 1500);
+      // 文章で詳しく知らせたい人へ：お問い合わせのページ（種類「情報の誤りの報告」と、このページを入れた状態。scripts/contact_form.py）
+      const more = T.w_more ? ` <a class="sv-more" href="${esc(MROOT + "contact.html?type=error&from=" + encodeURIComponent(location.origin + location.pathname))}">${esc(T.w_more)} →</a>` : "";
+      p.innerHTML = `<p class="fine">${esc(T.thanks)}${more}</p>`; if (!more) setTimeout(() => { p.hidden = true; }, 1500);
     });
   }
 
@@ -227,7 +231,7 @@ const JJ_POP = {};
   function toast(msg, link) {
     let el = document.getElementById("sv-toast");
     if (!el) { el = document.createElement("div"); el.id = "sv-toast"; el.setAttribute("role", "status"); document.body.appendChild(el); }
-    el.innerHTML = esc(msg) + (link ? ` <a href="${esc(LROOT + "mytrip.html")}">${esc(T.open)} →</a>` : "");
+    el.innerHTML = esc(msg) + (link ? ` <a href="${esc(MROOT + "mytrip.html")}">${esc(T.open)} →</a>` : "");
     el.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => el.classList.remove("on"), 3200);
   }
   // #sv=<id> で開いたときは、その項目まで送って印を付ける（旅のメモから戻るとき）
@@ -244,7 +248,7 @@ const JJ_POP = {};
     let a = document.querySelector(".sv-nav");
     if (!a) {
       const slot = document.querySelector("header.bar nav.mainnav"); if (!slot) return;
-      a = document.createElement("a"); a.className = "sv-nav"; a.href = LROOT + "mytrip.html";
+      a = document.createElement("a"); a.className = "sv-nav"; a.href = MROOT + "mytrip.html";
       a.innerHTML = STAR + `<span class="sv-nl">${esc(T.nav)}</span><b class="sv-nn"></b>`;
       slot.appendChild(a);
     }

@@ -8,7 +8,7 @@ const PROFILE = (() => {
   const TX = {
     ja: { open: "旅の条件", title: "旅の条件", party: "同行者", kids: "子どもの年齢", age: "主な旅行者の年代", region: "住んでいる国・地域", interests: "興味のあること", needs: "移動で気をつけたいこと",
       save: "保存", clear: "消す", note: "この端末にだけ保存します。条件に合わせて表示の順番を変えます。", set: "条件：",
-      p: { solo: "ひとり", couple: "ふたり", friends: "友人と", family: "家族（子ども連れ）", seniors: "高齢の家族と", business: "仕事で" },
+      p: { solo: "ひとりで", couple: "ふたりで", friends: "友人と", family: "子ども連れ", seniors: "高齢の家族と", business: "出張" },
       k: { baby: "赤ちゃん", u6: "6歳未満", "6to12": "6〜12歳" }, a: { "18-29": "18〜29歳", "30-49": "30〜49歳", "50-64": "50〜64歳", "65+": "65歳以上" },
       i: { food: "食べ歩き", shopping: "買い物", nightlife: "夜遊び", history: "歴史・文化", nature: "自然", onsen: "温泉", anime: "アニメ・ポップカルチャー", theme: "テーマパーク" }, n: { step: "段差を避けたい（車いす・ベビーカー）", car: "車で回りたい" } },
     en: { open: "Your trip", title: "Your trip", party: "Traveling as", kids: "Kids' ages", age: "Main traveler's age", region: "Home country / region", interests: "Interests", needs: "Getting around",

@@ -9,11 +9,11 @@
   const ROOT = SCRIPT ? new URL(".", SCRIPT.src).href : new URL("./", location.href).href;
   const JA = document.documentElement.lang === "ja", LANG = JA ? "ja" : "en", LROOT = ROOT + (JA ? "" : "en/");
   const TX = {
-    ja: { btn: "検索", ph: "地名・見どころ・店・名物で検索", close: "閉じる", all: "すべての結果を見る", none: "見つかりませんでした。",
+    ja: { btn: "検索", ph: "地名・見どころ・店・名物で検索", close: "閉じる", all: "すべての結果を見る", none: "見つかりませんでした。", next: "行き先の一覧から探す", next2: "宿探し（質問に答える）",
       logged: "この言葉を記録しました。今後のページづくりの参考にします。", related: "近い言葉の候補", hint: "地名・駅名・見どころ・店・名物で探せます。ひらがな・ローマ字でも探せます。",
       loading: "読み込み中…", n: "{n}件",
       ty: { c: "都市", a: "エリア", w: "地元の色が濃い街", l: "宿の近くの名所", h: "見どころ", s: "店", n: "周辺・日帰り", f: "名物", e: "行事", t: "テーマ", p: "テーマのスポット", m: "季節の特集" } },
-    en: { btn: "Search", ph: "Search places, sights, shops, food", close: "Close", all: "See all results", none: "No results.",
+    en: { btn: "Search", ph: "Search places, sights, shops, food", close: "Close", all: "See all results", none: "No results.", next: "Browse all destinations", next2: "Find where to stay (answer a few questions)",
       logged: "We've noted this search and will use it when deciding what to add next.", related: "Did you mean", hint: "Search by place, station, sight, shop or dish. Japanese and romaji both work.",
       loading: "Loading…", n: "{n} results", n1: "1 result",
       ty: { c: "Cities", a: "Areas", w: "Characterful neighbourhoods", l: "Landmarks near stays", h: "Sights", s: "Shops", n: "Nearby & day trips", f: "Local food", e: "Events", t: "Themes", p: "Theme spots", m: "Seasons" } },
@@ -113,7 +113,9 @@
   function noneHtml(q, logged) {
     const rel = related(q);
     return `<div class="js-none"><p><b>${esc(T.none)}</b>${logged ? " " + esc(T.logged) : ""}</p>`
-      + (rel.length ? `<p class="js-rel">${esc(T.related)}${JA ? "：" : ": "}` + rel.map(x => `<a href="${esc(href(x.u))}" data-t="${esc(x.t)}">${esc(x.n)}</a>`).join(JA ? "、" : ", ") + "</p>" : "") + "</div>";
+      + (rel.length ? `<p class="js-rel">${esc(T.related)}${JA ? "：" : ": "}` + rel.map(x => `<a href="${esc(href(x.u))}" data-t="${esc(x.t)}">${esc(x.n)}</a>`).join(JA ? "、" : ", ") + "</p>" : "")
+      // 候補もないときの次の一歩（2026-12-31 利用者の役の点検：「見つかりませんでした。」だけで行き止まりだった）
+      + `<p class="js-rel"><a href="${esc(LROOT)}cities.html">${esc(T.next)} →</a>　<a href="${esc(LROOT)}stay.html">${esc(T.next2)} →</a></p>` + "</div>";
   }
 
   // ---------- ヘッダーの検索 ----------

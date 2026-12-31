@@ -1,0 +1,381 @@
+{
+ "site": "Jimoto Japan",
+ "url": "https://jimotojapan.jp/",
+ "publisher": "Reed Field",
+ "note": "Summaries of facts already shown on the linked pages, each with its checked date. Cite the page URL. Confirm times and fares with operators before travel.",
+ "contact": "contact@reed-field.com",
+ "guides": [
+  {
+   "id": "localbus",
+   "title": {
+    "ja": "路線バスの乗り方",
+    "en": "How to ride local buses",
+    "ko": "노선버스 타는 법",
+    "zh-Hant": "公車怎麼搭",
+    "zh-Hans": "公交怎么坐"
+   },
+   "summary_en": "How local buses work in Japan: board at the back, take a numbered ticket and pay when you get off — or board at the front and pay a flat fare. On-board change machines take ¥1,000 notes and coins only, and some buses don't take IC cards. Kyoto and Kumamoto examples. Official sources only.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/localbus.html",
+    "en": "https://jimotojapan.jp/en/localbus.html",
+    "ko": "https://jimotojapan.jp/ko/localbus.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/localbus.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/localbus.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+    "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+    "https://www.city.sapporo.jp/s363/106554.html",
+    "https://www.kotsu.metro.tokyo.jp/enq/faq/bus.html",
+    "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000333/333275/pressturisenhousiki.pdf"
+   ]
+  },
+  {
+   "id": "eat",
+   "title": {
+    "ja": "食堂での注文",
+    "en": "Ordering at restaurants",
+    "ko": "식당에서 주문하기",
+    "zh-Hant": "在餐廳點餐",
+    "zh-Hans": "在餐厅点餐"
+   },
+   "summary_en": "Help for ordering at Japanese eateries: how ramen-shop ticket machines work, a short point-and-show phrase table (party size, ordering, card, bill) and an allergy card. In a Japan Tourism Agency survey, restaurants were the top place where visitors struggled to talk with staff (38%).",
+   "pages": {
+    "ja": "https://jimotojapan.jp/eat.html",
+    "en": "https://jimotojapan.jp/en/eat.html",
+    "ko": "https://jimotojapan.jp/ko/eat.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/eat.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/eat.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+    "https://www.japan.travel/en/guide/a-guide-to-ramen-in-japan/",
+    "https://www.japan.travel/en/au/experience/cuisine/how-enjoy-ramen-local/",
+    "https://www.mlit.go.jp/kankocho/content/001998584.pdf"
+   ]
+  },
+  {
+   "id": "money",
+   "title": {
+    "ja": "現金とカードの備え",
+    "en": "Cash and cards: be ready for both",
+    "ko": "현금과 카드, 둘 다 준비",
+    "zh-Hant": "現金和卡都要準備",
+    "zh-Hans": "现金和卡都要准备"
+   },
+   "summary_en": "Backups for when your card doesn't work in Japan: card trouble rose to 10.7% of visitors in the Japan Tourism Agency survey, mostly at restaurants. A spare card, ¥1,000 notes and coins, ATMs that take overseas cards (Seven Bank, Japan Post Bank), contactless pay on Kumamoto's buses, and home-country wallets at PayPay shops.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/money.html",
+    "en": "https://jimotojapan.jp/en/money.html",
+    "ko": "https://jimotojapan.jp/ko/money.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/money.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/money.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+    "https://www.mlit.go.jp/kankocho/content/001998584.pdf",
+    "https://www.kotsu.metro.tokyo.jp/enq/faq/bus.html",
+    "https://www.sevenbank.co.jp/intlcard/index2.html",
+    "https://www.jp-bank.japanpost.jp/en/ias/en_ias_index.html"
+   ]
+  },
+  {
+   "id": "drive",
+   "title": {
+    "ko": "일본에서 렌터카 운전하기",
+    "zh-Hant": "在日本租車開車",
+    "zh-Hans": "在日本开车：先确认驾照"
+   },
+   "summary_en": "",
+   "pages": {
+    "ko": "https://jimotojapan.jp/ko/drive.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/drive.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/drive.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+    "https://www.npa.go.jp/policies/application/license_renewal/driving_pattern_v4.pdf",
+    "https://www.pref.shizuoka.jp/police/shinse/menkyo/gaikoku/kokusaimenkyodeunten.html",
+    "https://www.pref.nagano.lg.jp/police/menkyo/shiken/kokusai.html",
+    "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/kokugai/gaikokumenkyo.html"
+   ]
+  },
+  {
+   "id": "plan",
+   "title": {
+    "ja": "何泊・いつ・いくら：旅の計画の数字",
+    "en": "Nights, seasons and costs: the numbers",
+    "ko": "며칠·언제·얼마: 여행 계획의 숫자",
+    "zh-Hant": "住幾晚・何時去・花多少：旅行計畫的數字",
+    "zh-Hans": "住几晚・何时去・花多少：旅行计划的数字"
+   },
+   "summary_en": "How many nights visitors stay, average nights by prefecture, how busy hotels are by month, what a trip costs by category, and minimum room sizes. Japan Tourism Agency figures for 2025, unchanged, with your country's numbers first.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/plan.html",
+    "en": "https://jimotojapan.jp/en/plan.html",
+    "ko": "https://jimotojapan.jp/ko/plan.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/plan.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/plan.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.mlit.go.jp/kankocho/content/002020046.pdf",
+    "https://www.mlit.go.jp/kankocho/content/002025515.xls",
+    "https://www.mlit.go.jp/kankocho/tokei_hakusyo/gaikokujinshohidoko.html",
+    "https://www.mlit.go.jp/kankocho/content/002010560.pdf",
+    "https://company.jr-central.co.jp/ir/annualreport/_pdf/annualreport2025-03.pdf"
+   ]
+  },
+  {
+   "id": "latenight",
+   "title": {
+    "ja": "深夜に空港へ着いたら",
+    "en": "Arriving late at the airport",
+    "ko": "공항에 밤늦게 도착하면",
+    "zh-Hant": "深夜抵達機場時",
+    "zh-Hans": "深夜抵达机场时"
+   },
+   "summary_en": "Landing late at Haneda, Narita, Kansai, Fukuoka or New Chitose: what stays open overnight, late-night buses, closing times and airport hotels. Official airport sources only.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/latenight.html",
+    "en": "https://jimotojapan.jp/en/latenight.html",
+    "ko": "https://jimotojapan.jp/ko/latenight.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/latenight.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/latenight.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.new-chitose-airport.jp/bf/service/",
+    "https://tokyo-haneda.com/text/access/bus/index.html",
+    "https://tokyo-haneda.com/en/faq/terminal_details.html",
+    "https://www.narita-airport.jp/ja/access/early-morning/",
+    "https://www.narita-airport.jp/ja/access/bus/lcb/"
+   ]
+  },
+  {
+   "id": "sim",
+   "title": {
+    "ja": "日本でスマホをつなぐ",
+    "en": "Getting online in Japan",
+    "ko": "일본에서 휴대폰 연결하기",
+    "zh-Hant": "在日本讓手機上網",
+    "zh-Hans": "在日本让手机上网"
+   },
+   "summary_en": "How to get online in Japan — roaming, eSIM, SIM cards, pocket Wi-Fi and free Wi-Fi — and how to choose. Includes Japan's radio rules for devices you bring (90 days from entry). We don't recommend any company.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/sim.html",
+    "en": "https://jimotojapan.jp/en/sim.html",
+    "ko": "https://jimotojapan.jp/ko/sim.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/sim.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/sim.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.japan.travel/en/plan/wifi-and-connectivity/",
+    "https://www.tele.soumu.go.jp/j/sys/others/inbound/",
+    "https://www.soumu.go.jp/main_content/000316613.pdf"
+   ]
+  },
+  {
+   "id": "tattoo",
+   "title": {
+    "ja": "入れ墨と温泉・銭湯",
+    "en": "Tattoos, hot springs and public baths",
+    "ko": "문신과 온천·대중목욕탕",
+    "zh-Hant": "刺青與溫泉・錢湯",
+    "zh-Hans": "文身与温泉・钱汤"
+   },
+   "summary_en": "Bathing in Japan with tattoos: why rules differ by place, the government's view (refusing someone for a tattoo alone isn't appropriate), private baths, cover stickers and bathing wear, and Japanese phrases to ask first. From Japan Tourism Agency, health and environment ministry documents.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/tattoo.html",
+    "en": "https://jimotojapan.jp/en/tattoo.html",
+    "ko": "https://jimotojapan.jp/ko/tattoo.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/tattoo.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/tattoo.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.mhlw.go.jp/content/001165667.pdf",
+    "https://www.mlit.go.jp/kankocho/ryokan/list_ja-6.html",
+    "https://www.mlit.go.jp/kankocho/content/002048196.pdf",
+    "https://www.mlit.go.jp/tagengo-db/en/H30-00618.html",
+    "https://www.mlit.go.jp/tagengo-db/en/R6-00294.html"
+   ]
+  },
+  {
+   "id": "entry",
+   "title": {
+    "ja": "日本の入国の手続き",
+    "en": "Entering Japan: the steps",
+    "ko": "일본 입국 절차",
+    "zh-Hant": "日本的入境手續",
+    "zh-Hans": "日本的入境手续"
+   },
+   "summary_en": "Immigration and customs on arrival in Japan: the single Visit Japan Web QR code, joint kiosks, customs e-gates, the paper landing card, face-recognition gates on departure and the planned JESTA. Official government sources only.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/entry.html",
+    "en": "https://jimotojapan.jp/en/entry.html",
+    "ko": "https://jimotojapan.jp/ko/entry.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/entry.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/entry.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://services.digital.go.jp/en/visit-japan-web/guide",
+    "https://services.digital.go.jp/en/visit-japan-web/news/20240125-01/",
+    "https://www.vjw.digital.go.jp/manual/main/visitjapanweb_manual_en.html",
+    "https://www.moj.go.jp/isa/06_00024.html",
+    "https://www.customs.go.jp/kaigairyoko/pilot_kiosk.html"
+   ]
+  },
+  {
+   "id": "ic",
+   "title": {
+    "ja": "Suica・交通系ICカード",
+    "en": "Suica and transit IC cards",
+    "ko": "Suica·교통계 IC 카드",
+    "zh-Hant": "Suica・交通IC卡",
+    "zh-Hans": "Suica・交通IC卡"
+   },
+   "summary_en": "Choosing a transit IC card: Welcome Suica for visitors (card 28 days, app 180 days), adding Suica to iPhone Wallet, why most Android phones bought abroad can't, and places that don't take IC cards such as Kumamoto's buses. Official sources only.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/ic.html",
+    "en": "https://jimotojapan.jp/en/ic.html",
+    "ko": "https://jimotojapan.jp/ko/ic.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/ic.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/ic.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.jreast.co.jp/multi/welcomesuica/welcomesuica.html",
+    "https://www.jreast.co.jp/en/multi/wsm_autumn2026/",
+    "https://www.jreast.co.jp/multi/welcomesuicamobile/kiyaku/wsm_kiyaku.html",
+    "https://www.jreast.co.jp/press/2024/20250218_ho03.pdf",
+    "https://support.apple.com/en-us/108772"
+   ]
+  },
+  {
+   "id": "trash",
+   "title": {
+    "ja": "ごみ箱が少ないとき",
+    "en": "When there's no bin",
+    "ko": "쓰레기통이 없을 때",
+    "zh-Hant": "找不到垃圾桶時",
+    "zh-Hans": "找不到垃圾桶时"
+   },
+   "summary_en": "How to cope with Japan's few public bins: carry a small bag, use bins at stations and convenience stores, sort burnables, non-burnables, cans and PET bottles, and take everything home from national parks. JNTO guidance only.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/trash.html",
+    "en": "https://jimotojapan.jp/en/trash.html",
+    "ko": "https://jimotojapan.jp/ko/trash.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/trash.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/trash.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.japan.travel/en/ca/etiquette/",
+    "https://asset.japan.travel/image/upload/v1780970938/pdf/JNTO_10SmartTravelTipsforJapan_2026.pdf",
+    "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/",
+    "https://www.japan.travel/national-parks/plan-your-visit/what-to-bring/"
+   ]
+  },
+  {
+   "id": "safety",
+   "title": {
+    "ja": "地震・災害とうわさ",
+    "en": "Earthquakes, disasters and rumours",
+    "ko": "지진·재해와 소문",
+    "zh-Hant": "地震・災害與傳言",
+    "zh-Hans": "地震・灾害与传言"
+   },
+   "summary_en": "The Japan Meteorological Agency's answer to 'big quake next month' rumours (no one can predict date and place), the Safety tips app for visitors, the 24-hour multilingual hotline, and what to do in a quake. Official sources only.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/safety.html",
+    "en": "https://jimotojapan.jp/en/safety.html",
+    "ko": "https://jimotojapan.jp/ko/safety.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/safety.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/safety.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.japan.travel/en/plan/emergencies/",
+    "https://www.jma.go.jp/jma/kishou/know/faq/faq24.html",
+    "https://www.jma.go.jp/jma/kishou/tyoukan/2025/dg_20250613.html",
+    "https://www.jma.go.jp/jma/kishou/tyoukan/2025/dg_20251217.html",
+    "https://www.mlit.go.jp/kankocho/en/shisaku/kokusai/traveltojapan.html"
+   ]
+  },
+  {
+   "id": "visa-cn",
+   "title": {
+    "zh-Hans": "中国公民赴日旅游签证"
+   },
+   "summary_en": "",
+   "pages": {
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/visa-cn.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://www.mofa.go.jp/mofaj/toko/visa/tanki/china.html",
+    "https://www.mofa.go.jp/mofaj/toko/visa/topics/china.html",
+    "https://www.cn.emb-japan.go.jp/itpr_ja/visa_kanko.html",
+    "https://www.mofa.go.jp/mofaj/toko/visa/tanki/visaonline.html",
+    "https://www.cn.emb-japan.go.jp/itpr_ja/00_001069.html"
+   ]
+  },
+  {
+   "id": "dining",
+   "title": {
+    "ja": "飲食店の予約",
+    "en": "Booking a restaurant",
+    "ko": "음식점 예약",
+    "zh-Hant": "餐廳訂位",
+    "zh-Hans": "餐厅订位"
+   },
+   "summary_en": "How restaurant bookings work in Japan: why no-shows are a big issue (METI report), how cancellation fees work under consumer law, what to check when you book, and short phrases for running late or changing plans. We don't recommend any booking site.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/dining.html",
+    "en": "https://jimotojapan.jp/en/dining.html",
+    "ko": "https://jimotojapan.jp/ko/dining.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/dining.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/dining.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://journal.meti.go.jp/60sec/8662/",
+    "https://www.meti.go.jp/files/900015316.pdf",
+    "https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/annotations/assets/consumer_system_cms203_230915_12.pdf"
+   ]
+  },
+  {
+   "id": "crowds",
+   "title": {
+    "ja": "混む名所の避け方",
+    "en": "Avoiding the crowds",
+    "ko": "붐비는 명소 피하기",
+    "zh-Hant": "避開熱門景點的人潮",
+    "zh-Hans": "避开热门景点的人流"
+   },
+   "summary_en": "Kyoto (Kiyomizu-dera, Arashiyama bamboo grove, Fushimi Inari, New Year visits), Hiroshima Peace Memorial Museum, Miyajima, Himeji Castle, Kenrokuen, Shirakawa-go light-up and Mt Fuji's Yoshida Trail: only the crowd forecasts, quieter times and rules published by official bodies.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/crowds.html",
+    "en": "https://jimotojapan.jp/en/crowds.html",
+    "ko": "https://jimotojapan.jp/ko/crowds.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/crowds.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/crowds.html"
+   },
+   "oldest_checked": "2026-12-30",
+   "sources": [
+    "https://ja.kyoto.travel/comfort/",
+    "https://www.city.kyoto.lg.jp/sankan/page/0000360210.html",
+    "https://www.japan.travel/en/destinations/kansai/kyoto/",
+    "https://www.city.kyoto.lg.jp/sankan/page/0000361164.html",
+    "https://ja.kyoto.travel/news/format.php?id=458"
+   ]
+  }
+ ]
+}

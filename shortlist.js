@@ -148,7 +148,7 @@
     return h + "</svg>";
   }
   // ---------- 地図の代わり（タイルを読めないとき・スマホの一覧の上の小さな地図）：全エリアを点と名前で。名前は枠からはみ出さず、重ならないように置く ----------
-  function allSvg(W, H) {
+  function allSvg(W, H, mini) {
     const all = Object.values(D); if (all.length < 2) return "";
     const lat0 = all.reduce((t, d) => t + d.x.ll[0], 0) / all.length, k = Math.cos(lat0 * Math.PI / 180);
     const Pll = ll => [ll[1] * k, -ll[0]], P = d => Pll(d.x.ll);
@@ -191,6 +191,7 @@
       boxes.push([x - 7, y - 7, x + 7, y + 7]);
     }
     pts.sort((a, b) => (on.has(b.d.i) - on.has(a.d.i)) || (top.has(b.d.i) - top.has(a.d.i)) || (b.d.x.term ? 1 : 0) - (a.d.x.term ? 1 : 0));
+    const labs = [];
     for (const [qi, q] of pts.entries()) {
       const hh = fs + 4, short = q.d.n.split(/ [&/] |・|／/)[0], self = boxes[all.indexOf(q.d)];
       let put = null, nm = q.d.n, w = 0;
@@ -208,7 +209,10 @@
         }
       }
       const cls = on.has(q.d.i) ? " on" : top.has(q.d.i) ? " top" : "";
-      h += `<a href="../area/${esc(q.d.i)}.html"><circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="13" class="chit"/><circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${cls ? 7 : 5.5}" class="cpt${cls}"><title>${esc(q.d.n)}</title></circle></a>`;
+      // 押せる範囲：指で押せる直径44まで広げる。隣の点に重ならないよう、いちばん近い点との距離の半分まで（最小 r13）
+      const nn = Math.min(...pts.filter(o => o !== q).map(o => Math.hypot(o.x - q.x, o.y - q.y)), 99);
+      q.hr = clamp(nn / 2, 13, 22);
+      h += (mini ? "<g>" : `<a href="../area/${esc(q.d.i)}.html">`) + `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${q.hr.toFixed(1)}" class="chit"/><circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${cls ? 7 : 5.5}" class="cpt${cls}"><title>${esc(q.d.n)}</title></circle>` + (mini ? "</g>" : "</a>");
       if (put) {
         boxes.push([put[0], put[1], put[0] + w, put[1] + hh]);
         const tx = put[2] === "start" ? put[0] + 3 : put[2] === "end" ? put[0] + w - 3 : put[0] + w / 2;
@@ -216,14 +220,26 @@
           const lx = clamp(q.x, put[0], put[0] + w), ly = clamp(q.y, put[1], put[1] + hh);
           lines += `<line x1="${q.x.toFixed(1)}" y1="${q.y.toFixed(1)}" x2="${lx.toFixed(1)}" y2="${ly.toFixed(1)}" class="cld"/>`;
         }
-        lab += `<a href="../area/${esc(q.d.i)}.html"><rect x="${put[0].toFixed(1)}" y="${(put[1] - 5).toFixed(1)}" width="${w.toFixed(1)}" height="${hh + 10}" class="chit"/><text x="${tx.toFixed(1)}" y="${(put[1] + hh - 4).toFixed(1)}" text-anchor="${put[2]}" class="cl${cls}" style="font-size:${fs}px">${esc(nm)}</text></a>`;
+        labs.push([q, put, w, hh, tx, cls, nm]);
+      }
+    }
+    // 名前の押せる範囲：ほかの名前・点に重ならなければ、上下に広げて高さ44に（重なるなら今までどおり上下5）
+    for (const [q, put, w, hh, tx, cls, nm] of labs) {
+      const me = [put[0], put[1], put[0] + w, put[1] + hh];
+      const ex = Math.max(5, (44 - hh) / 2);
+      const pad = boxes.some(b => b !== me && !(b[0] === me[0] && b[1] === me[1]) && put[0] < b[2] && put[0] + w > b[0] && put[1] - ex < b[3] && put[1] + hh + ex > b[1])
+        || pts.some(o => o !== q && Math.hypot(clamp(o.x, put[0], put[0] + w) - o.x, clamp(o.y, put[1] - ex, put[1] + hh + ex) - o.y) < (o.hr || 13)) ? 5 : ex;
+      {
+        lab += (mini ? "<g>" : `<a href="../area/${esc(q.d.i)}.html">`) + `<rect x="${put[0].toFixed(1)}" y="${(put[1] - pad).toFixed(1)}" width="${w.toFixed(1)}" height="${(hh + 2 * pad).toFixed(1)}" class="chit"/><text x="${tx.toFixed(1)}" y="${(put[1] + hh - 4).toFixed(1)}" text-anchor="${put[2]}" class="cl${cls}" style="font-size:${fs}px">${esc(nm)}</text>` + (mini ? "</g>" : "</a>");
       }
     }
     return h + lines + lab + "</svg>";
   }
   function paintMini() {
     const el = document.getElementById("rkmini"); if (!el) return;
-    el.innerHTML = allSvg(Math.max(320, Math.min(720, el.clientWidth || 360)), Object.keys(D).length > 12 ? 320 : 230);
+    // 一覧の上の小さな地図は全体を見るための絵。点は小さく密なので1つずつのリンクにせず、押すと大きな地図（地図のタブ）を開く
+    el.innerHTML = `<button type="button" class="rkmini-b" aria-label="${esc(T.map_aria)}">` + allSvg(Math.max(320, Math.min(720, el.clientWidth || 360)), Object.keys(D).length > 12 ? 320 : 230, true) + "</button>";
+    el.querySelector(".rkmini-b").addEventListener("click", () => { setView("map"); const m = document.getElementById("rkmap"); if (m) m.scrollIntoView({ block: "start" }); });
   }
   function drawCompare() {
     const A = st.ids.map(i => D[i]).filter(Boolean);

@@ -66,13 +66,16 @@
     for (const [b, nb] of dnb) if (!dside.has(b)) dside.set(b, new Set([nb]));
     // 速い列車の区間とだけの直通（9：速い列車の側→直通先／10：逆）
     if (r.thx) for (let k = 0; k < r.thx.length; k += 2) { const a = r.thx[k], b = r.thx[k + 1]; adj[a].push([b, 0, 9]); adj[b].push([a, 0, 10]); }
+    // 速い列車の区間どうしの直通（11：総武快速 ⇔ 横須賀線の東京駅。A の駅 ⇔ B の駅の次の停車駅、速い列車のまま）。eblock：B の駅から来た速い列車は折り返して A へ直通しない
+    const eblock = new Set();
+    if (r.the) for (let k = 0; k < r.the.length; k += 4) { const a = r.the[k], w = r.the[k + 1], t = r.the[k + 2] / 10 + 0.3;   /* +0.3：同じ時間なら直通を通らない（東京→横浜は東海道線のまま。rail_time.py の 0.5 と同じ考え） */ adj[a].push([w, t, 11]); adj[w].push([a, t, 11]); eblock.add(r.the[k + 3] * N + w); }
     for (let k = 0; k < r.xfer.length; k += 4) {
       const a = r.xfer[k], b = r.xfer[k + 1], t = r.xfer[k + 2] / 10, g = r.xfer[k + 3];
       adj[a].push([b, t, 1 + g]); adj[b].push([a, t, 1 + g]);
     }
     const grid = new Map(), key = (a, o) => `${Math.floor(a / 0.01)},${Math.floor(o / 0.012)}`;
     for (let i = 0; i < N; i++) { const k = key(lat[i], lon[i]); if (!grid.has(k)) grid.set(k, []); grid.get(k).push(i); }
-    return { N, name, line, lat, lon, adj, grid, key, cont, dnb, dend, dkeep, dside };
+    return { N, name, line, lat, lon, adj, grid, key, cont, dnb, dend, dkeep, dside, eblock };
   }
   function near(a, o, R) {
     const G = S.g, out = [], ga = Math.floor(a / 0.01), go = Math.floor(o / 0.012), sa = Math.ceil(R / 1100) + 1, so = Math.ceil(R / 1000) + 1;
@@ -86,7 +89,7 @@
   // 状態＝駅×乗っている列車（s：0 乗る前・乗り換えのあと／1 各駅停車／2 速い列車／3 直通の列車がここで終わった）×分かれ道の印
   // （f：1 分かれ道の直通で来た＝次は進む側の隣の駅へだけ／2 分かれ道の駅へ、進む側の隣の駅から来た＝直通に乗り継げる）。
   // 同じ駅で各駅停車 ⇔ 速い列車に乗り継ぐのは乗り換え（SAME_XFER 分・回数に数える）
-  const SAME_XFER = 5, NS = 12;
+  const SAME_XFER = 5, NS = 24;   // 12 以上：速い列車どうしの直通の B の駅から次の停車駅へ来たところ（e。折り返して 11 は使わない）
   function dijkstra(srcs) {
     const G = S.g, M = G.N * NS, D = new Float64Array(M).fill(Infinity), P = new Int32Array(M).fill(-1), PT = new Int8Array(M);
     const h = [];
@@ -96,7 +99,7 @@
     while (h.length) {
       const [d, us] = pop();
       if (d > D[us] || d > 240) continue;
-      const u = (us / NS) | 0, s = us % 4, f = ((us % NS) / 4) | 0;
+      const u = (us / NS) | 0, r12 = us % NS, e = r12 >= 12, s = r12 % 4, f = ((r12 % 12) / 4) | 0;
       for (const [v, w, t] of G.adj[u]) {
         let ns = 0, nf = 0, chg = false;
         if (t === 0 || t === 3) {
@@ -112,8 +115,10 @@
         else if (t === 7) { ns = G.dkeep.has(v) ? s : 0; nf = 1; }
         else if (t === 8) { if (f !== 2) continue; ns = G.dkeep.has(u) ? s : 0; }
         else if (t === 9) { if (s === 1) continue; ns = 1; }
+        else if (t === 11) { if (s === 1 || e) continue; ns = 2; }
         else if (t === 10) { if (s === 2) continue; ns = 2; }
-        const nd = d + w + (chg ? SAME_XFER : 0), vs = v * NS + nf * 4 + ns;
+        const ne = t === 3 && G.eblock.has(u * G.N + v) ? 12 : 0;
+        const nd = d + w + (chg ? SAME_XFER : 0), vs = v * NS + ne + nf * 4 + ns;
         if (nd < D[vs]) { D[vs] = nd; P[vs] = us; PT[vs] = chg ? 20 + t : t; push(nd, vs); }
       }
     }
@@ -162,7 +167,7 @@
     if (!b.path) return { list: [U.rt_none], lines: [], stations: [] };
     const G = S.g, out = [], usedLines = [], stations = [];
     out.push(fmt(U.rt_walk, { min: mins(b.startWalk) }));
-    let i = 0; const p = b.path, ride = t => t === 0 || t === 3 || (t >= 4 && t <= 10 && t !== 6);
+    let i = 0; const p = b.path, ride = t => t === 0 || t === 3 || (t >= 4 && t <= 11 && t !== 6);
     while (i < p.length) {
       let j = i;
       while (j + 1 < p.length && ride(p[j + 1][1])) j++;

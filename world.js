@@ -150,7 +150,12 @@
   // 言語のメニューのリンク（同じページの各言語版。版がなければ data-fb＝その言語の入口）
   const links = {};
   document.querySelectorAll("details.lang a[hreflang]").forEach(a => { links[a.getAttribute("hreflang")] = { href: a.getAttribute("href"), fb: !!a.dataset.fb }; });
-  document.querySelectorAll("details.lang a[hreflang], .flang a[hreflang]").forEach(a => a.addEventListener("click", () => LS.set("jj_lang", a.getAttribute("hreflang"))));
+  document.querySelectorAll("details.lang a[hreflang], .flang a[hreflang]").forEach(a => a.addEventListener("click", () => {
+    LS.set("jj_lang", a.getAttribute("hreflang"));
+    // 同じページの別の言語版へ行くときは、入れた条件（?d=…&step=r など。エリアの番号は言語に依存しない）を引き継ぐ。
+    // 2026-12-31 利用者の役の点検：宿探しの結果から言語を変えると、質問1からやり直しになっていた
+    if (!a.dataset.fb && location.search && !/[?#]/.test(a.getAttribute("href") || "")) a.setAttribute("href", a.getAttribute("href") + location.search);
+  }));
   const has = L => links[L] && !links[L].fb;
   const home = L => (links[L] && links[L].href) || root + (DIRS[L] || "") + "index.html";
   if (CORE.includes(pageLang) && !LS.get("jj_lang")) LS.set("jj_lang", pageLang);   // 中国語・韓国語のページを開いた人は、その言語を選んだものとして覚える

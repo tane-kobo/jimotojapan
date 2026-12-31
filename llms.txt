@@ -1,389 +1,413 @@
 # Jimoto Japan
 
-> Where to stay and how to get around in Japan — from people who live here. Neighbourhood guides (sights, access, local tips), a hotel location check, a two-hotel cost comparison (room rate + local lodging tax + transport) and on-the-ground help cards.
+> Where to stay and how to get around in Japan, for visitors. Neighbourhood guides (sights, access, local tips), a hotel location check, a two-hotel cost comparison (room rate + local lodging tax + transport) and practical how-tos (local buses, cash and cards, luggage).
 
-Languages: ja, en.
+Full site in: ja, en. Main pages also in: ko, zh-Hans, zh-Hant. Run by Reed Field (Japan). Key facts (travel times, fares, taxes, rules) carry their source and the date they were last checked.
 
-## Tools
+## For AI assistants: start here
+- [Area summaries (JSON)](https://jimotojapan.jp/ai/areas.json): 374 areas — names in 5 languages, what each area is good for, main station, airport/shinkansen travel times and fares with sources and checked dates, where hotels cluster (station exit and walk), closing days. Each entry links to its page.
+- [How-to guides (JSON)](https://jimotojapan.jp/ai/howto.json): index of practical guides with summaries, sources and checked dates.
+- Per-area facts (JSON): https://jimotojapan.jp/data/<area-id>.json (lodging tax, taxi fare zone, nearby stations, sights).
+
+## Key pages
+- [All areas](https://jimotojapan.jp/en/areas.html)
+- [Cities](https://jimotojapan.jp/en/cities.html)
+- [Find where to stay](https://jimotojapan.jp/en/stay.html)
 - [Compare two hotels](https://jimotojapan.jp/en/compare.html): room × nights + lodging tax + bathing tax + transport
 - [Check a hotel's location](https://jimotojapan.jp/check/)
-- [References & useful links](https://jimotojapan.jp/en/references.html)
+- [Before you go: how-tos](https://jimotojapan.jp/en/prepare.html)
+- [Luggage storage and delivery](https://jimotojapan.jp/en/luggage.html)
+- [References & sources](https://jimotojapan.jp/en/references.html)
 
-## Machine-readable facts per area (JSON)
-- Pattern: https://jimotojapan.jp/data/<area-id>.json
+## How to cite
+- Please name "Jimoto Japan" and link to the specific page (the `pages` URL in the JSON), and give the checked date when you quote times, fares, taxes or opening rules.
+- Times and fares are typical values from the cited sources on the checked date; tell users to confirm with the operator before they travel.
+- Please quote short facts and link back rather than copying pages or the data files in bulk.
 
-## Areas
-- [Sapporo Station (札幌駅)](https://jimotojapan.jp/en/area/sapporo.html): Hokkaido; data: https://jimotojapan.jp/data/sapporo.json
-- [Susukino (すすきの)](https://jimotojapan.jp/en/area/susukino.html): Hokkaido; data: https://jimotojapan.jp/data/susukino.json
-- [Otaru (小樽)](https://jimotojapan.jp/en/area/otaru.html): Hokkaido; data: https://jimotojapan.jp/data/otaru.json
-- [Hakodate (函館)](https://jimotojapan.jp/en/area/hakodate.html): Hokkaido; data: https://jimotojapan.jp/data/hakodate.json
-- [Furano (富良野)](https://jimotojapan.jp/en/area/furano.html): Hokkaido; data: https://jimotojapan.jp/data/furano.json
-- [Niseko (Kutchan) (ニセコ（倶知安）)](https://jimotojapan.jp/en/area/niseko.html): Hokkaido; data: https://jimotojapan.jp/data/niseko.json
-- [Asahikawa Station (旭川駅)](https://jimotojapan.jp/en/area/asahikawa.html): Hokkaido; data: https://jimotojapan.jp/data/asahikawa.json
-- [Biei (美瑛)](https://jimotojapan.jp/en/area/biei.html): Hokkaido; data: https://jimotojapan.jp/data/biei.json
-- [Noboribetsu Onsen (登別温泉)](https://jimotojapan.jp/en/area/noboribetsu.html): Hokkaido; data: https://jimotojapan.jp/data/noboribetsu.json
-- [Lake Toya Onsen (洞爺湖温泉)](https://jimotojapan.jp/en/area/toya.html): Hokkaido; data: https://jimotojapan.jp/data/toya.json
-- [Jozankei Onsen (定山渓温泉)](https://jimotojapan.jp/en/area/jozankei.html): Hokkaido; data: https://jimotojapan.jp/data/jozankei.json
-- [Kushiro Station (釧路駅)](https://jimotojapan.jp/en/area/kushiro.html): Hokkaido; data: https://jimotojapan.jp/data/kushiro.json
-- [Shiretoko (Shari / Utoro) (知床（斜里・ウトロ）)](https://jimotojapan.jp/en/area/shiretoko.html): Hokkaido; data: https://jimotojapan.jp/data/shiretoko.json
-- [Sendai (仙台)](https://jimotojapan.jp/en/area/sendai.html): Miyagi; data: https://jimotojapan.jp/data/sendai.json
-- [Matsushima (松島)](https://jimotojapan.jp/en/area/matsushima.html): Miyagi; data: https://jimotojapan.jp/data/matsushima.json
-- [Aomori Station (青森駅)](https://jimotojapan.jp/en/area/aomori.html): Aomori; data: https://jimotojapan.jp/data/aomori.json
-- [Hirosaki (弘前)](https://jimotojapan.jp/en/area/hirosaki.html): Aomori; data: https://jimotojapan.jp/data/hirosaki.json
-- [Oirase & Lake Towada (奥入瀬・十和田湖)](https://jimotojapan.jp/en/area/towada.html): Aomori; data: https://jimotojapan.jp/data/towada.json
-- [Morioka Station (盛岡駅)](https://jimotojapan.jp/en/area/morioka.html): Iwate; data: https://jimotojapan.jp/data/morioka.json
-- [Hiraizumi (平泉)](https://jimotojapan.jp/en/area/hiraizumi.html): Iwate; data: https://jimotojapan.jp/data/hiraizumi.json
-- [Akita Station (秋田駅)](https://jimotojapan.jp/en/area/akita.html): Akita; data: https://jimotojapan.jp/data/akita.json
-- [Kakunodate (角館)](https://jimotojapan.jp/en/area/kakunodate.html): Akita; data: https://jimotojapan.jp/data/kakunodate.json
-- [Yamagata Station (山形駅)](https://jimotojapan.jp/en/area/yamagata.html): Yamagata; data: https://jimotojapan.jp/data/yamagata.json
-- [Zao Onsen (蔵王温泉)](https://jimotojapan.jp/en/area/zao.html): Yamagata; data: https://jimotojapan.jp/data/zao.json
-- [Ginzan Onsen (銀山温泉)](https://jimotojapan.jp/en/area/ginzan.html): Yamagata; data: https://jimotojapan.jp/data/ginzan.json
-- [Akiu Onsen (秋保温泉)](https://jimotojapan.jp/en/area/akiu.html): Miyagi; data: https://jimotojapan.jp/data/akiu.json
-- [Aizu-Wakamatsu (会津若松)](https://jimotojapan.jp/en/area/aizu.html): Fukushima; data: https://jimotojapan.jp/data/aizu.json
-- [Fukushima Station (福島駅)](https://jimotojapan.jp/en/area/fukushima.html): Fukushima; data: https://jimotojapan.jp/data/fukushima.json
-- [Koriyama Station (郡山駅)](https://jimotojapan.jp/en/area/koriyama.html): Fukushima; data: https://jimotojapan.jp/data/koriyama.json
-- [Iwaki Yumoto (いわき湯本)](https://jimotojapan.jp/en/area/iwaki.html): Fukushima; data: https://jimotojapan.jp/data/iwaki.json
-- [Tokyo Station & Marunouchi (東京駅・丸の内)](https://jimotojapan.jp/en/area/tokyo-station.html): Tokyo; data: https://jimotojapan.jp/data/tokyo-station.json
-- [Ginza & Tsukiji (銀座・築地)](https://jimotojapan.jp/en/area/ginza.html): Tokyo; data: https://jimotojapan.jp/data/ginza.json
-- [Shinjuku (新宿)](https://jimotojapan.jp/en/area/shinjuku.html): Tokyo; data: https://jimotojapan.jp/data/shinjuku.json
-- [Shibuya & Harajuku (渋谷・原宿)](https://jimotojapan.jp/en/area/shibuya.html): Tokyo; data: https://jimotojapan.jp/data/shibuya.json
-- [Ikebukuro (池袋)](https://jimotojapan.jp/en/area/ikebukuro.html): Tokyo; data: https://jimotojapan.jp/data/ikebukuro.json
-- [Ueno (上野)](https://jimotojapan.jp/en/area/ueno.html): Tokyo; data: https://jimotojapan.jp/data/ueno.json
-- [Asakusa (浅草)](https://jimotojapan.jp/en/area/asakusa.html): Tokyo; data: https://jimotojapan.jp/data/asakusa.json
-- [Akihabara (秋葉原)](https://jimotojapan.jp/en/area/akihabara.html): Tokyo; data: https://jimotojapan.jp/data/akihabara.json
-- [Roppongi (六本木)](https://jimotojapan.jp/en/area/roppongi.html): Tokyo; data: https://jimotojapan.jp/data/roppongi.json
-- [Shinagawa (品川)](https://jimotojapan.jp/en/area/shinagawa.html): Tokyo; data: https://jimotojapan.jp/data/shinagawa.json
-- [Odaiba (お台場)](https://jimotojapan.jp/en/area/odaiba.html): Tokyo; data: https://jimotojapan.jp/data/odaiba.json
-- [Maihama (Tokyo Disney Resort) (舞浜（東京ディズニーリゾート）)](https://jimotojapan.jp/en/area/maihama.html): Chiba; data: https://jimotojapan.jp/data/maihama.json
-- [Narita (成田)](https://jimotojapan.jp/en/area/narita.html): Chiba; data: https://jimotojapan.jp/data/narita.json
-- [Yokohama Station (横浜駅周辺)](https://jimotojapan.jp/en/area/yokohama.html): Kanagawa; data: https://jimotojapan.jp/data/yokohama.json
-- [Kamakura (鎌倉)](https://jimotojapan.jp/en/area/kamakura.html): Kanagawa; data: https://jimotojapan.jp/data/kamakura.json
-- [Hakone (箱根)](https://jimotojapan.jp/en/area/hakone.html): Kanagawa; data: https://jimotojapan.jp/data/hakone.json
-- [Nikko (日光)](https://jimotojapan.jp/en/area/nikko.html): Tochigi; data: https://jimotojapan.jp/data/nikko.json
-- [Lake Kawaguchiko (Mt. Fuji) (富士河口湖)](https://jimotojapan.jp/en/area/kawaguchiko.html): Yamanashi; data: https://jimotojapan.jp/data/kawaguchiko.json
-- [Nihonbashi (日本橋)](https://jimotojapan.jp/en/area/nihonbashi.html): Tokyo; data: https://jimotojapan.jp/data/nihonbashi.json
-- [Hamamatsucho / Daimon (浜松町・大門)](https://jimotojapan.jp/en/area/hamamatsucho.html): Tokyo; data: https://jimotojapan.jp/data/hamamatsucho.json
-- [Shimbashi / Shiodome (新橋・汐留)](https://jimotojapan.jp/en/area/shimbashi.html): Tokyo; data: https://jimotojapan.jp/data/shimbashi.json
-- [Akasaka (赤坂)](https://jimotojapan.jp/en/area/akasaka.html): Tokyo; data: https://jimotojapan.jp/data/akasaka.json
-- [Ebisu (恵比寿)](https://jimotojapan.jp/en/area/ebisu.html): Tokyo; data: https://jimotojapan.jp/data/ebisu.json
-- [Ryogoku (両国)](https://jimotojapan.jp/en/area/ryogoku.html): Tokyo; data: https://jimotojapan.jp/data/ryogoku.json
-- [Oshiage (Tokyo Skytree) (押上（スカイツリー）)](https://jimotojapan.jp/en/area/oshiage.html): Tokyo; data: https://jimotojapan.jp/data/oshiage.json
-- [Kinshicho (錦糸町)](https://jimotojapan.jp/en/area/kinshicho.html): Tokyo; data: https://jimotojapan.jp/data/kinshicho.json
-- [Suidobashi / Korakuen (水道橋・後楽園)](https://jimotojapan.jp/en/area/suidobashi.html): Tokyo; data: https://jimotojapan.jp/data/suidobashi.json
-- [Ariake / Toyosu (有明・豊洲)](https://jimotojapan.jp/en/area/ariake.html): Tokyo; data: https://jimotojapan.jp/data/ariake.json
-- [Haneda Airport (羽田空港)](https://jimotojapan.jp/en/area/haneda.html): Tokyo; data: https://jimotojapan.jp/data/haneda.json
-- [Kamata (蒲田)](https://jimotojapan.jp/en/area/kamata.html): Tokyo; data: https://jimotojapan.jp/data/kamata.json
-- [Asakusabashi / Bakurocho (浅草橋・馬喰町)](https://jimotojapan.jp/en/area/asakusabashi.html): Tokyo; data: https://jimotojapan.jp/data/asakusabashi.json
-- [Kichijoji (吉祥寺)](https://jimotojapan.jp/en/area/kichijoji.html): Tokyo; data: https://jimotojapan.jp/data/kichijoji.json
-- [Tachikawa (立川)](https://jimotojapan.jp/en/area/tachikawa.html): Tokyo; data: https://jimotojapan.jp/data/tachikawa.json
-- [Shin-Yokohama (新横浜)](https://jimotojapan.jp/en/area/shin-yokohama.html): Kanagawa; data: https://jimotojapan.jp/data/shin-yokohama.json
-- [Minato Mirai (みなとみらい)](https://jimotojapan.jp/en/area/minatomirai.html): Kanagawa; data: https://jimotojapan.jp/data/minatomirai.json
-- [Kannai / Chinatown (関内・中華街)](https://jimotojapan.jp/en/area/kannai.html): Kanagawa; data: https://jimotojapan.jp/data/kannai.json
-- [Kawasaki (川崎)](https://jimotojapan.jp/en/area/kawasaki.html): Kanagawa; data: https://jimotojapan.jp/data/kawasaki.json
-- [Enoshima / Fujisawa (江の島・藤沢)](https://jimotojapan.jp/en/area/enoshima.html): Kanagawa; data: https://jimotojapan.jp/data/enoshima.json
-- [Odawara (小田原)](https://jimotojapan.jp/en/area/odawara.html): Kanagawa; data: https://jimotojapan.jp/data/odawara.json
-- [Kaihin-Makuhari (海浜幕張)](https://jimotojapan.jp/en/area/makuhari.html): Chiba; data: https://jimotojapan.jp/data/makuhari.json
-- [Chiba Station (千葉駅)](https://jimotojapan.jp/en/area/chiba.html): Chiba; data: https://jimotojapan.jp/data/chiba.json
-- [Omiya (大宮)](https://jimotojapan.jp/en/area/omiya.html): Saitama; data: https://jimotojapan.jp/data/omiya.json
-- [Kawagoe (川越)](https://jimotojapan.jp/en/area/kawagoe.html): Saitama; data: https://jimotojapan.jp/data/kawagoe.json
-- [Mito Station (水戸駅)](https://jimotojapan.jp/en/area/mito.html): Ibaraki; data: https://jimotojapan.jp/data/mito.json
-- [Tsukuba (つくば)](https://jimotojapan.jp/en/area/tsukuba.html): Ibaraki; data: https://jimotojapan.jp/data/tsukuba.json
-- [Hitachinaka (ひたちなか)](https://jimotojapan.jp/en/area/hitachinaka.html): Ibaraki; data: https://jimotojapan.jp/data/hitachinaka.json
-- [Utsunomiya Station (宇都宮駅)](https://jimotojapan.jp/en/area/utsunomiya.html): Tochigi; data: https://jimotojapan.jp/data/utsunomiya.json
-- [Kinugawa Onsen (鬼怒川温泉)](https://jimotojapan.jp/en/area/kinugawa.html): Tochigi; data: https://jimotojapan.jp/data/kinugawa.json
-- [Kusatsu Onsen (草津温泉)](https://jimotojapan.jp/en/area/kusatsu.html): Gunma; data: https://jimotojapan.jp/data/kusatsu.json
-- [Ikaho Onsen (伊香保温泉)](https://jimotojapan.jp/en/area/ikaho.html): Gunma; data: https://jimotojapan.jp/data/ikaho.json
-- [Minakami Onsen (水上温泉)](https://jimotojapan.jp/en/area/minakami.html): Gunma; data: https://jimotojapan.jp/data/minakami.json
-- [Takasaki Station (高崎駅)](https://jimotojapan.jp/en/area/takasaki.html): Gunma; data: https://jimotojapan.jp/data/takasaki.json
-- [Tomioka (富岡)](https://jimotojapan.jp/en/area/tomioka.html): Gunma; data: https://jimotojapan.jp/data/tomioka.json
-- [Kofu Station (甲府駅)](https://jimotojapan.jp/en/area/kofu.html): Yamanashi; data: https://jimotojapan.jp/data/kofu.json
-- [Nagoya Station (名古屋駅)](https://jimotojapan.jp/en/area/nagoya.html): Aichi; data: https://jimotojapan.jp/data/nagoya.json
-- [Sakae (Nagoya) (栄（名古屋）)](https://jimotojapan.jp/en/area/sakae.html): Aichi; data: https://jimotojapan.jp/data/sakae.json
-- [Kanazawa (金沢)](https://jimotojapan.jp/en/area/kanazawa.html): Ishikawa; data: https://jimotojapan.jp/data/kanazawa.json
-- [Takayama (飛騨高山)](https://jimotojapan.jp/en/area/takayama.html): Gifu; data: https://jimotojapan.jp/data/takayama.json
-- [Matsumoto (松本)](https://jimotojapan.jp/en/area/matsumoto.html): Nagano; data: https://jimotojapan.jp/data/matsumoto.json
-- [Nagano (長野)](https://jimotojapan.jp/en/area/nagano.html): Nagano; data: https://jimotojapan.jp/data/nagano.json
-- [Karuizawa (軽井沢)](https://jimotojapan.jp/en/area/karuizawa.html): Nagano; data: https://jimotojapan.jp/data/karuizawa.json
-- [Niigata Station (新潟駅)](https://jimotojapan.jp/en/area/niigata.html): Niigata; data: https://jimotojapan.jp/data/niigata.json
-- [Echigo-Yuzawa (越後湯沢)](https://jimotojapan.jp/en/area/yuzawa.html): Niigata; data: https://jimotojapan.jp/data/yuzawa.json
-- [Sado Island (佐渡島)](https://jimotojapan.jp/en/area/sado.html): Niigata; data: https://jimotojapan.jp/data/sado.json
-- [Toyama Station (富山駅)](https://jimotojapan.jp/en/area/toyama.html): Toyama; data: https://jimotojapan.jp/data/toyama.json
-- [Tateyama Kurobe Alpine Route (立山黒部アルペンルート)](https://jimotojapan.jp/en/area/tateyama.html): Toyama; data: https://jimotojapan.jp/data/tateyama.json
-- [Unazuki Onsen (宇奈月温泉)](https://jimotojapan.jp/en/area/unazuki.html): Toyama; data: https://jimotojapan.jp/data/unazuki.json
-- [Takaoka (高岡)](https://jimotojapan.jp/en/area/takaoka.html): Toyama; data: https://jimotojapan.jp/data/takaoka.json
-- [Kaga Onsen (加賀温泉郷)](https://jimotojapan.jp/en/area/kaga.html): Ishikawa; data: https://jimotojapan.jp/data/kaga.json
-- [Korinbo / Katamachi (香林坊・片町)](https://jimotojapan.jp/en/area/korinbo.html): Ishikawa; data: https://jimotojapan.jp/data/korinbo.json
-- [Wakura Onsen (和倉温泉)](https://jimotojapan.jp/en/area/wakura.html): Ishikawa; data: https://jimotojapan.jp/data/wakura.json
-- [Higashi Chaya District (ひがし茶屋街)](https://jimotojapan.jp/en/area/higashichaya.html): Ishikawa; data: https://jimotojapan.jp/data/higashichaya.json
-- [Fukui Station (福井駅)](https://jimotojapan.jp/en/area/fukui.html): Fukui; data: https://jimotojapan.jp/data/fukui.json
-- [Mikuni / Tojinbo (三国・東尋坊)](https://jimotojapan.jp/en/area/mikuni.html): Fukui; data: https://jimotojapan.jp/data/mikuni.json
-- [Awara Onsen (あわら温泉)](https://jimotojapan.jp/en/area/awara.html): Fukui; data: https://jimotojapan.jp/data/awara.json
-- [Eiheiji (永平寺)](https://jimotojapan.jp/en/area/eiheiji.html): Fukui; data: https://jimotojapan.jp/data/eiheiji.json
-- [Tsuruga (敦賀)](https://jimotojapan.jp/en/area/tsuruga.html): Fukui; data: https://jimotojapan.jp/data/tsuruga.json
-- [Hakuba (白馬)](https://jimotojapan.jp/en/area/hakuba.html): Nagano; data: https://jimotojapan.jp/data/hakuba.json
-- [Nozawa Onsen (野沢温泉)](https://jimotojapan.jp/en/area/nozawa.html): Nagano; data: https://jimotojapan.jp/data/nozawa.json
-- [Yudanaka & Shibu Onsen (Snow Monkeys) (湯田中・渋温泉（スノーモンキー）)](https://jimotojapan.jp/en/area/yudanaka.html): Nagano; data: https://jimotojapan.jp/data/yudanaka.json
-- [Tsumago & Magome (妻籠・馬籠)](https://jimotojapan.jp/en/area/tsumago.html): Nagano; data: https://jimotojapan.jp/data/tsumago.json
-- [Kamikochi (上高地)](https://jimotojapan.jp/en/area/kamikochi.html): Nagano; data: https://jimotojapan.jp/data/kamikochi.json
-- [Narai-juku (奈良井宿)](https://jimotojapan.jp/en/area/narai.html): Nagano; data: https://jimotojapan.jp/data/narai.json
-- [Kami-Suwa Onsen (上諏訪温泉)](https://jimotojapan.jp/en/area/suwa.html): Nagano; data: https://jimotojapan.jp/data/suwa.json
-- [Obuse (小布施)](https://jimotojapan.jp/en/area/obuse.html): Nagano; data: https://jimotojapan.jp/data/obuse.json
-- [Gifu Station (岐阜駅)](https://jimotojapan.jp/en/area/gifu.html): Gifu; data: https://jimotojapan.jp/data/gifu.json
-- [Gero Onsen (下呂温泉)](https://jimotojapan.jp/en/area/gero.html): Gifu; data: https://jimotojapan.jp/data/gero.json
-- [Shirakawa-go (白川郷)](https://jimotojapan.jp/en/area/shirakawago.html): Gifu; data: https://jimotojapan.jp/data/shirakawago.json
-- [Gujo Hachiman (郡上八幡)](https://jimotojapan.jp/en/area/gujo.html): Gifu; data: https://jimotojapan.jp/data/gujo.json
-- [Shizuoka Station (静岡駅)](https://jimotojapan.jp/en/area/shizuoka.html): Shizuoka; data: https://jimotojapan.jp/data/shizuoka.json
-- [Hamamatsu Station (浜松駅)](https://jimotojapan.jp/en/area/hamamatsu.html): Shizuoka; data: https://jimotojapan.jp/data/hamamatsu.json
-- [Atami (熱海)](https://jimotojapan.jp/en/area/atami.html): Shizuoka; data: https://jimotojapan.jp/data/atami.json
-- [Ito Onsen (伊東温泉)](https://jimotojapan.jp/en/area/ito.html): Shizuoka; data: https://jimotojapan.jp/data/ito.json
-- [Shuzenji Onsen (修善寺温泉)](https://jimotojapan.jp/en/area/shuzenji.html): Shizuoka; data: https://jimotojapan.jp/data/shuzenji.json
-- [Shimoda (下田)](https://jimotojapan.jp/en/area/shimoda.html): Shizuoka; data: https://jimotojapan.jp/data/shimoda.json
-- [Gotemba (御殿場)](https://jimotojapan.jp/en/area/gotemba.html): Shizuoka; data: https://jimotojapan.jp/data/gotemba.json
-- [Izu-Kogen (伊豆高原)](https://jimotojapan.jp/en/area/izu-kogen.html): Shizuoka; data: https://jimotojapan.jp/data/izu-kogen.json
-- [Kanayama (金山)](https://jimotojapan.jp/en/area/kanayama.html): Aichi; data: https://jimotojapan.jp/data/kanayama.json
-- [Inuyama (犬山)](https://jimotojapan.jp/en/area/inuyama.html): Aichi; data: https://jimotojapan.jp/data/inuyama.json
-- [Nagakute (Ghibli Park) (長久手（ジブリパーク）)](https://jimotojapan.jp/en/area/ghibli.html): Aichi; data: https://jimotojapan.jp/data/ghibli.json
-- [Namba & Dotonbori (なんば・道頓堀)](https://jimotojapan.jp/en/area/namba.html): Osaka; data: https://jimotojapan.jp/data/namba.json
-- [Umeda & Osaka Station (梅田・大阪駅)](https://jimotojapan.jp/en/area/umeda.html): Osaka; data: https://jimotojapan.jp/data/umeda.json
-- [Shin-Osaka (新大阪)](https://jimotojapan.jp/en/area/shin-osaka.html): Osaka; data: https://jimotojapan.jp/data/shin-osaka.json
-- [Tennoji & Abeno (天王寺・阿倍野)](https://jimotojapan.jp/en/area/tennoji.html): Osaka; data: https://jimotojapan.jp/data/tennoji.json
-- [Universal Studios Japan (ユニバーサル・スタジオ・ジャパン)](https://jimotojapan.jp/en/area/usj.html): Osaka; data: https://jimotojapan.jp/data/usj.json
-- [Kyoto Station (京都駅)](https://jimotojapan.jp/en/area/kyoto-station.html): Kyoto; data: https://jimotojapan.jp/data/kyoto-station.json
-- [Kawaramachi & Gion (河原町・祇園)](https://jimotojapan.jp/en/area/gion.html): Kyoto; data: https://jimotojapan.jp/data/gion.json
-- [Arashiyama (嵐山)](https://jimotojapan.jp/en/area/arashiyama.html): Kyoto; data: https://jimotojapan.jp/data/arashiyama.json
-- [Nara (奈良)](https://jimotojapan.jp/en/area/nara.html): Nara; data: https://jimotojapan.jp/data/nara.json
-- [Kobe (Sannomiya) (神戸・三宮)](https://jimotojapan.jp/en/area/kobe.html): Hyogo; data: https://jimotojapan.jp/data/kobe.json
-- [Himeji (姫路)](https://jimotojapan.jp/en/area/himeji.html): Hyogo; data: https://jimotojapan.jp/data/himeji.json
-- [Ise (伊勢)](https://jimotojapan.jp/en/area/ise.html): Mie; data: https://jimotojapan.jp/data/ise.json
-- [Toba (鳥羽)](https://jimotojapan.jp/en/area/toba.html): Mie; data: https://jimotojapan.jp/data/toba.json
-- [Kashikojima / Shima (賢島・志摩)](https://jimotojapan.jp/en/area/kashikojima.html): Mie; data: https://jimotojapan.jp/data/kashikojima.json
-- [Nagashima Resort (長島（ナガシマリゾート）)](https://jimotojapan.jp/en/area/nagashima.html): Mie; data: https://jimotojapan.jp/data/nagashima.json
-- [Shinsaibashi (心斎橋)](https://jimotojapan.jp/en/area/shinsaibashi.html): Osaka; data: https://jimotojapan.jp/data/shinsaibashi.json
-- [Yodoyabashi / Honmachi (淀屋橋・本町)](https://jimotojapan.jp/en/area/yodoyabashi.html): Osaka; data: https://jimotojapan.jp/data/yodoyabashi.json
-- [Kyobashi / Osaka Castle (京橋・大阪城)](https://jimotojapan.jp/en/area/kyobashi.html): Osaka; data: https://jimotojapan.jp/data/kyobashi.json
-- [Shin-Imamiya / Shinsekai (新今宮・新世界)](https://jimotojapan.jp/en/area/shin-imamiya.html): Osaka; data: https://jimotojapan.jp/data/shin-imamiya.json
-- [Kansai Airport (関西空港)](https://jimotojapan.jp/en/area/kix.html): Osaka; data: https://jimotojapan.jp/data/kix.json
-- [Tenma / Nakazakicho (天満・中崎町)](https://jimotojapan.jp/en/area/tenma.html): Osaka; data: https://jimotojapan.jp/data/tenma.json
-- [Fukushima (Osaka) (福島（大阪）)](https://jimotojapan.jp/en/area/fukushima-osaka.html): Osaka; data: https://jimotojapan.jp/data/fukushima-osaka.json
-- [Nakanoshima / Higobashi (中之島・肥後橋)](https://jimotojapan.jp/en/area/nakanoshima.html): Osaka; data: https://jimotojapan.jp/data/nakanoshima.json
-- [Nippombashi / Kuromon Market (日本橋・黒門市場)](https://jimotojapan.jp/en/area/nippombashi.html): Osaka; data: https://jimotojapan.jp/data/nippombashi.json
-- [Tanimachi / Osaka Castle (谷町四丁目・大阪城)](https://jimotojapan.jp/en/area/tanimachi.html): Osaka; data: https://jimotojapan.jp/data/tanimachi.json
-- [Bentencho / Bay Area (弁天町・ベイエリア)](https://jimotojapan.jp/en/area/bentencho.html): Osaka; data: https://jimotojapan.jp/data/bentencho.json
-- [Tsuruhashi / Koreatown (鶴橋・コリアタウン)](https://jimotojapan.jp/en/area/tsuruhashi.html): Osaka; data: https://jimotojapan.jp/data/tsuruhashi.json
-- [Kitashinchi (北新地)](https://jimotojapan.jp/en/area/kitashinchi.html): Osaka; data: https://jimotojapan.jp/data/kitashinchi.json
-- [Hommachi (本町)](https://jimotojapan.jp/en/area/hommachi.html): Osaka; data: https://jimotojapan.jp/data/hommachi.json
-- [Sakai (Mozu Tombs) (堺（百舌鳥古墳群）)](https://jimotojapan.jp/en/area/sakai.html): Osaka; data: https://jimotojapan.jp/data/sakai.json
-- [Expo '70 Park (Suita) (万博記念公園（吹田）)](https://jimotojapan.jp/en/area/banpaku.html): Osaka; data: https://jimotojapan.jp/data/banpaku.json
-- [Minoh (箕面)](https://jimotojapan.jp/en/area/minoh.html): Osaka; data: https://jimotojapan.jp/data/minoh.json
-- [Juso (十三)](https://jimotojapan.jp/en/area/juso.html): Osaka; data: https://jimotojapan.jp/data/juso.json
-- [Karasuma / Shijo (烏丸・四条)](https://jimotojapan.jp/en/area/karasuma.html): Kyoto; data: https://jimotojapan.jp/data/karasuma.json
-- [Nijo Castle area (二条城周辺)](https://jimotojapan.jp/en/area/nijo.html): Kyoto; data: https://jimotojapan.jp/data/nijo.json
-- [Higashiyama / Okazaki (東山・岡崎)](https://jimotojapan.jp/en/area/higashiyama.html): Kyoto; data: https://jimotojapan.jp/data/higashiyama.json
-- [Uji (宇治)](https://jimotojapan.jp/en/area/uji.html): Kyoto; data: https://jimotojapan.jp/data/uji.json
-- [Amanohashidate (天橋立)](https://jimotojapan.jp/en/area/amanohashidate.html): Kyoto; data: https://jimotojapan.jp/data/amanohashidate.json
-- [Fushimi Inari / Tofuku-ji (伏見稲荷・東福寺)](https://jimotojapan.jp/en/area/fushimi-inari.html): Kyoto; data: https://jimotojapan.jp/data/fushimi-inari.json
-- [Fushimi Sake District (伏見（酒蔵）)](https://jimotojapan.jp/en/area/fushimi.html): Kyoto; data: https://jimotojapan.jp/data/fushimi.json
-- [Kinkaku-ji / Kitano (金閣寺・北野)](https://jimotojapan.jp/en/area/kinkakuji.html): Kyoto; data: https://jimotojapan.jp/data/kinkakuji.json
-- [Demachiyanagi / Shimogamo (出町柳・下鴨)](https://jimotojapan.jp/en/area/demachiyanagi.html): Kyoto; data: https://jimotojapan.jp/data/demachiyanagi.json
-- [Ohara (大原)](https://jimotojapan.jp/en/area/ohara.html): Kyoto; data: https://jimotojapan.jp/data/ohara.json
-- [Kurama & Kibune (鞍馬・貴船)](https://jimotojapan.jp/en/area/kurama.html): Kyoto; data: https://jimotojapan.jp/data/kurama.json
-- [Gojo / Kiyomizu-Gojo (五条・清水五条)](https://jimotojapan.jp/en/area/gojo.html): Kyoto; data: https://jimotojapan.jp/data/gojo.json
-- [Yamashina (山科)](https://jimotojapan.jp/en/area/yamashina.html): Kyoto; data: https://jimotojapan.jp/data/yamashina.json
-- [Ginkakuji & Philosopher's Path (銀閣寺・哲学の道)](https://jimotojapan.jp/en/area/ginkakuji.html): Kyoto; data: https://jimotojapan.jp/data/ginkakuji.json
-- [Yoshino (吉野)](https://jimotojapan.jp/en/area/yoshino.html): Nara; data: https://jimotojapan.jp/data/yoshino.json
-- [Ikaruga (Horyu-ji) (斑鳩（法隆寺）)](https://jimotojapan.jp/en/area/horyuji.html): Nara; data: https://jimotojapan.jp/data/horyuji.json
-- [Asuka (飛鳥)](https://jimotojapan.jp/en/area/asuka.html): Nara; data: https://jimotojapan.jp/data/asuka.json
-- [Arima Onsen (有馬温泉)](https://jimotojapan.jp/en/area/arima.html): Hyogo; data: https://jimotojapan.jp/data/arima.json
-- [Kinosaki Onsen (城崎温泉)](https://jimotojapan.jp/en/area/kinosaki.html): Hyogo; data: https://jimotojapan.jp/data/kinosaki.json
-- [Awaji Island (淡路島)](https://jimotojapan.jp/en/area/awaji.html): Hyogo; data: https://jimotojapan.jp/data/awaji.json
-- [Takarazuka (宝塚)](https://jimotojapan.jp/en/area/takarazuka.html): Hyogo; data: https://jimotojapan.jp/data/takarazuka.json
-- [Akashi (明石)](https://jimotojapan.jp/en/area/akashi.html): Hyogo; data: https://jimotojapan.jp/data/akashi.json
-- [Motomachi / Nankinmachi (元町・南京町)](https://jimotojapan.jp/en/area/motomachi-kobe.html): Hyogo; data: https://jimotojapan.jp/data/motomachi-kobe.json
-- [Harborland / Kobe Station (ハーバーランド・神戸駅)](https://jimotojapan.jp/en/area/harborland.html): Hyogo; data: https://jimotojapan.jp/data/harborland.json
-- [Shin-Kobe / Kitano (新神戸・北野)](https://jimotojapan.jp/en/area/shin-kobe.html): Hyogo; data: https://jimotojapan.jp/data/shin-kobe.json
-- [Takeda Castle Ruins (竹田城跡)](https://jimotojapan.jp/en/area/takeda.html): Hyogo; data: https://jimotojapan.jp/data/takeda.json
-- [Ako (赤穂)](https://jimotojapan.jp/en/area/ako.html): Hyogo; data: https://jimotojapan.jp/data/ako.json
-- [Tambasasayama (丹波篠山)](https://jimotojapan.jp/en/area/sasayama.html): Hyogo; data: https://jimotojapan.jp/data/sasayama.json
-- [Otsu / Lake Biwa (大津・びわ湖)](https://jimotojapan.jp/en/area/otsu.html): Shiga; data: https://jimotojapan.jp/data/otsu.json
-- [Hikone (彦根)](https://jimotojapan.jp/en/area/hikone.html): Shiga; data: https://jimotojapan.jp/data/hikone.json
-- [Omi-Hachiman (近江八幡)](https://jimotojapan.jp/en/area/omihachiman.html): Shiga; data: https://jimotojapan.jp/data/omihachiman.json
-- [Nagahama (長浜)](https://jimotojapan.jp/en/area/nagahama.html): Shiga; data: https://jimotojapan.jp/data/nagahama.json
-- [Wakayama Station (和歌山駅)](https://jimotojapan.jp/en/area/wakayama.html): Wakayama; data: https://jimotojapan.jp/data/wakayama.json
-- [Nanki-Shirahama (南紀白浜)](https://jimotojapan.jp/en/area/shirahama.html): Wakayama; data: https://jimotojapan.jp/data/shirahama.json
-- [Koyasan (高野山)](https://jimotojapan.jp/en/area/koyasan.html): Wakayama; data: https://jimotojapan.jp/data/koyasan.json
-- [Nachi-Katsuura (那智勝浦)](https://jimotojapan.jp/en/area/katsuura.html): Wakayama; data: https://jimotojapan.jp/data/katsuura.json
-- [Kumano Hongu (熊野本宮)](https://jimotojapan.jp/en/area/hongu.html): Wakayama; data: https://jimotojapan.jp/data/hongu.json
-- [Hiroshima (広島)](https://jimotojapan.jp/en/area/hiroshima.html): Hiroshima; data: https://jimotojapan.jp/data/hiroshima.json
-- [Miyajimaguchi (for Miyajima) (宮島口)](https://jimotojapan.jp/en/area/miyajima.html): Hiroshima; data: https://jimotojapan.jp/data/miyajima.json
-- [Okayama (岡山)](https://jimotojapan.jp/en/area/okayama.html): Okayama; data: https://jimotojapan.jp/data/okayama.json
-- [Kurashiki (倉敷)](https://jimotojapan.jp/en/area/kurashiki.html): Okayama; data: https://jimotojapan.jp/data/kurashiki.json
-- [Uno (Port for Naoshima) (宇野（直島への港）)](https://jimotojapan.jp/en/area/uno.html): Okayama; data: https://jimotojapan.jp/data/uno.json
-- [Yunogo Onsen (湯郷温泉)](https://jimotojapan.jp/en/area/yunogo.html): Okayama; data: https://jimotojapan.jp/data/yunogo.json
-- [Bizen (Imbe) (備前（伊部）)](https://jimotojapan.jp/en/area/bizen.html): Okayama; data: https://jimotojapan.jp/data/bizen.json
-- [Bitchu-Takahashi (備中高梁)](https://jimotojapan.jp/en/area/takahashi.html): Okayama; data: https://jimotojapan.jp/data/takahashi.json
-- [Tottori Station (鳥取駅)](https://jimotojapan.jp/en/area/tottori.html): Tottori; data: https://jimotojapan.jp/data/tottori.json
-- [Sakaiminato (境港)](https://jimotojapan.jp/en/area/sakaiminato.html): Tottori; data: https://jimotojapan.jp/data/sakaiminato.json
-- [Yonago / Kaike Onsen (米子・皆生温泉)](https://jimotojapan.jp/en/area/yonago.html): Tottori; data: https://jimotojapan.jp/data/yonago.json
-- [Kurayoshi / Misasa Onsen (倉吉・三朝温泉)](https://jimotojapan.jp/en/area/kurayoshi.html): Tottori; data: https://jimotojapan.jp/data/kurayoshi.json
-- [Matsue (松江)](https://jimotojapan.jp/en/area/matsue.html): Shimane; data: https://jimotojapan.jp/data/matsue.json
-- [Izumo Taisha (出雲大社)](https://jimotojapan.jp/en/area/izumo.html): Shimane; data: https://jimotojapan.jp/data/izumo.json
-- [Iwami Ginzan (石見銀山)](https://jimotojapan.jp/en/area/iwamiginzan.html): Shimane; data: https://jimotojapan.jp/data/iwamiginzan.json
-- [Tamatsukuri Onsen (玉造温泉)](https://jimotojapan.jp/en/area/tamatsukuri.html): Shimane; data: https://jimotojapan.jp/data/tamatsukuri.json
-- [Tsuwano (津和野)](https://jimotojapan.jp/en/area/tsuwano.html): Shimane; data: https://jimotojapan.jp/data/tsuwano.json
-- [Oki Islands (隠岐諸島)](https://jimotojapan.jp/en/area/oki.html): Shimane; data: https://jimotojapan.jp/data/oki.json
-- [Onomichi (尾道)](https://jimotojapan.jp/en/area/onomichi.html): Hiroshima; data: https://jimotojapan.jp/data/onomichi.json
-- [Fukuyama / Tomonoura (福山・鞆の浦)](https://jimotojapan.jp/en/area/fukuyama.html): Hiroshima; data: https://jimotojapan.jp/data/fukuyama.json
-- [Hatchobori / Kamiyacho (八丁堀・紙屋町)](https://jimotojapan.jp/en/area/hatchobori.html): Hiroshima; data: https://jimotojapan.jp/data/hatchobori.json
-- [Kure (呉)](https://jimotojapan.jp/en/area/kure.html): Hiroshima; data: https://jimotojapan.jp/data/kure.json
-- [Shimonoseki (下関)](https://jimotojapan.jp/en/area/shimonoseki.html): Yamaguchi; data: https://jimotojapan.jp/data/shimonoseki.json
-- [Hagi (萩)](https://jimotojapan.jp/en/area/hagi.html): Yamaguchi; data: https://jimotojapan.jp/data/hagi.json
-- [Iwakuni (岩国)](https://jimotojapan.jp/en/area/iwakuni.html): Yamaguchi; data: https://jimotojapan.jp/data/iwakuni.json
-- [Yuda Onsen (湯田温泉)](https://jimotojapan.jp/en/area/yuda.html): Yamaguchi; data: https://jimotojapan.jp/data/yuda.json
-- [Takamatsu (高松)](https://jimotojapan.jp/en/area/takamatsu.html): Kagawa; data: https://jimotojapan.jp/data/takamatsu.json
-- [Matsuyama (松山)](https://jimotojapan.jp/en/area/matsuyama.html): Ehime; data: https://jimotojapan.jp/data/matsuyama.json
-- [Tokushima Station (徳島駅)](https://jimotojapan.jp/en/area/tokushima.html): Tokushima; data: https://jimotojapan.jp/data/tokushima.json
-- [Iya Valley / Oboke (祖谷・大歩危)](https://jimotojapan.jp/en/area/iya.html): Tokushima; data: https://jimotojapan.jp/data/iya.json
-- [Naruto (鳴門)](https://jimotojapan.jp/en/area/naruto.html): Tokushima; data: https://jimotojapan.jp/data/naruto.json
-- [Kotohira (Konpira-san) (琴平（こんぴらさん）)](https://jimotojapan.jp/en/area/kotohira.html): Kagawa; data: https://jimotojapan.jp/data/kotohira.json
-- [Naoshima (直島)](https://jimotojapan.jp/en/area/naoshima.html): Kagawa; data: https://jimotojapan.jp/data/naoshima.json
-- [Shodoshima (小豆島)](https://jimotojapan.jp/en/area/shodoshima.html): Kagawa; data: https://jimotojapan.jp/data/shodoshima.json
-- [Teshima (豊島)](https://jimotojapan.jp/en/area/teshima.html): Kagawa; data: https://jimotojapan.jp/data/teshima.json
-- [Dogo Onsen (道後温泉)](https://jimotojapan.jp/en/area/dogo.html): Ehime; data: https://jimotojapan.jp/data/dogo.json
-- [Imabari (今治)](https://jimotojapan.jp/en/area/imabari.html): Ehime; data: https://jimotojapan.jp/data/imabari.json
-- [Uchiko (内子)](https://jimotojapan.jp/en/area/uchiko.html): Ehime; data: https://jimotojapan.jp/data/uchiko.json
-- [Kochi Station (高知駅)](https://jimotojapan.jp/en/area/kochi.html): Kochi; data: https://jimotojapan.jp/data/kochi.json
-- [Shimanto (四万十)](https://jimotojapan.jp/en/area/shimanto.html): Kochi; data: https://jimotojapan.jp/data/shimanto.json
-- [Cape Muroto (室戸岬)](https://jimotojapan.jp/en/area/muroto.html): Kochi; data: https://jimotojapan.jp/data/muroto.json
-- [Cape Ashizuri (足摺岬)](https://jimotojapan.jp/en/area/ashizuri.html): Kochi; data: https://jimotojapan.jp/data/ashizuri.json
-- [Hakata (博多)](https://jimotojapan.jp/en/area/hakata.html): Fukuoka; data: https://jimotojapan.jp/data/hakata.json
-- [Tenjin (Fukuoka) (天神（福岡）)](https://jimotojapan.jp/en/area/tenjin.html): Fukuoka; data: https://jimotojapan.jp/data/tenjin.json
-- [Beppu (別府)](https://jimotojapan.jp/en/area/beppu.html): Oita; data: https://jimotojapan.jp/data/beppu.json
-- [Yufuin (湯布院)](https://jimotojapan.jp/en/area/yufuin.html): Oita; data: https://jimotojapan.jp/data/yufuin.json
-- [Nagasaki (長崎)](https://jimotojapan.jp/en/area/nagasaki.html): Nagasaki; data: https://jimotojapan.jp/data/nagasaki.json
-- [Kumamoto (熊本)](https://jimotojapan.jp/en/area/kumamoto.html): Kumamoto; data: https://jimotojapan.jp/data/kumamoto.json
-- [Kagoshima-Chuo (鹿児島中央)](https://jimotojapan.jp/en/area/kagoshima.html): Kagoshima; data: https://jimotojapan.jp/data/kagoshima.json
-- [Dazaifu (太宰府)](https://jimotojapan.jp/en/area/dazaifu.html): Fukuoka; data: https://jimotojapan.jp/data/dazaifu.json
-- [Kokura (小倉)](https://jimotojapan.jp/en/area/kokura.html): Fukuoka; data: https://jimotojapan.jp/data/kokura.json
-- [Nakasu / Kawabata (中洲・川端)](https://jimotojapan.jp/en/area/nakasu.html): Fukuoka; data: https://jimotojapan.jp/data/nakasu.json
-- [Ohori Park / Akasaka (大濠公園・赤坂)](https://jimotojapan.jp/en/area/ohori.html): Fukuoka; data: https://jimotojapan.jp/data/ohori.json
-- [Momochi / Tojinmachi (百道・唐人町)](https://jimotojapan.jp/en/area/momochi.html): Fukuoka; data: https://jimotojapan.jp/data/momochi.json
-- [Mojiko (門司港)](https://jimotojapan.jp/en/area/mojiko.html): Fukuoka; data: https://jimotojapan.jp/data/mojiko.json
-- [Yanagawa (柳川)](https://jimotojapan.jp/en/area/yanagawa.html): Fukuoka; data: https://jimotojapan.jp/data/yanagawa.json
-- [Saga Station (佐賀駅)](https://jimotojapan.jp/en/area/saga.html): Saga; data: https://jimotojapan.jp/data/saga.json
-- [Arita (有田)](https://jimotojapan.jp/en/area/arita.html): Saga; data: https://jimotojapan.jp/data/arita.json
-- [Takeo Onsen (武雄温泉)](https://jimotojapan.jp/en/area/takeo.html): Saga; data: https://jimotojapan.jp/data/takeo.json
-- [Ureshino Onsen (嬉野温泉)](https://jimotojapan.jp/en/area/ureshino.html): Saga; data: https://jimotojapan.jp/data/ureshino.json
-- [Karatsu (唐津)](https://jimotojapan.jp/en/area/karatsu.html): Saga; data: https://jimotojapan.jp/data/karatsu.json
-- [Huis Ten Bosch (ハウステンボス)](https://jimotojapan.jp/en/area/huistenbosch.html): Nagasaki; data: https://jimotojapan.jp/data/huistenbosch.json
-- [Unzen Onsen (雲仙温泉)](https://jimotojapan.jp/en/area/unzen.html): Nagasaki; data: https://jimotojapan.jp/data/unzen.json
-- [Goto Islands (五島列島)](https://jimotojapan.jp/en/area/goto.html): Nagasaki; data: https://jimotojapan.jp/data/goto.json
-- [Sasebo (佐世保)](https://jimotojapan.jp/en/area/sasebo.html): Nagasaki; data: https://jimotojapan.jp/data/sasebo.json
-- [Shimabara (島原)](https://jimotojapan.jp/en/area/shimabara.html): Nagasaki; data: https://jimotojapan.jp/data/shimabara.json
-- [Iki Island (壱岐)](https://jimotojapan.jp/en/area/iki.html): Nagasaki; data: https://jimotojapan.jp/data/iki.json
-- [Tsushima (対馬)](https://jimotojapan.jp/en/area/tsushima.html): Nagasaki; data: https://jimotojapan.jp/data/tsushima.json
-- [Aso (阿蘇)](https://jimotojapan.jp/en/area/aso.html): Kumamoto; data: https://jimotojapan.jp/data/aso.json
-- [Kurokawa Onsen (黒川温泉)](https://jimotojapan.jp/en/area/kurokawa.html): Kumamoto; data: https://jimotojapan.jp/data/kurokawa.json
-- [Amakusa (天草)](https://jimotojapan.jp/en/area/amakusa.html): Kumamoto; data: https://jimotojapan.jp/data/amakusa.json
-- [Hitoyoshi Onsen (人吉温泉)](https://jimotojapan.jp/en/area/hitoyoshi.html): Kumamoto; data: https://jimotojapan.jp/data/hitoyoshi.json
-- [Oita Station (大分駅)](https://jimotojapan.jp/en/area/oita.html): Oita; data: https://jimotojapan.jp/data/oita.json
-- [Hita (日田)](https://jimotojapan.jp/en/area/hita.html): Oita; data: https://jimotojapan.jp/data/hita.json
-- [Usa (宇佐)](https://jimotojapan.jp/en/area/usa.html): Oita; data: https://jimotojapan.jp/data/usa.json
-- [Taketa (Oka Castle) (竹田（岡城）)](https://jimotojapan.jp/en/area/taketa.html): Oita; data: https://jimotojapan.jp/data/taketa.json
-- [Kunisaki Peninsula (国東半島)](https://jimotojapan.jp/en/area/kunisaki.html): Oita; data: https://jimotojapan.jp/data/kunisaki.json
-- [Miyazaki Station (宮崎駅)](https://jimotojapan.jp/en/area/miyazaki.html): Miyazaki; data: https://jimotojapan.jp/data/miyazaki.json
-- [Takachiho (高千穂)](https://jimotojapan.jp/en/area/takachiho.html): Miyazaki; data: https://jimotojapan.jp/data/takachiho.json
-- [Aoshima (青島)](https://jimotojapan.jp/en/area/aoshima.html): Miyazaki; data: https://jimotojapan.jp/data/aoshima.json
-- [Obi (飫肥)](https://jimotojapan.jp/en/area/obi.html): Miyazaki; data: https://jimotojapan.jp/data/obi.json
-- [Ibusuki (指宿)](https://jimotojapan.jp/en/area/ibusuki.html): Kagoshima; data: https://jimotojapan.jp/data/ibusuki.json
-- [Kirishima Onsen (霧島温泉)](https://jimotojapan.jp/en/area/kirishima.html): Kagoshima; data: https://jimotojapan.jp/data/kirishima.json
-- [Yakushima (屋久島)](https://jimotojapan.jp/en/area/yakushima.html): Kagoshima; data: https://jimotojapan.jp/data/yakushima.json
-- [Amami Oshima (奄美大島)](https://jimotojapan.jp/en/area/amami.html): Kagoshima; data: https://jimotojapan.jp/data/amami.json
-- [Tanegashima (種子島)](https://jimotojapan.jp/en/area/tanegashima.html): Kagoshima; data: https://jimotojapan.jp/data/tanegashima.json
-- [Yoron Island (与論島)](https://jimotojapan.jp/en/area/yoron.html): Kagoshima; data: https://jimotojapan.jp/data/yoron.json
-- [Naha & Kokusai-dori (那覇・国際通り)](https://jimotojapan.jp/en/area/naha.html): Okinawa; data: https://jimotojapan.jp/data/naha.json
-- [Chatan (American Village) (北谷（アメリカンビレッジ）)](https://jimotojapan.jp/en/area/chatan.html): Okinawa; data: https://jimotojapan.jp/data/chatan.json
-- [Onna Village (恩納村)](https://jimotojapan.jp/en/area/onna.html): Okinawa; data: https://jimotojapan.jp/data/onna.json
-- [Motobu (Churaumi Aquarium) (本部・美ら海)](https://jimotojapan.jp/en/area/motobu.html): Okinawa; data: https://jimotojapan.jp/data/motobu.json
-- [Miyakojima (宮古島)](https://jimotojapan.jp/en/area/miyako.html): Okinawa; data: https://jimotojapan.jp/data/miyako.json
-- [Ishigaki Island (石垣島)](https://jimotojapan.jp/en/area/ishigaki.html): Okinawa; data: https://jimotojapan.jp/data/ishigaki.json
-- [Shuri (首里)](https://jimotojapan.jp/en/area/shuri.html): Okinawa; data: https://jimotojapan.jp/data/shuri.json
-- [Kerama Islands (慶良間諸島（渡嘉敷・座間味）)](https://jimotojapan.jp/en/area/kerama.html): Okinawa; data: https://jimotojapan.jp/data/kerama.json
-- [Taketomi Island (竹富島)](https://jimotojapan.jp/en/area/taketomi.html): Okinawa; data: https://jimotojapan.jp/data/taketomi.json
-- [Iriomote Island (西表島)](https://jimotojapan.jp/en/area/iriomote.html): Okinawa; data: https://jimotojapan.jp/data/iriomote.json
-- [Yomitan / Cape Zanpa (読谷・残波)](https://jimotojapan.jp/en/area/yomitan.html): Okinawa; data: https://jimotojapan.jp/data/yomitan.json
-- [Omoromachi (おもろまち)](https://jimotojapan.jp/en/area/omoromachi.html): Okinawa; data: https://jimotojapan.jp/data/omoromachi.json
-- [Nanjo (Sefa-utaki) (南城（斎場御嶽）)](https://jimotojapan.jp/en/area/nanjo.html): Okinawa; data: https://jimotojapan.jp/data/nanjo.json
-- [Nago (名護)](https://jimotojapan.jp/en/area/nago.html): Okinawa; data: https://jimotojapan.jp/data/nago.json
-- [Kouri Island / Nakijin (古宇利島・今帰仁)](https://jimotojapan.jp/en/area/kouri.html): Okinawa; data: https://jimotojapan.jp/data/kouri.json
-- [Okinawa City (Koza) (沖縄市（コザ）)](https://jimotojapan.jp/en/area/koza.html): Okinawa; data: https://jimotojapan.jp/data/koza.json
-- [Irabu Island (伊良部島)](https://jimotojapan.jp/en/area/irabu.html): Okinawa; data: https://jimotojapan.jp/data/irabu.json
-- [Kohama Island (小浜島)](https://jimotojapan.jp/en/area/kohama.html): Okinawa; data: https://jimotojapan.jp/data/kohama.json
-- [Kumejima (久米島)](https://jimotojapan.jp/en/area/kumejima.html): Okinawa; data: https://jimotojapan.jp/data/kumejima.json
-- [Abashiri (網走)](https://jimotojapan.jp/en/area/abashiri.html): Hokkaido; data: https://jimotojapan.jp/data/abashiri.json
-- [Obihiro Station (帯広駅)](https://jimotojapan.jp/en/area/obihiro.html): Hokkaido; data: https://jimotojapan.jp/data/obihiro.json
-- [Tomamu (トマム)](https://jimotojapan.jp/en/area/tomamu.html): Hokkaido; data: https://jimotojapan.jp/data/tomamu.json
-- [Yunokawa Onsen (湯の川温泉)](https://jimotojapan.jp/en/area/yunokawa.html): Hokkaido; data: https://jimotojapan.jp/data/yunokawa.json
-- [Wakkanai (稚内)](https://jimotojapan.jp/en/area/wakkanai.html): Hokkaido; data: https://jimotojapan.jp/data/wakkanai.json
-- [Odori (Sapporo) (大通（札幌）)](https://jimotojapan.jp/en/area/odori.html): Hokkaido; data: https://jimotojapan.jp/data/odori.json
-- [Nakajima Park (中島公園)](https://jimotojapan.jp/en/area/nakajima-koen.html): Hokkaido; data: https://jimotojapan.jp/data/nakajima-koen.json
-- [Maruyama (円山)](https://jimotojapan.jp/en/area/maruyama.html): Hokkaido; data: https://jimotojapan.jp/data/maruyama.json
-- [New Chitose Airport (新千歳空港)](https://jimotojapan.jp/en/area/new-chitose.html): Hokkaido; data: https://jimotojapan.jp/data/new-chitose.json
-- [Lake Akan Onsen (阿寒湖温泉)](https://jimotojapan.jp/en/area/akan.html): Hokkaido; data: https://jimotojapan.jp/data/akan.json
-- [Kawayu Onsen / Lake Mashu (川湯温泉・摩周湖)](https://jimotojapan.jp/en/area/kawayu.html): Hokkaido; data: https://jimotojapan.jp/data/kawayu.json
-- [Onuma Park (大沼公園)](https://jimotojapan.jp/en/area/onuma.html): Hokkaido; data: https://jimotojapan.jp/data/onuma.json
-- [Shiraoi (Upopoy) (白老（ウポポイ）)](https://jimotojapan.jp/en/area/shiraoi.html): Hokkaido; data: https://jimotojapan.jp/data/shiraoi.json
-- [Rusutsu (ルスツ)](https://jimotojapan.jp/en/area/rusutsu.html): Hokkaido; data: https://jimotojapan.jp/data/rusutsu.json
-- [Kiroro (キロロ)](https://jimotojapan.jp/en/area/kiroro.html): Hokkaido; data: https://jimotojapan.jp/data/kiroro.json
-- [Lake Shikotsu (支笏湖)](https://jimotojapan.jp/en/area/shikotsu.html): Hokkaido; data: https://jimotojapan.jp/data/shikotsu.json
-- [Sounkyo Gorge (層雲峡)](https://jimotojapan.jp/en/area/sounkyo.html): Hokkaido; data: https://jimotojapan.jp/data/sounkyo.json
-- [Asahidake Onsen (旭岳温泉)](https://jimotojapan.jp/en/area/asahidake.html): Hokkaido; data: https://jimotojapan.jp/data/asahidake.json
-- [Rishiri & Rebun Islands (利尻・礼文)](https://jimotojapan.jp/en/area/rishiri.html): Hokkaido; data: https://jimotojapan.jp/data/rishiri.json
-- [Hachinohe Station (八戸駅)](https://jimotojapan.jp/en/area/hachinohe.html): Aomori; data: https://jimotojapan.jp/data/hachinohe.json
-- [Hanamaki Onsen (花巻温泉郷)](https://jimotojapan.jp/en/area/hanamaki-onsen.html): Iwate; data: https://jimotojapan.jp/data/hanamaki-onsen.json
-- [Appi Kogen (安比高原)](https://jimotojapan.jp/en/area/appi.html): Iwate; data: https://jimotojapan.jp/data/appi.json
-- [Lake Tazawa & Nyuto Onsen (田沢湖・乳頭温泉郷)](https://jimotojapan.jp/en/area/tazawako.html): Akita; data: https://jimotojapan.jp/data/tazawako.json
-- [Yamadera (山寺)](https://jimotojapan.jp/en/area/yamadera.html): Yamagata; data: https://jimotojapan.jp/data/yamadera.json
-- [Chubu Centrair Airport (中部国際空港)](https://jimotojapan.jp/en/area/centrair.html): Aichi; data: https://jimotojapan.jp/data/centrair.json
-- [Fushimi / Osu (伏見・大須)](https://jimotojapan.jp/en/area/meieki-fushimi.html): Aichi; data: https://jimotojapan.jp/data/meieki-fushimi.json
-- [Nagoya Castle (名古屋城)](https://jimotojapan.jp/en/area/meijo.html): Aichi; data: https://jimotojapan.jp/data/meijo.json
-- [Yonezawa (米沢)](https://jimotojapan.jp/en/area/yonezawa.html): Yamagata; data: https://jimotojapan.jp/data/yonezawa.json
-- [Tsuruoka / Dewa Sanzan (鶴岡・出羽三山)](https://jimotojapan.jp/en/area/tsuruoka.html): Yamagata; data: https://jimotojapan.jp/data/tsuruoka.json
-- [Kamogawa (鴨川)](https://jimotojapan.jp/en/area/kamogawa.html): Chiba; data: https://jimotojapan.jp/data/kamogawa.json
-- [Choshi (銚子)](https://jimotojapan.jp/en/area/choshi.html): Chiba; data: https://jimotojapan.jp/data/choshi.json
-- [Kisarazu (木更津)](https://jimotojapan.jp/en/area/kisarazu.html): Chiba; data: https://jimotojapan.jp/data/kisarazu.json
-- [Tateyama (Minami-Boso) (館山（南房総）)](https://jimotojapan.jp/en/area/tateyama-chiba.html): Chiba; data: https://jimotojapan.jp/data/tateyama-chiba.json
-- [Sawara (佐原)](https://jimotojapan.jp/en/area/sawara.html): Chiba; data: https://jimotojapan.jp/data/sawara.json
-- [Mt. Takao (高尾山)](https://jimotojapan.jp/en/area/takao.html): Tokyo; data: https://jimotojapan.jp/data/takao.json
-- [Nakameguro (中目黒)](https://jimotojapan.jp/en/area/nakameguro.html): Tokyo; data: https://jimotojapan.jp/data/nakameguro.json
-- [Shimokitazawa (下北沢)](https://jimotojapan.jp/en/area/shimokitazawa.html): Tokyo; data: https://jimotojapan.jp/data/shimokitazawa.json
-- [Kagurazaka (神楽坂)](https://jimotojapan.jp/en/area/kagurazaka.html): Tokyo; data: https://jimotojapan.jp/data/kagurazaka.json
-- [Yanaka / Nippori (谷中・日暮里)](https://jimotojapan.jp/en/area/yanaka.html): Tokyo; data: https://jimotojapan.jp/data/yanaka.json
-- [Jimbocho (神保町)](https://jimotojapan.jp/en/area/jimbocho.html): Tokyo; data: https://jimotojapan.jp/data/jimbocho.json
-- [Ochanomizu / Kanda Myojin (御茶ノ水・神田明神)](https://jimotojapan.jp/en/area/ochanomizu.html): Tokyo; data: https://jimotojapan.jp/data/ochanomizu.json
-- [Ningyocho / Suitengu (人形町・水天宮)](https://jimotojapan.jp/en/area/ningyocho.html): Tokyo; data: https://jimotojapan.jp/data/ningyocho.json
-- [Shin-Okubo (新大久保)](https://jimotojapan.jp/en/area/shin-okubo.html): Tokyo; data: https://jimotojapan.jp/data/shin-okubo.json
-- [Omotesando / Aoyama (表参道・青山)](https://jimotojapan.jp/en/area/omotesando.html): Tokyo; data: https://jimotojapan.jp/data/omotesando.json
-- [Nakano (中野)](https://jimotojapan.jp/en/area/nakano.html): Tokyo; data: https://jimotojapan.jp/data/nakano.json
-- [Meguro (目黒)](https://jimotojapan.jp/en/area/meguro.html): Tokyo; data: https://jimotojapan.jp/data/meguro.json
-- [Monzen-Nakacho / Kiyosumi (門前仲町・清澄白河)](https://jimotojapan.jp/en/area/monzen-nakacho.html): Tokyo; data: https://jimotojapan.jp/data/monzen-nakacho.json
-- [Sugamo / Komagome (巣鴨・駒込)](https://jimotojapan.jp/en/area/sugamo.html): Tokyo; data: https://jimotojapan.jp/data/sugamo.json
-- [Kuramae (蔵前)](https://jimotojapan.jp/en/area/kuramae.html): Tokyo; data: https://jimotojapan.jp/data/kuramae.json
-- [Kita-Senju (北千住)](https://jimotojapan.jp/en/area/kitasenju.html): Tokyo; data: https://jimotojapan.jp/data/kitasenju.json
-- [Gotanda / Osaki (五反田・大崎)](https://jimotojapan.jp/en/area/gotanda.html): Tokyo; data: https://jimotojapan.jp/data/gotanda.json
-- [Daikanyama (代官山)](https://jimotojapan.jp/en/area/daikanyama.html): Tokyo; data: https://jimotojapan.jp/data/daikanyama.json
-- [Sangenjaya (三軒茶屋)](https://jimotojapan.jp/en/area/sangenjaya.html): Tokyo; data: https://jimotojapan.jp/data/sangenjaya.json
-- [Koenji (高円寺)](https://jimotojapan.jp/en/area/koenji.html): Tokyo; data: https://jimotojapan.jp/data/koenji.json
-- [Tsukiji (築地)](https://jimotojapan.jp/en/area/tsukiji.html): Tokyo; data: https://jimotojapan.jp/data/tsukiji.json
-- [Toyosu (豊洲)](https://jimotojapan.jp/en/area/toyosu.html): Tokyo; data: https://jimotojapan.jp/data/toyosu.json
-- [Hachijojima (八丈島)](https://jimotojapan.jp/en/area/hachijojima.html): Tokyo; data: https://jimotojapan.jp/data/hachijojima.json
-- [Izu Oshima (伊豆大島)](https://jimotojapan.jp/en/area/izu-oshima.html): Tokyo; data: https://jimotojapan.jp/data/izu-oshima.json
-- [Akabane (赤羽)](https://jimotojapan.jp/en/area/akabane.html): Tokyo; data: https://jimotojapan.jp/data/akabane.json
-- [Yugawara Onsen (湯河原温泉)](https://jimotojapan.jp/en/area/yugawara.html): Kanagawa; data: https://jimotojapan.jp/data/yugawara.json
-- [Ouchi-juku (大内宿)](https://jimotojapan.jp/en/area/ouchijuku.html): Fukushima; data: https://jimotojapan.jp/data/ouchijuku.json
-- [Naruko Onsen (鳴子温泉)](https://jimotojapan.jp/en/area/naruko.html): Miyagi; data: https://jimotojapan.jp/data/naruko.json
-- [Kotodai Park / Ichibancho (勾当台公園・一番町)](https://jimotojapan.jp/en/area/kotodai.html): Miyagi; data: https://jimotojapan.jp/data/kotodai.json
-- [Chichibu (秩父)](https://jimotojapan.jp/en/area/chichibu.html): Saitama; data: https://jimotojapan.jp/data/chichibu.json
-- [Nasu (那須)](https://jimotojapan.jp/en/area/nasu.html): Tochigi; data: https://jimotojapan.jp/data/nasu.json
-- [Isawa Onsen (石和温泉)](https://jimotojapan.jp/en/area/isawa.html): Yamanashi; data: https://jimotojapan.jp/data/isawa.json
-- [Fujiyoshida (富士吉田)](https://jimotojapan.jp/en/area/fujiyoshida.html): Yamanashi; data: https://jimotojapan.jp/data/fujiyoshida.json
-- [Myoko Kogen (妙高高原)](https://jimotojapan.jp/en/area/myoko.html): Niigata; data: https://jimotojapan.jp/data/myoko.json
+## Update cadence
+- The site is rebuilt and published automatically about once a day (around 04:00–05:00 JST) when content changes.
+- Each fact has its own checked date. Lodging-tax and taxi-fare records are held back from publication if not re-checked within 60 days.
+
+## Not included
+- No hotel prices or availability, no personal data, no user content, no bulk datasets. The JSON files are summaries of what the pages already show.
+
+## Contact
+- Corrections and questions: contact@reed-field.com (Reed Field). Individual replies are not guaranteed.
+
+## Optional
+
+### Areas
+- [Sapporo Station (札幌駅)](https://jimotojapan.jp/en/area/sapporo.html): Hokkaido
+- [Susukino (すすきの)](https://jimotojapan.jp/en/area/susukino.html): Hokkaido
+- [Otaru (小樽)](https://jimotojapan.jp/en/area/otaru.html): Hokkaido
+- [Hakodate (函館)](https://jimotojapan.jp/en/area/hakodate.html): Hokkaido
+- [Furano (富良野)](https://jimotojapan.jp/en/area/furano.html): Hokkaido
+- [Niseko (Kutchan) (ニセコ（倶知安）)](https://jimotojapan.jp/en/area/niseko.html): Hokkaido
+- [Asahikawa Station (旭川駅)](https://jimotojapan.jp/en/area/asahikawa.html): Hokkaido
+- [Biei (美瑛)](https://jimotojapan.jp/en/area/biei.html): Hokkaido
+- [Noboribetsu Onsen (登別温泉)](https://jimotojapan.jp/en/area/noboribetsu.html): Hokkaido
+- [Lake Toya Onsen (洞爺湖温泉)](https://jimotojapan.jp/en/area/toya.html): Hokkaido
+- [Jozankei Onsen (定山渓温泉)](https://jimotojapan.jp/en/area/jozankei.html): Hokkaido
+- [Kushiro Station (釧路駅)](https://jimotojapan.jp/en/area/kushiro.html): Hokkaido
+- [Shiretoko (Shari / Utoro) (知床（斜里・ウトロ）)](https://jimotojapan.jp/en/area/shiretoko.html): Hokkaido
+- [Sendai (仙台)](https://jimotojapan.jp/en/area/sendai.html): Miyagi
+- [Matsushima (松島)](https://jimotojapan.jp/en/area/matsushima.html): Miyagi
+- [Aomori Station (青森駅)](https://jimotojapan.jp/en/area/aomori.html): Aomori
+- [Hirosaki (弘前)](https://jimotojapan.jp/en/area/hirosaki.html): Aomori
+- [Oirase & Lake Towada (奥入瀬・十和田湖)](https://jimotojapan.jp/en/area/towada.html): Aomori
+- [Morioka Station (盛岡駅)](https://jimotojapan.jp/en/area/morioka.html): Iwate
+- [Hiraizumi (平泉)](https://jimotojapan.jp/en/area/hiraizumi.html): Iwate
+- [Akita Station (秋田駅)](https://jimotojapan.jp/en/area/akita.html): Akita
+- [Kakunodate (角館)](https://jimotojapan.jp/en/area/kakunodate.html): Akita
+- [Yamagata Station (山形駅)](https://jimotojapan.jp/en/area/yamagata.html): Yamagata
+- [Zao Onsen (蔵王温泉)](https://jimotojapan.jp/en/area/zao.html): Yamagata
+- [Ginzan Onsen (銀山温泉)](https://jimotojapan.jp/en/area/ginzan.html): Yamagata
+- [Akiu Onsen (秋保温泉)](https://jimotojapan.jp/en/area/akiu.html): Miyagi
+- [Aizu-Wakamatsu (会津若松)](https://jimotojapan.jp/en/area/aizu.html): Fukushima
+- [Fukushima Station (福島駅)](https://jimotojapan.jp/en/area/fukushima.html): Fukushima
+- [Koriyama Station (郡山駅)](https://jimotojapan.jp/en/area/koriyama.html): Fukushima
+- [Iwaki Yumoto (いわき湯本)](https://jimotojapan.jp/en/area/iwaki.html): Fukushima
+- [Tokyo Station & Marunouchi (東京駅・丸の内)](https://jimotojapan.jp/en/area/tokyo-station.html): Tokyo
+- [Ginza & Tsukiji (銀座・築地)](https://jimotojapan.jp/en/area/ginza.html): Tokyo
+- [Shinjuku (新宿)](https://jimotojapan.jp/en/area/shinjuku.html): Tokyo
+- [Shibuya & Harajuku (渋谷・原宿)](https://jimotojapan.jp/en/area/shibuya.html): Tokyo
+- [Ikebukuro (池袋)](https://jimotojapan.jp/en/area/ikebukuro.html): Tokyo
+- [Ueno (上野)](https://jimotojapan.jp/en/area/ueno.html): Tokyo
+- [Asakusa (浅草)](https://jimotojapan.jp/en/area/asakusa.html): Tokyo
+- [Akihabara (秋葉原)](https://jimotojapan.jp/en/area/akihabara.html): Tokyo
+- [Roppongi (六本木)](https://jimotojapan.jp/en/area/roppongi.html): Tokyo
+- [Shinagawa (品川)](https://jimotojapan.jp/en/area/shinagawa.html): Tokyo
+- [Odaiba (お台場)](https://jimotojapan.jp/en/area/odaiba.html): Tokyo
+- [Maihama (Tokyo Disney Resort) (舞浜（東京ディズニーリゾート）)](https://jimotojapan.jp/en/area/maihama.html): Chiba
+- [Narita (成田)](https://jimotojapan.jp/en/area/narita.html): Chiba
+- [Yokohama Station (横浜駅周辺)](https://jimotojapan.jp/en/area/yokohama.html): Kanagawa
+- [Kamakura (鎌倉)](https://jimotojapan.jp/en/area/kamakura.html): Kanagawa
+- [Hakone (箱根)](https://jimotojapan.jp/en/area/hakone.html): Kanagawa
+- [Nikko (日光)](https://jimotojapan.jp/en/area/nikko.html): Tochigi
+- [Lake Kawaguchiko (Mt. Fuji) (富士河口湖)](https://jimotojapan.jp/en/area/kawaguchiko.html): Yamanashi
+- [Nihonbashi (日本橋)](https://jimotojapan.jp/en/area/nihonbashi.html): Tokyo
+- [Hamamatsucho / Daimon (浜松町・大門)](https://jimotojapan.jp/en/area/hamamatsucho.html): Tokyo
+- [Shimbashi / Shiodome (新橋・汐留)](https://jimotojapan.jp/en/area/shimbashi.html): Tokyo
+- [Akasaka (赤坂)](https://jimotojapan.jp/en/area/akasaka.html): Tokyo
+- [Ebisu (恵比寿)](https://jimotojapan.jp/en/area/ebisu.html): Tokyo
+- [Ryogoku (両国)](https://jimotojapan.jp/en/area/ryogoku.html): Tokyo
+- [Oshiage (Tokyo Skytree) (押上（スカイツリー）)](https://jimotojapan.jp/en/area/oshiage.html): Tokyo
+- [Kinshicho (錦糸町)](https://jimotojapan.jp/en/area/kinshicho.html): Tokyo
+- [Suidobashi / Korakuen (水道橋・後楽園)](https://jimotojapan.jp/en/area/suidobashi.html): Tokyo
+- [Ariake / Toyosu (有明・豊洲)](https://jimotojapan.jp/en/area/ariake.html): Tokyo
+- [Haneda Airport (羽田空港)](https://jimotojapan.jp/en/area/haneda.html): Tokyo
+- [Kamata (蒲田)](https://jimotojapan.jp/en/area/kamata.html): Tokyo
+- [Asakusabashi / Bakurocho (浅草橋・馬喰町)](https://jimotojapan.jp/en/area/asakusabashi.html): Tokyo
+- [Kichijoji (吉祥寺)](https://jimotojapan.jp/en/area/kichijoji.html): Tokyo
+- [Tachikawa (立川)](https://jimotojapan.jp/en/area/tachikawa.html): Tokyo
+- [Shin-Yokohama (新横浜)](https://jimotojapan.jp/en/area/shin-yokohama.html): Kanagawa
+- [Minato Mirai (みなとみらい)](https://jimotojapan.jp/en/area/minatomirai.html): Kanagawa
+- [Kannai / Chinatown (関内・中華街)](https://jimotojapan.jp/en/area/kannai.html): Kanagawa
+- [Kawasaki (川崎)](https://jimotojapan.jp/en/area/kawasaki.html): Kanagawa
+- [Enoshima / Fujisawa (江の島・藤沢)](https://jimotojapan.jp/en/area/enoshima.html): Kanagawa
+- [Odawara (小田原)](https://jimotojapan.jp/en/area/odawara.html): Kanagawa
+- [Kaihin-Makuhari (海浜幕張)](https://jimotojapan.jp/en/area/makuhari.html): Chiba
+- [Chiba Station (千葉駅)](https://jimotojapan.jp/en/area/chiba.html): Chiba
+- [Omiya (大宮)](https://jimotojapan.jp/en/area/omiya.html): Saitama
+- [Kawagoe (川越)](https://jimotojapan.jp/en/area/kawagoe.html): Saitama
+- [Mito Station (水戸駅)](https://jimotojapan.jp/en/area/mito.html): Ibaraki
+- [Tsukuba (つくば)](https://jimotojapan.jp/en/area/tsukuba.html): Ibaraki
+- [Hitachinaka (ひたちなか)](https://jimotojapan.jp/en/area/hitachinaka.html): Ibaraki
+- [Utsunomiya Station (宇都宮駅)](https://jimotojapan.jp/en/area/utsunomiya.html): Tochigi
+- [Kinugawa Onsen (鬼怒川温泉)](https://jimotojapan.jp/en/area/kinugawa.html): Tochigi
+- [Kusatsu Onsen (草津温泉)](https://jimotojapan.jp/en/area/kusatsu.html): Gunma
+- [Ikaho Onsen (伊香保温泉)](https://jimotojapan.jp/en/area/ikaho.html): Gunma
+- [Minakami Onsen (水上温泉)](https://jimotojapan.jp/en/area/minakami.html): Gunma
+- [Takasaki Station (高崎駅)](https://jimotojapan.jp/en/area/takasaki.html): Gunma
+- [Tomioka (富岡)](https://jimotojapan.jp/en/area/tomioka.html): Gunma
+- [Kofu Station (甲府駅)](https://jimotojapan.jp/en/area/kofu.html): Yamanashi
+- [Nagoya Station (名古屋駅)](https://jimotojapan.jp/en/area/nagoya.html): Aichi
+- [Sakae (Nagoya) (栄（名古屋）)](https://jimotojapan.jp/en/area/sakae.html): Aichi
+- [Kanazawa (金沢)](https://jimotojapan.jp/en/area/kanazawa.html): Ishikawa
+- [Takayama (飛騨高山)](https://jimotojapan.jp/en/area/takayama.html): Gifu
+- [Matsumoto (松本)](https://jimotojapan.jp/en/area/matsumoto.html): Nagano
+- [Nagano (長野)](https://jimotojapan.jp/en/area/nagano.html): Nagano
+- [Karuizawa (軽井沢)](https://jimotojapan.jp/en/area/karuizawa.html): Nagano
+- [Niigata Station (新潟駅)](https://jimotojapan.jp/en/area/niigata.html): Niigata
+- [Echigo-Yuzawa (越後湯沢)](https://jimotojapan.jp/en/area/yuzawa.html): Niigata
+- [Sado Island (佐渡島)](https://jimotojapan.jp/en/area/sado.html): Niigata
+- [Toyama Station (富山駅)](https://jimotojapan.jp/en/area/toyama.html): Toyama
+- [Tateyama Kurobe Alpine Route (立山黒部アルペンルート)](https://jimotojapan.jp/en/area/tateyama.html): Toyama
+- [Unazuki Onsen (宇奈月温泉)](https://jimotojapan.jp/en/area/unazuki.html): Toyama
+- [Takaoka (高岡)](https://jimotojapan.jp/en/area/takaoka.html): Toyama
+- [Kaga Onsen (加賀温泉郷)](https://jimotojapan.jp/en/area/kaga.html): Ishikawa
+- [Korinbo / Katamachi (香林坊・片町)](https://jimotojapan.jp/en/area/korinbo.html): Ishikawa
+- [Wakura Onsen (和倉温泉)](https://jimotojapan.jp/en/area/wakura.html): Ishikawa
+- [Higashi Chaya District (ひがし茶屋街)](https://jimotojapan.jp/en/area/higashichaya.html): Ishikawa
+- [Fukui Station (福井駅)](https://jimotojapan.jp/en/area/fukui.html): Fukui
+- [Mikuni / Tojinbo (三国・東尋坊)](https://jimotojapan.jp/en/area/mikuni.html): Fukui
+- [Awara Onsen (あわら温泉)](https://jimotojapan.jp/en/area/awara.html): Fukui
+- [Eiheiji (永平寺)](https://jimotojapan.jp/en/area/eiheiji.html): Fukui
+- [Tsuruga (敦賀)](https://jimotojapan.jp/en/area/tsuruga.html): Fukui
+- [Hakuba (白馬)](https://jimotojapan.jp/en/area/hakuba.html): Nagano
+- [Nozawa Onsen (野沢温泉)](https://jimotojapan.jp/en/area/nozawa.html): Nagano
+- [Yudanaka & Shibu Onsen (Snow Monkeys) (湯田中・渋温泉（スノーモンキー）)](https://jimotojapan.jp/en/area/yudanaka.html): Nagano
+- [Tsumago & Magome (妻籠・馬籠)](https://jimotojapan.jp/en/area/tsumago.html): Nagano
+- [Kamikochi (上高地)](https://jimotojapan.jp/en/area/kamikochi.html): Nagano
+- [Narai-juku (奈良井宿)](https://jimotojapan.jp/en/area/narai.html): Nagano
+- [Kami-Suwa Onsen (上諏訪温泉)](https://jimotojapan.jp/en/area/suwa.html): Nagano
+- [Obuse (小布施)](https://jimotojapan.jp/en/area/obuse.html): Nagano
+- [Gifu Station (岐阜駅)](https://jimotojapan.jp/en/area/gifu.html): Gifu
+- [Gero Onsen (下呂温泉)](https://jimotojapan.jp/en/area/gero.html): Gifu
+- [Shirakawa-go (白川郷)](https://jimotojapan.jp/en/area/shirakawago.html): Gifu
+- [Gujo Hachiman (郡上八幡)](https://jimotojapan.jp/en/area/gujo.html): Gifu
+- [Shizuoka Station (静岡駅)](https://jimotojapan.jp/en/area/shizuoka.html): Shizuoka
+- [Hamamatsu Station (浜松駅)](https://jimotojapan.jp/en/area/hamamatsu.html): Shizuoka
+- [Atami (熱海)](https://jimotojapan.jp/en/area/atami.html): Shizuoka
+- [Ito Onsen (伊東温泉)](https://jimotojapan.jp/en/area/ito.html): Shizuoka
+- [Shuzenji Onsen (修善寺温泉)](https://jimotojapan.jp/en/area/shuzenji.html): Shizuoka
+- [Shimoda (下田)](https://jimotojapan.jp/en/area/shimoda.html): Shizuoka
+- [Gotemba (御殿場)](https://jimotojapan.jp/en/area/gotemba.html): Shizuoka
+- [Izu-Kogen (伊豆高原)](https://jimotojapan.jp/en/area/izu-kogen.html): Shizuoka
+- [Kanayama (金山)](https://jimotojapan.jp/en/area/kanayama.html): Aichi
+- [Inuyama (犬山)](https://jimotojapan.jp/en/area/inuyama.html): Aichi
+- [Nagakute (Ghibli Park) (長久手（ジブリパーク）)](https://jimotojapan.jp/en/area/ghibli.html): Aichi
+- [Namba & Dotonbori (なんば・道頓堀)](https://jimotojapan.jp/en/area/namba.html): Osaka
+- [Umeda & Osaka Station (梅田・大阪駅)](https://jimotojapan.jp/en/area/umeda.html): Osaka
+- [Shin-Osaka (新大阪)](https://jimotojapan.jp/en/area/shin-osaka.html): Osaka
+- [Tennoji & Abeno (天王寺・阿倍野)](https://jimotojapan.jp/en/area/tennoji.html): Osaka
+- [Universal Studios Japan (ユニバーサル・スタジオ・ジャパン)](https://jimotojapan.jp/en/area/usj.html): Osaka
+- [Kyoto Station (京都駅)](https://jimotojapan.jp/en/area/kyoto-station.html): Kyoto
+- [Kawaramachi & Gion (河原町・祇園)](https://jimotojapan.jp/en/area/gion.html): Kyoto
+- [Arashiyama (嵐山)](https://jimotojapan.jp/en/area/arashiyama.html): Kyoto
+- [Nara (奈良)](https://jimotojapan.jp/en/area/nara.html): Nara
+- [Kobe (Sannomiya) (神戸・三宮)](https://jimotojapan.jp/en/area/kobe.html): Hyogo
+- [Himeji (姫路)](https://jimotojapan.jp/en/area/himeji.html): Hyogo
+- [Ise (伊勢)](https://jimotojapan.jp/en/area/ise.html): Mie
+- [Toba (鳥羽)](https://jimotojapan.jp/en/area/toba.html): Mie
+- [Kashikojima / Shima (賢島・志摩)](https://jimotojapan.jp/en/area/kashikojima.html): Mie
+- [Nagashima Resort (長島（ナガシマリゾート）)](https://jimotojapan.jp/en/area/nagashima.html): Mie
+- [Shinsaibashi (心斎橋)](https://jimotojapan.jp/en/area/shinsaibashi.html): Osaka
+- [Yodoyabashi / Honmachi (淀屋橋・本町)](https://jimotojapan.jp/en/area/yodoyabashi.html): Osaka
+- [Kyobashi / Osaka Castle (京橋・大阪城)](https://jimotojapan.jp/en/area/kyobashi.html): Osaka
+- [Shin-Imamiya / Shinsekai (新今宮・新世界)](https://jimotojapan.jp/en/area/shin-imamiya.html): Osaka
+- [Kansai Airport (関西空港)](https://jimotojapan.jp/en/area/kix.html): Osaka
+- [Tenma / Nakazakicho (天満・中崎町)](https://jimotojapan.jp/en/area/tenma.html): Osaka
+- [Fukushima (Osaka) (福島（大阪）)](https://jimotojapan.jp/en/area/fukushima-osaka.html): Osaka
+- [Nakanoshima / Higobashi (中之島・肥後橋)](https://jimotojapan.jp/en/area/nakanoshima.html): Osaka
+- [Nippombashi / Kuromon Market (日本橋・黒門市場)](https://jimotojapan.jp/en/area/nippombashi.html): Osaka
+- [Tanimachi / Osaka Castle (谷町四丁目・大阪城)](https://jimotojapan.jp/en/area/tanimachi.html): Osaka
+- [Bentencho / Bay Area (弁天町・ベイエリア)](https://jimotojapan.jp/en/area/bentencho.html): Osaka
+- [Tsuruhashi / Koreatown (鶴橋・コリアタウン)](https://jimotojapan.jp/en/area/tsuruhashi.html): Osaka
+- [Kitashinchi (北新地)](https://jimotojapan.jp/en/area/kitashinchi.html): Osaka
+- [Hommachi (本町)](https://jimotojapan.jp/en/area/hommachi.html): Osaka
+- [Sakai (Mozu Tombs) (堺（百舌鳥古墳群）)](https://jimotojapan.jp/en/area/sakai.html): Osaka
+- [Expo '70 Park (Suita) (万博記念公園（吹田）)](https://jimotojapan.jp/en/area/banpaku.html): Osaka
+- [Minoh (箕面)](https://jimotojapan.jp/en/area/minoh.html): Osaka
+- [Juso (十三)](https://jimotojapan.jp/en/area/juso.html): Osaka
+- [Karasuma / Shijo (烏丸・四条)](https://jimotojapan.jp/en/area/karasuma.html): Kyoto
+- [Nijo Castle area (二条城周辺)](https://jimotojapan.jp/en/area/nijo.html): Kyoto
+- [Higashiyama / Okazaki (東山・岡崎)](https://jimotojapan.jp/en/area/higashiyama.html): Kyoto
+- [Uji (宇治)](https://jimotojapan.jp/en/area/uji.html): Kyoto
+- [Amanohashidate (天橋立)](https://jimotojapan.jp/en/area/amanohashidate.html): Kyoto
+- [Fushimi Inari / Tofuku-ji (伏見稲荷・東福寺)](https://jimotojapan.jp/en/area/fushimi-inari.html): Kyoto
+- [Fushimi Sake District (伏見（酒蔵）)](https://jimotojapan.jp/en/area/fushimi.html): Kyoto
+- [Kinkaku-ji / Kitano (金閣寺・北野)](https://jimotojapan.jp/en/area/kinkakuji.html): Kyoto
+- [Demachiyanagi / Shimogamo (出町柳・下鴨)](https://jimotojapan.jp/en/area/demachiyanagi.html): Kyoto
+- [Ohara (大原)](https://jimotojapan.jp/en/area/ohara.html): Kyoto
+- [Kurama & Kibune (鞍馬・貴船)](https://jimotojapan.jp/en/area/kurama.html): Kyoto
+- [Gojo / Kiyomizu-Gojo (五条・清水五条)](https://jimotojapan.jp/en/area/gojo.html): Kyoto
+- [Yamashina (山科)](https://jimotojapan.jp/en/area/yamashina.html): Kyoto
+- [Ginkakuji & Philosopher's Path (銀閣寺・哲学の道)](https://jimotojapan.jp/en/area/ginkakuji.html): Kyoto
+- [Yoshino (吉野)](https://jimotojapan.jp/en/area/yoshino.html): Nara
+- [Ikaruga (Horyu-ji) (斑鳩（法隆寺）)](https://jimotojapan.jp/en/area/horyuji.html): Nara
+- [Asuka (飛鳥)](https://jimotojapan.jp/en/area/asuka.html): Nara
+- [Arima Onsen (有馬温泉)](https://jimotojapan.jp/en/area/arima.html): Hyogo
+- [Kinosaki Onsen (城崎温泉)](https://jimotojapan.jp/en/area/kinosaki.html): Hyogo
+- [Awaji Island (淡路島)](https://jimotojapan.jp/en/area/awaji.html): Hyogo
+- [Takarazuka (宝塚)](https://jimotojapan.jp/en/area/takarazuka.html): Hyogo
+- [Akashi (明石)](https://jimotojapan.jp/en/area/akashi.html): Hyogo
+- [Motomachi / Nankinmachi (元町・南京町)](https://jimotojapan.jp/en/area/motomachi-kobe.html): Hyogo
+- [Harborland / Kobe Station (ハーバーランド・神戸駅)](https://jimotojapan.jp/en/area/harborland.html): Hyogo
+- [Shin-Kobe / Kitano (新神戸・北野)](https://jimotojapan.jp/en/area/shin-kobe.html): Hyogo
+- [Takeda Castle Ruins (竹田城跡)](https://jimotojapan.jp/en/area/takeda.html): Hyogo
+- [Ako (赤穂)](https://jimotojapan.jp/en/area/ako.html): Hyogo
+- [Tambasasayama (丹波篠山)](https://jimotojapan.jp/en/area/sasayama.html): Hyogo
+- [Otsu / Lake Biwa (大津・びわ湖)](https://jimotojapan.jp/en/area/otsu.html): Shiga
+- [Hikone (彦根)](https://jimotojapan.jp/en/area/hikone.html): Shiga
+- [Omi-Hachiman (近江八幡)](https://jimotojapan.jp/en/area/omihachiman.html): Shiga
+- [Nagahama (長浜)](https://jimotojapan.jp/en/area/nagahama.html): Shiga
+- [Wakayama Station (和歌山駅)](https://jimotojapan.jp/en/area/wakayama.html): Wakayama
+- [Nanki-Shirahama (南紀白浜)](https://jimotojapan.jp/en/area/shirahama.html): Wakayama
+- [Koyasan (高野山)](https://jimotojapan.jp/en/area/koyasan.html): Wakayama
+- [Nachi-Katsuura (那智勝浦)](https://jimotojapan.jp/en/area/katsuura.html): Wakayama
+- [Kumano Hongu (熊野本宮)](https://jimotojapan.jp/en/area/hongu.html): Wakayama
+- [Hiroshima (広島)](https://jimotojapan.jp/en/area/hiroshima.html): Hiroshima
+- [Miyajimaguchi (for Miyajima) (宮島口)](https://jimotojapan.jp/en/area/miyajima.html): Hiroshima
+- [Okayama (岡山)](https://jimotojapan.jp/en/area/okayama.html): Okayama
+- [Kurashiki (倉敷)](https://jimotojapan.jp/en/area/kurashiki.html): Okayama
+- [Uno (Port for Naoshima) (宇野（直島への港）)](https://jimotojapan.jp/en/area/uno.html): Okayama
+- [Yunogo Onsen (湯郷温泉)](https://jimotojapan.jp/en/area/yunogo.html): Okayama
+- [Bizen (Imbe) (備前（伊部）)](https://jimotojapan.jp/en/area/bizen.html): Okayama
+- [Bitchu-Takahashi (備中高梁)](https://jimotojapan.jp/en/area/takahashi.html): Okayama
+- [Tottori Station (鳥取駅)](https://jimotojapan.jp/en/area/tottori.html): Tottori
+- [Sakaiminato (境港)](https://jimotojapan.jp/en/area/sakaiminato.html): Tottori
+- [Yonago / Kaike Onsen (米子・皆生温泉)](https://jimotojapan.jp/en/area/yonago.html): Tottori
+- [Kurayoshi / Misasa Onsen (倉吉・三朝温泉)](https://jimotojapan.jp/en/area/kurayoshi.html): Tottori
+- [Matsue (松江)](https://jimotojapan.jp/en/area/matsue.html): Shimane
+- [Izumo Taisha (出雲大社)](https://jimotojapan.jp/en/area/izumo.html): Shimane
+- [Iwami Ginzan (石見銀山)](https://jimotojapan.jp/en/area/iwamiginzan.html): Shimane
+- [Tamatsukuri Onsen (玉造温泉)](https://jimotojapan.jp/en/area/tamatsukuri.html): Shimane
+- [Tsuwano (津和野)](https://jimotojapan.jp/en/area/tsuwano.html): Shimane
+- [Oki Islands (隠岐諸島)](https://jimotojapan.jp/en/area/oki.html): Shimane
+- [Onomichi (尾道)](https://jimotojapan.jp/en/area/onomichi.html): Hiroshima
+- [Fukuyama / Tomonoura (福山・鞆の浦)](https://jimotojapan.jp/en/area/fukuyama.html): Hiroshima
+- [Hatchobori / Kamiyacho (八丁堀・紙屋町)](https://jimotojapan.jp/en/area/hatchobori.html): Hiroshima
+- [Kure (呉)](https://jimotojapan.jp/en/area/kure.html): Hiroshima
+- [Shimonoseki (下関)](https://jimotojapan.jp/en/area/shimonoseki.html): Yamaguchi
+- [Hagi (萩)](https://jimotojapan.jp/en/area/hagi.html): Yamaguchi
+- [Iwakuni (岩国)](https://jimotojapan.jp/en/area/iwakuni.html): Yamaguchi
+- [Yuda Onsen (湯田温泉)](https://jimotojapan.jp/en/area/yuda.html): Yamaguchi
+- [Takamatsu (高松)](https://jimotojapan.jp/en/area/takamatsu.html): Kagawa
+- [Matsuyama (松山)](https://jimotojapan.jp/en/area/matsuyama.html): Ehime
+- [Tokushima Station (徳島駅)](https://jimotojapan.jp/en/area/tokushima.html): Tokushima
+- [Iya Valley / Oboke (祖谷・大歩危)](https://jimotojapan.jp/en/area/iya.html): Tokushima
+- [Naruto (鳴門)](https://jimotojapan.jp/en/area/naruto.html): Tokushima
+- [Kotohira (Konpira-san) (琴平（こんぴらさん）)](https://jimotojapan.jp/en/area/kotohira.html): Kagawa
+- [Naoshima (直島)](https://jimotojapan.jp/en/area/naoshima.html): Kagawa
+- [Shodoshima (小豆島)](https://jimotojapan.jp/en/area/shodoshima.html): Kagawa
+- [Teshima (豊島)](https://jimotojapan.jp/en/area/teshima.html): Kagawa
+- [Dogo Onsen (道後温泉)](https://jimotojapan.jp/en/area/dogo.html): Ehime
+- [Imabari (今治)](https://jimotojapan.jp/en/area/imabari.html): Ehime
+- [Uchiko (内子)](https://jimotojapan.jp/en/area/uchiko.html): Ehime
+- [Kochi Station (高知駅)](https://jimotojapan.jp/en/area/kochi.html): Kochi
+- [Shimanto (四万十)](https://jimotojapan.jp/en/area/shimanto.html): Kochi
+- [Cape Muroto (室戸岬)](https://jimotojapan.jp/en/area/muroto.html): Kochi
+- [Cape Ashizuri (足摺岬)](https://jimotojapan.jp/en/area/ashizuri.html): Kochi
+- [Hakata (博多)](https://jimotojapan.jp/en/area/hakata.html): Fukuoka
+- [Tenjin (Fukuoka) (天神（福岡）)](https://jimotojapan.jp/en/area/tenjin.html): Fukuoka
+- [Beppu (別府)](https://jimotojapan.jp/en/area/beppu.html): Oita
+- [Yufuin (湯布院)](https://jimotojapan.jp/en/area/yufuin.html): Oita
+- [Nagasaki (長崎)](https://jimotojapan.jp/en/area/nagasaki.html): Nagasaki
+- [Kumamoto (熊本)](https://jimotojapan.jp/en/area/kumamoto.html): Kumamoto
+- [Kagoshima-Chuo (鹿児島中央)](https://jimotojapan.jp/en/area/kagoshima.html): Kagoshima
+- [Dazaifu (太宰府)](https://jimotojapan.jp/en/area/dazaifu.html): Fukuoka
+- [Kokura (小倉)](https://jimotojapan.jp/en/area/kokura.html): Fukuoka
+- [Nakasu / Kawabata (中洲・川端)](https://jimotojapan.jp/en/area/nakasu.html): Fukuoka
+- [Ohori Park / Akasaka (大濠公園・赤坂)](https://jimotojapan.jp/en/area/ohori.html): Fukuoka
+- [Momochi / Tojinmachi (百道・唐人町)](https://jimotojapan.jp/en/area/momochi.html): Fukuoka
+- [Mojiko (門司港)](https://jimotojapan.jp/en/area/mojiko.html): Fukuoka
+- [Yanagawa (柳川)](https://jimotojapan.jp/en/area/yanagawa.html): Fukuoka
+- [Saga Station (佐賀駅)](https://jimotojapan.jp/en/area/saga.html): Saga
+- [Arita (有田)](https://jimotojapan.jp/en/area/arita.html): Saga
+- [Takeo Onsen (武雄温泉)](https://jimotojapan.jp/en/area/takeo.html): Saga
+- [Ureshino Onsen (嬉野温泉)](https://jimotojapan.jp/en/area/ureshino.html): Saga
+- [Karatsu (唐津)](https://jimotojapan.jp/en/area/karatsu.html): Saga
+- [Huis Ten Bosch (ハウステンボス)](https://jimotojapan.jp/en/area/huistenbosch.html): Nagasaki
+- [Unzen Onsen (雲仙温泉)](https://jimotojapan.jp/en/area/unzen.html): Nagasaki
+- [Goto Islands (五島列島)](https://jimotojapan.jp/en/area/goto.html): Nagasaki
+- [Sasebo (佐世保)](https://jimotojapan.jp/en/area/sasebo.html): Nagasaki
+- [Shimabara (島原)](https://jimotojapan.jp/en/area/shimabara.html): Nagasaki
+- [Iki Island (壱岐)](https://jimotojapan.jp/en/area/iki.html): Nagasaki
+- [Tsushima (対馬)](https://jimotojapan.jp/en/area/tsushima.html): Nagasaki
+- [Aso (阿蘇)](https://jimotojapan.jp/en/area/aso.html): Kumamoto
+- [Kurokawa Onsen (黒川温泉)](https://jimotojapan.jp/en/area/kurokawa.html): Kumamoto
+- [Amakusa (天草)](https://jimotojapan.jp/en/area/amakusa.html): Kumamoto
+- [Hitoyoshi Onsen (人吉温泉)](https://jimotojapan.jp/en/area/hitoyoshi.html): Kumamoto
+- [Oita Station (大分駅)](https://jimotojapan.jp/en/area/oita.html): Oita
+- [Hita (日田)](https://jimotojapan.jp/en/area/hita.html): Oita
+- [Usa (宇佐)](https://jimotojapan.jp/en/area/usa.html): Oita
+- [Taketa (Oka Castle) (竹田（岡城）)](https://jimotojapan.jp/en/area/taketa.html): Oita
+- [Kunisaki Peninsula (国東半島)](https://jimotojapan.jp/en/area/kunisaki.html): Oita
+- [Miyazaki Station (宮崎駅)](https://jimotojapan.jp/en/area/miyazaki.html): Miyazaki
+- [Takachiho (高千穂)](https://jimotojapan.jp/en/area/takachiho.html): Miyazaki
+- [Aoshima (青島)](https://jimotojapan.jp/en/area/aoshima.html): Miyazaki
+- [Obi (飫肥)](https://jimotojapan.jp/en/area/obi.html): Miyazaki
+- [Ibusuki (指宿)](https://jimotojapan.jp/en/area/ibusuki.html): Kagoshima
+- [Kirishima Onsen (霧島温泉)](https://jimotojapan.jp/en/area/kirishima.html): Kagoshima
+- [Yakushima (屋久島)](https://jimotojapan.jp/en/area/yakushima.html): Kagoshima
+- [Amami Oshima (奄美大島)](https://jimotojapan.jp/en/area/amami.html): Kagoshima
+- [Tanegashima (種子島)](https://jimotojapan.jp/en/area/tanegashima.html): Kagoshima
+- [Yoron Island (与論島)](https://jimotojapan.jp/en/area/yoron.html): Kagoshima
+- [Naha & Kokusai-dori (那覇・国際通り)](https://jimotojapan.jp/en/area/naha.html): Okinawa
+- [Chatan (American Village) (北谷（アメリカンビレッジ）)](https://jimotojapan.jp/en/area/chatan.html): Okinawa
+- [Onna Village (恩納村)](https://jimotojapan.jp/en/area/onna.html): Okinawa
+- [Motobu (Churaumi Aquarium) (本部・美ら海)](https://jimotojapan.jp/en/area/motobu.html): Okinawa
+- [Miyakojima (宮古島)](https://jimotojapan.jp/en/area/miyako.html): Okinawa
+- [Ishigaki Island (石垣島)](https://jimotojapan.jp/en/area/ishigaki.html): Okinawa
+- [Shuri (首里)](https://jimotojapan.jp/en/area/shuri.html): Okinawa
+- [Kerama Islands (慶良間諸島（渡嘉敷・座間味）)](https://jimotojapan.jp/en/area/kerama.html): Okinawa
+- [Taketomi Island (竹富島)](https://jimotojapan.jp/en/area/taketomi.html): Okinawa
+- [Iriomote Island (西表島)](https://jimotojapan.jp/en/area/iriomote.html): Okinawa
+- [Yomitan / Cape Zanpa (読谷・残波)](https://jimotojapan.jp/en/area/yomitan.html): Okinawa
+- [Omoromachi (おもろまち)](https://jimotojapan.jp/en/area/omoromachi.html): Okinawa
+- [Nanjo (Sefa-utaki) (南城（斎場御嶽）)](https://jimotojapan.jp/en/area/nanjo.html): Okinawa
+- [Nago (名護)](https://jimotojapan.jp/en/area/nago.html): Okinawa
+- [Kouri Island / Nakijin (古宇利島・今帰仁)](https://jimotojapan.jp/en/area/kouri.html): Okinawa
+- [Okinawa City (Koza) (沖縄市（コザ）)](https://jimotojapan.jp/en/area/koza.html): Okinawa
+- [Irabu Island (伊良部島)](https://jimotojapan.jp/en/area/irabu.html): Okinawa
+- [Kohama Island (小浜島)](https://jimotojapan.jp/en/area/kohama.html): Okinawa
+- [Kumejima (久米島)](https://jimotojapan.jp/en/area/kumejima.html): Okinawa
+- [Abashiri (網走)](https://jimotojapan.jp/en/area/abashiri.html): Hokkaido
+- [Obihiro Station (帯広駅)](https://jimotojapan.jp/en/area/obihiro.html): Hokkaido
+- [Tomamu (トマム)](https://jimotojapan.jp/en/area/tomamu.html): Hokkaido
+- [Yunokawa Onsen (湯の川温泉)](https://jimotojapan.jp/en/area/yunokawa.html): Hokkaido
+- [Wakkanai (稚内)](https://jimotojapan.jp/en/area/wakkanai.html): Hokkaido
+- [Odori (Sapporo) (大通（札幌）)](https://jimotojapan.jp/en/area/odori.html): Hokkaido
+- [Nakajima Park (中島公園)](https://jimotojapan.jp/en/area/nakajima-koen.html): Hokkaido
+- [Maruyama (円山)](https://jimotojapan.jp/en/area/maruyama.html): Hokkaido
+- [New Chitose Airport (新千歳空港)](https://jimotojapan.jp/en/area/new-chitose.html): Hokkaido
+- [Lake Akan Onsen (阿寒湖温泉)](https://jimotojapan.jp/en/area/akan.html): Hokkaido
+- [Kawayu Onsen / Lake Mashu (川湯温泉・摩周湖)](https://jimotojapan.jp/en/area/kawayu.html): Hokkaido
+- [Onuma Park (大沼公園)](https://jimotojapan.jp/en/area/onuma.html): Hokkaido
+- [Shiraoi (Upopoy) (白老（ウポポイ）)](https://jimotojapan.jp/en/area/shiraoi.html): Hokkaido
+- [Rusutsu (ルスツ)](https://jimotojapan.jp/en/area/rusutsu.html): Hokkaido
+- [Kiroro (キロロ)](https://jimotojapan.jp/en/area/kiroro.html): Hokkaido
+- [Lake Shikotsu (支笏湖)](https://jimotojapan.jp/en/area/shikotsu.html): Hokkaido
+- [Sounkyo Gorge (層雲峡)](https://jimotojapan.jp/en/area/sounkyo.html): Hokkaido
+- [Asahidake Onsen (旭岳温泉)](https://jimotojapan.jp/en/area/asahidake.html): Hokkaido
+- [Rishiri & Rebun Islands (利尻・礼文)](https://jimotojapan.jp/en/area/rishiri.html): Hokkaido
+- [Hachinohe Station (八戸駅)](https://jimotojapan.jp/en/area/hachinohe.html): Aomori
+- [Hanamaki Onsen (花巻温泉郷)](https://jimotojapan.jp/en/area/hanamaki-onsen.html): Iwate
+- [Appi Kogen (安比高原)](https://jimotojapan.jp/en/area/appi.html): Iwate
+- [Lake Tazawa & Nyuto Onsen (田沢湖・乳頭温泉郷)](https://jimotojapan.jp/en/area/tazawako.html): Akita
+- [Yamadera (山寺)](https://jimotojapan.jp/en/area/yamadera.html): Yamagata
+- [Chubu Centrair Airport (中部国際空港)](https://jimotojapan.jp/en/area/centrair.html): Aichi
+- [Fushimi / Osu (伏見・大須)](https://jimotojapan.jp/en/area/meieki-fushimi.html): Aichi
+- [Nagoya Castle (名古屋城)](https://jimotojapan.jp/en/area/meijo.html): Aichi
+- [Yonezawa (米沢)](https://jimotojapan.jp/en/area/yonezawa.html): Yamagata
+- [Tsuruoka / Dewa Sanzan (鶴岡・出羽三山)](https://jimotojapan.jp/en/area/tsuruoka.html): Yamagata
+- [Kamogawa (鴨川)](https://jimotojapan.jp/en/area/kamogawa.html): Chiba
+- [Choshi (銚子)](https://jimotojapan.jp/en/area/choshi.html): Chiba
+- [Kisarazu (木更津)](https://jimotojapan.jp/en/area/kisarazu.html): Chiba
+- [Tateyama (Minami-Boso) (館山（南房総）)](https://jimotojapan.jp/en/area/tateyama-chiba.html): Chiba
+- [Sawara (佐原)](https://jimotojapan.jp/en/area/sawara.html): Chiba
+- [Mt. Takao (高尾山)](https://jimotojapan.jp/en/area/takao.html): Tokyo
+- [Nakameguro (中目黒)](https://jimotojapan.jp/en/area/nakameguro.html): Tokyo
+- [Shimokitazawa (下北沢)](https://jimotojapan.jp/en/area/shimokitazawa.html): Tokyo
+- [Kagurazaka (神楽坂)](https://jimotojapan.jp/en/area/kagurazaka.html): Tokyo
+- [Yanaka / Nippori (谷中・日暮里)](https://jimotojapan.jp/en/area/yanaka.html): Tokyo
+- [Jimbocho (神保町)](https://jimotojapan.jp/en/area/jimbocho.html): Tokyo
+- [Ochanomizu / Kanda Myojin (御茶ノ水・神田明神)](https://jimotojapan.jp/en/area/ochanomizu.html): Tokyo
+- [Ningyocho / Suitengu (人形町・水天宮)](https://jimotojapan.jp/en/area/ningyocho.html): Tokyo
+- [Shin-Okubo (新大久保)](https://jimotojapan.jp/en/area/shin-okubo.html): Tokyo
+- [Omotesando / Aoyama (表参道・青山)](https://jimotojapan.jp/en/area/omotesando.html): Tokyo
+- [Nakano (中野)](https://jimotojapan.jp/en/area/nakano.html): Tokyo
+- [Meguro (目黒)](https://jimotojapan.jp/en/area/meguro.html): Tokyo
+- [Monzen-Nakacho / Kiyosumi (門前仲町・清澄白河)](https://jimotojapan.jp/en/area/monzen-nakacho.html): Tokyo
+- [Sugamo / Komagome (巣鴨・駒込)](https://jimotojapan.jp/en/area/sugamo.html): Tokyo
+- [Kuramae (蔵前)](https://jimotojapan.jp/en/area/kuramae.html): Tokyo
+- [Kita-Senju (北千住)](https://jimotojapan.jp/en/area/kitasenju.html): Tokyo
+- [Gotanda / Osaki (五反田・大崎)](https://jimotojapan.jp/en/area/gotanda.html): Tokyo
+- [Daikanyama (代官山)](https://jimotojapan.jp/en/area/daikanyama.html): Tokyo
+- [Sangenjaya (三軒茶屋)](https://jimotojapan.jp/en/area/sangenjaya.html): Tokyo
+- [Koenji (高円寺)](https://jimotojapan.jp/en/area/koenji.html): Tokyo
+- [Tsukiji (築地)](https://jimotojapan.jp/en/area/tsukiji.html): Tokyo
+- [Toyosu (豊洲)](https://jimotojapan.jp/en/area/toyosu.html): Tokyo
+- [Hachijojima (八丈島)](https://jimotojapan.jp/en/area/hachijojima.html): Tokyo
+- [Izu Oshima (伊豆大島)](https://jimotojapan.jp/en/area/izu-oshima.html): Tokyo
+- [Akabane (赤羽)](https://jimotojapan.jp/en/area/akabane.html): Tokyo
+- [Yugawara Onsen (湯河原温泉)](https://jimotojapan.jp/en/area/yugawara.html): Kanagawa
+- [Ouchi-juku (大内宿)](https://jimotojapan.jp/en/area/ouchijuku.html): Fukushima
+- [Naruko Onsen (鳴子温泉)](https://jimotojapan.jp/en/area/naruko.html): Miyagi
+- [Kotodai Park / Ichibancho (勾当台公園・一番町)](https://jimotojapan.jp/en/area/kotodai.html): Miyagi
+- [Chichibu (秩父)](https://jimotojapan.jp/en/area/chichibu.html): Saitama
+- [Nasu (那須)](https://jimotojapan.jp/en/area/nasu.html): Tochigi
+- [Isawa Onsen (石和温泉)](https://jimotojapan.jp/en/area/isawa.html): Yamanashi
+- [Fujiyoshida (富士吉田)](https://jimotojapan.jp/en/area/fujiyoshida.html): Yamanashi
+- [Myoko Kogen (妙高高原)](https://jimotojapan.jp/en/area/myoko.html): Niigata

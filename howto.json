@@ -1,0 +1,3871 @@
+{
+ "_about": "暮らしの手引き（路線バスの乗り方・食堂での注文・現金とカード・運転の書類・旅の計画の数字 plan・深夜に空港へ着いたら latenight・スマホをつなぐ sim・入れ墨と温泉 tattoo・入国 entry・IC カード ic・ごみ trash・地震とうわさ safety・中国本土のビザ visa-cn（简体だけ）・飲食店の予約 dining・混む名所 crowds）。scripts/trip_howto.py が <言語>/localbus.html・eat.html・money.html と都市のページの小さな欄に出す。5言語の文と出典・確認日をこの中に持つ（訳の欠け・出典なし・確かめ直しの期限切れは trip_howto.py の点検で 1）。japan.travel などは端末から開けず、検索結果に出た公式ページの記載で確認。観光庁の調査の数字は PDF を開いて確認。lang_only の項目は言葉そのもの（出典の要らない文）。 項目の \"widget\": \"trip_plan:<名前>\" は trip_plan.py の表（数字は plan_stats.json）。\"internal\": true はこのサイトの別のページへの案内か中立の注意書きで、外の事実を書かないので出典なし。\"link\" は言語ごとの辞書でもよい（訳のないページは英語版へ）。",
+ "recheck": 60,
+ "pages": [
+  {
+   "id": "localbus",
+   "file": "localbus.html",
+   "icon": "train",
+   "cities": [
+    "kyoto",
+    "kumamoto",
+    "sapporo"
+   ],
+   "title": {
+    "ja": "路線バスの乗り方（整理券・後払い・両替・ICカード）｜Jimoto Japan",
+    "en": "How to Ride Local Buses in Japan | Jimoto Japan",
+    "ko": "일본 노선버스 타는 법 (정리권·후불) | Jimoto Japan",
+    "zh-Hant": "日本公車搭乘方式（整理券・下車付款）| Jimoto Japan",
+    "zh-Hans": "日本公交乘坐方法（整理券・下车付款）| Jimoto Japan"
+   },
+   "desc": {
+    "ja": "日本の路線バスの乗り方：後ろから乗って整理券を取り、降りるときに払う方式と、前から乗って先に払う方式。車内の両替は千円札と硬貨だけ、ICカードが使えないバスもある。京都市バス・熊本のバスの例。公式の案内だけ。",
+    "en": "How local buses work in Japan: board at the back, take a numbered ticket and pay when you get off — or board at the front and pay a flat fare. On-board change machines take ¥1,000 notes and coins only, and some buses don't take IC cards. Kyoto and Kumamoto examples. Official sources only.",
+    "ko": "일본 노선버스 타는 법: 뒷문으로 타서 정리권을 뽑고 내릴 때 내는 방식, 앞문으로 타서 먼저 내는 방식. 차내 환전은 1,000엔 지폐와 동전만, IC카드를 못 쓰는 버스도 있습니다. 교토·구마모토 예시. 공식 안내만.",
+    "zh-Hant": "日本公車怎麼搭：後門上車抽整理券、下車時付款，或前門上車先付均一票價。車上兌幣機只收千圓鈔和硬幣，也有不能用 IC 卡的公車。附京都、熊本的例子，只根據官方說明。",
+    "zh-Hans": "日本公交怎么坐：后门上车取整理券、下车时付款，或前门上车先付统一票价。车上换零机只收千元纸币和硬币，也有不能用 IC 卡的公交。附京都、熊本的例子，只根据官方说明。"
+   },
+   "h1": {
+    "ja": "路線バスの乗り方",
+    "en": "How to ride local buses",
+    "ko": "노선버스 타는 법",
+    "zh-Hant": "公車怎麼搭",
+    "zh-Hans": "公交怎么坐"
+   },
+   "lead": {
+    "ja": "地方では電車よりバスが頼りになる町が多く、観光庁の調査では地方で「交通機関に困った」人の42%が「バス」と答えています。乗る前に、千円札と硬貨、払い方の順番だけ確かめておけば困りません。",
+    "en": "In many towns outside the big cities, buses matter more than trains — and in a Japan Tourism Agency survey, 42% of visitors who had trouble with transport in rural areas named buses. Have ¥1,000 notes and coins ready and know the order of steps, and you'll be fine.",
+    "ko": "지방에서는 전철보다 버스에 의지하는 동네가 많고, 관광청 조사에서 지방에서 '교통수단이 불편했다'는 사람의 42%가 '버스'라고 답했습니다. 1,000엔 지폐와 동전, 내는 순서만 알아 두면 어렵지 않습니다.",
+    "zh-Hant": "在地方，很多城鎮靠公車比靠電車多；觀光廳的調查中，在地方「搭交通工具遇到困難」的人有42%說是「公車」。只要先準備千圓鈔和硬幣、記住付款順序就沒問題。",
+    "zh-Hans": "在地方，很多城镇靠公交比靠电车多；观光厅的调查中，在地方“乘坐交通工具遇到困难”的人有42%说是“公交”。只要先准备千元纸币和硬币、记住付款顺序就没问题。"
+   },
+   "lead_src": "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+   "card": {
+    "ja": "整理券・後払い・千円札の両替・ICカードが使えないバス",
+    "en": "Numbered tickets, paying on exit, ¥1,000-note change, buses without IC",
+    "ko": "정리권·후불·1,000엔 환전·IC카드 안 되는 버스",
+    "zh-Hant": "整理券・下車付款・千圓兌幣・不能用 IC 卡的公車",
+    "zh-Hans": "整理券・下车付款・千元换零・不能用 IC 卡的公交"
+   },
+   "sections": [
+    {
+     "id": "types",
+     "h": {
+      "ja": "乗り方は主に2通り",
+      "en": "Two main ways buses work",
+      "ko": "타는 방식은 크게 두 가지",
+      "zh-Hant": "主要有兩種搭法",
+      "zh-Hans": "主要有两种坐法"
+     },
+     "items": [
+      {
+       "id": "back",
+       "t": {
+        "ja": "後ろから乗って、降りるときに払う（距離で運賃が変わる）",
+        "en": "Board at the back, pay when you get off (fare depends on distance)",
+        "ko": "뒷문으로 타서 내릴 때 내기 (거리에 따라 요금이 달라짐)",
+        "zh-Hant": "後門上車、下車時付款（票價依距離而變）",
+        "zh-Hans": "后门上车、下车时付款（票价按距离变化）"
+       },
+       "steps": {
+        "ja": [
+         "後ろ（または中）の扉から乗り、入口の機械から「整理券」を取る。ICカードなら読み取り機にタッチする",
+         "前の運賃表で、自分の整理券の番号の下に出ている金額を見る（停留所ごとに変わる）",
+         "降りる停留所の案内が出たら、降車ボタンを押す",
+         "前の扉の横の運賃箱に、整理券とちょうどの運賃を入れて降りる。ICカードならもう一度タッチ"
+        ],
+        "en": [
+         "Get on through the back (or middle) door and take a numbered ticket (整理券) from the machine — or tap your IC card on the reader",
+         "Watch the fare display at the front: find your ticket number and the fare shown under it (it rises stop by stop)",
+         "When your stop is announced, press the stop button",
+         "At the front door, put the ticket and the exact fare in the fare box, then get off. With an IC card, tap again"
+        ],
+        "ko": [
+         "뒷문(또는 가운데 문)으로 타고 입구 기계에서 '정리권(整理券)'을 뽑기. IC카드라면 단말기에 터치",
+         "앞쪽 요금표에서 자기 정리권 번호 아래의 금액 확인 (정류장마다 바뀜)",
+         "내릴 정류장 안내가 나오면 하차 버튼 누르기",
+         "앞문 옆 요금함에 정리권과 딱 맞는 요금을 넣고 내리기. IC카드라면 다시 터치"
+        ],
+        "zh-Hant": [
+         "從後門（或中門）上車，在門口的機器抽「整理券」；用 IC 卡就在感應器上刷一下",
+         "看前方的票價表，找到自己整理券號碼下方顯示的金額（每站會變）",
+         "廣播到要下車的站時，按下車鈴",
+         "在前門旁的票箱投入整理券和剛好的車資後下車；用 IC 卡就再刷一次"
+        ],
+        "zh-Hans": [
+         "从后门（或中门）上车，在门口的机器取“整理券”；用 IC 卡就在读卡器上刷一下",
+         "看前方的票价表，找到自己整理券号码下方显示的金额（每站会变）",
+         "广播到要下车的站时，按下车铃",
+         "在前门旁的票箱投入整理券和刚好的车费后下车；用 IC 卡就再刷一次"
+        ]
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+        "https://www.city.sapporo.jp/s363/106554.html"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "front",
+       "t": {
+        "ja": "前から乗って、先に払う（どこまで乗っても同じ運賃）",
+        "en": "Board at the front, pay first (flat fare)",
+        "ko": "앞문으로 타서 먼저 내기 (어디까지 타도 같은 요금)",
+        "zh-Hant": "前門上車、先付款（均一票價）",
+        "zh-Hans": "前门上车、先付款（统一票价）"
+       },
+       "d": {
+        "ja": "東京23区のバスなど、運賃が均一の路線に多い方式です。乗るときに運賃箱に払うかICカードをタッチし、降りるときは中や後ろの扉から降ります。",
+        "en": "Common on flat-fare routes such as buses in Tokyo's 23 wards. Pay at the fare box or tap your IC card as you board, then get off by the middle or back door.",
+        "ko": "도쿄 23구의 버스 등 요금이 균일한 노선에 많은 방식입니다. 탈 때 요금함에 내거나 IC카드를 터치하고, 내릴 때는 가운데나 뒷문으로 내립니다.",
+        "zh-Hant": "東京23區的公車等均一票價路線多用這種方式。上車時投票箱或刷 IC 卡，下車從中門或後門下。",
+        "zh-Hans": "东京23区的公交等统一票价线路多用这种方式。上车时投票箱或刷 IC 卡，下车从中门或后门下。"
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+        "https://www.kotsu.metro.tokyo.jp/enq/faq/bus.html"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "cash",
+     "h": {
+      "ja": "現金で払うとき：千円札と硬貨を用意",
+      "en": "Paying cash: have ¥1,000 notes and coins",
+      "ko": "현금으로 낼 때: 1,000엔 지폐와 동전 준비",
+      "zh-Hant": "付現金時：準備千圓鈔和硬幣",
+      "zh-Hans": "付现金时：准备千元纸币和硬币"
+     },
+     "items": [
+      {
+       "id": "change",
+       "t": {
+        "ja": "車内で両替できるのは千円札と硬貨だけのことが多い",
+        "en": "On-board change machines usually take only ¥1,000 notes and coins",
+        "ko": "차내 환전은 1,000엔 지폐와 동전만 되는 경우가 많음",
+        "zh-Hant": "車上通常只能兌換千圓鈔和硬幣",
+        "zh-Hans": "车上通常只能兑换千元纸币和硬币"
+       },
+       "d": {
+        "ja": "運賃箱の両替機で千円札を硬貨に替えられますが、都営バスや京都市バスでは五千円札・一万円札は使えません（京都市バスは二千円札も不可）。運賃はちょうどの額を入れるので、乗る前にコンビニなどで崩しておきます。",
+        "en": "The fare box's change machine breaks ¥1,000 notes into coins, but Toei buses in Tokyo and Kyoto City Buses don't accept ¥5,000 or ¥10,000 notes (Kyoto also refuses ¥2,000 notes). You pay the exact fare, so break big notes at a convenience store before boarding.",
+        "ko": "요금함의 환전기로 1,000엔 지폐를 동전으로 바꿀 수 있지만, 도에이버스(도쿄)와 교토 시버스에서는 5,000엔·10,000엔 지폐를 쓸 수 없습니다(교토 시버스는 2,000엔 지폐도 불가). 요금은 딱 맞게 넣으므로 타기 전에 편의점 등에서 잔돈을 만들어 두세요.",
+        "zh-Hant": "票箱的兌幣機可以把千圓鈔換成硬幣，但都營巴士（東京）和京都市巴士不收五千圓、一萬圓鈔（京都市巴士也不收二千圓鈔）。車資要投剛好的金額，上車前先在便利商店等換開。",
+        "zh-Hans": "票箱的换零机可以把千元纸币换成硬币，但都营巴士（东京）和京都市巴士不收五千元、一万元纸币（京都市巴士也不收二千元纸币）。车费要投刚好的金额，上车前先在便利店等换开。"
+       },
+       "src": [
+        "https://www.kotsu.metro.tokyo.jp/enq/faq/bus.html",
+        "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000333/333275/pressturisenhousiki.pdf",
+        "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/186777.pdf"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "ic",
+     "h": {
+      "ja": "ICカードとタッチ決済",
+      "en": "IC cards and contactless cards",
+      "ko": "IC카드와 터치 결제",
+      "zh-Hant": "IC 卡與感應支付",
+      "zh-Hans": "IC 卡与感应支付"
+     },
+     "items": [
+      {
+       "id": "icmark",
+       "t": {
+        "ja": "ICカードが使えないバスもある",
+        "en": "Not every bus takes IC cards",
+        "ko": "IC카드를 못 쓰는 버스도 있음",
+        "zh-Hant": "也有不能用 IC 卡的公車",
+        "zh-Hans": "也有不能用 IC 卡的公交"
+       },
+       "d": {
+        "ja": "停留所や入口のICのマークを確かめます。距離で運賃が変わるバスでは、乗るときと降りるときの2回タッチします。残高が足りないときは、運賃箱でチャージするか、足りない分を現金で払います（札幌市の例）。",
+        "en": "Look for the IC mark at the stop or the door. On distance-based buses, tap when you get on and again when you get off. If your balance is short, top up at the fare box or pay the difference in cash (Sapporo's example).",
+        "ko": "정류장이나 입구의 IC 마크를 확인하세요. 거리에 따라 요금이 바뀌는 버스에서는 탈 때와 내릴 때 두 번 터치합니다. 잔액이 모자라면 요금함에서 충전하거나 모자란 만큼 현금으로 냅니다(삿포로시의 예).",
+        "zh-Hant": "請確認站牌或車門的 IC 標誌。依距離計費的公車要上車、下車各刷一次。餘額不足時，可在票箱加值或用現金補差額（札幌市的例子）。",
+        "zh-Hans": "请确认站牌或车门的 IC 标志。按距离计费的公交要上车、下车各刷一次。余额不足时，可在票箱充值或用现金补差额（札幌市的例子）。"
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+        "https://www.city.sapporo.jp/s363/106554.html"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "kumamoto",
+       "cities": [
+        "kumamoto"
+       ],
+       "t": {
+        "ja": "熊本のバスでは Suica などの全国のICカードが使えない",
+        "en": "Kumamoto's buses don't take Suica and other national IC cards",
+        "ko": "구마모토 버스에서는 Suica 등 전국 IC카드를 못 씀",
+        "zh-Hant": "熊本的公車不能用 Suica 等全國 IC 卡",
+        "zh-Hans": "熊本的公交不能用 Suica 等全国 IC 卡"
+       },
+       "d": {
+        "ja": "2024年11月16日から、九州産交バス・産交バス・熊本電鉄・熊本バス・熊本都市バスでは全国の交通系ICカードが使えません。クレジットカードなどのタッチ決済、地元の「くまモンのIC CARD」、現金で払います。",
+        "en": "Since 16 November 2024, Kyushu Sanko Bus, Sanko Bus, Kumamoto Dentetsu, Kumamoto Bus and Kumamoto Toshi Bus no longer accept the national IC cards. Pay by contactless credit card, the local Kumamon IC Card, or cash.",
+        "ko": "2024년 11월 16일부터 규슈산코버스·산코버스·구마모토전철·구마모토버스·구마모토도시버스에서는 전국 교통계 IC카드를 쓸 수 없습니다. 신용카드 등의 터치 결제, 현지 '쿠마몬 IC CARD', 현금으로 냅니다.",
+        "zh-Hant": "2024年11月16日起，九州產交巴士、產交巴士、熊本電鐵、熊本巴士、熊本都市巴士不能用全國交通 IC 卡。請用信用卡等感應支付、當地的「熊本熊 IC CARD」或現金。",
+        "zh-Hans": "2024年11月16日起，九州产交巴士、产交巴士、熊本电铁、熊本巴士、熊本都市巴士不能用全国交通 IC 卡。请用信用卡等感应支付、当地的“熊本熊 IC CARD”或现金。"
+       },
+       "src": [
+        "https://www.kumamotodentetsu.co.jp/news/202409302278.html",
+        "https://www.kyusanko.co.jp/news-group/pdf/2024/0930_bs.pdf"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "kyoto",
+     "h": {
+      "ja": "京都市バス",
+      "en": "Kyoto City Bus",
+      "ko": "교토 시버스",
+      "zh-Hant": "京都市巴士",
+      "zh-Hans": "京都市巴士"
+     },
+     "items": [
+      {
+       "id": "kyoto-now",
+       "cities": [
+        "kyoto"
+       ],
+       "t": {
+        "ja": "今は大人230円の均一区間が中心。多くは後ろから乗って降りるときに払う",
+        "en": "Mostly a ¥230 flat fare for adults; on most routes you board at the back and pay on exit",
+        "ko": "지금은 성인 230엔 균일 구간이 중심. 대부분 뒷문으로 타서 내릴 때 냄",
+        "zh-Hant": "目前以成人230日圓的均一區間為主，多數後門上車、下車付款",
+        "zh-Hans": "目前以成人230日元的统一区间为主，多数后门上车、下车付款"
+       },
+       "d": {
+        "ja": "均一区間は大人230円・小児120円（区間の外は距離で変わる）。観光特急バス（EX100・EX101）は前から乗って先に払い、大人500円です。混雑と大きな荷物への対策として、均一運賃の60系統で「前乗り後降り」に変える取り組みを2026年度から進めています（時期は路線ごと）。",
+        "en": "Within the flat-fare zone it's ¥230 for adults and ¥120 for children (outside it, fares vary by distance). The Sightseeing Express buses (EX100, EX101) are boarded at the front, paid first, ¥500 for adults. To ease crowding and big-luggage problems, the city began switching 60 flat-fare routes to front boarding from fiscal 2026 (timing differs by route).",
+        "ko": "균일 구간은 성인 230엔·어린이 120엔(구간 밖은 거리에 따라 다름). 관광특급버스(EX100·EX101)는 앞문으로 타서 먼저 내며 성인 500엔입니다. 혼잡과 큰 짐 대책으로 균일 요금 60개 계통을 '앞문 승차·뒷문 하차'로 바꾸는 작업을 2026년도부터 진행 중입니다(시기는 노선마다 다름).",
+        "zh-Hant": "均一區間成人230日圓、兒童120日圓（區間外依距離計費）。觀光特急巴士（EX100、EX101）前門上車先付款，成人500日圓。為了改善擁擠和大件行李問題，市府從2026年度起把60條均一票價路線改為「前門上車、後門下車」（各路線時間不同）。",
+        "zh-Hans": "统一区间成人230日元、儿童120日元（区间外按距离计费）。观光特急巴士（EX100、EX101）前门上车先付款，成人500日元。为了改善拥挤和大件行李问题，市政府从2026年度起把60条统一票价线路改为“前门上车、后门下车”（各线路时间不同）。"
+       },
+       "src": [
+        "https://www.city.kyoto.lg.jp/kotsu/page/0000324695.html",
+        "https://www2.city.kyoto.lg.jp/kotsu/webguide/ja/fare/fare_bus.html",
+        "https://www.city.kyoto.lg.jp/kotsu/page/0000349533.html"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "kyoto-2027",
+       "cities": [
+        "kyoto"
+       ],
+       "t": {
+        "ja": "2027年度中に、市民以外の運賃が360円になる予定（時期は未定）",
+        "en": "During fiscal 2027, the fare for non-residents is set to become ¥360 (date not yet fixed)",
+        "ko": "2027년도 중에 시민 외 요금이 360엔이 될 예정 (시기 미정)",
+        "zh-Hant": "預定2027年度內，非市民票價改為360日圓（時間未定）",
+        "zh-Hans": "预定2027年度内，非市民票价改为360日元（时间未定）"
+       },
+       "d": {
+        "ja": "京都市は市バスに「市民価格」を入れる条例の改正を2026年12月8日に可決しました。普通運賃は大人360円、登録した市民は200円になる予定です。始まる日は決まり次第、交通局が知らせます。",
+        "en": "Kyoto's city assembly passed the ordinance for 'resident pricing' on city buses on 8 December 2026. The regular adult fare is set to be ¥360, with registered residents paying ¥200. The Transportation Bureau will announce the start date.",
+        "ko": "교토시는 시버스에 '시민 가격'을 도입하는 조례 개정을 2026년 12월 8일 가결했습니다. 일반 요금은 성인 360엔, 등록한 시민은 200엔이 될 예정입니다. 시작일은 정해지는 대로 교통국이 알립니다.",
+        "zh-Hant": "京都市議會於2026年12月8日通過市巴士「市民價格」的條例修正。一般票價成人預定為360日圓，登記的市民為200日圓。開始日期確定後由交通局公告。",
+        "zh-Hans": "京都市议会于2026年12月8日通过市巴士“市民价格”的条例修改。普通票价成人预定为360日元，登记的市民为200日元。开始日期确定后由交通局公告。"
+       },
+       "src": [
+        "https://www.city.kyoto.lg.jp/kotsu/page/0000351261.html",
+        "https://www.city.kyoto.lg.jp/kotsu/cmsfiles/contents/0000351/351261/20260317.pdf"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eat",
+   "file": "eat.html",
+   "icon": "food",
+   "cities": [],
+   "title": {
+    "ja": "食堂での注文：券売機と指さしの表｜Jimoto Japan",
+    "en": "How to Order Food in Japan: Meal Tickets | Jimoto Japan",
+    "ko": "일본 식당 주문: 식권 발매기·손가락 표 | Jimoto Japan",
+    "zh-Hant": "日本餐廳點餐：食券機與指指看 | Jimoto Japan",
+    "zh-Hans": "日本餐厅点餐：食券机与指指看 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "日本の食堂での注文の助け：ラーメン店などの券売機の使い方、指さしで見せられる短い表（人数・注文・会計・カード）、アレルギーの伝え方のカード。観光庁の調査では、スタッフとの会話に困った場所の1位は飲食店（38%）。",
+    "en": "Help for ordering at Japanese eateries: how ramen-shop ticket machines work, a short point-and-show phrase table (party size, ordering, card, bill) and an allergy card. In a Japan Tourism Agency survey, restaurants were the top place where visitors struggled to talk with staff (38%).",
+    "ko": "일본 식당 주문 도우미: 라멘집 등의 식권 발매기 사용법, 손가락으로 보여 주는 짧은 표(인원·주문·카드·계산), 알레르기 카드. 관광청 조사에서 직원과의 대화가 어려웠던 장소 1위는 음식점(38%).",
+    "zh-Hant": "在日本餐廳點餐的幫手：拉麵店等的食券機怎麼用、可以指給店員看的短表（人數、點餐、刷卡、結帳）、過敏卡。觀光廳調查中，和店員溝通最困難的地方第1名是餐廳（38%）。",
+    "zh-Hans": "在日本餐厅点餐的帮手：拉面店等的食券机怎么用、可以指给店员看的短表（人数、点餐、刷卡、结账）、过敏卡。观光厅调查中，和店员沟通最困难的地方第1名是餐厅（38%）。"
+   },
+   "h1": {
+    "ja": "食堂での注文",
+    "en": "Ordering at restaurants",
+    "ko": "식당에서 주문하기",
+    "zh-Hant": "在餐廳點餐",
+    "zh-Hans": "在餐厅点餐"
+   },
+   "lead": {
+    "ja": "観光庁の調査で、スタッフとの会話に困った場所は飲食店が最も多く（38%）、困った人の68%は翻訳アプリなどで乗り切っています。長い会話は翻訳アプリに任せ、ここでは券売機と、指さしで済む短い言葉だけを載せます。",
+    "en": "In a Japan Tourism Agency survey, restaurants were where visitors most often struggled to talk with staff (38%), and 68% of those got by with translation apps and similar tools. Leave long conversations to your translation app — this page covers ticket machines and a few point-and-show phrases.",
+    "ko": "관광청 조사에서 직원과의 대화가 어려웠던 장소는 음식점이 가장 많았고(38%), 곤란했던 사람의 68%는 번역 앱 등으로 해결했습니다. 긴 대화는 번역 앱에 맡기고, 여기에는 식권 발매기와 손가락으로 보여 주면 되는 짧은 말만 실었습니다.",
+    "zh-Hant": "觀光廳調查中，和店員溝通最困難的地方以餐廳最多（38%），遇到困難的人有68%用翻譯 App 等解決。長的對話交給翻譯 App，這裡只放食券機和指一下就能用的短句。",
+    "zh-Hans": "观光厅调查中，和店员沟通最困难的地方以餐厅最多（38%），遇到困难的人有68%用翻译 App 等解决。长的对话交给翻译 App，这里只放食券机和指一下就能用的短句。"
+   },
+   "lead_src": "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+   "card": {
+    "ja": "券売機の使い方・指さしの表・アレルギーのカード",
+    "en": "Ticket machines, point-and-show phrases, allergy card",
+    "ko": "식권 발매기·손가락 표·알레르기 카드",
+    "zh-Hant": "食券機・指指看短表・過敏卡",
+    "zh-Hans": "食券机・指指看短表・过敏卡"
+   },
+   "sections": [
+    {
+     "id": "machine",
+     "h": {
+      "ja": "券売機（食券）の店",
+      "en": "Shops with a ticket machine",
+      "ko": "식권 발매기가 있는 가게",
+      "zh-Hant": "用食券機的店",
+      "zh-Hans": "用食券机的店"
+     },
+     "items": [
+      {
+       "id": "ticket",
+       "t": {
+        "ja": "先に入口の機械で食券を買う",
+        "en": "Buy a meal ticket at the machine by the door first",
+        "ko": "먼저 입구 기계에서 식권 사기",
+        "zh-Hant": "先在門口的機器買食券",
+        "zh-Hans": "先在门口的机器买食券"
+       },
+       "steps": {
+        "ja": [
+         "多くのラーメン店などでは、席に着く前に入口近くの券売機で払う",
+         "ボタンが料理・大盛り・トッピング・飲み物に対応している。並んでいる間にメニューを決めておく",
+         "お金を入れてボタンを押し、出てきた食券とおつりを取る",
+         "食券を店の人に渡して席で待つ。迷ったら店のおすすめ（多くの店にある）を選ぶ"
+        ],
+        "en": [
+         "At many ramen shops and similar places, you pay at a ticket machine near the entrance before sitting down",
+         "Buttons match dishes, large portions, toppings and drinks — decide while you queue",
+         "Insert money, press the button, and take the ticket and your change",
+         "Hand the ticket to the staff and wait at your seat. Unsure? Pick the shop's recommendation — most have one"
+        ],
+        "ko": [
+         "많은 라멘집 등에서는 자리에 앉기 전에 입구 근처 식권 발매기에서 계산",
+         "버튼이 요리·곱빼기·토핑·음료에 대응. 줄 서 있는 동안 메뉴를 정해 두기",
+         "돈을 넣고 버튼을 누른 뒤 나온 식권과 거스름돈 받기",
+         "식권을 직원에게 건네고 자리에서 기다리기. 고민되면 가게 추천 메뉴(대부분 있음) 선택"
+        ],
+        "zh-Hant": [
+         "很多拉麵店等，入座前要先在門口附近的食券機付款",
+         "按鈕對應餐點、大份、配料、飲料，排隊時先決定好",
+         "投錢、按按鈕，拿出來的食券和找零",
+         "把食券交給店員，在座位等。不知道選什麼就選店家推薦（大多數店都有）"
+        ],
+        "zh-Hans": [
+         "很多拉面店等，入座前要先在门口附近的食券机付款",
+         "按钮对应菜品、大份、配料、饮料，排队时先决定好",
+         "投钱、按按钮，拿出来的食券和找零",
+         "把食券交给店员，在座位等。不知道选什么就选店家推荐（大多数店都有）"
+        ]
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/a-guide-to-ramen-in-japan/",
+        "https://www.japan.travel/en/au/experience/cuisine/how-enjoy-ramen-local/"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "touch",
+       "t": {
+        "ja": "タッチパネルの店もある",
+        "en": "Some shops use touch-panel ordering",
+        "ko": "터치패널로 주문하는 가게도 있음",
+        "zh-Hant": "也有用觸控螢幕點餐的店",
+        "zh-Hans": "也有用触摸屏点餐的店"
+       },
+       "d": {
+        "ja": "券売機の代わりにタッチパネルで注文する店もあり、券売機より使いやすい方法です。",
+        "en": "Instead of a ticket machine, some shops have touch-panel ordering, which is easier to use.",
+        "ko": "식권 발매기 대신 터치패널로 주문하는 가게도 있으며, 이쪽이 더 쓰기 쉽습니다.",
+        "zh-Hant": "有些店用觸控螢幕點餐取代食券機，比較好用。",
+        "zh-Hans": "有些店用触摸屏点餐取代食券机，比较好用。"
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/a-guide-to-ramen-in-japan/",
+        "https://www.japan.travel/en/au/experience/cuisine/how-enjoy-ramen-local/"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "phrases",
+     "h": {
+      "ja": "指さしで見せる短い言葉",
+      "en": "Point-and-show phrases",
+      "ko": "손가락으로 보여 주는 짧은 말",
+      "zh-Hant": "指給店員看的短句",
+      "zh-Hans": "指给店员看的短句"
+     },
+     "items": [
+      {
+       "id": "ph",
+       "phrases": [
+        {
+         "ja": "2人です。",
+         "ro": "Futari desu.",
+         "m": {
+          "en": "Two people, please. (show with fingers)",
+          "ko": "두 명이에요.",
+          "zh-Hant": "兩位。",
+          "zh-Hans": "两位。"
+         }
+        },
+        {
+         "ja": "これをください。",
+         "ro": "Kore o kudasai.",
+         "m": {
+          "en": "This one, please. (point at the menu)",
+          "ko": "이거 주세요.",
+          "zh-Hant": "請給我這個。",
+          "zh-Hans": "请给我这个。"
+         }
+        },
+        {
+         "ja": "おすすめはどれですか。",
+         "ro": "Osusume wa dore desu ka?",
+         "m": {
+          "en": "Which do you recommend?",
+          "ko": "추천 메뉴는 어느 거예요?",
+          "zh-Hant": "推薦哪一道？",
+          "zh-Hans": "推荐哪一道？"
+         }
+        },
+        {
+         "ja": "これに〇〇は入っていますか。",
+         "ro": "Kore ni ... wa haitte imasu ka?",
+         "m": {
+          "en": "Does this contain ...? (use the allergy card for details)",
+          "ko": "여기에 ○○ 들어가요?",
+          "zh-Hant": "這個有加○○嗎？",
+          "zh-Hans": "这个有放○○吗？"
+         }
+        },
+        {
+         "ja": "カードは使えますか。",
+         "ro": "Kādo wa tsukaemasu ka?",
+         "m": {
+          "en": "Can I pay by card?",
+          "ko": "카드 돼요?",
+          "zh-Hant": "可以刷卡嗎？",
+          "zh-Hans": "可以刷卡吗？"
+         }
+        },
+        {
+         "ja": "お会計をお願いします。",
+         "ro": "Okaikei o onegai shimasu.",
+         "m": {
+          "en": "The bill, please.",
+          "ko": "계산해 주세요.",
+          "zh-Hant": "麻煩結帳。",
+          "zh-Hans": "麻烦结账。"
+         }
+        },
+        {
+         "ja": "別々に払えますか。",
+         "ro": "Betsubetsu ni haraemasu ka?",
+         "m": {
+          "en": "Can we pay separately?",
+          "ko": "따로 계산할 수 있어요?",
+          "zh-Hant": "可以分開付嗎？",
+          "zh-Hans": "可以分开付吗？"
+         }
+        },
+        {
+         "ja": "持ち帰りできますか。",
+         "ro": "Mochikaeri dekimasu ka?",
+         "m": {
+          "en": "Can I take this away?",
+          "ko": "포장 돼요?",
+          "zh-Hant": "可以外帶嗎？",
+          "zh-Hans": "可以打包带走吗？"
+         }
+        }
+       ],
+       "t": {
+        "ja": "日本語の文を店の人に見せます",
+        "en": "Show the Japanese line to the staff",
+        "ko": "일본어 문장을 직원에게 보여 주세요",
+        "zh-Hant": "把日文句子給店員看",
+        "zh-Hans": "把日文句子给店员看"
+       },
+       "d": {
+        "ja": "外国から来た人が、この表を店の人に指さして見せるためのものです。",
+        "en": "Point at the Japanese line; the romaji is there if you'd like to say it.",
+        "ko": "일본어 줄을 손가락으로 가리키세요. 소리 내어 말하고 싶으면 로마자를 읽으면 됩니다.",
+        "zh-Hant": "指著日文那一行給店員看。想念出來的話可以看羅馬拼音。",
+        "zh-Hans": "指着日文那一行给店员看。想说出来的话可以看罗马拼音。"
+       },
+       "src": [],
+       "checked": "2026-12-30",
+       "lang_only": true
+      }
+     ]
+    },
+    {
+     "id": "pay",
+     "h": {
+      "ja": "払い方とアレルギー",
+      "en": "Paying and allergies",
+      "ko": "결제와 알레르기",
+      "zh-Hant": "付款與過敏",
+      "zh-Hans": "付款与过敏"
+     },
+     "items": [
+      {
+       "id": "card",
+       "t": {
+        "ja": "カードで困った場所の1位は飲食店",
+        "en": "Restaurants are where card payments fail most",
+        "ko": "카드 결제가 곤란했던 장소 1위는 음식점",
+        "zh-Hant": "刷卡遇到困難的地方第1名是餐廳",
+        "zh-Hans": "刷卡遇到困难的地方第1名是餐厅"
+       },
+       "d": {
+        "ja": "観光庁の調査で、カードの利用に困った場所は飲食店が32%で最も多く、困った内容は「カードが使えなかった」が46%でした。注文の前に入口やレジの表示を見るか、「カードは使えますか」と聞き、現金も少し持っておきます。",
+        "en": "In the Japan Tourism Agency survey, restaurants were the most common place for card trouble (32%), and the most common problem was that the card couldn't be used (46%). Check the signs at the door or register, or ask 'Can I pay by card?' before ordering — and carry some cash.",
+        "ko": "관광청 조사에서 카드 이용이 곤란했던 장소는 음식점이 32%로 가장 많았고, 곤란했던 내용은 '카드를 쓸 수 없었다'가 46%였습니다. 주문 전에 입구나 계산대 표시를 보거나 '카드 돼요?'라고 묻고, 현금도 조금 가지고 다니세요.",
+        "zh-Hant": "觀光廳調查中，刷卡遇到困難的地方以餐廳最多（32%），最常見的是「卡不能用」（46%）。點餐前先看門口或收銀台的標示，或問「可以刷卡嗎？」，也帶一些現金。",
+        "zh-Hans": "观光厅调查中，刷卡遇到困难的地方以餐厅最多（32%），最常见的是“卡不能用”（46%）。点餐前先看门口或收银台的标示，或问“可以刷卡吗？”，也带一些现金。"
+       },
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+        "https://www.mlit.go.jp/kankocho/content/001998584.pdf"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "allergy",
+       "link": "talk/food.html",
+       "t": {
+        "ja": "アレルギー・食べられない物は、書いたカードを見せる",
+        "en": "For allergies and food restrictions, show a written card",
+        "ko": "알레르기·못 먹는 음식은 적은 카드를 보여 주기",
+        "zh-Hant": "過敏或不能吃的東西，給店員看寫好的卡片",
+        "zh-Hans": "过敏或不能吃的东西，给店员看写好的卡片"
+       },
+       "d": {
+        "ja": "出汁（魚・豚）や料理酒など、日本の料理に隠れた材料まで書いたカードを、このサイトの道具で作れます（入力した内容はどこにも送りません）。",
+        "en": "Our card tool spells out ingredients hidden in Japanese cooking, such as fish or pork stock and cooking sake (nothing you choose is sent anywhere).",
+        "ko": "생선·돼지 육수, 요리술 등 일본 요리에 숨어 있는 재료까지 적은 카드를 이 사이트의 도구로 만들 수 있습니다(입력한 내용은 어디에도 보내지 않음).",
+        "zh-Hant": "可以用本站的工具做一張卡片，連日本料理中看不到的材料（魚或豬的高湯、料理酒等）都寫上（輸入的內容不會傳到任何地方）。",
+        "zh-Hans": "可以用本站的工具做一张卡片，连日本料理中看不到的材料（鱼或猪的高汤、料酒等）都写上（输入的内容不会发送到任何地方）。"
+       },
+       "src": [],
+       "checked": "2026-12-30",
+       "lang_only": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "file": "money.html",
+   "icon": "atm",
+   "cities": [
+    "kumamoto"
+   ],
+   "title": {
+    "ja": "現金とカードの備え（ATM・使えない時）｜Jimoto Japan",
+    "en": "Cash and Cards in Japan: ATMs & Backups | Jimoto Japan",
+    "ko": "일본 현금·카드 준비 (ATM) | Jimoto Japan",
+    "zh-Hant": "日本現金與刷卡的準備（ATM）| Jimoto Japan",
+    "zh-Hans": "日本现金与刷卡的准备（ATM）| Jimoto Japan"
+   },
+   "desc": {
+    "ja": "日本でカードが使えなかった時の備え：観光庁の調査ではカードに困った人が10.7%に増え、困った場所の1位は飲食店。予備のカード、千円札と硬貨、海外のカードで引き出せるATM（セブン銀行・ゆうちょ銀行）、熊本のバスのタッチ決済、PayPay で使える海外の財布。",
+    "en": "Backups for when your card doesn't work in Japan: card trouble rose to 10.7% of visitors in the Japan Tourism Agency survey, mostly at restaurants. A spare card, ¥1,000 notes and coins, ATMs that take overseas cards (Seven Bank, Japan Post Bank), contactless pay on Kumamoto's buses, and home-country wallets at PayPay shops.",
+    "ko": "일본에서 카드가 안 될 때의 대비: 관광청 조사에서 카드 때문에 곤란했던 사람이 10.7%로 늘었고 장소 1위는 음식점. 예비 카드, 1,000엔 지폐와 동전, 해외 카드로 뽑을 수 있는 ATM(세븐은행·유초은행), 구마모토 버스의 터치 결제, PayPay 가맹점에서 쓰는 해외 지갑.",
+    "zh-Hant": "在日本刷卡不能用時的準備：觀光廳調查中，刷卡遇到困難的人增加到10.7%，地點第1名是餐廳。備用卡、千圓鈔和硬幣、可用海外卡提款的 ATM（Seven銀行、郵政銀行）、熊本公車的感應支付、PayPay 商店可用的海外錢包。",
+    "zh-Hans": "在日本刷卡不能用时的准备：观光厅调查中，刷卡遇到困难的人增加到10.7%，地点第1名是餐厅。备用卡、千元纸币和硬币、可用海外卡取款的 ATM（Seven银行、邮政银行）、熊本公交的感应支付、PayPay 商店可用的海外钱包。"
+   },
+   "h1": {
+    "ja": "現金とカードの備え",
+    "en": "Cash and cards: be ready for both",
+    "ko": "현금과 카드, 둘 다 준비",
+    "zh-Hant": "現金和卡都要準備",
+    "zh-Hans": "现金和卡都要准备"
+   },
+   "lead": {
+    "ja": "観光庁の調査で、旅行中に「カードの利用」に困った人は令和5年度の7.0%から令和7年度は10.7%に増えました。カードが使える店は増えていますが、使えない店も残っています。カード2枚と少しの現金で備えます。",
+    "en": "In Japan Tourism Agency surveys, visitors who had trouble using cards rose from 7.0% (FY2023) to 10.7% (FY2025). More places take cards, but not all. Two cards and a little cash cover you.",
+    "ko": "관광청 조사에서 여행 중 '카드 이용'이 곤란했던 사람은 2023년도 7.0%에서 2025년도 10.7%로 늘었습니다. 카드 되는 가게는 늘고 있지만 안 되는 가게도 남아 있습니다. 카드 2장과 약간의 현금으로 대비하세요.",
+    "zh-Hant": "觀光廳調查中，旅行時「刷卡」遇到困難的人從2023年度的7.0%增加到2025年度的10.7%。能刷卡的店變多了，但仍有不能刷的店。準備兩張卡和一點現金就安心。",
+    "zh-Hans": "观光厅调查中，旅行时“刷卡”遇到困难的人从2023年度的7.0%增加到2025年度的10.7%。能刷卡的店变多了，但仍有不能刷的店。准备两张卡和一点现金就安心。"
+   },
+   "lead_src": "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+   "card": {
+    "ja": "カードが使えない時・ATM・千円札と硬貨",
+    "en": "When cards fail, ATMs, ¥1,000 notes and coins",
+    "ko": "카드가 안 될 때·ATM·1,000엔과 동전",
+    "zh-Hant": "不能刷卡時・ATM・千圓鈔與硬幣",
+    "zh-Hans": "不能刷卡时・ATM・千元纸币与硬币"
+   },
+   "sections": [
+    {
+     "id": "fail",
+     "h": {
+      "ja": "どこで、どう困るか",
+      "en": "Where and how cards fail",
+      "ko": "어디서 어떻게 곤란한가",
+      "zh-Hant": "在哪裡、怎麼遇到困難",
+      "zh-Hans": "在哪里、怎么遇到困难"
+     },
+     "items": [
+      {
+       "id": "survey",
+       "t": {
+        "ja": "困った場所の1位は飲食店。内容は「使えなかった」が最多",
+        "en": "Restaurants top the list; 'card not accepted' is the most common problem",
+        "ko": "곤란했던 장소 1위는 음식점, 내용은 '쓸 수 없었다'가 최다",
+        "zh-Hant": "困難地點第1名是餐廳，最常見的是「不能用」",
+        "zh-Hans": "困难地点第1名是餐厅，最常见的是“不能用”"
+       },
+       "d": {
+        "ja": "カードに困った場所は飲食店（32%）が最も多く、困った内容は「カードが使えなかった」46%、「自分のカードに対応していなかった」23%、「使えるか分からなかった」23%でした（観光庁、令和7年度）。",
+        "en": "Card trouble happened most at restaurants (32%). The problems: the card couldn't be used (46%), the card brand wasn't supported (23%), and not knowing whether cards were accepted (23%) (Japan Tourism Agency, FY2025).",
+        "ko": "카드가 곤란했던 장소는 음식점(32%)이 가장 많았고, 내용은 '카드를 쓸 수 없었다' 46%, '내 카드가 대응하지 않았다' 23%, '쓸 수 있는지 몰랐다' 23%였습니다(관광청, 2025년도).",
+        "zh-Hant": "刷卡遇到困難的地方以餐廳（32%）最多；內容是「卡不能用」46%、「不支援自己的卡」23%、「不知道能不能刷」23%（觀光廳，2025年度）。",
+        "zh-Hans": "刷卡遇到困难的地方以餐厅（32%）最多；内容是“卡不能用”46%、“不支持自己的卡”23%、“不知道能不能刷”23%（观光厅，2025年度）。"
+       },
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
+        "https://www.mlit.go.jp/kankocho/content/001998584.pdf"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "carry",
+     "h": {
+      "ja": "持っていく物",
+      "en": "What to carry",
+      "ko": "가져갈 것",
+      "zh-Hant": "要帶的東西",
+      "zh-Hans": "要带的东西"
+     },
+     "items": [
+      {
+       "id": "two",
+       "t": {
+        "ja": "ブランドの違うカード2枚と、千円札・硬貨",
+        "en": "Two cards of different brands, plus ¥1,000 notes and coins",
+        "ko": "브랜드가 다른 카드 2장과 1,000엔 지폐·동전",
+        "zh-Hant": "兩張不同品牌的卡，加上千圓鈔和硬幣",
+        "zh-Hans": "两张不同品牌的卡，加上千元纸币和硬币"
+       },
+       "d": {
+        "ja": "自分のカードのブランドが使えないことがあるので、別のブランドの予備を持ちます。路線バスの車内では五千円札・一万円札を両替できないことが多いので、千円札と硬貨も用意します。",
+        "en": "Your card brand may not be accepted, so bring a spare of a different brand. On local buses you often can't change ¥5,000 or ¥10,000 notes, so carry ¥1,000 notes and coins too.",
+        "ko": "내 카드 브랜드가 안 될 수 있으니 다른 브랜드의 예비 카드를 가져가세요. 노선버스 안에서는 5,000엔·10,000엔 지폐를 바꿀 수 없는 경우가 많으니 1,000엔 지폐와 동전도 준비하세요.",
+        "zh-Hant": "自己的卡片品牌可能不能用，所以帶一張不同品牌的備用卡。公車上常常不能兌換五千圓、一萬圓鈔，也要準備千圓鈔和硬幣。",
+        "zh-Hans": "自己的卡片品牌可能不能用，所以带一张不同品牌的备用卡。公交上常常不能兑换五千元、一万元纸币，也要准备千元纸币和硬币。"
+       },
+       "link": "localbus.html",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/001998584.pdf",
+        "https://www.kotsu.metro.tokyo.jp/enq/faq/bus.html"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "atm",
+     "h": {
+      "ja": "円を引き出せるATM",
+      "en": "ATMs that take overseas cards",
+      "ko": "엔을 뽑을 수 있는 ATM",
+      "zh-Hant": "能提領日圓的 ATM",
+      "zh-Hans": "能取日元的 ATM"
+     },
+     "items": [
+      {
+       "id": "atms",
+       "t": {
+        "ja": "セブン銀行（セブン-イレブン）とゆうちょ銀行（郵便局）",
+        "en": "Seven Bank (in 7-Eleven) and Japan Post Bank (post offices)",
+        "ko": "세븐은행(세븐일레븐)과 유초은행(우체국)",
+        "zh-Hant": "Seven銀行（7-Eleven）和郵政銀行（郵局）",
+        "zh-Hans": "Seven银行（7-Eleven）和邮政银行（邮局）"
+       },
+       "d": {
+        "ja": "日本のATMがすべて海外のカードに対応しているわけではありません。セブン銀行とゆうちょ銀行のATMは、Visa・Mastercard・JCB・銀聯などの主な海外カードに対応しています（使えないカードもあります）。手数料と上限は、ATMと自分の銀行で決まります。",
+        "en": "Not every Japanese ATM takes overseas cards. Seven Bank and Japan Post Bank ATMs accept major overseas brands such as Visa, Mastercard, JCB and UnionPay (some cards may not work). Fees and limits are set by the ATM owner and your bank.",
+        "ko": "일본 ATM이 모두 해외 카드를 받는 것은 아닙니다. 세븐은행과 유초은행 ATM은 Visa·Mastercard·JCB·은련 등 주요 해외 카드에 대응합니다(안 되는 카드도 있음). 수수료와 한도는 ATM과 내 은행이 정합니다.",
+        "zh-Hant": "日本的 ATM 不是每台都能用海外卡。Seven銀行和郵政銀行的 ATM 支援 Visa、Mastercard、JCB、銀聯等主要海外卡（也有不能用的卡）。手續費和上限由 ATM 和自己的銀行決定。",
+        "zh-Hans": "日本的 ATM 不是每台都能用海外卡。Seven银行和邮政银行的 ATM 支持 Visa、Mastercard、JCB、银联等主要海外卡（也有不能用的卡）。手续费和上限由 ATM 和自己的银行决定。"
+       },
+       "src": [
+        "https://www.sevenbank.co.jp/intlcard/index2.html",
+        "https://www.jp-bank.japanpost.jp/en/ias/en_ias_index.html"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "other",
+     "h": {
+      "ja": "ほかの払い方",
+      "en": "Other ways to pay",
+      "ko": "다른 결제 방법",
+      "zh-Hant": "其他付款方式",
+      "zh-Hans": "其他付款方式"
+     },
+     "items": [
+      {
+       "id": "paypay",
+       "t": {
+        "ja": "PayPay の店で、自分の国の決済アプリが使える場合がある",
+        "en": "Your home payment app may work at PayPay shops",
+        "ko": "PayPay 가맹점에서 자국 결제 앱을 쓸 수 있는 경우가 있음",
+        "zh-Hant": "在 PayPay 商店，有時可以用自己國家的支付 App",
+        "zh-Hans": "在 PayPay 商店，有时可以用自己国家的支付 App"
+       },
+       "d": {
+        "ja": "2026年6月29日から、Alipay+ を通じて17の国と地域の35のサービスが PayPay の店で使えるようになりました。自分のアプリが入っているかは PayPay の発表で確かめます。",
+        "en": "From 29 June 2026, 35 services from 17 countries and regions work at PayPay shops through Alipay+. Check PayPay's announcement to see whether your app is included.",
+        "ko": "2026년 6월 29일부터 Alipay+를 통해 17개 국가·지역의 35개 서비스를 PayPay 가맹점에서 쓸 수 있게 되었습니다. 내 앱이 포함되는지는 PayPay 발표에서 확인하세요.",
+        "zh-Hant": "2026年6月29日起，透過 Alipay+，17個國家和地區的35種服務可在 PayPay 商店使用。自己的 App 有沒有在內，請看 PayPay 的公告。",
+        "zh-Hans": "2026年6月29日起，通过 Alipay+，17个国家和地区的35种服务可在 PayPay 商店使用。自己的 App 是否在内，请看 PayPay 的公告。"
+       },
+       "src": [
+        "https://paypay.ne.jp/notice-merchant/20260629/n-01/",
+        "https://about.paypay.ne.jp/en/pr/20260629/01/"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "kumamoto",
+       "cities": [
+        "kumamoto"
+       ],
+       "t": {
+        "ja": "熊本のバスはタッチ決済か現金（全国のICカードは不可）",
+        "en": "Kumamoto's buses: contactless card or cash (no national IC cards)",
+        "ko": "구마모토 버스는 터치 결제나 현금 (전국 IC카드 불가)",
+        "zh-Hant": "熊本的公車用感應支付或現金（不能用全國 IC 卡）",
+        "zh-Hans": "熊本的公交用感应支付或现金（不能用全国 IC 卡）"
+       },
+       "d": {
+        "ja": "熊本の主なバス会社では、2024年11月16日から Suica などが使えません。タッチ決済のできるクレジットカードか、小銭を用意します。",
+        "en": "On Kumamoto's main bus lines, Suica and similar cards haven't worked since 16 November 2024. Bring a contactless credit card or coins.",
+        "ko": "구마모토 주요 버스 회사에서는 2024년 11월 16일부터 Suica 등을 쓸 수 없습니다. 터치 결제 가능한 신용카드나 동전을 준비하세요.",
+        "zh-Hant": "熊本主要的巴士公司從2024年11月16日起不能用 Suica 等卡。請準備可感應支付的信用卡或零錢。",
+        "zh-Hans": "熊本主要的巴士公司从2024年11月16日起不能用 Suica 等卡。请准备可感应支付的信用卡或零钱。"
+       },
+       "link": "localbus.html#kumamoto",
+       "src": [
+        "https://www.kumamotodentetsu.co.jp/news/202409302278.html",
+        "https://www.kyusanko.co.jp/news-group/pdf/2024/0930_bs.pdf"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drive",
+   "file": "drive.html",
+   "icon": "taxi",
+   "cities": [],
+   "langs": [
+    "ko",
+    "zh-Hant",
+    "zh-Hans"
+   ],
+   "title": {
+    "ko": "일본 렌터카: 국제운전면허증과 준비물 | Jimoto Japan",
+    "zh-Hant": "日本租車：台灣駕照日文譯本・國際駕照 | Jimoto Japan",
+    "zh-Hans": "日本租车：中国驾照能开车吗 | Jimoto Japan"
+   },
+   "desc": {
+    "ko": "한국 면허로 일본에서 운전하려면 1949년 제네바 협약 형식의 국제운전면허증이 필요합니다. 유효 기간, 6세 미만 카시트, 고속도로 패스, 겨울 타이어. 일본 경찰청 등 공식 안내만.",
+    "zh-Hant": "台灣駕照在日本開車要附日文譯本（台灣日本關係協會、JAF 等製作），香港駕照用國際駕照（1949年日內瓦公約）。可開車的期間、6歲以下兒童座椅、高速公路周遊券、冬季輪胎。只根據日本警察廳等官方說明。",
+    "zh-Hans": "中国大陆不是1949年日内瓦公约的缔约方，用中国驾照（包括所谓国际驾照）不能在日本开车。可以怎么出行、同行的人开车时要注意什么。只根据日本警察厅等官方说明。"
+   },
+   "h1": {
+    "ko": "일본에서 렌터카 운전하기",
+    "zh-Hant": "在日本租車開車",
+    "zh-Hans": "在日本开车：先确认驾照"
+   },
+   "lead": {
+    "ko": "일본에서는 한국 면허증만으로는 운전할 수 없고, 한국에서 발급받은 제네바 협약 형식의 국제운전면허증이 필요합니다. 오키나와·홋카이도·규슈의 시골이나 섬은 차가 있으면 편합니다.",
+    "zh-Hant": "台灣和香港的規定不同：台灣駕照要附日文譯本，香港駕照要用國際駕照。沖繩、北海道、九州的鄉下和離島有車比較方便。",
+    "zh-Hans": "日本只认日本驾照、1949年日内瓦公约格式的国际驾照，以及少数国家和地区附日文译本的驾照。中国大陆不在其中，所以用中国驾照不能在日本开车。"
+   },
+   "lead_src": "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+   "card": {
+    "ko": "국제운전면허증·카시트·고속도로 패스",
+    "zh-Hant": "台灣譯本・香港國際駕照・兒童座椅",
+    "zh-Hans": "中国驾照不能开车・出行方法"
+   },
+   "sections": [
+    {
+     "id": "licence",
+     "h": {
+      "ko": "면허",
+      "zh-Hant": "駕照",
+      "zh-Hans": "驾照"
+     },
+     "items": [
+      {
+       "id": "kr",
+       "langs": [
+        "ko"
+       ],
+       "t": {
+        "ko": "한국 면허 + 제네바 협약 형식의 국제운전면허증",
+        "zh-Hant": "",
+        "zh-Hans": ""
+       },
+       "d": {
+        "ko": "한국은 1949년 제네바 협약 가맹국이라, 한국에서 발급받은 국제운전면허증으로 운전할 수 있습니다. 일본은 이 협약의 형식(부속서 10)만 인정하며, 다른 형식(빈 협약 등)은 같은 나라에서 받았어도 쓸 수 없습니다. 국제운전면허증은 발급일부터 1년 유효(갱신 없음)이고, 일본에 입국한 날부터 1년까지 운전할 수 있습니다.",
+        "zh-Hant": "",
+        "zh-Hans": ""
+       },
+       "src": [
+        "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+        "https://www.npa.go.jp/policies/application/license_renewal/driving_pattern_v4.pdf",
+        "https://www.pref.shizuoka.jp/police/shinse/menkyo/gaikoku/kokusaimenkyodeunten.html"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "tw",
+       "langs": [
+        "zh-Hant"
+       ],
+       "t": {
+        "ko": "",
+        "zh-Hant": "台灣駕照：附日文譯本就能開車",
+        "zh-Hans": ""
+       },
+       "d": {
+        "ko": "",
+        "zh-Hant": "台灣是日本以政令認可的地區之一，台灣駕照附上日文譯本即可在日本開車。譯本可由發照機關、台灣日本關係協會、日本自動車連盟（JAF）、ジップラス株式會社等製作。開車時要同時帶駕照正本和譯本。可開車的期間是入境日本起1年（或駕照有效期限較短者）。",
+        "zh-Hans": ""
+       },
+       "src": [
+        "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+        "https://www.pref.nagano.lg.jp/police/menkyo/shiken/kokusai.html",
+        "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/kokugai/gaikokumenkyo.html"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "hk",
+       "langs": [
+        "zh-Hant"
+       ],
+       "t": {
+        "ko": "",
+        "zh-Hant": "香港駕照：要用國際駕照（1949年日內瓦公約格式）",
+        "zh-Hans": ""
+       },
+       "d": {
+        "ko": "",
+        "zh-Hant": "香港屬於日內瓦公約的地區，可用香港發的國際駕照開車。日本只認1949年日內瓦公約格式（附件10），其他格式不能用。國際駕照從發照日起1年有效，入境日本起1年內可以開車。",
+        "zh-Hans": ""
+       },
+       "src": [
+        "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+        "https://www.npa.go.jp/policies/application/license_renewal/driving_pattern_v4.pdf"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "cn",
+       "langs": [
+        "zh-Hans"
+       ],
+       "t": {
+        "ko": "",
+        "zh-Hant": "",
+        "zh-Hans": "中国驾照不能在日本开车"
+       },
+       "d": {
+        "ko": "",
+        "zh-Hant": "",
+        "zh-Hans": "日本警察厅的资料把中国列为日内瓦公约的非缔约国。可以附日文译本开车的只有瑞士、德国、法国、比利时、摩纳哥和台湾的驾照，中国大陆不在其中。在日本开车需要日本驾照；用外国驾照换日本驾照，必须证明取得驾照后在该国累计住满3个月以上，还要通过考核，短期旅行一般来不及。"
+       },
+       "src": [
+        "https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html",
+        "https://www.npa.go.jp/policies/application/license_renewal/driving_pattern_v4.pdf",
+        "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/kokugai/kokugai05.html"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "cn-go",
+       "langs": [
+        "zh-Hans"
+       ],
+       "link": "localbus.html",
+       "t": {
+        "ko": "",
+        "zh-Hant": "",
+        "zh-Hans": "不开车也能去的方法"
+       },
+       "d": {
+        "ko": "",
+        "zh-Hant": "",
+        "zh-Hans": "地方的城镇多靠公交。先看公交怎么坐（整理券、下车付款、只能换千元纸币），也可以找当地的观光巴士。"
+       },
+       "src": [],
+       "lang_only": true,
+       "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "rules",
+     "h": {
+      "ko": "알아 둘 규칙",
+      "zh-Hant": "要知道的規定",
+      "zh-Hans": "同行的人开车时"
+     },
+     "items": [
+      {
+       "id": "child",
+       "t": {
+        "ko": "6세 미만 어린이는 카시트가 의무",
+        "zh-Hant": "未滿6歲的兒童必須坐兒童座椅",
+        "zh-Hans": "未满6岁的儿童必须坐儿童座椅"
+       },
+       "d": {
+        "ko": "일본 법률로 6세 미만 어린이는 카시트를 써야 합니다(위반 시 벌점 1점). 렌터카를 예약할 때 함께 신청하세요.",
+        "zh-Hant": "日本法律規定未滿6歲的兒童要使用兒童座椅（違反扣1點）。租車時一併預約。",
+        "zh-Hans": "日本法律规定未满6岁的儿童要使用儿童座椅（违反扣1分）。租车时一并预约。"
+       },
+       "src": [
+        "https://www.npa.go.jp/bureau/traffic/anzen/childseat.html",
+        "https://www.pref.fukuoka.lg.jp/contents/childseat.html"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "pass",
+       "t": {
+        "ko": "외국 여권 소지자용 고속도로 정액 패스",
+        "zh-Hant": "外國護照持有人的高速公路周遊券",
+        "zh-Hans": "外国护照持有人的高速公路周游券"
+       },
+       "d": {
+        "ko": "홋카이도(HEP)·규슈(KEP)·산인·세토우치·시코쿠(SEP) 등에는 외국 여권으로 렌터카를 빌리는 사람이 쓸 수 있는 고속도로 정액 패스가 있습니다. 렌터카 회사에 ETC 카드와 함께 신청합니다.",
+        "zh-Hant": "北海道（HEP）、九州（KEP）、山陰・瀨戶內・四國（SEP）等地，有給持外國護照租車者使用的高速公路周遊券，向租車公司和 ETC 卡一起申請。",
+        "zh-Hans": "北海道（HEP）、九州（KEP）、山阴・濑户内・四国（SEP）等地，有给持外国护照租车者使用的高速公路周游券，向租车公司和 ETC 卡一起申请。"
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/regional-expressway-passes/",
+        "https://www.w-nexco.co.jp/global/en/kep/",
+        "https://www.driveplaza.com/etc/drawari/hokkaido_expass/"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "snow",
+       "t": {
+        "ko": "겨울: 고속도로의 겨울 타이어 규제",
+        "zh-Hant": "冬季：高速公路的冬季輪胎管制",
+        "zh-Hans": "冬季：高速公路的冬季轮胎管制"
+       },
+       "d": {
+        "ko": "고속도로에 겨울 타이어 규제가 나오면 모든 바퀴에 겨울 타이어가 필요하고, 여름 타이어라면 구동륜에 체인이 필요합니다. 폭설 때 체인 규제 구간에서는 겨울 타이어라도 체인을 달아야 합니다.",
+        "zh-Hant": "高速公路實施冬季輪胎管制時，所有輪子都要冬季輪胎；若是夏季輪胎，驅動輪要裝雪鏈。大雪時的雪鏈管制路段，即使是冬季輪胎也要裝雪鏈。",
+        "zh-Hans": "高速公路实施冬季轮胎管制时，所有轮子都要冬季轮胎；若是夏季轮胎，驱动轮要装防滑链。大雪时的防滑链管制路段，即使是冬季轮胎也要装防滑链。"
+       },
+       "src": [
+        "https://www.c-nexco.co.jp/special/snow/point.html",
+        "https://www.mlit.go.jp/report/press/road01_hh_001105.html"
+       ],
+       "checked": "2026-12-30"
+      },
+      {
+       "id": "rent",
+       "t": {
+        "ko": "예약",
+        "zh-Hant": "預約",
+        "zh-Hans": "预约"
+       },
+       "d": {
+        "ko": "도요타 렌터카는 한국어로 인터넷 예약이 가능하고, 닛폰 렌터카도 한국어 사이트가 있습니다. 큰 역과 공항 근처에 영업소가 있습니다.",
+        "zh-Hant": "TOYOTA Rent a Car 可用中文網路預約，NIPPON Rent-A-Car 有繁體中文網站。大車站和機場附近有營業所。",
+        "zh-Hans": "丰田租车（TOYOTA Rent a Car）可用中文网上预约。大车站和机场附近有营业所。"
+       },
+       "src": [
+        "https://rent.toyota.co.jp/global_eng/",
+        "https://www.nipponrentacar.co.jp/en/nrglobal/faq/"
+       ],
+       "checked": "2026-12-30"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "file": "plan.html",
+   "icon": "clipboard",
+   "cities": [],
+   "title": {
+    "ja": "何泊・いつ・いくら？旅の計画の数字｜Jimoto Japan",
+    "en": "Nights, Seasons, Costs in Numbers | Jimoto Japan",
+    "ko": "며칠·언제·얼마? 여행 계획 숫자 | Jimoto Japan",
+    "zh-Hant": "住幾晚・何時去・花多少？| Jimoto Japan",
+    "zh-Hans": "住几晚・何时去・花多少？| Jimoto Japan"
+   },
+   "desc": {
+    "ja": "何泊する人が多いか、都道府県ごとの平均泊数、月ごとの宿の混み具合、旅費の内訳、部屋の広さの決まり。観光庁の2025年の公表値をそのまま。読む人の国・地域の数字を先に。",
+    "en": "How many nights visitors stay, average nights by prefecture, how busy hotels are by month, what a trip costs by category, and minimum room sizes. Japan Tourism Agency figures for 2025, unchanged, with your country's numbers first.",
+    "ko": "며칠 묵는 사람이 많은지, 도도부현별 평균 숙박 수, 월별 숙소 혼잡도, 여행 경비 내역, 객실 크기 규칙. 관광청 2025년 공표 수치 그대로, 한국의 숫자를 먼저.",
+    "zh-Hant": "多數人住幾晚、各都道府縣的平均住宿晚數、每月住宿的擁擠程度、旅費明細、客房面積的規定。直接引用觀光廳2025年公布的數字，先列出台灣・香港的數字。",
+    "zh-Hans": "多数人住几晚、各都道府县的平均住宿晚数、每月住宿的拥挤程度、旅费明细、客房面积的规定。直接引用观光厅2025年公布的数字，先列出中国的数字。"
+   },
+   "h1": {
+    "ja": "何泊・いつ・いくら：旅の計画の数字",
+    "en": "Nights, seasons and costs: the numbers",
+    "ko": "며칠·언제·얼마: 여행 계획의 숫자",
+    "zh-Hant": "住幾晚・何時去・花多少：旅行計畫的數字",
+    "zh-Hans": "住几晚・何时去・花多少：旅行计划的数字"
+   },
+   "lead": {
+    "ja": "何泊するか、いつ行くか、いくらかかるか。答えは人によって違うので、このページでは決めつけず、観光庁が公表している2025年の数字をそのまま並べます。読む人の国・地域の数字を先に出しています。",
+    "en": "How many nights, when to go, how much it costs — the answers differ for everyone, so this page doesn't tell you what to do. It simply lists the Japan Tourism Agency's published figures for 2025, with your country's numbers first.",
+    "ko": "며칠 묵을지, 언제 갈지, 얼마나 들지. 답은 사람마다 달라서 이 페이지에서는 정해 주지 않고, 관광청이 공표한 2025년 숫자를 그대로 보여 줍니다. 한국의 숫자를 먼저 보여 줍니다.",
+    "zh-Hant": "住幾晚、何時去、要花多少。答案因人而異，所以本頁不替你下結論，只直接列出觀光廳公布的2025年數字，並先列出台灣・香港的數字。",
+    "zh-Hans": "住几晚、何时去、要花多少。答案因人而异，所以本页不替你下结论，只直接列出观光厅公布的2025年数字，并先列出中国的数字。"
+   },
+   "lead_src": "https://www.mlit.go.jp/kankocho/content/002020046.pdf",
+   "card": {
+    "ja": "平均泊数（国・都道府県）・月ごとの混み具合・旅費の内訳・部屋の広さ",
+    "en": "Average nights, busy months, costs, room sizes",
+    "ko": "평균 숙박 수·월별 혼잡도·경비 내역·객실 크기",
+    "zh-Hant": "平均住宿晚數・每月擁擠程度・旅費明細・客房面積",
+    "zh-Hans": "平均住宿晚数・每月拥挤程度・旅费明细・客房面积"
+   },
+   "sections": [
+    {
+     "id": "nights",
+     "h": {
+      "ja": "何泊する人が多いか",
+      "en": "How long people stay",
+      "ko": "며칠 묵는 사람이 많은지",
+      "zh-Hant": "大家住幾晚",
+      "zh-Hans": "大家住几晚"
+     },
+     "items": [
+      {
+       "id": "nat",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/002020046.pdf"
+       ],
+       "checked": "2026-12-30",
+       "widget": "trip_plan:nat",
+       "t": {
+        "ja": "国・地域ごとの平均泊数と旅行支出（観光・レジャー目的、2025年）",
+        "en": "Average nights and spending by country (leisure trips, 2025)",
+        "ko": "국가·지역별 평균 숙박 수와 여행 지출 (관광·레저 목적, 2025년)",
+        "zh-Hant": "各國家・地區的平均住宿晚數與旅遊支出（觀光・休閒目的，2025年）",
+        "zh-Hans": "各国家・地区的平均住宿晚数与旅游支出（观光・休闲目的，2025年）"
+       },
+       "d": {
+        "ja": "2025年に観光・レジャーで日本に来た人の平均は7.1泊、1人当たりの旅行支出は224,583円でした。日本までの航空券代は含みません。",
+        "en": "Visitors who came to Japan for leisure in 2025 stayed 7.1 nights on average and spent ¥224,583 per person. Flights to Japan are not included.",
+        "ko": "2025년에 관광·레저로 일본에 온 사람의 평균은 7.1박, 1인당 여행 지출은 224,583엔이었습니다. 일본까지의 항공권은 포함하지 않습니다.",
+        "zh-Hant": "2025年來日本觀光・休閒的旅客平均住7.1晚，每人旅遊支出為224,583日圓。不含飛往日本的機票。",
+        "zh-Hans": "2025年来日本观光・休闲的游客平均住7.1晚，人均旅游支出为224,583日元。不含飞往日本的机票。"
+       }
+      },
+      {
+       "id": "pref",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/002025515.xls",
+        "https://www.mlit.go.jp/kankocho/tokei_hakusyo/gaikokujinshohidoko.html",
+        "https://www.mlit.go.jp/kankocho/content/002010560.pdf"
+       ],
+       "checked": "2026-12-30",
+       "widget": "trip_plan:pref",
+       "t": {
+        "ja": "都道府県ごとの平均泊数・使ったお金・宿の客室稼働率",
+        "en": "By prefecture: average nights, spending and hotel occupancy",
+        "ko": "도도부현별 평균 숙박 수·쓴 돈·숙소 객실 가동률",
+        "zh-Hant": "各都道府縣的平均住宿晚數・花費・客房住用率",
+        "zh-Hans": "各都道府县的平均住宿晚数・花费・客房入住率"
+       },
+       "d": {
+        "ja": "その都道府県を訪れた人が、そこで何泊したかの平均です。日帰り（0泊）も含むので、日帰りで訪れる人が多い所ほど小さくなります。「使ったお金」はその都道府県での1人1回の旅行中の支出で、都道府県の間の交通費やパッケージツアー代金の国内分は含みません。客室稼働率は宿の部屋が埋まった割合（2025年の年間）。回答が100人に満たない国・地域の値は「—」にしています。",
+        "en": "The average number of nights visitors to each prefecture spent there. Day trips count as 0 nights, so places many people visit as a day trip show smaller numbers. 'Spent there' is in-trip spending per person per visit in that prefecture, excluding travel between prefectures and the domestic part of package tours. Occupancy is the share of hotel rooms filled (2025 annual). Values based on fewer than 100 responses are shown as '—'.",
+        "ko": "그 도도부현을 방문한 사람이 그곳에서 며칠 묵었는지의 평균입니다. 당일치기(0박)도 포함하므로 당일치기로 가는 사람이 많은 곳일수록 작아집니다. '쓴 돈'은 그 도도부현에서 1인 1회 여행 중 지출이며, 도도부현 간 교통비와 패키지 투어 요금의 국내분은 포함하지 않습니다. 객실 가동률은 숙소 객실이 찬 비율(2025년 연간)입니다. 응답이 100명 미만인 국가·지역의 값은 '—'로 표시했습니다.",
+        "zh-Hant": "造訪該都道府縣的人在當地住了幾晚的平均值。當日來回（0晚）也算在內，所以當日來回的人越多，數字越小。「在當地花的錢」是在該都道府縣每人每次旅途中的支出，不含都道府縣之間的交通費和套裝行程費用的國內部分。客房住用率是住宿設施客房被住滿的比例（2025年全年）。回答未滿100人的國家・地區顯示為「—」。",
+        "zh-Hans": "到访该都道府县的人在当地住了几晚的平均值。当天往返（0晚）也算在内，所以当天往返的人越多，数字越小。“在当地花的钱”是在该都道府县每人每次旅途中的支出，不含都道府县之间的交通费和跟团游费用的国内部分。客房入住率是住宿设施客房被住满的比例（2025年全年）。回答不满100人的国家・地区显示为“—”。"
+       }
+      },
+      {
+       "id": "routes",
+       "widget": "trip_plan:routes",
+       "checked": "2026-12-30",
+       "src": [
+        "https://company.jr-central.co.jp/ir/annualreport/_pdf/annualreport2025-03.pdf",
+        "https://www.westjr.co.jp/company/info/issue/data/pdf/data2026_10.pdf",
+        "https://www.jreast.co.jp/press/2022/omiya/20221216_o01.pdf",
+        "https://www.westjr.co.jp/press/article/items/251212_00_press_daiyakaisei_hokurikuarea.pdf",
+        "https://www.odakyu.jp/romancecar/navi/enjoy/299/",
+        "https://www.tobu.co.jp/_assets/images/news/top/20231229/timetable_nikko.pdf",
+        "https://www.tobu.co.jp/spaciax/guide/",
+        "https://market.jr-central.co.jp/cms/zairai/hc85/newtrain/information/pdf/hc85_operation_information_220517.pdf"
+       ],
+       "t": {
+        "ja": "主な区間の所要時間（最速の列車の例）",
+        "en": "Travel times on main routes (fastest train, example)",
+        "ko": "주요 구간 소요 시간 (가장 빠른 열차의 예)",
+        "zh-Hant": "主要區間所需時間（最快列車的例子）",
+        "zh-Hans": "主要区间所需时间（最快列车的例子）"
+       },
+       "d": {
+        "ja": "泊数を考えるときは、移動にかかる時間も目安になります。各社の公式の資料にある最速の列車の時間なので、多くの列車はこれより長くかかり、駅までの移動や乗り換えの時間は入っていません。「約」はダイヤ改正などで数分動くものです。",
+        "en": "Travel time is another thing to weigh when deciding nights. These are the fastest trains in each operator's official materials, so most trains take longer, and time to reach the station or change trains is not included. 'About' marks times that shift by a few minutes with timetable changes.",
+        "ko": "숙박 수를 생각할 때 이동 시간도 기준이 됩니다. 각 회사 공식 자료에 있는 가장 빠른 열차의 시간이라 대부분의 열차는 이보다 오래 걸리며, 역까지 가는 시간과 환승 시간은 들어 있지 않습니다. '약'은 시각표 개정 등으로 몇 분 달라지는 것입니다.",
+        "zh-Hant": "考慮住幾晚時，移動時間也是參考。這裡是各公司官方資料中最快列車的時間，多數列車會更久，也不含到車站和轉乘的時間。「約」表示會因時刻表調整而變動幾分鐘。",
+        "zh-Hans": "考虑住几晚时，移动时间也是参考。这里是各公司官方资料中最快列车的时间，多数列车会更久，也不含到车站和换乘的时间。“约”表示会因时刻表调整而变动几分钟。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "when",
+     "h": {
+      "ja": "いつ行くか（宿の混み具合）",
+      "en": "When to go (how busy hotels are)",
+      "ko": "언제 갈지 (숙소 혼잡도)",
+      "zh-Hant": "何時去（住宿擁擠程度）",
+      "zh-Hans": "何时去（住宿拥挤程度）"
+     },
+     "items": [
+      {
+       "id": "months",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/002010560.pdf",
+        "https://www.mlit.go.jp/kankocho/news02_00090.html"
+       ],
+       "checked": "2026-12-30",
+       "widget": "trip_plan:months",
+       "t": {
+        "ja": "月ごとの客室稼働率と外国人の宿泊（2025年、全国）",
+        "en": "Room occupancy and foreign guest nights by month (2025, all Japan)",
+        "ko": "월별 객실 가동률과 외국인 숙박 (2025년, 전국)",
+        "zh-Hant": "每月客房住用率與外國人住宿（2025年，全國）",
+        "zh-Hans": "每月客房入住率与外国人住宿（2025年，全国）"
+       },
+       "d": {
+        "ja": "全国の宿の客室稼働率は2025年の年間で61.6%。月別では10月（66.6%）・8月（65.7%）・11月（65.4%）が高く、1月（54.6%）・6月（58.8%）が低めでした。外国人の延べ宿泊者数は4月・10月・5月が多い月でした。都市や祭り・連休の日によって大きく違うので、行き先の季節の情報もあわせて見てください。",
+        "en": "Hotel room occupancy across Japan was 61.6% for 2025. By month it was highest in October (66.6%), August (65.7%) and November (65.4%), and lower in January (54.6%) and June (58.8%). Foreign guest nights peaked in April, October and May. It varies a lot by city and around festivals and holidays, so check the seasonal information for your destination too.",
+        "ko": "전국 숙소의 객실 가동률은 2025년 연간 61.6%. 월별로는 10월(66.6%)·8월(65.7%)·11월(65.4%)이 높고, 1월(54.6%)·6월(58.8%)이 낮은 편이었습니다. 외국인 연 숙박자 수는 4월·10월·5월이 많았습니다. 도시와 축제·연휴에 따라 크게 다르니 가는 곳의 계절 정보도 함께 보세요.",
+        "zh-Hant": "全國住宿設施的客房住用率2025年全年為61.6%。按月份看，10月（66.6%）、8月（65.7%）、11月（65.4%）較高，1月（54.6%）、6月（58.8%）較低。外國人住宿人次以4月、10月、5月較多。各城市以及祭典、連假期間差異很大，也請一併查看目的地的季節資訊。",
+        "zh-Hans": "全国住宿设施的客房入住率2025年全年为61.6%。按月份看，10月（66.6%）、8月（65.7%）、11月（65.4%）较高，1月（54.6%）、6月（58.8%）较低。外国人住宿人次以4月、10月、5月较多。各城市以及节庆、长假期间差异很大，也请一并查看目的地的季节信息。"
+       }
+      },
+      {
+       "id": "season",
+       "widget": "trip_plan:season",
+       "checked": "2026-12-30",
+       "src": [
+        "https://www.data.jma.go.jp/cpdinfo/monitor/2021/pdf/ccmr2021_sec2-7.pdf",
+        "https://www.data.jma.go.jp/sakura/data/sakura_kaika.html",
+        "https://www.data.jma.go.jp/kyoto/2_data/seibutsu/index.html",
+        "https://www.mlit.go.jp/kankocho/content/002026762.xlsx",
+        "https://www.mlit.go.jp/kankocho/tokei_hakusyo/shukuhakutokei.html"
+       ],
+       "t": {
+        "ja": "桜・紅葉の時期と、都道府県ごとの月別の混み具合",
+        "en": "Cherry blossom and autumn leaf season, and busy months by prefecture",
+        "ko": "벚꽃·단풍 시기와 도도부현별 월별 혼잡도",
+        "zh-Hant": "櫻花・紅葉季節與各都道府縣每月擁擠程度",
+        "zh-Hans": "樱花・红叶季节与各都道府县每月拥挤程度"
+       },
+       "d": {
+        "ja": "桜の開花の平年の日は、福岡3月22日・東京3月24日・京都3月26日・大阪3月27日・札幌5月1日です（気象庁、1991〜2020年の平均）。年によって前後します。下の表は2025年の月別の客室稼働率で、色の濃いところがその都道府県で埋まった上位3か月です。たとえば京都府は10月（76.8%）・4月（73.9%）・11月（74.3%）が高く、1月（52.8%）が低めでした。値段の予測はしていません。",
+        "en": "Normal cherry blossom opening dates are March 22 in Fukuoka, March 24 in Tokyo, March 26 in Kyoto, March 27 in Osaka and May 1 in Sapporo (Japan Meteorological Agency, 1991–2020 average); actual dates shift each year. The table shows 2025 hotel occupancy by month; shaded cells are each prefecture's three fullest months. Kyoto, for example, was highest in October (76.8%), November (74.3%) and April (73.9%), and lowest in January (52.8%). We don't forecast prices.",
+        "ko": "벚꽃 개화 평년일은 후쿠오카 3월 22일·도쿄 3월 24일·교토 3월 26일·오사카 3월 27일·삿포로 5월 1일입니다(일본 기상청, 1991~2020년 평균). 해마다 앞뒤로 달라집니다. 아래 표는 2025년 월별 객실 가동률이며, 색이 진한 칸이 그 도도부현에서 가장 찬 3개월입니다. 예를 들어 교토부는 10월(76.8%)·11월(74.3%)·4월(73.9%)이 높고 1월(52.8%)이 낮았습니다. 가격 예측은 하지 않습니다.",
+        "zh-Hant": "櫻花開花的平年日期為福岡3月22日、東京3月24日、京都3月26日、大阪3月27日、札幌5月1日（日本氣象廳，1991〜2020年平均），每年會提前或延後。下表是2025年每月客房住用率，顏色較深的是該都道府縣最滿的3個月。例如京都府10月（76.8%）、11月（74.3%）、4月（73.9%）較高，1月（52.8%）較低。本站不預測價格。",
+        "zh-Hans": "樱花开花的常年日期为福冈3月22日、东京3月24日、京都3月26日、大阪3月27日、札幌5月1日（日本气象厅，1991〜2020年平均），每年会提前或推迟。下表是2025年每月客房入住率，颜色较深的是该都道府县最满的3个月。例如京都府10月（76.8%）、11月（74.3%）、4月（73.9%）较高，1月（52.8%）较低。本站不预测价格。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "cost",
+     "h": {
+      "ja": "旅費の内訳",
+      "en": "What the money goes on",
+      "ko": "여행 경비 내역",
+      "zh-Hant": "旅費明細",
+      "zh-Hans": "旅费明细"
+     },
+     "items": [
+      {
+       "id": "spend",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/002020046.pdf"
+       ],
+       "checked": "2026-12-30",
+       "widget": "trip_plan:spend",
+       "t": {
+        "ja": "1人当たりの旅行支出の内訳（観光・レジャー目的、2025年）",
+        "en": "Spending per person by category (leisure trips, 2025)",
+        "ko": "1인당 여행 지출 내역 (관광·레저 목적, 2025년)",
+        "zh-Hant": "每人旅遊支出明細（觀光・休閒目的，2025年）",
+        "zh-Hans": "人均旅游支出明细（观光・休闲目的，2025年）"
+       },
+       "d": {
+        "ja": "全体では宿泊費がいちばん大きく、次に買物代・飲食費です。日本までの航空券代は含みません。平均の値なので、泊数・宿・買い物の量で大きく変わります。",
+        "en": "Overall, accommodation is the largest item, followed by shopping and food. Flights to Japan are not included. These are averages and change a lot with nights, hotel choice and how much you shop.",
+        "ko": "전체로는 숙박비가 가장 크고, 다음이 쇼핑·식음료비입니다. 일본까지의 항공권은 포함하지 않습니다. 평균값이므로 숙박 수·숙소·쇼핑 양에 따라 크게 달라집니다.",
+        "zh-Hant": "整體來看住宿費最高，其次是購物和餐飲費。不含飛往日本的機票。這是平均值，會因住宿晚數、住宿等級、購物多寡而有很大差異。",
+        "zh-Hans": "整体来看住宿费最高，其次是购物和餐饮费。不含飞往日本的机票。这是平均值，会因住宿晚数、住宿档次、购物多少而有很大差异。"
+       }
+      },
+      {
+       "id": "jrpass",
+       "src": [
+        "https://japanrailpass.net/en/purchase/price/",
+        "https://www.jreast.co.jp/e/press/pdf/jrp_price_changes_en.pdf",
+        "https://japanrailpass.net/assets/pdf/JRP_Price_Changes_En.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "JRパスが得かは、乗る区間の運賃を足して公式の値段と比べる",
+        "en": "Is the JR Pass worth it? Add up your fares and compare",
+        "ko": "JR 패스가 이득인지는 탈 구간 운임을 더해 공식 가격과 비교",
+        "zh-Hant": "JR Pass 划不划算：把要搭的區間車資加起來和官方價格比",
+        "zh-Hans": "JR Pass 划不划算：把要乘的区间车费加起来和官方价格比"
+       },
+       "d": {
+        "ja": "全国用のJRパスは、2026年10月1日以降に買う分から値上がりしました（JRグループの発表。オンラインの値段は期間を限って据え置き）。得かどうかは、乗る予定の区間の運賃と特急料金を乗換案内などの無料の道具で調べて合計し、公式サイトに出ている今の値段と比べるのが確実です。",
+        "en": "The nationwide Japan Rail Pass went up in price for purchases from 1 October 2026 (JR Group announcement; online prices held for a limited time). The reliable way to decide is to look up the fares and express charges for your planned rides with a free route-search tool, add them up, and compare with the price on the official site today.",
+        "ko": "전국용 JR 패스는 2026년 10월 1일 이후 구매분부터 가격이 올랐습니다(JR그룹 발표. 온라인 가격은 기간 한정으로 유지). 이득인지는 탈 예정인 구간의 운임과 특급 요금을 환승 안내 등 무료 도구로 찾아 합계를 내고, 공식 사이트의 지금 가격과 비교하는 것이 확실합니다.",
+        "zh-Hant": "全國版 JR Pass 自2026年10月1日以後購買的部分漲價（JR集團公告；線上價格限期維持）。划不划算，最可靠的方法是用轉乘查詢等免費工具查出要搭區間的車資和特急費，加總後和官網目前的價格比較。",
+        "zh-Hans": "全国版 JR Pass 自2026年10月1日以后购买的部分涨价（JR集团公告；线上价格限期维持）。划不划算，最可靠的方法是用换乘查询等免费工具查出要乘区间的车费和特急费，加总后和官网目前的价格比较。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "room",
+     "h": {
+      "ja": "部屋の広さ",
+      "en": "Room sizes",
+      "ko": "객실 크기",
+      "zh-Hant": "客房面積",
+      "zh-Hans": "客房面积"
+     },
+     "items": [
+      {
+       "id": "min",
+       "src": [
+        "https://laws.e-gov.go.jp/law/332CO0000000152"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "ホテル・旅館の部屋は法律で7㎡以上（ベッドのある部屋は9㎡以上）",
+        "en": "Hotel and ryokan rooms: at least 7 m² by law (9 m² with a bed)",
+        "ko": "호텔·료칸 객실은 법으로 7㎡ 이상 (침대가 있는 방은 9㎡ 이상)",
+        "zh-Hant": "飯店・旅館客房依法須7㎡以上（有床的房間9㎡以上）",
+        "zh-Hans": "酒店・旅馆客房依法须7㎡以上（有床的房间9㎡以上）"
+       },
+       "d": {
+        "ja": "旅館業法施行令で、ホテル・旅館の1部屋の床面積は7平方メートル以上、ベッドを置く部屋は9平方メートル以上と決められています。これは最低の線で、実際の広さは宿によって大きく違います。",
+        "en": "Under Japan's Hotel Business Act enforcement order, a hotel or ryokan room must have at least 7 m² of floor space, or 9 m² if it has a bed. That's only the minimum — actual sizes vary widely.",
+        "ko": "여관업법 시행령에서 호텔·료칸의 객실 1개 바닥 면적은 7제곱미터 이상, 침대를 두는 방은 9제곱미터 이상으로 정해져 있습니다. 이것은 최저선이며 실제 크기는 숙소마다 크게 다릅니다.",
+        "zh-Hant": "依《旅館業法施行令》，飯店・旅館每間客房的地板面積須在7平方公尺以上，放床的房間須在9平方公尺以上。這只是最低標準，實際大小因住宿而差很多。",
+        "zh-Hans": "依《旅馆业法施行令》，酒店・旅馆每间客房的地板面积须在7平方米以上，放床的房间须在9平方米以上。这只是最低标准，实际大小因住宿而差别很大。"
+       }
+      },
+      {
+       "id": "shared",
+       "src": [
+        "https://laws.e-gov.go.jp/law/332CO0000000152",
+        "https://laws.e-gov.go.jp/law/323AC0000000138"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "相部屋型の宿（簡易宿所）は別の基準",
+        "en": "Shared-room lodgings follow a different rule",
+        "ko": "다인실형 숙소(간이숙소)는 다른 기준",
+        "zh-Hant": "共用房型住宿（簡易宿所）另有標準",
+        "zh-Hans": "共用房型住宿（简易宿所）另有标准"
+       },
+       "d": {
+        "ja": "宿泊する場所を多くの人で共用する形の宿（簡易宿所）は、客室の延べ床面積が33㎡以上（泊まる人が10人未満なら3.3㎡×人数以上）という別の基準です。",
+        "en": "Lodgings where guests share sleeping space ('simple lodging' under the law) follow a different rule: total guest-room floor space of at least 33 m² (or 3.3 m² per guest if fewer than 10 guests).",
+        "ko": "숙박하는 곳을 여러 사람이 함께 쓰는 형태의 숙소(간이숙소)는 객실 연면적 33㎡ 이상(묵는 사람이 10명 미만이면 3.3㎡×인원 이상)이라는 다른 기준입니다.",
+        "zh-Hant": "多人共用住宿空間的住宿（簡易宿所）適用另一個標準：客房總面積33㎡以上（住宿人數未滿10人時，為3.3㎡×人數以上）。",
+        "zh-Hans": "多人共用住宿空间的住宿（简易宿所）适用另一个标准：客房总面积33㎡以上（住宿人数不满10人时，为3.3㎡×人数以上）。"
+       }
+      },
+      {
+       "id": "check",
+       "internal": true,
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "広さは予約の前に㎡で確かめる",
+        "en": "Check the size in m² before booking",
+        "ko": "크기는 예약 전에 ㎡로 확인",
+        "zh-Hant": "預約前先看面積（㎡）",
+        "zh-Hans": "预订前先看面积（㎡）"
+       },
+       "d": {
+        "ja": "大きなスーツケースを広げたい人、家族で泊まる人は、予約の画面や宿の公式サイトに部屋の広さ（㎡）が書かれていないか確かめ、なければ宿に聞きます。",
+        "en": "If you need room to open big suitcases or are travelling as a family, look for the room size (m²) on the booking page or the hotel's own site, and ask the hotel if it isn't shown.",
+        "ko": "큰 캐리어를 펼치고 싶은 사람, 가족이 묵는 사람은 예약 화면이나 숙소 공식 사이트에 객실 크기(㎡)가 적혀 있는지 확인하고, 없으면 숙소에 물어보세요.",
+        "zh-Hant": "想攤開大行李箱、或全家一起住的人，請在訂房頁面或住宿官網確認有沒有寫客房面積（㎡），沒寫就直接問住宿。",
+        "zh-Hans": "想摊开大行李箱、或全家一起住的人，请在预订页面或住宿官网确认有没有写客房面积（㎡），没写就直接问住宿。"
+       }
+      },
+      {
+       "id": "bags",
+       "src": [
+        "https://www.japan.travel/en/sg/guide/travel-around-japan-luggage-free/",
+        "https://asset.japan.travel/image/upload/v1780970938/pdf/JNTO_10SmartTravelTipsforJapan_2026.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "チェックイン前・後の荷物は、宿のフロントに聞く",
+        "en": "Bags before check-in or after check-out: ask the front desk",
+        "ko": "체크인 전·후 짐은 숙소 프런트에 묻는다",
+        "zh-Hant": "入住前・退房後的行李，問住處櫃台",
+        "zh-Hans": "入住前・退房后的行李，问住处前台"
+       },
+       "d": {
+        "ja": "日本政府観光局は、宿が近ければチェックインの時間より前に荷物を持って行き、その日のうち預けておく方法を紹介しています。預かるかどうか、いつまで預かるかは宿ごとに違うので、前もって聞きます。次の宿への配送を手配できる宿も多くあります。",
+        "en": "JNTO suggests that if your accommodation is nearby, you drop your bags there before check-in time and leave them for the day. Whether and for how long a hotel will keep bags varies, so ask in advance. Many hotels can also arrange delivery to your next hotel.",
+        "ko": "일본정부관광국은 숙소가 가까우면 체크인 시간 전에 짐을 가져가 그날 맡겨 두는 방법을 소개합니다. 맡아 주는지, 언제까지 맡아 주는지는 숙소마다 다르니 미리 물어보세요. 다음 숙소로 배송을 수배해 주는 숙소도 많습니다.",
+        "zh-Hant": "日本國家旅遊局介紹，如果住處不遠，可以在入住時間前先把行李送過去，當天寄放。能不能寄放、可以放到什麼時候因住處而不同，請事先詢問。也有很多住處能安排把行李送到下一間住處。",
+        "zh-Hans": "日本国家旅游局介绍，如果住处不远，可以在入住时间前先把行李送过去，当天寄存。能不能寄存、可以放到什么时候因住处而不同，请事先询问。也有很多住处能安排把行李送到下一家住处。"
+       },
+       "phrases": [
+        {
+         "ja": "チェックインの前に、荷物を預かってもらえますか？",
+         "ro": "Chekkuin no mae ni, nimotsu o azukatte moraemasu ka?",
+         "m": {
+          "en": "Could you keep my luggage before check-in?",
+          "ko": "체크인 전에 짐을 맡아 주실 수 있어요?",
+          "zh-Hant": "入住前可以寄放行李嗎？",
+          "zh-Hans": "入住前可以寄存行李吗？"
+         }
+        },
+        {
+         "ja": "何時まで預かってもらえますか？",
+         "ro": "Nanji made azukatte moraemasu ka?",
+         "m": {
+          "en": "Until what time can you keep it?",
+          "ko": "몇 시까지 맡아 주실 수 있어요?",
+          "zh-Hant": "可以寄放到幾點？",
+          "zh-Hans": "可以寄存到几点？"
+         }
+        }
+       ]
+      },
+      {
+       "id": "handsfree",
+       "src": [
+        "https://www.mlit.go.jp/seisakutokatsu/freight/seisakutokatsu_freight_tk1_000069.html",
+        "https://www.mlit.go.jp/seisakutokatsu/freight/content/002017466.pdf"
+       ],
+       "checked": "2026-12-30",
+       "link": "https://www.mlit.go.jp/seisakutokatsu/freight/content/002017466.pdf",
+       "t": {
+        "ja": "「手ぶら観光」の窓口の一覧（国土交通省）",
+        "en": "List of 'Hands-Free Travel' counters (MLIT)",
+        "ko": "'빈손 관광' 창구 목록 (국토교통성)",
+        "zh-Hant": "「空手觀光」櫃台一覽（國土交通省）",
+        "zh-Hans": "“空手观光”柜台一览（国土交通省）"
+       },
+       "d": {
+        "ja": "国土交通省は、旅行者向けに荷物の一時預かりや配送をする窓口に共通のマークを認め、その一覧（日本語・英語）を出しています。一覧には住所・電話と、一時預かり・当日配送・海外配送ができるかが載っています。",
+        "en": "Japan's transport ministry certifies counters that store or deliver luggage for visitors with a common 'Hands-Free Travel' mark and publishes a list (Japanese and English) with addresses, phone numbers and whether each offers storage, same-day delivery or overseas delivery.",
+        "ko": "국토교통성은 여행자용 짐 보관·배송 창구에 공통 마크를 인정하고, 그 목록(일본어·영어)을 내고 있습니다. 목록에는 주소·전화와 일시 보관·당일 배송·해외 배송 가능 여부가 실려 있습니다.",
+        "zh-Hant": "國土交通省為提供旅客行李寄放和配送的櫃台認證共同標誌，並公布一覽（日文・英文），列出地址、電話，以及能否寄放、當日配送、海外配送。",
+        "zh-Hans": "国土交通省为提供游客行李寄存和配送的柜台认证共同标志，并公布一览（日文・英文），列出地址、电话，以及能否寄存、当日配送、海外配送。"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "latenight",
+   "file": "latenight.html",
+   "icon": "plane",
+   "cities": [
+    "tokyo",
+    "osaka",
+    "fukuoka",
+    "sapporo"
+   ],
+   "title": {
+    "ja": "深夜に空港へ着いたら：終電・24時間の場所｜Jimoto Japan",
+    "en": "Arriving Late at Japan's Airports | Jimoto Japan",
+    "ko": "일본 공항에 밤늦게 도착하면 | Jimoto Japan",
+    "zh-Hant": "深夜抵達日本機場時 | Jimoto Japan",
+    "zh-Hans": "深夜抵达日本机场时 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "羽田・成田・関空・福岡・新千歳に夜遅く着いたとき：夜も開いている場所、深夜のバス、閉まる時間、空港の近くの宿。空港の公式の案内だけ。",
+    "en": "Landing late at Haneda, Narita, Kansai, Fukuoka or New Chitose: what stays open overnight, late-night buses, closing times and airport hotels. Official airport sources only.",
+    "ko": "하네다·나리타·간사이·후쿠오카·신치토세에 밤늦게 도착했을 때: 밤에도 열려 있는 곳, 심야 버스, 닫는 시간, 공항 근처 숙소. 공항 공식 안내만.",
+    "zh-Hant": "晚上抵達羽田、成田、關西、福岡、新千歲機場時：夜間仍開放的地方、深夜巴士、關閉時間、機場附近的住宿。只根據機場官方說明。",
+    "zh-Hans": "晚上抵达羽田、成田、关西、福冈、新千岁机场时：夜间仍开放的地方、深夜巴士、关闭时间、机场附近的住宿。只根据机场官方说明。"
+   },
+   "h1": {
+    "ja": "深夜に空港へ着いたら",
+    "en": "Arriving late at the airport",
+    "ko": "공항에 밤늦게 도착하면",
+    "zh-Hant": "深夜抵達機場時",
+    "zh-Hans": "深夜抵达机场时"
+   },
+   "lead": {
+    "ja": "日本の空港には、夜になると建物が閉まって中で過ごせない所もあれば、24時間開いている所もあります。着くのが遅くなりそうなときは、空港ごとに「夜も開いている場所」「最後の電車・バス」「空港の近くの宿」を先に確かめておきます。",
+    "en": "Some Japanese airports close their terminals at night and you can't stay inside; others stay open 24 hours. If you may land late, check three things for your airport first: what stays open, the last train or bus, and hotels at or near the airport.",
+    "ko": "일본 공항 중에는 밤이 되면 건물이 닫혀 안에 머물 수 없는 곳도 있고, 24시간 열려 있는 곳도 있습니다. 늦게 도착할 것 같다면 공항별로 '밤에도 열려 있는 곳', '마지막 전철·버스', '공항 근처 숙소'를 먼저 확인해 두세요.",
+    "zh-Hant": "日本有些機場晚上航廈會關閉、不能在裡面過夜，也有24小時開放的機場。可能晚到時，請先按機場確認「夜間開放的地方」「最後一班電車・巴士」「機場附近的住宿」。",
+    "zh-Hans": "日本有些机场晚上航站楼会关闭、不能在里面过夜，也有24小时开放的机场。可能晚到时，请先按机场确认“夜间开放的地方”“最后一班电车・巴士”“机场附近的住宿”。"
+   },
+   "lead_src": "https://www.new-chitose-airport.jp/bf/service/",
+   "card": {
+    "ja": "羽田・成田・関空・福岡・新千歳の夜：開いている場所・深夜バス・閉館",
+    "en": "Haneda, Narita, Kansai, Fukuoka, New Chitose at night",
+    "ko": "하네다·나리타·간사이·후쿠오카·신치토세의 밤",
+    "zh-Hant": "羽田・成田・關西・福岡・新千歲的夜間",
+    "zh-Hans": "羽田・成田・关西・福冈・新千岁的夜间"
+   },
+   "sections": [
+    {
+     "id": "airports",
+     "h": {
+      "ja": "空港ごとの夜",
+      "en": "Airport by airport",
+      "ko": "공항별 밤 사정",
+      "zh-Hant": "各機場的夜間情況",
+      "zh-Hans": "各机场的夜间情况"
+     },
+     "items": [
+      {
+       "id": "haneda",
+       "cities": [
+        "tokyo"
+       ],
+       "src": [
+        "https://tokyo-haneda.com/text/access/bus/index.html",
+        "https://tokyo-haneda.com/en/faq/terminal_details.html"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "羽田空港：第3ターミナルは原則24時間。0時台〜2時台に深夜の空港バス",
+        "en": "Haneda: Terminal 3 is open 24 hours; late-night buses run from around midnight to 2 a.m.",
+        "ko": "하네다 공항: 제3터미널은 원칙적으로 24시간, 0시대~2시대에 심야 공항버스",
+        "zh-Hant": "羽田機場：第3航廈原則24小時開放，0點到2點多有深夜機場巴士",
+        "zh-Hans": "羽田机场：第3航站楼原则上24小时开放，0点到2点多有深夜机场巴士"
+       },
+       "d": {
+        "ja": "国際線の第3ターミナルは原則24時間開いていますが、深夜・早朝に中で過ごせるのは国際線を使う人・使った人だけです。国内線の第1・第2ターミナルは原則5時〜24時。第3ターミナルからは0時台〜2時台に、新宿・池袋方面や横浜方面へ深夜の空港バスがあります。時刻は変わるので、乗る日の時刻を空港の案内で確かめてください。",
+        "en": "Terminal 3 (international) is open 24 hours in principle, but only people using or arriving on international flights may stay inside overnight. Domestic Terminals 1 and 2 are open roughly 5:00 to midnight. From Terminal 3, late-night airport buses leave between about midnight and 2 a.m. for Shinjuku/Ikebukuro and for Yokohama. Times change — check them for your date on the airport's page.",
+        "ko": "국제선 제3터미널은 원칙적으로 24시간 열려 있지만, 심야·이른 아침에 안에 머물 수 있는 것은 국제선을 이용하는(이용한) 사람뿐입니다. 국내선 제1·제2터미널은 원칙적으로 5시~24시. 제3터미널에서는 0시대~2시대에 신주쿠·이케부쿠로 방면, 요코하마 방면 등으로 심야 공항버스가 있습니다. 시각은 바뀌므로 타는 날의 시각을 공항 안내에서 확인하세요.",
+        "zh-Hant": "國際線第3航廈原則上24小時開放，但深夜和清晨只有搭乘（或剛搭乘）國際線的旅客可以留在裡面。國內線第1、第2航廈原則上5點到24點。第3航廈在0點到2點多有開往新宿・池袋、橫濱等方向的深夜機場巴士。時刻會變動，請在機場官網確認搭乘當天的時刻。",
+        "zh-Hans": "国际线第3航站楼原则上24小时开放，但深夜和清晨只有搭乘（或刚搭乘）国际线的旅客可以留在里面。国内线第1、第2航站楼原则上5点到24点。第3航站楼在0点到2点多有开往新宿・池袋、横滨等方向的深夜机场巴士。时刻会变动，请在机场官网确认乘车当天的时刻。"
+       }
+      },
+      {
+       "id": "narita",
+       "cities": [
+        "tokyo"
+       ],
+       "src": [
+        "https://www.narita-airport.jp/ja/access/early-morning/",
+        "https://www.narita-airport.jp/ja/access/bus/lcb/",
+        "https://access.narita-airport.jp/jp/index.html"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "成田空港：24時間使える階と、5時〜24時だけの階がある",
+        "en": "Narita: some floors are open 24 hours, others only 5:00 to midnight",
+        "ko": "나리타 공항: 24시간 쓸 수 있는 층과 5시~24시만 여는 층이 있다",
+        "zh-Hant": "成田機場：有24小時開放的樓層，也有只在5點到24點開放的樓層",
+        "zh-Hans": "成田机场：有24小时开放的楼层，也有只在5点到24点开放的楼层"
+       },
+       "d": {
+        "ja": "24時間使えるのは、第1・第2ターミナルの1階（国際線到着・国内線出発）と地下1階、第2ターミナルの2階（国内線到着）、第3ターミナルの全部の階です。第1・第2ターミナルの国際線出発の階などは5時〜24時だけです。夜は近くで清掃や工事をしていることがあります。低価格バス（LCB）の東京駅・銀座行き1,500円などの運賃には、早朝・深夜の便は含まれません。電車とバスの最後の時刻は、日付を入れて「成田空港アクセスナビ」で調べられます。",
+        "en": "Open 24 hours: the 1st floor (international arrivals, domestic departures) and basement of Terminals 1 and 2, the 2nd floor (domestic arrivals) of Terminal 2, and all of Terminal 3. Floors such as international departures in Terminals 1 and 2 are open only 5:00 to midnight. Cleaning or construction may be going on nearby at night. Low-cost bus (LCB) fares such as ¥1,500 to Tokyo Station and Ginza do not apply to early-morning and late-night runs. Look up the last trains and buses for your date on the airport's Narita Access Navi.",
+        "ko": "24시간 이용할 수 있는 곳은 제1·제2터미널 1층(국제선 도착·국내선 출발)과 지하 1층, 제2터미널 2층(국내선 도착), 제3터미널 전 층입니다. 제1·제2터미널의 국제선 출발층 등은 5시~24시만 엽니다. 밤에는 근처에서 청소나 공사를 하는 경우가 있습니다. 저가 버스(LCB)의 도쿄역·긴자행 1,500엔 등의 요금에는 이른 아침·심야 편이 포함되지 않습니다. 전철과 버스의 마지막 시각은 날짜를 넣어 '나리타 공항 액세스 내비'에서 찾을 수 있습니다.",
+        "zh-Hant": "24小時可用的是第1、第2航廈的1樓（國際線入境・國內線出境）和地下1樓、第2航廈的2樓（國內線入境），以及第3航廈的所有樓層。第1、第2航廈的國際線出境樓層等只在5點到24點開放。夜間附近可能在清潔或施工。低價巴士（LCB）往東京站・銀座1,500日圓等票價，不含清晨和深夜班次。電車和巴士的末班時刻，可以在「成田機場交通導覽」輸入日期查詢。",
+        "zh-Hans": "24小时可用的是第1、第2航站楼的1楼（国际线到达・国内线出发）和地下1楼、第2航站楼的2楼（国内线到达），以及第3航站楼的所有楼层。第1、第2航站楼的国际线出发楼层等只在5点到24点开放。夜间附近可能在清洁或施工。低价巴士（LCB）往东京站・银座1,500日元等票价，不含清晨和深夜班次。电车和巴士的末班时刻，可以在“成田机场交通导览”输入日期查询。"
+       }
+      },
+      {
+       "id": "kix",
+       "cities": [
+        "osaka",
+        "kyoto",
+        "kobe",
+        "nara"
+       ],
+       "internal": true,
+       "checked": "2026-12-30",
+       "link": {
+        "ja": "area/kix.html",
+        "en": "area/kix.html",
+        "ko": "../en/area/kix.html",
+        "zh-Hant": "../en/area/kix.html",
+        "zh-Hans": "../en/area/kix.html"
+       },
+       "t": {
+        "ja": "関西空港：終電・夜の過ごし方・近くの宿は、関西空港のページに",
+        "en": "Kansai (KIX): last trains, overnight options and nearby hotels are on the KIX page",
+        "ko": "간사이 공항: 막차·밤을 보내는 법·근처 숙소는 간사이 공항 페이지에 (영어)",
+        "zh-Hant": "關西機場：末班車、夜間怎麼過、附近住宿請看關西機場的頁面（英文）",
+        "zh-Hans": "关西机场：末班车、夜间怎么过、附近住宿请看关西机场的页面（英文）"
+       },
+       "d": {
+        "ja": "関西空港の最後の電車、深夜に着いた夜の過ごし方、空港の島と対岸のりんくうタウンの宿は、関西空港のエリアのページにまとめています。",
+        "en": "The last trains from KIX, what to do if you land late, and where to stay on the airport island or across the bridge in Rinku Town are covered on our Kansai Airport area page.",
+        "ko": "간사이 공항의 마지막 전철, 밤늦게 도착했을 때 보내는 법, 공항 섬과 건너편 린쿠타운의 숙소는 간사이 공항 지역 페이지(영어)에 정리해 두었습니다.",
+        "zh-Hant": "關西機場的末班電車、深夜抵達時怎麼過夜、機場島上和對岸臨空城的住宿，都整理在關西機場的地區頁面（英文）。",
+        "zh-Hans": "关西机场的末班电车、深夜抵达时怎么过夜、机场岛上和对岸临空城的住宿，都整理在关西机场的地区页面（英文）。"
+       }
+      },
+      {
+       "id": "fukuoka",
+       "cities": [
+        "fukuoka"
+       ],
+       "src": [
+        "https://www.fukuoka-airport.jp/uploads/2025/03/Fukuoka_Airport_Service_Regulations.pdf",
+        "https://subway.city.fukuoka.lg.jp/eki/stations/kuko.php"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "福岡空港：離着陸は原則22時まで。国際線ターミナルは22時40分に閉まる",
+        "en": "Fukuoka: flights operate until 22:00 in principle; the international terminal closes at 22:40",
+        "ko": "후쿠오카 공항: 이착륙은 원칙적으로 22시까지, 국제선 터미널은 22시 40분에 닫힌다",
+        "zh-Hant": "福岡機場：起降原則上到22點，國際線航廈22點40分關閉",
+        "zh-Hans": "福冈机场：起降原则上到22点，国际线航站楼22点40分关闭"
+       },
+       "d": {
+        "ja": "福岡空港の離着陸は原則7時〜22時です。国際線旅客ターミナルビルの開館は5時〜22時40分（2025年4月の空港の規程）。市内へは地下鉄空港線の福岡空港駅から出られ、最後の電車の時刻は福岡市地下鉄の駅のページで確かめます。",
+        "en": "At Fukuoka Airport, takeoffs and landings are in principle between 7:00 and 22:00, and the international passenger terminal is open 5:00 to 22:40 (airport regulations, April 2025). For the city, take the Airport Line subway from Fukuoka Airport Station; check the last train on the Fukuoka City Subway station page.",
+        "ko": "후쿠오카 공항의 이착륙은 원칙적으로 7시~22시입니다. 국제선 여객 터미널 빌딩은 5시~22시 40분에 엽니다(2025년 4월 공항 규정). 시내로는 지하철 공항선 후쿠오카쿠코역에서 갈 수 있고, 마지막 전철 시각은 후쿠오카시 지하철의 역 페이지에서 확인합니다.",
+        "zh-Hant": "福岡機場的起降原則上是7點到22點，國際線旅客航廈開放時間為5點到22點40分（2025年4月的機場規定）。進市區可從地下鐵機場線的福岡機場站搭車，末班車時刻請在福岡市地下鐵的車站頁面確認。",
+        "zh-Hans": "福冈机场的起降原则上是7点到22点，国际线旅客航站楼开放时间为5点到22点40分（2025年4月的机场规定）。进市区可从地铁机场线的福冈机场站乘车，末班车时刻请在福冈市地铁的车站页面确认。"
+       }
+      },
+      {
+       "id": "chitose",
+       "cities": [
+        "sapporo"
+       ],
+       "src": [
+        "https://www.new-chitose-airport.jp/bf/service/",
+        "https://www.new-chitose-airport.jp/ja/spend/special/trend/detail/air-terminal-hotel.html",
+        "https://www.new-chitose-airport.jp/ja/spend/relax/spa/news/open-night.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "新千歳空港：夜は建物が閉まり、宿泊施設のほかは中で休めない",
+        "en": "New Chitose: the terminals close at night, and you can't rest inside except at the lodgings",
+        "ko": "신치토세 공항: 밤에는 건물이 닫히고, 숙박 시설 외에는 안에서 쉴 수 없다",
+        "zh-Hant": "新千歲機場：晚上航廈關閉，除了住宿設施以外不能在裡面休息",
+        "zh-Hans": "新千岁机场：晚上航站楼关闭，除了住宿设施以外不能在里面休息"
+       },
+       "d": {
+        "ja": "ターミナルビルは国内線が5時〜23時30分、国際線が5時〜20時の開館です（深夜便のある日は一部を延長）。閉館後は、宿泊施設を除いて空港の中では休めません。国内線ターミナルに直結するホテルと、空港の温泉施設の宿泊室があり、どちらも予約してから行きます。札幌方面の最後の電車はJR北海道の時刻表で確かめます。",
+        "en": "The domestic terminal is open 5:00 to 23:30 and the international terminal 5:00 to 20:00 (partly extended on days with late flights). After closing you can't rest inside the airport, except at its lodgings: a hotel connected to the domestic terminal and guest rooms at the airport's hot-spring facility — book either in advance. Check the last train to Sapporo on JR Hokkaido's timetable.",
+        "ko": "터미널 빌딩은 국내선 5시~23시 30분, 국제선 5시~20시에 엽니다(심야편이 있는 날은 일부 연장). 닫은 뒤에는 숙박 시설을 제외하고 공항 안에서 쉴 수 없습니다. 국내선 터미널에 직결된 호텔과 공항 온천 시설의 숙박실이 있으며, 둘 다 예약하고 가야 합니다. 삿포로 방면 마지막 전철은 JR홋카이도 시간표에서 확인하세요.",
+        "zh-Hant": "航廈開放時間為國內線5點到23點30分、國際線5點到20點（有深夜航班的日子部分延長）。關閉後，除了住宿設施以外不能在機場內休息。國內線航廈有直通的飯店，機場溫泉設施也有住宿房間，兩者都要先預約。往札幌方向的末班電車請查JR北海道的時刻表。",
+        "zh-Hans": "航站楼开放时间为国内线5点到23点30分、国际线5点到20点（有深夜航班的日子部分延长）。关闭后，除了住宿设施以外不能在机场内休息。国内线航站楼有直通的酒店，机场温泉设施也有住宿房间，两者都要先预约。往札幌方向的末班电车请查JR北海道的时刻表。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "before",
+     "h": {
+      "ja": "着く前にすること",
+      "en": "Before you land",
+      "ko": "도착 전에 할 일",
+      "zh-Hant": "抵達前要做的事",
+      "zh-Hans": "抵达前要做的事"
+     },
+     "items": [
+      {
+       "id": "plan",
+       "src": [
+        "https://access.narita-airport.jp/jp/index.html",
+        "https://www.new-chitose-airport.jp/bf/service/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "遅く着くかもしれないときの順番",
+        "en": "If you might land late",
+        "ko": "늦게 도착할지도 모를 때의 순서",
+        "zh-Hant": "可能晚到時的步驟",
+        "zh-Hans": "可能晚到时的步骤"
+       },
+       "steps": {
+        "ja": [
+         "着く予定の時間と、空港から宿までの最後の電車・バスを、乗る日の日付で調べる",
+         "間に合わないかもしれないなら、空港の中か近くの宿を先に予約する（夜に建物が閉まる空港もある）",
+         "予約した宿のチェックインの締め切り時間を確かめ、遅れるときは宿に伝える",
+         "便が遅れたら、空港の案内所や交通の公式サイトでその日の最後の便を確かめ直す"
+        ],
+        "en": [
+         "Look up your arrival time and the last train or bus from the airport to your hotel, for that date",
+         "If you might miss it, book a room in or near the airport first (some terminals close at night)",
+         "Check your hotel's latest check-in time and tell them if you'll be late",
+         "If your flight is delayed, re-check that day's last services at the airport information desk or on the operator's site"
+        ],
+        "ko": [
+         "도착 예정 시각과 공항에서 숙소까지의 마지막 전철·버스를 타는 날 날짜로 찾아본다",
+         "못 탈 것 같으면 공항 안이나 근처 숙소를 먼저 예약한다(밤에 건물이 닫히는 공항도 있다)",
+         "예약한 숙소의 체크인 마감 시각을 확인하고, 늦으면 숙소에 알린다",
+         "비행기가 늦으면 공항 안내소나 교통 공식 사이트에서 그날의 마지막 편을 다시 확인한다"
+        ],
+        "zh-Hant": [
+         "用搭乘當天的日期，查好預定抵達時間和從機場到住處的末班電車・巴士",
+         "可能趕不上的話，先訂機場內或附近的住宿（有些機場晚上航廈會關閉）",
+         "確認住宿的最晚入住時間，會晚到就先通知",
+         "航班延誤時，到機場服務台或交通官網重新確認當天的末班車"
+        ],
+        "zh-Hans": [
+         "用乘车当天的日期，查好预定抵达时间和从机场到住处的末班电车・巴士",
+         "可能赶不上的话，先订机场内或附近的住宿（有些机场晚上航站楼会关闭）",
+         "确认住宿的最晚入住时间，会晚到就先通知",
+         "航班延误时，到机场服务台或交通官网重新确认当天的末班车"
+        ]
+       }
+      },
+      {
+       "id": "taxi",
+       "src": [
+        "https://www.taxi-tokyo.or.jp/assets/pdf/home/info20260323.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "タクシーは夜22時〜朝5時に割増（東京の例：2割増）",
+        "en": "Taxis cost more from 22:00 to 5:00 (Tokyo: 20% extra)",
+        "ko": "택시는 밤 22시~아침 5시에 할증 (도쿄의 예: 20%)",
+        "zh-Hant": "計程車晚上22點到早上5點加成（東京的例子：加2成）",
+        "zh-Hans": "出租车晚上22点到早上5点加价（东京的例子：加20%）"
+       },
+       "d": {
+        "ja": "東京23区などのタクシーは、22時から翌朝5時まで運賃が2割増しになります。空港から都心までは距離が長いので、深夜は特に高くなります。地域によって運賃は違います。",
+        "en": "In Tokyo's 23 wards and nearby areas, taxi fares are 20% higher from 22:00 to 5:00. Airports are far from city centres, so a late-night taxi gets expensive. Fares differ by region.",
+        "ko": "도쿄 23구 등의 택시는 22시부터 다음 날 아침 5시까지 요금이 20% 할증됩니다. 공항에서 도심까지는 거리가 멀어 심야에는 특히 비싸집니다. 지역마다 요금은 다릅니다.",
+        "zh-Hant": "東京23區等地的計程車，從22點到隔天早上5點車資加2成。機場到市中心距離遠，深夜搭特別貴。各地區車資不同。",
+        "zh-Hans": "东京23区等地的出租车，从22点到第二天早上5点车费加20%。机场到市中心距离远，深夜乘坐特别贵。各地区车费不同。"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sim",
+   "file": "sim.html",
+   "icon": "phone",
+   "cities": [],
+   "title": {
+    "ja": "日本でスマホを使う：eSIM・SIM・Wi-Fi｜Jimoto Japan",
+    "en": "Phones in Japan: eSIM, SIM or Wi-Fi | Jimoto Japan",
+    "ko": "일본에서 휴대폰 쓰기: eSIM·SIM·Wi-Fi | Jimoto Japan",
+    "zh-Hant": "在日本用手機：eSIM・SIM・Wi-Fi | Jimoto Japan",
+    "zh-Hans": "在日本用手机：eSIM・SIM・Wi-Fi | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "日本でスマホをつなぐ方法（海外ローミング・eSIM・SIMカード・ポケットWi-Fi・無料Wi-Fi）の仕組みと選び方。持ち込んだ機器は入国から90日まで、などの総務省の決まり。特定の会社はすすめません。",
+    "en": "How to get online in Japan — roaming, eSIM, SIM cards, pocket Wi-Fi and free Wi-Fi — and how to choose. Includes Japan's radio rules for devices you bring (90 days from entry). We don't recommend any company.",
+    "ko": "일본에서 휴대폰을 연결하는 방법(해외 로밍·eSIM·SIM 카드·포켓 와이파이·무료 와이파이)의 구조와 고르는 법. 가져온 기기는 입국 후 90일까지 등 총무성 규칙. 특정 회사는 추천하지 않습니다.",
+    "zh-Hant": "在日本讓手機上網的方法（國際漫遊・eSIM・SIM卡・Wi-Fi分享器・免費Wi-Fi）的原理和選法，以及自備機器入境後90日內可用等總務省規定。不推薦特定公司。",
+    "zh-Hans": "在日本让手机上网的方法（国际漫游・eSIM・SIM卡・随身Wi-Fi・免费Wi-Fi）的原理和选法，以及自带设备入境后90日内可用等总务省规定。不推荐特定公司。"
+   },
+   "h1": {
+    "ja": "日本でスマホをつなぐ",
+    "en": "Getting online in Japan",
+    "ko": "일본에서 휴대폰 연결하기",
+    "zh-Hant": "在日本讓手機上網",
+    "zh-Hans": "在日本让手机上网"
+   },
+   "lead": {
+    "ja": "地図・乗換・翻訳・予約の確認と、旅の途中でスマホが使えないと困る場面は多くあります。つなぎ方は主に5つ。どれが良いかは、端末・日数・人数・電話番号が要るかで変わるので、仕組みと確かめる点だけをまとめます。このサイトは特定の会社をすすめていません。",
+    "en": "Maps, transfers, translation, booking confirmations — a lot of a trip depends on your phone working. There are five main ways to get online. Which suits you depends on your phone, trip length, group size and whether you need a phone number, so this page covers only how each works and what to check. We don't recommend any company.",
+    "ko": "지도·환승·번역·예약 확인 등 여행 중 휴대폰이 안 되면 곤란한 경우가 많습니다. 연결 방법은 크게 5가지. 어느 것이 좋은지는 단말기·일수·인원·전화번호가 필요한지에 따라 달라서, 구조와 확인할 점만 정리합니다. 이 사이트는 특정 회사를 추천하지 않습니다.",
+    "zh-Hant": "地圖、轉乘、翻譯、確認訂位，旅途中手機不能用會很麻煩。上網方法主要有5種，哪種好要看手機、天數、人數、是否需要電話號碼，所以這裡只整理原理和要確認的地方。本站不推薦特定公司。",
+    "zh-Hans": "地图、换乘、翻译、确认预订，旅途中手机不能用会很麻烦。上网方法主要有5种，哪种好要看手机、天数、人数、是否需要电话号码，所以这里只整理原理和要确认的地方。本站不推荐特定公司。"
+   },
+   "lead_src": "https://www.japan.travel/en/plan/wifi-and-connectivity/",
+   "card": {
+    "ja": "ローミング・eSIM・SIM・ポケットWi-Fiの仕組みと選び方",
+    "en": "Roaming, eSIM, SIM, pocket Wi-Fi: how they work",
+    "ko": "로밍·eSIM·SIM·포켓 와이파이 구조와 고르는 법",
+    "zh-Hant": "漫遊・eSIM・SIM・Wi-Fi分享器的原理和選法",
+    "zh-Hans": "漫游・eSIM・SIM・随身Wi-Fi的原理和选法"
+   },
+   "sections": [
+    {
+     "id": "ways",
+     "h": {
+      "ja": "つなぎ方は5つ",
+      "en": "Five ways to get online",
+      "ko": "연결 방법 5가지",
+      "zh-Hant": "5種上網方法",
+      "zh-Hans": "5种上网方法"
+     },
+     "items": [
+      {
+       "id": "roaming",
+       "src": [
+        "https://www.tele.soumu.go.jp/j/sys/others/inbound/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "今の携帯会社のまま使う（海外ローミング）",
+        "en": "Keep your home plan (international roaming)",
+        "ko": "지금 쓰는 통신사 그대로 (해외 로밍)",
+        "zh-Hant": "沿用現在的電信公司（國際漫遊）",
+        "zh-Hans": "沿用现在的运营商（国际漫游）"
+       },
+       "d": {
+        "ja": "手続きがいちばん少ない方法です。料金は契約している会社やプランで大きく違うので、出発前にその会社の海外での料金を確かめます。日本の会社とローミングの約束がある海外の会社の端末なら、日本の電波の決まりの上でも使えます（総務省）。",
+        "en": "The least effort. Prices vary a lot by carrier and plan, so check your carrier's overseas rates before you leave. Phones contracted with foreign carriers that have roaming agreements with Japanese carriers may be used under Japan's radio rules (Ministry of Internal Affairs and Communications).",
+        "ko": "절차가 가장 적은 방법입니다. 요금은 계약한 통신사와 요금제에 따라 크게 다르므로, 출발 전에 해외 요금을 확인하세요. 일본 통신사와 로밍 협정이 있는 해외 통신사의 단말기라면 일본 전파 규칙상으로도 쓸 수 있습니다(총무성).",
+        "zh-Hant": "手續最少的方法。費用依電信公司和方案差很多，出發前請確認該公司的海外費率。只要是與日本業者有漫遊協議的海外電信公司的手機，在日本的電波規定上也可以使用（總務省）。",
+        "zh-Hans": "手续最少的方法。费用依运营商和套餐差别很大，出发前请确认该运营商的境外资费。只要是与日本运营商有漫游协议的境外运营商的手机，在日本的无线电规定上也可以使用（总务省）。"
+       }
+      },
+      {
+       "id": "esim",
+       "src": [
+        "https://www.japan.travel/en/plan/wifi-and-connectivity/"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "eSIM（カードを入れずに日本の回線を足す）",
+        "en": "eSIM (add a Japanese plan without a card)",
+        "ko": "eSIM (카드 없이 일본 회선을 추가)",
+        "zh-Hant": "eSIM（不用插卡，加一條日本的線路）",
+        "zh-Hans": "eSIM（不用插卡，加一条日本的线路）"
+       },
+       "d": {
+        "ja": "端末にカードを入れず、QRコードなどで回線を追加する方法です。使えるのは、端末がeSIMに対応していて、ほかの会社の回線を入れられる状態のときです。",
+        "en": "You add a plan by scanning a QR code or similar, with no physical card. Your phone must support eSIM and be able to take another carrier's plan.",
+        "ko": "단말기에 카드를 넣지 않고 QR코드 등으로 회선을 추가하는 방법입니다. 단말기가 eSIM을 지원하고 다른 통신사의 회선을 넣을 수 있는 상태여야 합니다.",
+        "zh-Hant": "不用插卡，用QR碼等方式加一條線路。前提是手機支援eSIM，而且可以使用其他電信公司的線路。",
+        "zh-Hans": "不用插卡，用二维码等方式加一条线路。前提是手机支持eSIM，而且可以使用其他运营商的线路。"
+       }
+      },
+      {
+       "id": "simcard",
+       "src": [
+        "https://www.japan.travel/en/plan/wifi-and-connectivity/"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "プリペイドのSIMカード",
+        "en": "Prepaid SIM card",
+        "ko": "선불 SIM 카드",
+        "zh-Hant": "預付SIM卡",
+        "zh-Hans": "预付SIM卡"
+       },
+       "d": {
+        "ja": "主な空港（データ量の違うプランがあります）や、ビックカメラ・ヨドバシカメラなどの家電量販店で買えます（日本政府観光局）。今のSIMを抜いて入れ替えるので、元のSIMをなくさないようにします。",
+        "en": "Sold at major airports (with plans of different data sizes) and at electronics megastores such as Bic Camera and Yodobashi Camera (Japan National Tourism Organization). You swap out your current SIM, so keep it somewhere safe.",
+        "ko": "주요 공항(데이터 용량이 다른 요금제가 있습니다)이나 빅카메라·요도바시카메라 같은 가전 양판점에서 살 수 있습니다(일본정부관광국). 지금 SIM을 빼고 바꿔 끼우므로 원래 SIM을 잃어버리지 않게 하세요.",
+        "zh-Hant": "主要機場（有不同流量的方案）和 Bic Camera、Yodobashi Camera 等家電量販店都買得到（日本國家旅遊局）。要拔出原本的SIM換上，請保管好原來的SIM卡。",
+        "zh-Hans": "主要机场（有不同流量的套餐）和 Bic Camera、Yodobashi Camera 等家电量贩店都买得到（日本国家旅游局）。要拔出原来的SIM换上，请保管好原来的SIM卡。"
+       }
+      },
+      {
+       "id": "pocket",
+       "src": [
+        "https://www.japan.travel/en/plan/wifi-and-connectivity/",
+        "https://www.tele.soumu.go.jp/j/sys/others/inbound/"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "ポケットWi-Fi（借りて、最後に返す）",
+        "en": "Pocket Wi-Fi (rent it, return it at the end)",
+        "ko": "포켓 와이파이 (빌리고 마지막에 반납)",
+        "zh-Hant": "Wi-Fi分享器（租借，最後歸還）",
+        "zh-Hans": "随身Wi-Fi（租借，最后归还）"
+       },
+       "d": {
+        "ja": "空港のカウンターで借りるか、ネットで予約してホテルに届けてもらえます（日本政府観光局）。充電と返す手間があります。なお、外国から持ってきた無線LANルーターは、日本の技適マークが付いたものでないと使えません（総務省）。",
+        "en": "Rent one at an airport counter, or book online and have it delivered to your hotel (Japan National Tourism Organization). You'll need to keep it charged and return it. Note: a Wi-Fi router brought from abroad may be used in Japan only if it carries Japan's technical conformity (Giteki) mark (Ministry of Internal Affairs and Communications).",
+        "ko": "공항 카운터에서 빌리거나, 인터넷으로 예약해 호텔로 받을 수 있습니다(일본정부관광국). 충전하고 반납하는 수고가 있습니다. 참고로 외국에서 가져온 무선 LAN 공유기는 일본의 기술기준적합 마크(기테키 마크)가 붙어 있어야 쓸 수 있습니다(총무성).",
+        "zh-Hant": "可以在機場櫃台租，或上網預約送到飯店（日本國家旅遊局）。需要充電和歸還。另外，從國外帶來的無線網路路由器，必須有日本的技適標章才能使用（總務省）。",
+        "zh-Hans": "可以在机场柜台租，或在网上预约送到酒店（日本国家旅游局）。需要充电和归还。另外，从国外带来的无线路由器，必须有日本的技适标志才能使用（总务省）。"
+       }
+      },
+      {
+       "id": "free",
+       "src": [
+        "https://www.japan.travel/en/plan/wifi-and-connectivity/"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "無料Wi-Fi（空港・駅・店）",
+        "en": "Free Wi-Fi (airports, stations, shops)",
+        "ko": "무료 와이파이 (공항·역·가게)",
+        "zh-Hant": "免費Wi-Fi（機場・車站・店家）",
+        "zh-Hans": "免费Wi-Fi（机场・车站・店铺）"
+       },
+       "d": {
+        "ja": "主な国際空港ではターミナルの中で無料のWi-Fiが使えます。つなぎ方は空港ごとに違います（日本政府観光局）。外を歩いている間はつながらないことが多いので、これだけに頼らない方が安心です。",
+        "en": "Major international airports offer free Wi-Fi inside the terminals; how you log in differs by airport (Japan National Tourism Organization). It usually won't cover you while you're out walking, so it's safer not to rely on it alone.",
+        "ko": "주요 국제공항에서는 터미널 안에서 무료 와이파이를 쓸 수 있으며, 연결 방법은 공항마다 다릅니다(일본정부관광국). 밖을 걷는 동안에는 연결되지 않는 경우가 많으니 이것만 믿지 않는 편이 안심입니다.",
+        "zh-Hant": "主要國際機場的航廈內可以使用免費Wi-Fi，連線方式各機場不同（日本國家旅遊局）。走在外面時多半連不上，不要只靠它比較放心。",
+        "zh-Hans": "主要国际机场的航站楼内可以使用免费Wi-Fi，连接方式各机场不同（日本国家旅游局）。走在外面时多半连不上，不要只靠它比较放心。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "choose",
+     "h": {
+      "ja": "選ぶときに確かめること",
+      "en": "What to check when choosing",
+      "ko": "고를 때 확인할 것",
+      "zh-Hant": "選擇時要確認的事",
+      "zh-Hans": "选择时要确认的事"
+     },
+     "items": [
+      {
+       "id": "steps",
+       "src": [
+        "https://www.japan.travel/en/plan/wifi-and-connectivity/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "4つの点で考える",
+        "en": "Think it through in four steps",
+        "ko": "4가지로 생각하기",
+        "zh-Hant": "從4個方面考慮",
+        "zh-Hans": "从4个方面考虑"
+       },
+       "steps": {
+        "ja": [
+         "端末がeSIMに対応しているか、ほかの会社の回線を入れられる状態かを、端末の設定や今の携帯会社で確かめる",
+         "電話番号が付くプランか、データだけのプランかを確かめる（宿や店に電話する人、SMSで届く確認コードが要る人は特に）",
+         "使う日数とデータの量を見積もる（地図・翻訳をよく使うか、動画を見るか）",
+         "一人で使うか、何人かで1台を分けるか（ポケットWi-Fiは充電と返却の手間がある）"
+        ],
+        "en": [
+         "Check that your phone supports eSIM or can take another carrier's plan (phone settings, or ask your carrier)",
+         "Check whether the plan includes a phone number or is data-only — important if you'll call hotels or restaurants, or need SMS verification codes",
+         "Estimate days and data (lots of maps and translation? video?)",
+         "One person or a group sharing one device? (Pocket Wi-Fi needs charging and returning)"
+        ],
+        "ko": [
+         "단말기가 eSIM을 지원하는지, 다른 통신사 회선을 넣을 수 있는 상태인지 단말기 설정이나 지금 통신사에서 확인한다",
+         "전화번호가 붙는 요금제인지, 데이터 전용인지 확인한다(숙소·가게에 전화할 사람, SMS 인증번호가 필요한 사람은 특히)",
+         "쓸 일수와 데이터 양을 어림한다(지도·번역을 자주 쓰는지, 동영상을 보는지)",
+         "혼자 쓸지, 여럿이 한 대를 나눠 쓸지(포켓 와이파이는 충전과 반납의 수고가 있다)"
+        ],
+        "zh-Hant": [
+         "在手機設定或向目前的電信公司確認：手機是否支援eSIM、能不能放其他公司的線路",
+         "確認方案有沒有電話號碼，還是只有數據（要打電話給住宿或店家、需要收簡訊驗證碼的人特別注意）",
+         "估算使用天數和數據量（常用地圖・翻譯嗎？會看影片嗎？）",
+         "一個人用，還是幾個人共用一台（Wi-Fi分享器要充電和歸還）"
+        ],
+        "zh-Hans": [
+         "在手机设置或向现在的运营商确认：手机是否支持eSIM、能不能用其他运营商的线路",
+         "确认套餐有没有电话号码，还是只有流量（要打电话给住宿或店家、需要收短信验证码的人特别注意）",
+         "估算使用天数和流量（常用地图・翻译吗？会看视频吗？）",
+         "一个人用，还是几个人共用一台（随身Wi-Fi要充电和归还）"
+        ]
+       }
+      },
+      {
+       "id": "neutral",
+       "internal": true,
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "会社・プランは見くらべて選ぶ",
+        "en": "Compare companies and plans yourself",
+        "ko": "회사·요금제는 비교해서 고르기",
+        "zh-Hant": "公司和方案請自己比較",
+        "zh-Hans": "公司和套餐请自己比较"
+       },
+       "d": {
+        "ja": "料金やつながりやすさは会社・プラン・時期で変わります。このサイトは特定の会社をすすめていません。使える日数・データ量・電話番号の有無・返金の条件を、いくつかの販売元の説明で見くらべてください。",
+        "en": "Prices and coverage vary by company, plan and season. We don't recommend any company. Compare several sellers on validity, data, whether a number is included, and refund terms.",
+        "ko": "요금과 연결 품질은 회사·요금제·시기에 따라 달라집니다. 이 사이트는 특정 회사를 추천하지 않습니다. 사용 일수·데이터 양·전화번호 유무·환불 조건을 여러 판매처의 설명으로 비교해 보세요.",
+        "zh-Hant": "費用和收訊會因公司、方案、時期而不同。本站不推薦特定公司。請比較幾家賣家說明的可用天數、數據量、有無電話號碼、退款條件。",
+        "zh-Hans": "费用和信号会因公司、套餐、时期而不同。本站不推荐特定公司。请比较几家卖家说明的可用天数、流量、有无电话号码、退款条件。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "rules",
+     "h": {
+      "ja": "日本の電波の決まり（総務省）",
+      "en": "Japan's radio rules (MIC)",
+      "ko": "일본의 전파 규칙 (총무성)",
+      "zh-Hant": "日本的電波規定（總務省）",
+      "zh-Hans": "日本的无线电规定（总务省）"
+     },
+     "items": [
+      {
+       "id": "days90",
+       "src": [
+        "https://www.tele.soumu.go.jp/j/sys/others/inbound/",
+        "https://www.soumu.go.jp/main_content/000316613.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "持ってきた機器は入国の日から90日まで",
+        "en": "Devices you bring: up to 90 days from entry",
+        "ko": "가져온 기기는 입국일부터 90일까지",
+        "zh-Hant": "自備機器：入境日起90日內",
+        "zh-Hans": "自带设备：入境日起90日内"
+       },
+       "d": {
+        "ja": "日本の技適マークがない海外の機器でも、日本の基準に相当する国際的な基準に合うなどの条件を満たせば、入国の日から90日以内は日本で使えます（Wi-Fi・Bluetoothの機器）。国際ローミングができる携帯電話は、ローミングでも日本の会社のSIMでも使えます。90日を過ぎて使い続けるなら、技適マークのある機器にします。",
+        "en": "Foreign devices without Japan's Giteki mark may be used for up to 90 days from your date of entry if they meet conditions such as conforming to international standards equivalent to Japan's (Wi-Fi and Bluetooth devices). Phones capable of international roaming may be used either on roaming or with a Japanese carrier's SIM. To keep using a device beyond 90 days, switch to one with the Giteki mark.",
+        "ko": "일본의 기술기준적합 마크(기테키 마크)가 없는 해외 기기라도, 일본 기준에 상당하는 국제 기준에 맞는 등의 조건을 충족하면 입국일부터 90일 이내에는 일본에서 쓸 수 있습니다(와이파이·블루투스 기기). 국제 로밍이 가능한 휴대폰은 로밍으로도, 일본 통신사 SIM으로도 쓸 수 있습니다. 90일이 지나서도 계속 쓰려면 기테키 마크가 있는 기기로 바꿉니다.",
+        "zh-Hant": "沒有日本技適標章的海外機器，只要符合相當於日本基準的國際標準等條件，入境日起90日內可以在日本使用（Wi-Fi・藍牙機器）。可以國際漫遊的手機，用漫遊或日本公司的SIM都可以。超過90日還要繼續用的話，請改用有技適標章的機器。",
+        "zh-Hans": "没有日本技适标志的境外设备，只要符合相当于日本标准的国际标准等条件，入境日起90日内可以在日本使用（Wi-Fi・蓝牙设备）。可以国际漫游的手机，用漫游或日本运营商的SIM都可以。超过90日还要继续用的话，请改用有技适标志的设备。"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tattoo",
+   "file": "tattoo.html",
+   "icon": "info",
+   "cities": [],
+   "title": {
+    "ja": "入れ墨・タトゥーと温泉・銭湯｜Jimoto Japan",
+    "en": "Tattoos and Hot Springs in Japan | Jimoto Japan",
+    "ko": "문신(타투)과 온천·대중목욕탕 | Jimoto Japan",
+    "zh-Hant": "刺青・紋身與溫泉・錢湯 | Jimoto Japan",
+    "zh-Hans": "文身・纹身与温泉・钱汤 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "入れ墨があっても温泉・銭湯に入る方法：施設ごとに違う理由、国の考え方（入れ墨だけで断るのは適切でない）、貸切風呂・シール・入浴着の選択肢、先に聞くための日本語。観光庁・厚生労働省・環境省の資料から。",
+    "en": "Bathing in Japan with tattoos: why rules differ by place, the government's view (refusing someone for a tattoo alone isn't appropriate), private baths, cover stickers and bathing wear, and Japanese phrases to ask first. From Japan Tourism Agency, health and environment ministry documents.",
+    "ko": "문신이 있어도 온천·대중목욕탕에 들어가는 방법: 시설마다 다른 이유, 나라의 입장(문신만으로 거절하는 것은 적절하지 않다), 전세탕·스티커·입욕복 선택지, 미리 물어보는 일본어. 관광청·후생노동성·환경성 자료에서.",
+    "zh-Hant": "有刺青也能泡溫泉・錢湯的方法：各設施規定不同的原因、政府的看法（只因刺青就拒絕入浴並不恰當）、包租浴池・遮蓋貼紙・入浴衣等選擇、事先詢問用的日文。根據觀光廳、厚生勞動省、環境省的資料。",
+    "zh-Hans": "有文身也能泡温泉・钱汤的方法：各设施规定不同的原因、政府的看法（只因文身就拒绝入浴并不恰当）、包租浴池・遮盖贴纸・入浴衣等选择、事先询问用的日文。根据观光厅、厚生劳动省、环境省的资料。"
+   },
+   "h1": {
+    "ja": "入れ墨と温泉・銭湯",
+    "en": "Tattoos, hot springs and public baths",
+    "ko": "문신과 온천·대중목욕탕",
+    "zh-Hant": "刺青與溫泉・錢湯",
+    "zh-Hans": "文身与温泉・钱汤"
+   },
+   "lead": {
+    "ja": "入れ墨があると入れない温泉や銭湯は今もありますが、対応は施設ごとに違います。国（観光庁）は、入れ墨があることだけを理由に入浴を断るのは適切ではないとし、シールで覆う・入浴着を着るなどの例を示しています。厚生労働省も都道府県などにこの考えを伝えています。断られて困らないよう、選択肢と聞き方をまとめました。",
+    "en": "Some hot springs and public baths still turn away people with tattoos, but policies differ from place to place. Japan's tourism agency has said that refusing bathing solely because someone has a tattoo is not appropriate, and gives examples such as covering it with a sticker or wearing bathing wear; the health ministry passed this on to prefectures. Here are your options and how to ask.",
+    "ko": "문신이 있으면 들어갈 수 없는 온천이나 대중목욕탕이 지금도 있지만, 대응은 시설마다 다릅니다. 나라(관광청)는 문신이 있다는 이유만으로 입욕을 거절하는 것은 적절하지 않다고 하며, 스티커로 가리기·입욕복 입기 등의 예를 보여 주고 있습니다. 후생노동성도 이 내용을 도도부현 등에 전했습니다. 거절당해 곤란하지 않도록 선택지와 묻는 법을 정리했습니다.",
+    "zh-Hant": "現在仍有溫泉和錢湯不讓有刺青的人入浴，但各設施做法不同。政府（觀光廳）表示，只因有刺青就拒絕入浴並不恰當，並舉出用貼紙遮蓋、穿入浴衣等例子；厚生勞動省也將此轉知各都道府縣。為了不被拒絕時不知所措，這裡整理了選擇和詢問方法。",
+    "zh-Hans": "现在仍有温泉和钱汤不让有文身的人入浴，但各设施做法不同。政府（观光厅）表示，只因有文身就拒绝入浴并不恰当，并举出用贴纸遮盖、穿入浴衣等例子；厚生劳动省也将此转告各都道府县。为了不被拒绝时不知所措，这里整理了选择和询问方法。"
+   },
+   "lead_src": "https://www.mhlw.go.jp/content/001165667.pdf",
+   "card": {
+    "ja": "施設ごとに違う理由、貸切風呂・シール・入浴着、先に聞く日本語",
+    "en": "Why rules differ; private baths, stickers, phrases",
+    "ko": "시설마다 다른 이유, 전세탕·스티커·물어보는 일본어",
+    "zh-Hant": "各設施不同的原因、包租浴池・貼紙・詢問日文",
+    "zh-Hans": "各设施不同的原因、包租浴池・贴纸・询问日文"
+   },
+   "sections": [
+    {
+     "id": "know",
+     "h": {
+      "ja": "まず知っておくこと",
+      "en": "Good to know first",
+      "ko": "먼저 알아 둘 것",
+      "zh-Hant": "先了解",
+      "zh-Hans": "先了解"
+     },
+     "items": [
+      {
+       "id": "why",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/ryokan/list_ja-6.html"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "なぜ断る施設があるのか",
+        "en": "Why some places refuse",
+        "ko": "왜 거절하는 시설이 있을까",
+        "zh-Hant": "為什麼有設施會拒絕",
+        "zh-Hans": "为什么有设施会拒绝"
+       },
+       "d": {
+        "ja": "日本では入れ墨が反社会的な集団と結びつけて受け止められやすく、ほかの客の不安を避けるために入浴を断ってきた経緯があります（観光庁）。一方で、制限しない施設、小さなものなら認める施設など、対応は施設ごとに分かれています。",
+        "en": "In Japan tattoos are often associated with organised crime, and baths have refused tattooed guests to avoid making other guests uneasy (Japan Tourism Agency). Today policies are split: some places have no restriction, others allow small tattoos, and so on.",
+        "ko": "일본에서는 문신이 반사회적 집단과 연결되어 받아들여지기 쉬워, 다른 손님의 불안을 피하려고 입욕을 거절해 온 경위가 있습니다(관광청). 한편 제한하지 않는 시설, 작은 문신이면 허용하는 시설 등 대응은 시설마다 나뉩니다.",
+        "zh-Hant": "在日本，刺青容易被聯想到反社會團體，過去為了避免其他客人不安而拒絕入浴（觀光廳）。另一方面，也有不設限制、小面積可以的設施等，做法各不相同。",
+        "zh-Hans": "在日本，文身容易被联想到反社会团体，过去为了避免其他客人不安而拒绝入浴（观光厅）。另一方面，也有不设限制、小面积可以的设施等，做法各不相同。"
+       }
+      },
+      {
+       "id": "gov",
+       "src": [
+        "https://www.mhlw.go.jp/content/001165667.pdf",
+        "https://www.mlit.go.jp/kankocho/ryokan/list_ja-6.html"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "国の考え方（2016年の観光庁・厚生労働省の連絡）",
+        "en": "The government's view (tourism agency and health ministry, 2016)",
+        "ko": "나라의 입장 (2016년 관광청·후생노동성 연락)",
+        "zh-Hant": "政府的看法（2016年觀光廳・厚生勞動省的通知）",
+        "zh-Hans": "政府的看法（2016年观光厅・厚生劳动省的通知）"
+       },
+       "d": {
+        "ja": "2016年3月、観光庁は宿泊・温泉の業界団体に、入れ墨は宗教・文化・ファッションなどさまざまな理由で入れられ、衛生上の問題があるものではないことに留意するよう求め、入れ墨があることだけで入浴を拒否するのは適切ではないと伝えました。厚生労働省もこれを都道府県などに送り、不当な理由で入浴を断ることがないよう周知を求めています。ただし、実際にどうするかは施設ごとに決めています。",
+        "en": "In March 2016 the Japan Tourism Agency told hotel, ryokan and hot-spring associations that tattoos are worn for many reasons — religion, culture, fashion — and pose no hygiene problem, and that refusing bathing solely because of a tattoo is not appropriate. The health ministry forwarded this to prefectures and cities, asking them to make sure no one is refused for unjust reasons. Each facility still sets its own policy in practice.",
+        "ko": "2016년 3월 관광청은 숙박·온천 업계 단체에, 문신이 종교·문화·패션 등 여러 이유로 새겨지며 위생상 문제가 있는 것이 아니라는 점에 유의하고, 문신이 있다는 것만으로 입욕을 거부하는 것은 적절하지 않다고 전했습니다. 후생노동성도 이를 도도부현 등에 보내, 부당한 이유로 입욕을 거부하는 일이 없도록 알려 달라고 요청했습니다. 다만 실제로 어떻게 할지는 시설마다 정합니다.",
+        "zh-Hant": "2016年3月，觀光廳通知住宿與溫泉業界團體：刺青是因宗教、文化、時尚等各種原因而刺，並不構成衛生問題，只因有刺青就拒絕入浴並不恰當。厚生勞動省也將此轉知都道府縣等，要求避免以不當理由拒絕入浴。不過，實際上怎麼做仍由各設施決定。",
+        "zh-Hans": "2016年3月，观光厅通知住宿与温泉业界团体：文身是因宗教、文化、时尚等各种原因而刺，并不构成卫生问题，只因有文身就拒绝入浴并不恰当。厚生劳动省也将此转告都道府县等，要求避免以不当理由拒绝入浴。不过，实际上怎么做仍由各设施决定。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "options",
+     "h": {
+      "ja": "入るための選択肢",
+      "en": "Ways to bathe",
+      "ko": "들어가기 위한 선택지",
+      "zh-Hant": "可以入浴的選擇",
+      "zh-Hans": "可以入浴的选择"
+     },
+     "items": [
+      {
+       "id": "private",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/ryokan/list_ja-6.html",
+        "https://www.mlit.go.jp/kankocho/content/002048196.pdf"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "貸切風呂・客室の風呂",
+        "en": "Private baths and in-room baths",
+        "ko": "전세탕·객실 욕조",
+        "zh-Hant": "包租浴池・客房浴池",
+        "zh-Hans": "包租浴池・客房浴池"
+       },
+       "d": {
+        "ja": "貸切風呂や部屋付きの風呂を用意して、入れ墨のある客にも対応している旅館があります（観光庁）。予約のときに、貸切風呂があるか、時間を予約するのか、追加の料金があるかを聞きます。",
+        "en": "Some ryokan offer private baths or rooms with their own bath so guests with tattoos can bathe (Japan Tourism Agency). When booking, ask whether there's a private bath, whether you reserve a time slot, and whether it costs extra.",
+        "ko": "전세탕이나 객실 욕조를 마련해 문신이 있는 손님도 받는 료칸이 있습니다(관광청). 예약할 때 전세탕이 있는지, 시간을 예약하는지, 추가 요금이 있는지 물어보세요.",
+        "zh-Hant": "有旅館準備了包租浴池或附浴池的客房，有刺青的客人也能使用（觀光廳）。預約時問清楚有沒有包租浴池、是否要預約時段、要不要加錢。",
+        "zh-Hans": "有旅馆准备了包租浴池或带浴池的客房，有文身的客人也能使用（观光厅）。预约时问清楚有没有包租浴池、是否要预约时段、要不要加钱。"
+       }
+      },
+      {
+       "id": "sticker",
+       "src": [
+        "https://www.mlit.go.jp/tagengo-db/en/H30-00618.html",
+        "https://www.mlit.go.jp/tagengo-db/en/R6-00294.html",
+        "https://www.mhlw.go.jp/content/001165667.pdf"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "小さければシールで覆う",
+        "en": "Cover small tattoos with a sticker",
+        "ko": "작으면 스티커로 가리기",
+        "zh-Hant": "面積小就用貼紙遮住",
+        "zh-Hans": "面积小就用贴纸遮住"
+       },
+       "d": {
+        "ja": "覆えるほど小さな入れ墨なら、肌色の防水シールで覆えば入れる施設があります。覆ってよいか、どこまでの大きさならよいかは施設ごとに違うので、先に聞きます。",
+        "en": "If your tattoo is small enough to cover, some places let you in with a skin-coloured waterproof sticker over it. Whether covering is accepted, and up to what size, varies — ask first.",
+        "ko": "가릴 수 있을 만큼 작은 문신이라면 살색 방수 스티커로 가리면 들어갈 수 있는 시설이 있습니다. 가려도 되는지, 어느 크기까지 되는지는 시설마다 다르니 먼저 물어보세요.",
+        "zh-Hant": "刺青小到可以遮住的話，有些設施用膚色防水貼紙蓋住就能入浴。能不能遮、多大可以，各設施不同，請先詢問。",
+        "zh-Hans": "文身小到可以遮住的话，有些设施用肤色防水贴纸盖住就能入浴。能不能遮、多大可以，各设施不同，请先询问。"
+       }
+      },
+      {
+       "id": "wear",
+       "src": [
+        "https://www.mhlw.go.jp/content/001165667.pdf"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "入浴着を着る",
+        "en": "Bathing wear",
+        "ko": "입욕복 입기",
+        "zh-Hant": "穿入浴衣",
+        "zh-Hans": "穿入浴衣"
+       },
+       "d": {
+        "ja": "衛生的な入浴着を着て入ってもらう方法も、厚生労働省の連絡で例として挙げられています。使えるかどうかは施設に確かめます。",
+        "en": "Wearing hygienic bathing wear is also given as an example in the health ministry's notice. Check with the facility whether it's allowed.",
+        "ko": "위생적인 입욕복을 입고 들어가게 하는 방법도 후생노동성 연락에 예로 들어 있습니다. 쓸 수 있는지는 시설에 확인하세요.",
+        "zh-Hant": "穿著衛生的入浴衣入浴，也是厚生勞動省通知中舉出的例子。能不能穿請向設施確認。",
+        "zh-Hans": "穿着卫生的入浴衣入浴，也是厚生劳动省通知中举出的例子。能不能穿请向设施确认。"
+       }
+      },
+      {
+       "id": "ask",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/ryokan/list_ja-6.html"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "先に聞く（見せる日本語）",
+        "en": "Ask first (show this Japanese)",
+        "ko": "먼저 물어보기 (보여 줄 일본어)",
+        "zh-Hant": "先詢問（給對方看的日文）",
+        "zh-Hans": "先询问（给对方看的日文）"
+       },
+       "d": {
+        "ja": "予約のとき、または受付で聞きます。",
+        "en": "Ask when booking or at reception.",
+        "ko": "예약할 때나 접수처에서 물어보세요.",
+        "zh-Hant": "預約時或在櫃台詢問。",
+        "zh-Hans": "预约时或在前台询问。"
+       },
+       "phrases": [
+        {
+         "ja": "入れ墨があります。入浴できますか？",
+         "ro": "Irezumi ga arimasu. Nyūyoku dekimasu ka?",
+         "m": {
+          "en": "I have a tattoo. May I use the bath?",
+          "ko": "문신이 있습니다. 입욕할 수 있나요?",
+          "zh-Hant": "我有刺青，可以入浴嗎？",
+          "zh-Hans": "我有文身，可以入浴吗？"
+         }
+        },
+        {
+         "ja": "シールで隠せば入れますか？",
+         "ro": "Shīru de kakuseba hairemasu ka?",
+         "m": {
+          "en": "Can I bathe if I cover it with a sticker?",
+          "ko": "스티커로 가리면 들어갈 수 있나요?",
+          "zh-Hant": "用貼紙遮住可以進去嗎？",
+          "zh-Hans": "用贴纸遮住可以进去吗？"
+         }
+        },
+        {
+         "ja": "貸切風呂はありますか？",
+         "ro": "Kashikiri-buro wa arimasu ka?",
+         "m": {
+          "en": "Do you have a private bath?",
+          "ko": "전세탕이 있나요?",
+          "zh-Hant": "有包租浴池嗎？",
+          "zh-Hans": "有包租浴池吗？"
+         }
+        }
+       ]
+      },
+      {
+       "id": "map",
+       "src": [
+        "https://www.env.go.jp/nature/onsen/area/pdf/hoyo_073.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "地域でまとめて案内している例（別府）",
+        "en": "Some areas publish a list (Beppu example)",
+        "ko": "지역에서 모아 안내하는 예 (벳푸)",
+        "zh-Hant": "有地區統一整理資訊（例：別府）",
+        "zh-Hans": "有地区统一整理信息（例：别府）"
+       },
+       "d": {
+        "ja": "大分県の別府市は、入れ墨のある人が入浴できるかどうかを多言語で示した地図を作り、入浴のマナーも載せています（環境省の資料）。行き先の市や観光協会のサイトに、こうした案内がないか探すと早いです。",
+        "en": "Beppu in Oita Prefecture made a multilingual map showing where people with tattoos can bathe, with bathing manners included (Ministry of the Environment document). It's worth checking your destination's city or tourism association site for something similar.",
+        "ko": "오이타현 벳푸시는 문신이 있는 사람이 입욕할 수 있는지를 여러 언어로 보여 주는 지도를 만들고 입욕 매너도 실었습니다(환경성 자료). 가는 곳의 시나 관광협회 사이트에 이런 안내가 있는지 찾아보면 빠릅니다.",
+        "zh-Hant": "大分縣別府市製作了多語言地圖，標示有刺青的人能否入浴，並附上入浴禮儀（環境省資料）。可以先找找目的地的市政府或觀光協會網站有沒有類似資訊。",
+        "zh-Hans": "大分县别府市制作了多语言地图，标示有文身的人能否入浴，并附上入浴礼仪（环境省资料）。可以先找找目的地的市政府或观光协会网站有没有类似信息。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "manners",
+     "h": {
+      "ja": "温泉・銭湯の基本のマナー",
+      "en": "Basic bathing manners",
+      "ko": "온천·대중목욕탕 기본 매너",
+      "zh-Hant": "溫泉・錢湯的基本禮儀",
+      "zh-Hans": "温泉・钱汤的基本礼仪"
+     },
+     "items": [
+      {
+       "id": "basic",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/content/002048196.pdf",
+        "https://www.mlit.go.jp/tagengo-db/en/H30-00618.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "入れ墨があってもなくても同じ",
+        "en": "The same for everyone",
+        "ko": "문신이 있든 없든 같다",
+        "zh-Hant": "有沒有刺青都一樣",
+        "zh-Hans": "有没有文身都一样"
+       },
+       "steps": {
+        "ja": [
+         "湯船に入る前に、洗い場で体を洗う",
+         "タオルは湯船に入れない",
+         "決まりが分からなければ、受付で聞く"
+        ],
+        "en": [
+         "Wash your body at the washing area before getting into the bath",
+         "Don't put your towel in the bath water",
+         "If you're unsure of the rules, ask at reception"
+        ],
+        "ko": [
+         "탕에 들어가기 전에 씻는 곳에서 몸을 씻는다",
+         "수건은 탕에 넣지 않는다",
+         "규칙을 모르면 접수처에서 물어본다"
+        ],
+        "zh-Hant": [
+         "進浴池前，先在淋浴區把身體洗乾淨",
+         "毛巾不要放進浴池",
+         "不清楚規定就問櫃台"
+        ],
+        "zh-Hans": [
+         "进浴池前，先在淋浴区把身体洗干净",
+         "毛巾不要放进浴池",
+         "不清楚规定就问前台"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "entry",
+   "file": "entry.html",
+   "icon": "plane",
+   "cities": [],
+   "title": {
+    "ja": "日本の入国：Visit Japan Web・QR・ゲート｜Jimoto Japan",
+    "en": "Entering Japan: Visit Japan Web | Jimoto Japan",
+    "ko": "일본 입국: Visit Japan Web·QR·게이트 | Jimoto Japan",
+    "zh-Hant": "日本入境手續：Visit Japan Web | Jimoto Japan",
+    "zh-Hans": "日本入境手续：Visit Japan Web | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "日本に着いてからの入国審査と税関：Visit Japan Web の1つのQRコード、共同キオスク、税関の電子申告ゲート、紙の入国記録、出国の顔認証ゲート、これからの JESTA。デジタル庁・出入国在留管理庁・税関の公式の案内だけ。",
+    "en": "Immigration and customs on arrival in Japan: the single Visit Japan Web QR code, joint kiosks, customs e-gates, the paper landing card, face-recognition gates on departure and the planned JESTA. Official government sources only.",
+    "ko": "일본 도착 후 입국 심사와 세관: Visit Japan Web의 QR 코드 1개, 공동 키오스크, 세관 전자신고 게이트, 종이 입국기록, 출국 시 얼굴인증 게이트, 앞으로의 JESTA. 디지털청·출입국재류관리청·세관의 공식 안내만.",
+    "zh-Hant": "抵達日本後的入境審查和海關：Visit Japan Web 的一個 QR 碼、共同自助機、海關電子申報閘門、紙本入境紀錄、出境的臉部辨識閘門、今後的 JESTA。只根據數位廳、出入國在留管理廳、海關的官方說明。",
+    "zh-Hans": "抵达日本后的入境审查和海关：Visit Japan Web 的一个二维码、共同自助机、海关电子申报闸机、纸质入境记录、出境的人脸识别闸机、今后的 JESTA。只根据数字厅、出入国在留管理厅、海关的官方说明。"
+   },
+   "h1": {
+    "ja": "日本の入国の手続き",
+    "en": "Entering Japan: the steps",
+    "ko": "일본 입국 절차",
+    "zh-Hant": "日本的入境手續",
+    "zh-Hans": "日本的入境手续"
+   },
+   "lead": {
+    "ja": "飛行機を降りたあとは、入国審査（パスポートと入国記録）と税関（持ち物の申告）の2つを通ります。どちらも、出発前に Visit Japan Web に登録しておくと、1つのQRコードで済みます。",
+    "en": "After you leave the plane you pass two checks: immigration (passport and landing record) and customs (declaring what you carry). If you register on Visit Japan Web before you fly, one QR code covers both.",
+    "ko": "비행기에서 내린 뒤에는 입국 심사(여권과 입국기록)와 세관(소지품 신고) 두 가지를 거칩니다. 출발 전에 Visit Japan Web에 등록해 두면 QR 코드 1개로 둘 다 끝납니다.",
+    "zh-Hant": "下飛機後要經過兩關：入境審查（護照和入境紀錄）和海關（申報攜帶物品）。出發前先在 Visit Japan Web 登錄，一個 QR 碼就能辦完兩關。",
+    "zh-Hans": "下飞机后要经过两关：入境审查（护照和入境记录）和海关（申报携带物品）。出发前先在 Visit Japan Web 登记，一个二维码就能办完两关。"
+   },
+   "lead_src": "https://services.digital.go.jp/en/visit-japan-web/guide",
+   "card": {
+    "ja": "Visit Japan Web の QR・共同キオスク・税関ゲート・紙の入国記録",
+    "en": "Visit Japan Web QR, kiosks, customs e-gates, paper card",
+    "ko": "Visit Japan Web QR·공동 키오스크·세관 게이트·종이 입국기록",
+    "zh-Hant": "Visit Japan Web 的 QR・自助機・海關閘門・紙本卡",
+    "zh-Hans": "Visit Japan Web 的二维码・自助机・海关闸机・纸质卡"
+   },
+   "sections": [
+    {
+     "id": "before",
+     "h": {
+      "ja": "出発前",
+      "en": "Before you fly",
+      "ko": "출발 전",
+      "zh-Hant": "出發前",
+      "zh-Hans": "出发前"
+     },
+     "items": [
+      {
+       "id": "vjw",
+       "src": [
+        "https://services.digital.go.jp/en/visit-japan-web/guide",
+        "https://services.digital.go.jp/en/visit-japan-web/news/20240125-01/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "Visit Japan Web に「入国審査及び税関申告」を登録する",
+        "en": "Register 'Immigration and customs declaration' on Visit Japan Web",
+        "ko": "Visit Japan Web에 '입국 심사 및 세관 신고'를 등록한다",
+        "zh-Hant": "在 Visit Japan Web 登錄「入境審查及海關申報」",
+        "zh-Hans": "在 Visit Japan Web 登记“入境审查及海关申报”"
+       },
+       "d": {
+        "ja": "Visit Japan Web はデジタル庁の無料のサービスです。外国人の入国記録と、税関の携帯品・別送品申告を登録すると、QRコードが1つ表示されます。2024年1月25日から、入国審査と税関申告のQRコードは1つにまとまりました（それより前に作ったQRコードは使えません）。",
+        "en": "Visit Japan Web is a free service of Japan's Digital Agency. Enter your landing record and your customs declaration and it shows one QR code. Since 25 January 2024 immigration and customs use a single QR code (codes made before then no longer work).",
+        "ko": "Visit Japan Web은 디지털청의 무료 서비스입니다. 외국인 입국기록과 세관의 휴대품·별송품 신고를 등록하면 QR 코드가 1개 표시됩니다. 2024년 1월 25일부터 입국 심사와 세관 신고의 QR 코드가 하나로 합쳐졌습니다(그 전에 만든 QR 코드는 쓸 수 없습니다).",
+        "zh-Hant": "Visit Japan Web 是數位廳的免費服務。登錄外國人入境紀錄和海關的攜帶品・後送品申報後，會顯示一個 QR 碼。自2024年1月25日起，入境審查和海關申報的 QR 碼合而為一（之前做的 QR 碼不能用）。",
+        "zh-Hans": "Visit Japan Web 是数字厅的免费服务。登记外国人入境记录和海关的携带品・分离运输行李申报后，会显示一个二维码。自2024年1月25日起，入境审查和海关申报的二维码合而为一（之前生成的二维码不能用）。"
+       }
+      },
+      {
+       "id": "shot",
+       "src": [
+        "https://www.vjw.digital.go.jp/manual/main/visitjapanweb_manual_en.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "QRコードはスクリーンショットでよい。直したら作り直す",
+        "en": "A screenshot of the QR code is fine — but remake it after any change",
+        "ko": "QR 코드는 스크린샷이어도 된다. 고치면 다시 만든다",
+        "zh-Hant": "QR 碼可以用截圖，修改後要重新產生",
+        "zh-Hans": "二维码可以用截图，修改后要重新生成"
+       },
+       "d": {
+        "ja": "空港で電波がなくても見せられるよう、QRコードを画面に保存しておくと安心です。ただし登録した内容を直したときは、QRコードを作り直してから保存し直します（操作説明書）。",
+        "en": "Saving the QR code as a screenshot means you can show it even without a signal at the airport. If you edit your registration, generate the QR code again and save the new one (official manual).",
+        "ko": "공항에서 전파가 없어도 보여 줄 수 있게 QR 코드를 화면에 저장해 두면 안심입니다. 다만 등록 내용을 고쳤을 때는 QR 코드를 다시 만든 뒤 다시 저장합니다(조작 설명서).",
+        "zh-Hant": "把 QR 碼存成截圖，在機場沒有訊號也能出示。不過修改登錄內容後，要重新產生 QR 碼再存一次（操作說明書）。",
+        "zh-Hans": "把二维码存成截图，在机场没有信号也能出示。不过修改登记内容后，要重新生成二维码再存一次（操作说明书）。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "arrive",
+     "h": {
+      "ja": "空港で",
+      "en": "At the airport",
+      "ko": "공항에서",
+      "zh-Hant": "在機場",
+      "zh-Hans": "在机场"
+     },
+     "items": [
+      {
+       "id": "kiosk",
+       "src": [
+        "https://www.moj.go.jp/isa/06_00024.html",
+        "https://www.customs.go.jp/kaigairyoko/pilot_kiosk.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "共同キオスク：QRコードとパスポートを読ませる",
+        "en": "Joint kiosks: scan your QR code and passport",
+        "ko": "공동 키오스크: QR 코드와 여권을 읽힌다",
+        "zh-Hant": "共同自助機：讓機器讀取 QR 碼和護照",
+        "zh-Hans": "共同自助机：让机器读取二维码和护照"
+       },
+       "d": {
+        "ja": "共同キオスクのある空港では、Visit Japan Web のQRコードとICパスポートを読ませ、画面の案内に従うと、入国審査と税関に必要な情報をまとめて渡せます。そのあと係の人の審査を受けます。",
+        "en": "At airports with joint kiosks, scan your Visit Japan Web QR code and IC passport and follow the screen: the details immigration and customs need are sent in one go. Then you go to the officer.",
+        "ko": "공동 키오스크가 있는 공항에서는 Visit Japan Web의 QR 코드와 IC 여권을 읽히고 화면 안내를 따르면, 입국 심사와 세관에 필요한 정보를 한 번에 전달할 수 있습니다. 그다음 담당자의 심사를 받습니다.",
+        "zh-Hant": "設有共同自助機的機場，讓機器讀取 Visit Japan Web 的 QR 碼和晶片護照，按畫面指示操作，就能一次提供入境審查和海關需要的資料。之後再接受審查官的審查。",
+        "zh-Hans": "设有共同自助机的机场，让机器读取 Visit Japan Web 的二维码和电子护照，按屏幕提示操作，就能一次提供入境审查和海关需要的信息。之后再接受审查官的审查。"
+       }
+      },
+      {
+       "id": "egate",
+       "src": [
+        "https://www.customs.go.jp/kaigairyoko/egate.htm"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "税関：7つの空港に電子申告ゲート",
+        "en": "Customs: e-gates at seven airports",
+        "ko": "세관: 7개 공항에 전자신고 게이트",
+        "zh-Hant": "海關：7個機場有電子申報閘門",
+        "zh-Hans": "海关：7个机场有电子申报闸机"
+       },
+       "d": {
+        "ja": "税関の検査場では、7つの空港で電子申告ゲートを使えます。Visit Japan Web で税関申告を済ませておくと、ゲートでQRコードとパスポートを読ませて進めます。申告する物がある人は係の人のいる検査台へ行きます。",
+        "en": "Seven airports have customs e-gates. If you completed the customs declaration on Visit Japan Web, you scan your QR code and passport at the gate. If you have something to declare, go to a staffed counter.",
+        "ko": "세관 검사장에서는 7개 공항에서 전자신고 게이트를 쓸 수 있습니다. Visit Japan Web에서 세관 신고를 마쳐 두면 게이트에서 QR 코드와 여권을 읽히고 지나갑니다. 신고할 물건이 있는 사람은 담당자가 있는 검사대로 갑니다.",
+        "zh-Hant": "在7個機場的海關檢查區可以使用電子申報閘門。先在 Visit Japan Web 完成海關申報，在閘門讀取 QR 碼和護照即可通過。有物品要申報的人請到有人的檢查台。",
+        "zh-Hans": "在7个机场的海关检查区可以使用电子申报闸机。先在 Visit Japan Web 完成海关申报，在闸机读取二维码和护照即可通过。有物品要申报的人请到有人的检查台。"
+       }
+      },
+      {
+       "id": "paper",
+       "src": [
+        "https://www.moj.go.jp/isa/immigration/procedures/translation.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "Visit Japan Web を使わないなら、紙の入国記録を書く",
+        "en": "Not using Visit Japan Web? Fill in the paper landing card",
+        "ko": "Visit Japan Web을 안 쓰면 종이 입국기록을 쓴다",
+        "zh-Hant": "不用 Visit Japan Web 的話，填寫紙本入境紀錄",
+        "zh-Hans": "不用 Visit Japan Web 的话，填写纸质入境记录"
+       },
+       "d": {
+        "ja": "Visit Japan Web は必ず使わなければならないものではありません。使わない人は、入国審査で紙の「外国人入国記録」を出します。機内や空港で用紙を受け取れます。",
+        "en": "Visit Japan Web is not compulsory. If you don't use it, hand in the paper Disembarkation Card for Foreigner at immigration; forms are available on board and at the airport.",
+        "ko": "Visit Japan Web은 반드시 써야 하는 것은 아닙니다. 쓰지 않는 사람은 입국 심사에서 종이 '외국인 입국기록'을 냅니다. 기내나 공항에서 용지를 받을 수 있습니다.",
+        "zh-Hant": "Visit Japan Web 不是一定要用。不用的人在入境審查時交紙本「外國人入境紀錄」。可以在機上或機場拿到表格。",
+        "zh-Hans": "Visit Japan Web 不是必须使用。不用的人在入境审查时交纸质“外国人入境记录”。可以在飞机上或机场拿到表格。"
+       }
+      },
+      {
+       "id": "wait",
+       "internal": true,
+       "checked": "2026-12-30",
+       "link": "latenight.html",
+       "t": {
+        "ja": "審査が混む時間もある：その夜の電車・バスまで余裕を",
+        "en": "Queues happen: leave slack before your last train or bus",
+        "ko": "심사가 붐비는 시간도 있다: 그날 밤 전철·버스까지 여유를",
+        "zh-Hant": "審查也有擁擠的時候：到當晚的電車・巴士要留時間",
+        "zh-Hans": "审查也有拥挤的时候：到当晚的电车・巴士要留时间"
+       },
+       "d": {
+        "ja": "到着便が重なると、入国審査と税関で時間がかかることがあります。夜に着くときは、空港から宿までの最後の電車・バスに間に合わない場合も考えておきます。",
+        "en": "When several flights land together, immigration and customs can take a while. If you arrive in the evening, plan for the case where you miss the last train or bus to your hotel.",
+        "ko": "도착편이 겹치면 입국 심사와 세관에서 시간이 걸릴 수 있습니다. 밤에 도착할 때는 공항에서 숙소까지의 마지막 전철·버스를 놓치는 경우도 생각해 두세요.",
+        "zh-Hant": "多個航班同時抵達時，入境審查和海關可能要花時間。晚上抵達時，也要考慮趕不上從機場到住處的末班電車・巴士的情況。",
+        "zh-Hans": "多个航班同时抵达时，入境审查和海关可能要花时间。晚上抵达时，也要考虑赶不上从机场到住处的末班电车・巴士的情况。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "later",
+     "h": {
+      "ja": "帰り・これから",
+      "en": "Leaving, and what's next",
+      "ko": "귀국·앞으로",
+      "zh-Hant": "回程・今後",
+      "zh-Hans": "回程・今后"
+     },
+     "items": [
+      {
+       "id": "face",
+       "src": [
+        "https://www.moj.go.jp/isa/immigration/resources/nyuukokukanri07_00168.html",
+        "https://www.moj.go.jp/isa/immigration/procedures/01_00160.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "出国のときは顔認証ゲート（短期滞在・ICパスポート）",
+        "en": "On departure: face-recognition gates (short-term visitors with IC passports)",
+        "ko": "출국할 때는 얼굴인증 게이트 (단기체류·IC 여권)",
+        "zh-Hant": "出境時可用臉部辨識閘門（短期停留・晶片護照）",
+        "zh-Hans": "出境时可用人脸识别闸机（短期停留・电子护照）"
+       },
+       "d": {
+        "ja": "羽田・成田・関西・福岡・中部・新千歳・那覇の各空港では、外国人の出国に顔認証ゲートが使われています。ICパスポートを持ち、1人で機械を操作でき、身長135cm以上で、「短期滞在」で出国する人が対象です。事前の登録は要らず、パスポートにスタンプは押されません。",
+        "en": "Haneda, Narita, Kansai, Fukuoka, Chubu, New Chitose and Naha use face-recognition gates for foreign nationals leaving Japan. You need an IC passport, must operate the machine alone, be at least 135 cm tall and be leaving on 'Temporary Visitor' status. No pre-registration; no passport stamp.",
+        "ko": "하네다·나리타·간사이·후쿠오카·주부·신치토세·나하 공항에서는 외국인 출국에 얼굴인증 게이트를 씁니다. IC 여권이 있고, 혼자 기계를 조작할 수 있고, 키 135cm 이상이며 '단기체류'로 출국하는 사람이 대상입니다. 사전 등록은 필요 없고 여권에 도장은 찍히지 않습니다.",
+        "zh-Hant": "羽田、成田、關西、福岡、中部、新千歲、那霸機場，外國人出境時使用臉部辨識閘門。對象是持晶片護照、能自己操作機器、身高135公分以上、以「短期停留」身分出境的人。不需事先登錄，護照上不蓋章。",
+        "zh-Hans": "羽田、成田、关西、福冈、中部、新千岁、那霸机场，外国人出境时使用人脸识别闸机。对象是持电子护照、能自己操作机器、身高135厘米以上、以“短期停留”身份出境的人。不需事先登记，护照上不盖章。"
+       }
+      },
+      {
+       "id": "jesta",
+       "src": [
+        "https://www.moj.go.jp/isa/content/001467575.pdf",
+        "https://www.moj.go.jp/isa/content/001472391.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "これから：電子渡航認証（JESTA）は2028年度中の導入に向けて準備中",
+        "en": "Coming: the JESTA travel authorisation is being prepared for introduction during fiscal 2028",
+        "ko": "앞으로: 전자도항인증(JESTA)은 2028년도 중 도입을 향해 준비 중",
+        "zh-Hant": "今後：電子旅行許可（JESTA）正為2028年度內實施做準備",
+        "zh-Hans": "今后：电子旅行许可（JESTA）正为2028年度内实施做准备"
+       },
+       "d": {
+        "ja": "法務省の出入国在留管理基本計画（2026年7月）では、ビザの要らない短期滞在の人が出発前にオンラインで認証を受ける JESTA を、2028年度中に導入する方向でシステムの開発を進めるとしています。まだ始まっていないので、今は申請するものはありません。",
+        "en": "Japan's Immigration Control Basic Plan (July 2026) says system development is under way to introduce JESTA — an online pre-travel authorisation for visa-exempt short-term visitors — during fiscal 2028. It has not started, so there is nothing to apply for yet.",
+        "ko": "법무성 출입국재류관리 기본계획(2026년 7월)에서는 비자가 필요 없는 단기체류자가 출발 전에 온라인으로 인증을 받는 JESTA를 2028년도 중 도입하는 방향으로 시스템 개발을 진행한다고 합니다. 아직 시작되지 않았으므로 지금 신청할 것은 없습니다.",
+        "zh-Hant": "法務省的出入國在留管理基本計畫（2026年7月）表示，將推動系統開發，於2028年度內實施 JESTA，讓免簽證的短期停留者在出發前上網取得許可。目前尚未開始，現在沒有需要申請的東西。",
+        "zh-Hans": "法务省的出入国在留管理基本计划（2026年7月）表示，将推进系统开发，于2028年度内实施 JESTA，让免签证的短期停留者在出发前在线取得许可。目前尚未开始，现在没有需要申请的东西。"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ic",
+   "file": "ic.html",
+   "icon": "train",
+   "cities": [
+    "kumamoto"
+   ],
+   "title": {
+    "ja": "Suica・ICカード：iPhone・Android・使えない所｜Jimoto Japan",
+    "en": "Suica & IC Cards in Japan | Jimoto Japan",
+    "ko": "Suica·IC 카드: iPhone·Android·안 되는 곳 | Jimoto Japan",
+    "zh-Hant": "Suica・IC卡在iPhone・Android怎麼用 | Jimoto Japan",
+    "zh-Hans": "Suica・IC卡在iPhone・Android怎么用 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "交通系ICカードの選び方：旅行者向けの Welcome Suica（カード28日・アプリ180日）、iPhone のウォレット、海外で買った Android が使えない理由、熊本のバスなど使えない所。JR東日本・Apple・Google・自治体の公式の案内だけ。",
+    "en": "Choosing a transit IC card: Welcome Suica for visitors (card 28 days, app 180 days), adding Suica to iPhone Wallet, why most Android phones bought abroad can't, and places that don't take IC cards such as Kumamoto's buses. Official sources only.",
+    "ko": "교통계 IC 카드 고르기: 여행자용 Welcome Suica(카드 28일·앱 180일), iPhone 지갑, 해외에서 산 Android가 안 되는 이유, 구마모토 버스 등 안 되는 곳. JR동일본·Apple·Google·지자체 공식 안내만.",
+    "zh-Hant": "交通IC卡怎麼選：給旅客的 Welcome Suica（卡片28天・App 180天）、iPhone 錢包、海外買的 Android 為什麼不能用、熊本巴士等不能用的地方。只根據JR東日本、Apple、Google、地方政府的官方說明。",
+    "zh-Hans": "交通IC卡怎么选：给游客的 Welcome Suica（卡片28天・App 180天）、iPhone 钱包、海外买的 Android 为什么不能用、熊本巴士等不能用的地方。只根据JR东日本、Apple、Google、地方政府的官方说明。"
+   },
+   "h1": {
+    "ja": "Suica・交通系ICカード",
+    "en": "Suica and transit IC cards",
+    "ko": "Suica·교통계 IC 카드",
+    "zh-Hant": "Suica・交通IC卡",
+    "zh-Hans": "Suica・交通IC卡"
+   },
+   "lead": {
+    "ja": "電車やバスに「ピッ」と触れて乗れる交通系ICカードは、コンビニなどの支払いにも使えます。持ち方は、カード・iPhone・Android で違い、使えない地域もあります。",
+    "en": "A transit IC card lets you tap in on trains and buses and also pay at convenience stores and elsewhere. How you get one differs for a physical card, iPhone and Android — and some areas don't accept them.",
+    "ko": "전철이나 버스에 '삑' 대고 타는 교통계 IC 카드는 편의점 등의 결제에도 쓸 수 있습니다. 갖는 방법은 카드·iPhone·Android가 다르고, 쓸 수 없는 지역도 있습니다.",
+    "zh-Hant": "在電車和巴士上「嗶」一下就能搭的交通IC卡，也能在便利商店等付款。取得方式依實體卡、iPhone、Android 而不同，也有不能使用的地區。",
+    "zh-Hans": "在电车和巴士上“嘀”一下就能乘坐的交通IC卡，也能在便利店等付款。取得方式依实体卡、iPhone、Android 而不同，也有不能使用的地区。"
+   },
+   "lead_src": "https://www.jreast.co.jp/multi/welcomesuica/welcomesuica.html",
+   "card": {
+    "ja": "Welcome Suica・iPhone・Android・熊本など使えない所",
+    "en": "Welcome Suica, iPhone, Android, where IC fails",
+    "ko": "Welcome Suica·iPhone·Android·안 되는 곳",
+    "zh-Hant": "Welcome Suica・iPhone・Android・不能用的地方",
+    "zh-Hans": "Welcome Suica・iPhone・Android・不能用的地方"
+   },
+   "sections": [
+    {
+     "id": "which",
+     "h": {
+      "ja": "どれを使うか",
+      "en": "Which one to use",
+      "ko": "무엇을 쓸까",
+      "zh-Hant": "用哪一種",
+      "zh-Hans": "用哪一种"
+     },
+     "items": [
+      {
+       "id": "card",
+       "src": [
+        "https://www.jreast.co.jp/multi/welcomesuica/welcomesuica.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "カードの Welcome Suica：使えるのは28日間",
+        "en": "Welcome Suica card: valid for 28 days",
+        "ko": "카드형 Welcome Suica: 28일간 사용",
+        "zh-Hant": "實體 Welcome Suica：可用28天",
+        "zh-Hans": "实体 Welcome Suica：可用28天"
+       },
+       "d": {
+        "ja": "JR東日本の旅行者向けのカードです。買った日を含めて28日間使え、預かり金（デポジット）は要りません。スマホの種類に関係なく使えるので、Android の人や、スマホに入れたくない人に向いています。",
+        "en": "JR East's card for visitors. It works for 28 days including the day you buy it, and there is no deposit. It doesn't depend on your phone, so it suits Android users and anyone who'd rather not use a phone.",
+        "ko": "JR동일본의 여행자용 카드입니다. 산 날을 포함해 28일간 쓸 수 있고 보증금(디포짓)은 필요 없습니다. 휴대폰 종류와 상관없이 쓸 수 있어 Android 사용자나 휴대폰에 넣고 싶지 않은 사람에게 맞습니다.",
+        "zh-Hant": "JR東日本給旅客的卡片。含購買當天可用28天，不需要押金。跟手機種類無關，適合 Android 用戶或不想放進手機的人。",
+        "zh-Hans": "JR东日本给游客的卡片。含购买当天可用28天，不需要押金。跟手机种类无关，适合 Android 用户或不想放进手机的人。"
+       }
+      },
+      {
+       "id": "app",
+       "src": [
+        "https://www.jreast.co.jp/en/multi/wsm_autumn2026/",
+        "https://www.jreast.co.jp/multi/welcomesuicamobile/kiyaku/wsm_kiyaku.html",
+        "https://www.jreast.co.jp/press/2024/20250218_ho03.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "アプリの Welcome Suica Mobile：iPhone 向け・180日",
+        "en": "Welcome Suica Mobile app: for iPhone, 180 days",
+        "ko": "앱 Welcome Suica Mobile: iPhone용·180일",
+        "zh-Hant": "App 版 Welcome Suica Mobile：iPhone 用・180天",
+        "zh-Hans": "App 版 Welcome Suica Mobile：iPhone 用・180天"
+       },
+       "d": {
+        "ja": "Apple Pay に対応した端末で使うアプリです。発行から180日間使え、デポジットは要りません。残ったお金は払い戻されず、期間が終わると無くなります。国によってはアプリの取得やチャージが法律で制限されており、その場合は日本に着いてから行います。JR東日本は、この仕組みは2027年10月ごろ終わる予定で、早まることもあるとしています。",
+        "en": "An app for Apple Pay-compatible devices. It is valid for 180 days from issue with no deposit. Leftover balance is not refunded and is lost when it expires. In some countries downloading the app or topping up is restricted by law; do it after you arrive. JR East says the programme is scheduled to end around October 2027 and may end earlier.",
+        "ko": "Apple Pay를 지원하는 단말기에서 쓰는 앱입니다. 발행 후 180일간 쓸 수 있고 보증금은 필요 없습니다. 남은 돈은 환불되지 않고 기간이 끝나면 사라집니다. 나라에 따라 앱 다운로드나 충전이 법으로 제한되어 있어, 그 경우에는 일본에 도착한 뒤에 합니다. JR동일본은 이 서비스가 2027년 10월쯤 끝날 예정이며 앞당겨질 수도 있다고 합니다.",
+        "zh-Hant": "在支援 Apple Pay 的裝置上使用的 App。發行後可用180天，不需押金。剩下的錢不退，期限到了就失效。有些國家依法限制下載 App 或儲值，這時請抵達日本後再操作。JR東日本表示，這項服務預定2027年10月左右結束，也可能提早。",
+        "zh-Hans": "在支持 Apple Pay 的设备上使用的 App。发行后可用180天，不需押金。剩下的钱不退，到期就失效。有些国家依法限制下载 App 或充值，这时请抵达日本后再操作。JR东日本表示，这项服务预定2027年10月左右结束，也可能提前。"
+       }
+      },
+      {
+       "id": "iphone",
+       "src": [
+        "https://support.apple.com/en-us/108772",
+        "https://support.apple.com/en-us/120474"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "iPhone のウォレットに Suica・PASMO・ICOCA を入れる",
+        "en": "Add Suica, PASMO or ICOCA to iPhone Wallet",
+        "ko": "iPhone 지갑에 Suica·PASMO·ICOCA 넣기",
+        "zh-Hant": "把 Suica・PASMO・ICOCA 加進 iPhone 錢包",
+        "zh-Hans": "把 Suica・PASMO・ICOCA 加进 iPhone 钱包"
+       },
+       "d": {
+        "ja": "Apple の案内では、iPhone や Apple Watch のウォレットに Suica・PASMO・ICOCA を追加して、電車やバス、買い物に使えます。2ファクタ認証の Apple アカウントが必要です。チャージには、ウォレットに入れた対応のクレジットカードかプリペイドカードを使います。",
+        "en": "Apple says you can add Suica, PASMO or ICOCA to Wallet on iPhone or Apple Watch and use it for trains, buses and shopping. You need an Apple Account with two-factor authentication. To top up, use a supported credit or prepaid card in Wallet.",
+        "ko": "Apple 안내에 따르면 iPhone이나 Apple Watch 지갑에 Suica·PASMO·ICOCA를 추가해 전철·버스·쇼핑에 쓸 수 있습니다. 2단계 인증을 켠 Apple 계정이 필요합니다. 충전에는 지갑에 넣은 지원 신용카드나 선불카드를 씁니다.",
+        "zh-Hant": "根據 Apple 的說明，可以把 Suica、PASMO、ICOCA 加進 iPhone 或 Apple Watch 的錢包，用來搭電車、巴士和購物。需要開啟雙重認證的 Apple 帳號。儲值要用錢包裡支援的信用卡或預付卡。",
+        "zh-Hans": "根据 Apple 的说明，可以把 Suica、PASMO、ICOCA 加进 iPhone 或 Apple Watch 的钱包，用来乘电车、巴士和购物。需要开启双重认证的 Apple 账户。充值要用钱包里支持的信用卡或预付卡。"
+       }
+      },
+      {
+       "id": "android",
+       "src": [
+        "https://support.google.com/pixelphone/answer/3470787?hl=en",
+        "https://support.google.com/wallet/answer/13315360?hl=en"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "Android：海外で買った機種では、ほとんど使えない",
+        "en": "Android: phones bought outside Japan usually can't",
+        "ko": "Android: 해외에서 산 기종은 대부분 안 된다",
+        "zh-Hant": "Android：海外買的機型大多不能用",
+        "zh-Hans": "Android：海外买的机型大多不能用"
+       },
+       "d": {
+        "ja": "Google の案内では、Google ウォレットの交通系ICカードは日本向けの「おサイフケータイ」対応の機種が必要で、Pixel 10 までは日本向けの型番が必要です。海外で買った Android なら、カードの Welcome Suica を使うのが確実です。",
+        "en": "Google says transit IC cards in Google Wallet need an Osaifu-Keitai (Japanese mobile wallet) compatible device, and Pixel phones up to Pixel 10 must be Japanese models. With an Android phone bought abroad, the Welcome Suica card is the sure option.",
+        "ko": "Google 안내에 따르면 Google 월렛의 교통계 IC 카드는 일본용 '오사이후 케이타이' 지원 기종이 필요하고, Pixel 10까지는 일본용 모델이어야 합니다. 해외에서 산 Android라면 카드형 Welcome Suica가 확실합니다.",
+        "zh-Hant": "根據 Google 的說明，Google 錢包的交通IC卡需要支援日本「Osaifu-Keitai（行動錢包）」的機型，Pixel 10 以前須為日本型號。海外買的 Android，用實體 Welcome Suica 最穩妥。",
+        "zh-Hans": "根据 Google 的说明，Google 钱包的交通IC卡需要支持日本“Osaifu-Keitai（手机钱包）”的机型，Pixel 10 以前须为日本型号。海外买的 Android，用实体 Welcome Suica 最稳妥。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "limits",
+     "h": {
+      "ja": "使えない所",
+      "en": "Where it doesn't work",
+      "ko": "안 되는 곳",
+      "zh-Hant": "不能用的地方",
+      "zh-Hans": "不能用的地方"
+     },
+     "items": [
+      {
+       "id": "kumamoto",
+       "cities": [
+        "kumamoto"
+       ],
+       "src": [
+        "https://www.city.kumamoto.jp/sicho/kiji00355398/index.html",
+        "https://www.city.kumamoto.jp/kiji0032432/3_2432_447510_up_cmkjv8pw.pdf"
+       ],
+       "checked": "2026-12-30",
+       "link": "localbus.html#kumamoto",
+       "t": {
+        "ja": "熊本のバス・電鉄：2024年11月16日から Suica などは使えない",
+        "en": "Kumamoto buses and Kumamoto Electric Railway: no Suica etc. since 16 Nov 2024",
+        "ko": "구마모토 버스·전철: 2024년 11월 16일부터 Suica 등은 안 된다",
+        "zh-Hant": "熊本的巴士・電鐵：2024年11月16日起不能用 Suica 等",
+        "zh-Hans": "熊本的巴士・电铁：2024年11月16日起不能用 Suica 等"
+       },
+       "d": {
+        "ja": "熊本市の発表では、熊本の路線バスと熊本電鉄の電車は、2024年11月16日から Suica などの全国の交通系ICカード（スマホのものも含む）が使えなくなりました。現金や、地元のカード、タッチ決済などで払います。",
+        "en": "Kumamoto City announced that from 16 November 2024, Kumamoto's local buses and Kumamoto Electric Railway stopped accepting nationwide transit IC cards such as Suica (including on phones). Pay with cash, the local card or contactless bank cards.",
+        "ko": "구마모토시 발표에 따르면 구마모토의 노선버스와 구마모토 전철은 2024년 11월 16일부터 Suica 등 전국 교통계 IC 카드(휴대폰 포함)를 쓸 수 없게 되었습니다. 현금이나 지역 카드, 터치 결제 등으로 냅니다.",
+        "zh-Hant": "根據熊本市的公告，熊本的路線巴士和熊本電鐵自2024年11月16日起，不能再使用 Suica 等全國交通IC卡（包括手機上的）。請用現金、當地的卡或感應支付等付款。",
+        "zh-Hans": "根据熊本市的公告，熊本的路线巴士和熊本电铁自2024年11月16日起，不能再使用 Suica 等全国交通IC卡（包括手机上的）。请用现金、当地的卡或感应支付等付款。"
+       }
+      },
+      {
+       "id": "area",
+       "src": [
+        "https://www.jr-odekake.net/icoca/pdf/area_icoca.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "使える会社と駅は、カードの会社の一覧で確かめる",
+        "en": "Check the card issuer's list of companies and stations",
+        "ko": "쓸 수 있는 회사와 역은 카드 회사 목록에서 확인",
+        "zh-Hant": "能用的公司和車站，請看發卡公司的一覽",
+        "zh-Hans": "能用的公司和车站，请看发卡公司的一览"
+       },
+       "d": {
+        "ja": "交通系ICカードは全国の多くの電車・バスで使えますが、使える会社と範囲はカードの会社が一覧で出しています（例：JR西日本の ICOCA の一覧）。地方の路線やバスに乗る日は、出かける前に一覧で確かめ、念のため現金も持ちます。",
+        "en": "Transit IC cards work on many trains and buses nationwide, but each issuer publishes the list of companies and areas where they are accepted (for example JR West's ICOCA list). Before a day on rural lines or buses, check the list and carry some cash just in case.",
+        "ko": "교통계 IC 카드는 전국의 많은 전철·버스에서 쓸 수 있지만, 쓸 수 있는 회사와 범위는 카드 회사가 목록으로 내고 있습니다(예: JR서일본 ICOCA 목록). 지방 노선이나 버스를 타는 날은 나가기 전에 목록에서 확인하고, 만일을 위해 현금도 챙기세요.",
+        "zh-Hant": "交通IC卡在全國很多電車和巴士都能用，但能用的公司和範圍由發卡公司公布一覽（例：JR西日本 ICOCA 的一覽）。要搭地方路線或巴士的日子，出門前先查一覽，也帶點現金以防萬一。",
+        "zh-Hans": "交通IC卡在全国很多电车和巴士都能用，但能用的公司和范围由发卡公司公布一览（例：JR西日本 ICOCA 的一览）。要乘地方线路或巴士的日子，出门前先查一览，也带点现金以防万一。"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trash",
+   "file": "trash.html",
+   "icon": "box",
+   "cities": [],
+   "title": {
+    "ja": "日本はごみ箱が少ない：持ち歩き方と分け方｜Jimoto Japan",
+    "en": "Few Trash Bins in Japan | Jimoto Japan",
+    "ko": "일본은 쓰레기통이 적다: 들고 다니기·분리 | Jimoto Japan",
+    "zh-Hant": "日本垃圾桶很少：帶著走和分類 | Jimoto Japan",
+    "zh-Hans": "日本垃圾桶很少：随身带和分类 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "日本の街に公共のごみ箱が少ない理由ではなく、困らない方法：小さな袋を持つ、駅やコンビニのごみ箱、燃える・燃えない・缶・ペットボトルの分け方、国立公園では持ち帰る。日本政府観光局の案内だけ。",
+    "en": "How to cope with Japan's few public bins: carry a small bag, use bins at stations and convenience stores, sort burnables, non-burnables, cans and PET bottles, and take everything home from national parks. JNTO guidance only.",
+    "ko": "일본 거리에 공공 쓰레기통이 적어도 곤란하지 않은 방법: 작은 봉투 들고 다니기, 역·편의점 쓰레기통, 타는 것·안 타는 것·캔·페트병 분리, 국립공원에서는 가져가기. 일본정부관광국 안내만.",
+    "zh-Hant": "日本街上公共垃圾桶少也不困擾的方法：帶個小袋子、車站和便利商店的垃圾桶、可燃・不可燃・罐・寶特瓶的分類、國家公園要帶走。只根據日本國家旅遊局的說明。",
+    "zh-Hans": "日本街上公共垃圾桶少也不困扰的方法：带个小袋子、车站和便利店的垃圾桶、可燃・不可燃・罐・塑料瓶的分类、国家公园要带走。只根据日本国家旅游局的说明。"
+   },
+   "h1": {
+    "ja": "ごみ箱が少ないとき",
+    "en": "When there's no bin",
+    "ko": "쓰레기통이 없을 때",
+    "zh-Hant": "找不到垃圾桶時",
+    "zh-Hans": "找不到垃圾桶时"
+   },
+   "lead": {
+    "ja": "日本は街がきれいだと言われますが、公共のごみ箱はとても少ない国です。日本政府観光局は、ごみ箱がなければ、捨てられる所まで自分で持っておくよう勧めています。",
+    "en": "Japan is known for clean streets, yet public bins are scarce. The Japan National Tourism Organization advises keeping your rubbish with you until you reach a place to throw it away.",
+    "ko": "일본은 거리가 깨끗하다고 하지만 공공 쓰레기통은 아주 적은 나라입니다. 일본정부관광국은 쓰레기통이 없으면 버릴 수 있는 곳까지 직접 들고 있으라고 권합니다.",
+    "zh-Hant": "日本以街道乾淨聞名，但公共垃圾桶非常少。日本國家旅遊局建議，找不到垃圾桶時，就自己帶著，直到可以丟的地方。",
+    "zh-Hans": "日本以街道干净闻名，但公共垃圾桶非常少。日本国家旅游局建议，找不到垃圾桶时，就自己带着，直到可以扔的地方。"
+   },
+   "lead_src": "https://www.japan.travel/en/ca/etiquette/",
+   "card": {
+    "ja": "小さな袋・駅とコンビニ・分け方・国立公園",
+    "en": "Small bag, stations and konbini, sorting, parks",
+    "ko": "작은 봉투·역과 편의점·분리·국립공원",
+    "zh-Hant": "小袋子・車站和便利商店・分類・國家公園",
+    "zh-Hans": "小袋子・车站和便利店・分类・国家公园"
+   },
+   "sections": [
+    {
+     "id": "carry",
+     "h": {
+      "ja": "持ち歩く",
+      "en": "Carry it",
+      "ko": "들고 다니기",
+      "zh-Hant": "帶著走",
+      "zh-Hans": "随身带"
+     },
+     "items": [
+      {
+       "id": "bag",
+       "src": [
+        "https://asset.japan.travel/image/upload/v1780970938/pdf/JNTO_10SmartTravelTipsforJapan_2026.pdf",
+        "https://www.japan.travel/en/responsible-travel-guide/japanese-customs-and-etiquette/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "小さなごみ袋を1つ持つ",
+        "en": "Bring a small rubbish bag",
+        "ko": "작은 쓰레기봉투를 하나 챙긴다",
+        "zh-Hant": "帶一個小垃圾袋",
+        "zh-Hans": "带一个小垃圾袋"
+       },
+       "d": {
+        "ja": "日本政府観光局の「10の旅のヒント」（2026年）は、公共のごみ箱は限られているので小さなごみ袋を持ち、公共の場所にごみを置いていかないよう勧めています。ごみ箱がないときは持ち帰ります。",
+        "en": "JNTO's '10 Smart Travel Tips' (2026) says public bins can be limited, so bring a small rubbish bag and don't leave litter in public places. If there's no bin, take it with you.",
+        "ko": "일본정부관광국의 '10가지 여행 팁'(2026년)은 공공 쓰레기통이 한정되어 있으니 작은 쓰레기봉투를 챙기고, 공공장소에 쓰레기를 두고 가지 말라고 권합니다. 쓰레기통이 없으면 가져갑니다.",
+        "zh-Hant": "日本國家旅遊局的「10個旅行小提醒」（2026年）建議，公共垃圾桶有限，請帶個小垃圾袋，不要把垃圾留在公共場所。沒有垃圾桶就帶走。",
+        "zh-Hans": "日本国家旅游局的“10个旅行小贴士”（2026年）建议，公共垃圾桶有限，请带个小垃圾袋，不要把垃圾留在公共场所。没有垃圾桶就带走。"
+       }
+      },
+      {
+       "id": "where",
+       "src": [
+        "https://www.japan.travel/en/ca/etiquette/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "ごみ箱があるのは、駅とコンビニが多い",
+        "en": "Bins are usually at stations and convenience stores",
+        "ko": "쓰레기통은 역과 편의점에 많다",
+        "zh-Hant": "垃圾桶多在車站和便利商店",
+        "zh-Hans": "垃圾桶多在车站和便利店"
+       },
+       "d": {
+        "ja": "日本政府観光局によると、ほとんどの駅とコンビニにはごみ箱があります。コンビニのごみ箱は、そこで何か買ってから使うほうが気持ちよく使えます。",
+        "en": "According to JNTO, most train stations and convenience stores have bins. At a convenience store it's considerate to buy something before using its bin.",
+        "ko": "일본정부관광국에 따르면 대부분의 역과 편의점에는 쓰레기통이 있습니다. 편의점 쓰레기통은 그곳에서 뭔가를 산 뒤에 쓰는 편이 좋습니다.",
+        "zh-Hant": "根據日本國家旅遊局，大部分車站和便利商店都有垃圾桶。便利商店的垃圾桶，在那裡買點東西後再用比較有禮貌。",
+        "zh-Hans": "根据日本国家旅游局，大部分车站和便利店都有垃圾桶。便利店的垃圾桶，在那里买点东西后再用比较有礼貌。"
+       }
+      },
+      {
+       "id": "park",
+       "src": [
+        "https://www.japan.travel/national-parks/plan-your-visit/what-to-bring/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "国立公園・山・海辺では、ごみは全部持ち帰る",
+        "en": "In national parks, mountains and beaches, take everything home",
+        "ko": "국립공원·산·바닷가에서는 쓰레기를 모두 가져간다",
+        "zh-Hant": "在國家公園・山上・海邊，垃圾全部帶走",
+        "zh-Hans": "在国家公园・山上・海边，垃圾全部带走"
+       },
+       "d": {
+        "ja": "国立公園には、ふつうごみ箱がありません。ごみを入れる袋を持って行き、全部持ち帰ります。",
+        "en": "National parks usually have no bins. Bring a bag for your rubbish and take it all home.",
+        "ko": "국립공원에는 보통 쓰레기통이 없습니다. 쓰레기를 담을 봉투를 가져가서 모두 가져옵니다.",
+        "zh-Hant": "國家公園通常沒有垃圾桶。請帶袋子裝垃圾，全部帶回去。",
+        "zh-Hans": "国家公园通常没有垃圾桶。请带袋子装垃圾，全部带回去。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "sort",
+     "h": {
+      "ja": "分けて捨てる",
+      "en": "Sort it",
+      "ko": "분리해서 버리기",
+      "zh-Hant": "分類丟",
+      "zh-Hans": "分类扔"
+     },
+     "items": [
+      {
+       "id": "slots",
+       "src": [
+        "https://www.japan.travel/en/ca/etiquette/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "口が分かれている：燃える・燃えない・缶・ペットボトル",
+        "en": "Separate slots: burnable, non-burnable, cans, PET bottles",
+        "ko": "입구가 나뉘어 있다: 타는 것·안 타는 것·캔·페트병",
+        "zh-Hant": "投入口分開：可燃・不可燃・罐・寶特瓶",
+        "zh-Hans": "投入口分开：可燃・不可燃・罐・塑料瓶"
+       },
+       "d": {
+        "ja": "ごみ箱は、燃えるごみ・燃えないごみ・アルミ缶・ペットボトルのように口が分かれていることがよくあります。ペットボトルはラベルをはがし、キャップ用の口があればキャップは別に入れます。",
+        "en": "Bins are often split into slots for burnables, non-burnables, aluminium cans and PET bottles. Peel the label off PET bottles, and if there's a slot for caps, put the cap there separately.",
+        "ko": "쓰레기통은 타는 쓰레기·안 타는 쓰레기·알루미늄 캔·페트병처럼 입구가 나뉘어 있는 경우가 많습니다. 페트병은 라벨을 떼고, 뚜껑용 입구가 있으면 뚜껑은 따로 넣습니다.",
+        "zh-Hant": "垃圾桶常分成可燃垃圾、不可燃垃圾、鋁罐、寶特瓶等投入口。寶特瓶要撕掉標籤，如果有瓶蓋專用口，瓶蓋要分開丟。",
+        "zh-Hans": "垃圾桶常分成可燃垃圾、不可燃垃圾、铝罐、塑料瓶等投入口。塑料瓶要撕掉标签，如果有瓶盖专用口，瓶盖要分开扔。"
+       }
+      },
+      {
+       "id": "room",
+       "internal": true,
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "宿の部屋では、宿の案内に従う",
+        "en": "In your room, follow the hotel's instructions",
+        "ko": "숙소 방에서는 숙소 안내를 따른다",
+        "zh-Hant": "在住處房間，依住處的說明",
+        "zh-Hans": "在住处房间，按住处的说明"
+       },
+       "d": {
+        "ja": "ごみの分け方は市町村や宿によって違います。部屋に分け方の案内があればそれに従い、わからなければフロントで聞きます。",
+        "en": "Sorting rules differ by town and by hotel. Follow any sorting guide in your room, and ask at the front desk if unsure.",
+        "ko": "쓰레기 분리 방법은 시정촌이나 숙소마다 다릅니다. 방에 분리 안내가 있으면 그대로 따르고, 모르면 프런트에 물어보세요.",
+        "zh-Hant": "垃圾分類方式依市町村和住處而不同。房間裡有分類說明就照著做，不清楚就問櫃台。",
+        "zh-Hans": "垃圾分类方式依市町村和住处而不同。房间里有分类说明就照着做，不清楚就问前台。"
+       },
+       "phrases": [
+        {
+         "ja": "このごみは、どこに捨てればいいですか？",
+         "ro": "Kono gomi wa, doko ni sutereba ii desu ka?",
+         "m": {
+          "en": "Where can I throw this away?",
+          "ko": "이 쓰레기는 어디에 버리면 돼요?",
+          "zh-Hant": "這個垃圾要丟哪裡？",
+          "zh-Hans": "这个垃圾要扔哪里？"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "file": "safety.html",
+   "icon": "warn",
+   "cities": [],
+   "title": {
+    "ja": "地震とうわさ：公式の答えと備え｜Jimoto Japan",
+    "en": "Earthquakes & Rumours in Japan | Jimoto Japan",
+    "ko": "지진과 소문: 공식 답변과 대비 | Jimoto Japan",
+    "zh-Hant": "地震與傳言：官方說明與準備 | Jimoto Japan",
+    "zh-Hans": "地震与传言：官方说明与准备 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "「◯月に大地震」のようなうわさへの気象庁の答え（日時と場所を特定した予知はできない）、旅行者向けアプリ Safety tips、24時間の多言語の電話、揺れたときにすること。気象庁・観光庁・日本政府観光局の公式の案内だけ。",
+    "en": "The Japan Meteorological Agency's answer to 'big quake next month' rumours (no one can predict date and place), the Safety tips app for visitors, the 24-hour multilingual hotline, and what to do in a quake. Official sources only.",
+    "ko": "'○월에 대지진' 같은 소문에 대한 기상청의 답(날짜와 장소를 특정한 예지는 불가능), 여행자용 앱 Safety tips, 24시간 다국어 전화, 흔들릴 때 할 일. 기상청·관광청·일본정부관광국 공식 안내만.",
+    "zh-Hant": "對「◯月會有大地震」這類傳言，氣象廳的回答（無法預知特定日期和地點的地震）、旅客用 App「Safety tips」、24小時多語電話、地震時該做的事。只根據氣象廳、觀光廳、日本國家旅遊局的官方說明。",
+    "zh-Hans": "对“◯月会有大地震”这类传言，气象厅的回答（无法预知特定日期和地点的地震）、游客用 App“Safety tips”、24小时多语电话、地震时该做的事。只根据气象厅、观光厅、日本国家旅游局的官方说明。"
+   },
+   "h1": {
+    "ja": "地震・災害とうわさ",
+    "en": "Earthquakes, disasters and rumours",
+    "ko": "지진·재해와 소문",
+    "zh-Hant": "地震・災害與傳言",
+    "zh-Hans": "地震・灾害与传言"
+   },
+   "lead": {
+    "ja": "日本は地震の多い国ですが、旅行者向けの知らせや電話の窓口が用意されています。SNSで広まる「この日に大地震が来る」という話には、気象庁が公式に答えています。",
+    "en": "Japan has many earthquakes, and there are alert services and phone lines set up for visitors. The Japan Meteorological Agency has answered social-media claims that 'a big quake will hit on this date' officially.",
+    "ko": "일본은 지진이 많은 나라이지만 여행자용 알림과 전화 창구가 마련되어 있습니다. SNS에서 퍼지는 '이날 대지진이 온다'는 이야기에는 기상청이 공식적으로 답하고 있습니다.",
+    "zh-Hant": "日本是地震多的國家，但有為旅客準備的通知和電話窗口。對於社群網路上流傳的「某天會有大地震」，氣象廳已正式回應。",
+    "zh-Hans": "日本是地震多的国家，但有为游客准备的通知和电话窗口。对于社交媒体上流传的“某天会有大地震”，气象厅已正式回应。"
+   },
+   "lead_src": "https://www.japan.travel/en/plan/emergencies/",
+   "card": {
+    "ja": "うわさへの気象庁の答え・Safety tips・24時間の電話",
+    "en": "JMA on rumours, Safety tips app, 24h hotline",
+    "ko": "소문에 대한 기상청 답·Safety tips·24시간 전화",
+    "zh-Hant": "氣象廳對傳言的回答・Safety tips・24小時電話",
+    "zh-Hans": "气象厅对传言的回答・Safety tips・24小时电话"
+   },
+   "sections": [
+    {
+     "id": "rumor",
+     "h": {
+      "ja": "うわさへの公式の答え",
+      "en": "The official answer to rumours",
+      "ko": "소문에 대한 공식 답",
+      "zh-Hant": "對傳言的官方回答",
+      "zh-Hans": "对传言的官方回答"
+     },
+     "items": [
+      {
+       "id": "predict",
+       "src": [
+        "https://www.jma.go.jp/jma/kishou/know/faq/faq24.html",
+        "https://www.jma.go.jp/jma/kishou/tyoukan/2025/dg_20250613.html",
+        "https://www.jma.go.jp/jma/kishou/tyoukan/2025/dg_20251217.html"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "日時と場所を特定した地震の予知は、今の科学ではできない",
+        "en": "Predicting a quake's date and place is not possible with today's science",
+        "ko": "날짜와 장소를 특정한 지진 예지는 지금의 과학으로는 불가능",
+        "zh-Hant": "以現在的科學，無法預知特定日期和地點的地震",
+        "zh-Hans": "以现在的科学，无法预知特定日期和地点的地震"
+       },
+       "d": {
+        "ja": "気象庁は、日時と場所と大きさを特定した地震の予知は今の科学技術ではできず、そうした予知の情報はデマと考えられると説明しています。2025年の夏にSNSで広まった「特定の日に大地震」という話についても、気象庁長官は会見で心配する必要はないと述べ、年末の会見で振り返っています。",
+        "en": "The Japan Meteorological Agency explains that predicting an earthquake's date, place and size is not possible with current science, and that such 'predictions' should be regarded as false. About the claims of a big quake on a specific date that spread on social media in summer 2025, the JMA's Director-General said at a press conference that there was no need to worry, and looked back on it at the year-end conference.",
+        "ko": "기상청은 날짜·장소·규모를 특정한 지진 예지는 지금의 과학기술로는 불가능하며, 그런 예지 정보는 헛소문으로 봐야 한다고 설명합니다. 2025년 여름 SNS에서 퍼진 '특정한 날 대지진' 이야기에 대해서도 기상청 장관은 회견에서 걱정할 필요가 없다고 말했고, 연말 회견에서 되돌아보았습니다.",
+        "zh-Hant": "氣象廳說明，以現在的科學技術無法預知特定日期、地點和規模的地震，這類預知資訊應視為謠言。對於2025年夏天在社群網路流傳的「某天會有大地震」，氣象廳長官在記者會上表示不必擔心，並在年底的記者會上回顧此事。",
+        "zh-Hans": "气象厅说明，以现在的科学技术无法预知特定日期、地点和规模的地震，这类预知信息应视为谣言。对于2025年夏天在社交媒体流传的“某天会有大地震”，气象厅长官在记者会上表示不必担心，并在年底的记者会上回顾此事。"
+       }
+      },
+      {
+       "id": "now",
+       "internal": true,
+       "checked": "2026-12-30",
+       "link": "now.html",
+       "t": {
+        "ja": "今出ている注意報・警報は「今の日本」のページで",
+        "en": "Current warnings are on our 'Japan now' page",
+        "ko": "지금 나온 주의보·경보는 '지금의 일본' 페이지에서",
+        "zh-Hant": "目前的注意報・警報請看「現在的日本」頁面",
+        "zh-Hans": "目前的注意报・警报请看“现在的日本”页面"
+       },
+       "d": {
+        "ja": "うわさではなく、今出ている知らせを見るのが確実です。気象や交通の公式の知らせへの入口は、このサイトの「今の日本」のページにまとめています。",
+        "en": "Rather than rumours, check the alerts actually in force. Links to official weather and transport notices are gathered on this site's 'Japan now' page.",
+        "ko": "소문보다 지금 나와 있는 알림을 보는 것이 확실합니다. 기상·교통 공식 알림으로 가는 입구는 이 사이트의 '지금의 일본' 페이지에 모아 두었습니다.",
+        "zh-Hant": "與其看傳言，不如看目前實際發布的通知。氣象和交通官方通知的入口，整理在本站的「現在的日本」頁面。",
+        "zh-Hans": "与其看传言，不如看目前实际发布的通知。气象和交通官方通知的入口，整理在本站的“现在的日本”页面。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "prepare",
+     "h": {
+      "ja": "備え",
+      "en": "Be ready",
+      "ko": "대비",
+      "zh-Hant": "準備",
+      "zh-Hans": "准备"
+     },
+     "items": [
+      {
+       "id": "app",
+       "src": [
+        "https://www.mlit.go.jp/kankocho/en/shisaku/kokusai/traveltojapan.html",
+        "https://www.japan.travel/en/plan/emergencies/"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "観光庁の旅行者向けアプリ「Safety tips」",
+        "en": "The Japan Tourism Agency's 'Safety tips' app",
+        "ko": "관광청의 여행자용 앱 'Safety tips'",
+        "zh-Hant": "觀光廳的旅客用 App「Safety tips」",
+        "zh-Hans": "观光厅的游客用 App“Safety tips”"
+       },
+       "d": {
+        "ja": "緊急地震速報、津波警報、特別警報、噴火警報、避難の情報、熱中症の情報をスマホに知らせる無料のアプリです。英語・中国語・韓国語など14の言語に対応しています。",
+        "en": "A free app that pushes earthquake early warnings, tsunami warnings, special weather warnings, eruption warnings, evacuation information and heatstroke alerts to your phone, in 14 languages including English, Chinese and Korean.",
+        "ko": "긴급지진속보·쓰나미 경보·특별경보·분화 경보·대피 정보·열사병 정보를 휴대폰으로 알려 주는 무료 앱입니다. 영어·중국어·한국어 등 14개 언어를 지원합니다.",
+        "zh-Hant": "免費 App，會把緊急地震速報、海嘯警報、特別警報、火山噴發警報、避難資訊、中暑資訊推送到手機。支援英文、中文、韓文等14種語言。",
+        "zh-Hans": "免费 App，会把紧急地震速报、海啸警报、特别警报、火山喷发警报、避难信息、中暑信息推送到手机。支持英文、中文、韩文等14种语言。"
+       }
+      },
+      {
+       "id": "hotline",
+       "src": [
+        "https://www.japan.travel/en/plan/emergencies/",
+        "https://www.japan.travel/en/plan/hotline/"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "困ったら：日本政府観光局の電話 050-3816-2787（24時間）",
+        "en": "If you need help: JNTO hotline 050-3816-2787 (24 hours)",
+        "ko": "곤란하면: 일본정부관광국 전화 050-3816-2787 (24시간)",
+        "zh-Hant": "需要幫助時：日本國家旅遊局電話 050-3816-2787（24小時）",
+        "zh-Hans": "需要帮助时：日本国家旅游局电话 050-3816-2787（24小时）"
+       },
+       "d": {
+        "ja": "病気やけが、災害のときの旅行者向けの電話で、24時間・毎日、英語・中国語・韓国語・日本語で話せます。海外からは +81-50-3816-2787。警察は110、救急車・消防は119です。",
+        "en": "A visitor line for illness, injury and disasters, open 24 hours every day in English, Chinese, Korean and Japanese. From abroad: +81-50-3816-2787. Police: 110. Ambulance and fire: 119.",
+        "ko": "병·부상·재해 때 여행자용 전화로, 24시간·매일 영어·중국어·한국어·일본어로 통화할 수 있습니다. 해외에서는 +81-50-3816-2787. 경찰은 110, 구급차·소방은 119입니다.",
+        "zh-Hant": "生病、受傷或災害時的旅客專線，24小時全年無休，可用英文、中文、韓文、日文溝通。從海外撥打：+81-50-3816-2787。報警110，救護車・消防119。",
+        "zh-Hans": "生病、受伤或灾害时的游客专线，24小时全年无休，可用英文、中文、韩文、日文沟通。从海外拨打：+81-50-3816-2787。报警110，救护车・消防119。"
+       }
+      },
+      {
+       "id": "shake",
+       "src": [
+        "https://www.japan.travel/en/plan/emergencies/"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "揺れたら・その前に",
+        "en": "In a quake — and before one",
+        "ko": "흔들리면·그 전에",
+        "zh-Hant": "地震時・地震前",
+        "zh-Hans": "地震时・地震前"
+       },
+       "steps": {
+        "ja": [
+         "宿に着いたら、避難の道順を確かめておく",
+         "スマホは充電しておく",
+         "強く揺れたら落ち着いて、建物の中では係の人の指示に従う",
+         "火を使っていたらすぐ消す",
+         "海の近くで津波の知らせが出たら、高い所へ逃げる"
+        ],
+        "en": [
+         "When you check in, find the evacuation route",
+         "Keep your phone charged",
+         "In a strong quake, stay calm; indoors, follow staff instructions",
+         "Put out any open flame at once",
+         "Near the coast, if a tsunami alert is issued, go to high ground"
+        ],
+        "ko": [
+         "숙소에 도착하면 대피 경로를 확인해 둔다",
+         "휴대폰은 충전해 둔다",
+         "세게 흔들리면 침착하게, 건물 안에서는 직원의 지시를 따른다",
+         "불을 쓰고 있었다면 바로 끈다",
+         "바닷가 근처에서 쓰나미 알림이 나오면 높은 곳으로 피한다"
+        ],
+        "zh-Hant": [
+         "到住處後，先確認避難路線",
+         "手機保持充電",
+         "搖得很厲害時保持冷靜，在建築物內聽從工作人員指示",
+         "正在用火的話馬上關掉",
+         "在海邊附近發布海嘯通知時，往高處避難"
+        ],
+        "zh-Hans": [
+         "到住处后，先确认避难路线",
+         "手机保持充电",
+         "摇得很厉害时保持冷静，在建筑物内听从工作人员指示",
+         "正在用火的话马上关掉",
+         "在海边附近发布海啸通知时，往高处避难"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "visa-cn",
+   "file": "visa-cn.html",
+   "icon": "book",
+   "cities": [],
+   "langs": [
+    "zh-Hans"
+   ],
+   "title": {
+    "zh-Hans": "中国公民赴日旅游签证：官方说明 | Jimoto Japan"
+   },
+   "desc": {
+    "zh-Hans": "中国大陆居民赴日旅游的短期签证：团体・个人旅游签证、多次签证、通过指定旅行社申请、电子签证（JAPAN eVISA）的办理方式和停留天数。只根据日本外务省和驻华使领馆的官方说明，本站不介绍、不代办旅行社。"
+   },
+   "h1": {
+    "zh-Hans": "中国公民赴日旅游签证"
+   },
+   "lead": {
+    "zh-Hans": "持中国护照、住在中国大陆的人以旅游目的去日本，需要短期停留签证。签证种类和申请方式由日本外务省和驻华使领馆公布，以下只整理官方说明的要点。申请前请一定再看官方页面的最新内容。"
+   },
+   "lead_src": "https://www.mofa.go.jp/mofaj/toko/visa/tanki/china.html",
+   "card": {
+    "zh-Hans": "团体・个人旅游签证、多次签证、电子签证"
+   },
+   "sections": [
+    {
+     "id": "kinds",
+     "h": {
+      "zh-Hans": "签证的种类"
+     },
+     "items": [
+      {
+       "id": "tourist",
+       "src": [
+        "https://www.mofa.go.jp/mofaj/toko/visa/tanki/china.html",
+        "https://www.mofa.go.jp/mofaj/toko/visa/topics/china.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "zh-Hans": "旅游签证有“团体”和“个人”，各有单次和多次"
+       },
+       "d": {
+        "zh-Hans": "日本外务省的说明中，旅游目的的短期停留签证有团体旅游签证和个人旅游签证，各有单次和多次。个人旅游签证不是团体形式，不需要导游陪同。"
+       }
+      },
+      {
+       "id": "multi",
+       "src": [
+        "https://www.mofa.go.jp/mofaj/toko/visa/tanki/china.html",
+        "https://www.cn.emb-japan.go.jp/itpr_ja/visa_kanko.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "zh-Hans": "多次签证有条件，首次入境要按提交的行程"
+       },
+       "d": {
+        "zh-Hans": "多次签证有几种，例如以在冲绳县或东北六县住宿1晚以上为条件的签证、给有足够经济能力的人的签证等，条件以外务省页面为准。驻华使馆说明，用旅游多次签证首次赴日时，要按申请时提交的行程表进行；行程有变化时，要通过指定旅行社提交变更。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "apply",
+     "h": {
+      "zh-Hans": "怎么申请"
+     },
+     "items": [
+      {
+       "id": "agency",
+       "src": [
+        "https://www.cn.emb-japan.go.jp/itpr_ja/visa_kanko.html",
+        "https://www.mofa.go.jp/mofaj/toko/visa/topics/china.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "zh-Hans": "旅游签证通过使领馆指定的旅行社申请"
+       },
+       "d": {
+        "zh-Hans": "驻华使馆说明，旅游签证要通过指定旅行社申请；多次签证要直接向指定旅行社申请，不接受经由其他旅行社办理。指定旅行社的名单在驻华使馆・总领事馆的页面上公布，请按自己居住地的管辖馆确认。"
+       }
+      },
+      {
+       "id": "evisa",
+       "src": [
+        "https://www.mofa.go.jp/mofaj/toko/visa/tanki/visaonline.html",
+        "https://www.cn.emb-japan.go.jp/itpr_ja/00_001069.html",
+        "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "zh-Hans": "电子签证（JAPAN eVISA）：通过代理申请机构，停留15天或30天"
+       },
+       "d": {
+        "zh-Hans": "外务省的说明中，住在中国的中国籍人士申请电子签证时，不是自己在线直接申请，而是通过代理申请机构办理；发给的是停留期间为15天或30天的电子签证。电子签证只适用于搭飞机或搭国际定期客运渡轮（限往返釜山・上海）入境，只限普通护照。申请过程中，有时会被要求到管辖的使领馆面谈。"
+       }
+      },
+      {
+       "id": "neutral",
+       "internal": true,
+       "checked": "2026-12-30",
+       "t": {
+        "zh-Hans": "本站不介绍、不推荐、也不代办旅行社"
+       },
+       "d": {
+        "zh-Hans": "签证的规定可能会改。网上有很多代办广告，请以外务省和驻华使领馆页面上的说明和名单为准。"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dining",
+   "file": "dining.html",
+   "icon": "food",
+   "cities": [],
+   "title": {
+    "ja": "日本の飲食店の予約：キャンセルの決まり｜Jimoto Japan",
+    "en": "Restaurant Bookings in Japan | Jimoto Japan",
+    "ko": "일본 음식점 예약: 취소 규칙 | Jimoto Japan",
+    "zh-Hant": "日本餐廳訂位：取消的規定 | Jimoto Japan",
+    "zh-Hans": "日本餐厅订位：取消的规定 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "日本の飲食店の予約の決まり：無断キャンセルがなぜ問題になっているか（経済産業省の報告）、キャンセル料と法律の考え方（消費者契約法）、予約の時に確かめること、遅れる・変えるときの短い言葉。特定の予約サイトは勧めません。",
+    "en": "How restaurant bookings work in Japan: why no-shows are a big issue (METI report), how cancellation fees work under consumer law, what to check when you book, and short phrases for running late or changing plans. We don't recommend any booking site.",
+    "ko": "일본 음식점 예약 규칙: 노쇼가 왜 문제인지(경제산업성 보고), 취소 수수료와 법의 사고방식(소비자계약법), 예약할 때 확인할 것, 늦거나 바꿀 때의 짧은 말. 특정 예약 사이트는 권하지 않습니다.",
+    "zh-Hant": "日本餐廳訂位的規定：為什麼無故不到成了問題（經濟產業省的報告）、取消費和法律的思路（消費者契約法）、訂位時要確認的事、遲到或更改時的短句。不推薦特定訂位網站。",
+    "zh-Hans": "日本餐厅订位的规定：为什么无故爽约成了问题（经济产业省的报告）、取消费和法律的思路（消费者契约法）、订位时要确认的事、迟到或更改时的短句。不推荐特定订位网站。"
+   },
+   "h1": {
+    "ja": "飲食店の予約",
+    "en": "Booking a restaurant",
+    "ko": "음식점 예약",
+    "zh-Hant": "餐廳訂位",
+    "zh-Hans": "餐厅订位"
+   },
+   "lead": {
+    "ja": "日本の飲食店では、予約したのに連絡なしで来ない「無断キャンセル」が大きな問題になっていて、席だけの予約を受けない店や、キャンセル料を決めている店があります。予約の時に決まりを読み、行けなくなったら早めに連絡するのが基本です。",
+    "en": "No-shows — booking and then not turning up without notice — are a serious problem for Japanese restaurants, so some only take bookings for set courses and many set cancellation fees. Read the rules when you book and tell the restaurant early if you can't make it.",
+    "ko": "일본 음식점에서는 예약하고 연락 없이 오지 않는 '노쇼'가 큰 문제가 되어, 자리만 예약하는 것을 받지 않는 가게나 취소 수수료를 정한 가게가 있습니다. 예약할 때 규칙을 읽고, 못 가게 되면 빨리 연락하는 것이 기본입니다.",
+    "zh-Hant": "在日本餐廳，訂了位卻沒聯絡就不來的「無故不到」成了大問題，有些店不接受只訂座位，也有店訂了取消費。訂位時先看規定，不能去時盡早聯絡是基本。",
+    "zh-Hans": "在日本餐厅，订了位却没联系就不来的“无故爽约”成了大问题，有些店不接受只订座位，也有店定了取消费。订位时先看规定，不能去时尽早联系是基本。"
+   },
+   "lead_src": "https://journal.meti.go.jp/60sec/8662/",
+   "card": {
+    "ja": "無断キャンセル・キャンセル料・予約で確かめること",
+    "en": "No-shows, cancellation fees, what to check",
+    "ko": "노쇼·취소 수수료·예약 때 확인할 것",
+    "zh-Hant": "無故不到・取消費・訂位時要確認的事",
+    "zh-Hans": "无故爽约・取消费・订位时要确认的事"
+   },
+   "sections": [
+    {
+     "id": "why",
+     "h": {
+      "ja": "決まりがある理由",
+      "en": "Why the rules exist",
+      "ko": "규칙이 있는 이유",
+      "zh-Hant": "為什麼有規定",
+      "zh-Hans": "为什么有规定"
+     },
+     "items": [
+      {
+       "id": "noshow",
+       "src": [
+        "https://journal.meti.go.jp/60sec/8662/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "無断キャンセルの損害は年に約2,000億円と推計",
+        "en": "No-shows are estimated to cost restaurants about ¥200 billion a year",
+        "ko": "노쇼 손해는 연간 약 2,000억 엔으로 추정",
+        "zh-Hant": "無故不到的損失估計每年約2,000億日圓",
+        "zh-Hans": "无故爽约的损失估计每年约2,000亿日元"
+       },
+       "d": {
+        "ja": "経済産業省の委託調査「No show（飲食店における無断キャンセル）対策レポート」（2018年）では、損害は年に約2,000億円と推計されています。コース料理は人数分を前もって用意するので、来なければ捨てることになります。そのため、席だけの予約を受けずコースの予約だけにする店もあります。",
+        "en": "A 2018 report commissioned by Japan's Ministry of Economy, Trade and Industry estimated no-show losses at about ¥200 billion a year. Set courses are prepared in advance for each guest, so a no-show means food is thrown away. That's why some restaurants only accept bookings for courses, not just tables.",
+        "ko": "경제산업성 위탁 조사 'No show(음식점 노쇼) 대책 보고서'(2018년)는 손해를 연간 약 2,000억 엔으로 추정했습니다. 코스 요리는 인원수만큼 미리 준비하므로, 오지 않으면 버리게 됩니다. 그래서 자리만 예약하는 것은 받지 않고 코스 예약만 받는 가게도 있습니다.",
+        "zh-Hant": "經濟產業省委託調查的「No show（餐廳無故不到）對策報告」（2018年）估計，損失每年約2,000億日圓。套餐要事先按人數準備，客人不來就只能丟掉。所以也有店不接受只訂座位，只接受套餐訂位。",
+        "zh-Hans": "经济产业省委托调查的“No show（餐厅无故爽约）对策报告”（2018年）估计，损失每年约2,000亿日元。套餐要事先按人数准备，客人不来就只能扔掉。所以也有店不接受只订座位，只接受套餐订位。"
+       }
+      },
+      {
+       "id": "fee",
+       "src": [
+        "https://www.meti.go.jp/files/900015316.pdf",
+        "https://www.caa.go.jp/policies/policy/consumer_system/consumer_contract_act/annotations/assets/consumer_system_cms203_230915_12.pdf"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "キャンセル料：お店が決めるが、法律で上限の考え方がある",
+        "en": "Cancellation fees: set by the restaurant, with a legal ceiling",
+        "ko": "취소 수수료: 가게가 정하지만 법에 상한의 사고방식이 있다",
+        "zh-Hant": "取消費：由店家訂，但法律有上限的思路",
+        "zh-Hans": "取消费：由店家定，但法律有上限的思路"
+       },
+       "d": {
+        "ja": "キャンセル料の額は店ごとに決められています。日本の消費者契約法では、同じ種類の契約で店に生じる「平均的な損害」を超える部分のキャンセル料は無効とされます。直前のキャンセルほど高い率でも認められやすく、ずっと前のキャンセルに高い率をかけると超えやすい、と消費者庁は説明しています。",
+        "en": "Each restaurant sets its own cancellation fee. Under Japan's Consumer Contract Act, any part of a fee above the 'average loss' the business suffers in such contracts is void. The Consumer Affairs Agency explains that a high rate is more acceptable for last-minute cancellations and more likely to exceed that limit for cancellations made far in advance.",
+        "ko": "취소 수수료 금액은 가게마다 정합니다. 일본 소비자계약법에서는 같은 종류의 계약에서 가게에 생기는 '평균적인 손해'를 넘는 부분의 취소 수수료는 무효입니다. 직전 취소일수록 높은 비율도 인정되기 쉽고, 훨씬 전의 취소에 높은 비율을 매기면 넘기 쉽다고 소비자청은 설명합니다.",
+        "zh-Hant": "取消費金額由各店訂定。依日本的消費者契約法，超過同類契約中店家通常會有的「平均損失」的部分無效。消費者廳說明，越接近當天取消，較高的比例越容易被認可；很早以前取消卻收高比例，就容易超過。",
+        "zh-Hans": "取消费金额由各店确定。依日本的消费者契约法，超过同类契约中店家通常会有的“平均损失”的部分无效。消费者厅说明，越接近当天取消，较高的比例越容易被认可；很早以前取消却收高比例，就容易超过。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "book",
+     "h": {
+      "ja": "予約するとき",
+      "en": "When you book",
+      "ko": "예약할 때",
+      "zh-Hant": "訂位時",
+      "zh-Hans": "订位时"
+     },
+     "items": [
+      {
+       "id": "check",
+       "internal": true,
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "予約の時に確かめること",
+        "en": "What to check when you book",
+        "ko": "예약할 때 확인할 것",
+        "zh-Hant": "訂位時要確認的事",
+        "zh-Hans": "订位时要确认的事"
+       },
+       "steps": {
+        "ja": [
+         "人数・日付・時間",
+         "席だけの予約か、コースの予約か",
+         "キャンセル料がかかるのはいつからか、いくらか",
+         "遅れたとき、何分まで待ってもらえるか",
+         "行けなくなったときの連絡の方法（電話・予約のページ）"
+        ],
+        "en": [
+         "Number of people, date and time",
+         "Table only, or a set course",
+         "When cancellation fees start, and how much",
+         "How late you can be before the table is released",
+         "How to contact them if you can't come (phone or booking page)"
+        ],
+        "ko": [
+         "인원·날짜·시간",
+         "자리만 예약인지, 코스 예약인지",
+         "취소 수수료가 언제부터 얼마인지",
+         "늦을 때 몇 분까지 기다려 주는지",
+         "못 가게 됐을 때 연락 방법 (전화·예약 페이지)"
+        ],
+        "zh-Hant": [
+         "人數・日期・時間",
+         "只訂座位，還是訂套餐",
+         "取消費從什麼時候開始、多少錢",
+         "遲到時能等幾分鐘",
+         "不能去時怎麼聯絡（電話・訂位頁面）"
+        ],
+        "zh-Hans": [
+         "人数・日期・时间",
+         "只订座位，还是订套餐",
+         "取消费从什么时候开始、多少钱",
+         "迟到时能等几分钟",
+         "不能去时怎么联系（电话・订位页面）"
+        ]
+       }
+      },
+      {
+       "id": "contact",
+       "internal": true,
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "遅れる・行けないときは、わかった時点ですぐ連絡",
+        "en": "Running late or can't come? Tell them as soon as you know",
+        "ko": "늦거나 못 갈 때는 안 순간 바로 연락",
+        "zh-Hant": "會遲到或不能去，一知道就馬上聯絡",
+        "zh-Hans": "会迟到或不能去，一知道就马上联系"
+       },
+       "d": {
+        "ja": "電話で話すのが不安なら、予約したページのキャンセル・変更の機能や、宿のフロントに頼む方法もあります。下の言葉は電話や店頭でそのまま使えます。特定の予約サイトは勧めていません。",
+        "en": "If phoning feels hard, use the cancel/change function on the page you booked through, or ask your hotel's front desk to help. The phrases below work on the phone or at the door. We don't recommend any particular booking site.",
+        "ko": "전화로 말하기가 불안하면 예약한 페이지의 취소·변경 기능이나 숙소 프런트에 부탁하는 방법도 있습니다. 아래 말은 전화나 가게 앞에서 그대로 쓸 수 있습니다. 특정 예약 사이트는 권하지 않습니다.",
+        "zh-Hant": "如果不敢打電話，可以用訂位頁面的取消・更改功能，或請住處櫃台幫忙。下面的短句在電話裡或店門口都能直接用。本站不推薦特定訂位網站。",
+        "zh-Hans": "如果不敢打电话，可以用订位页面的取消・更改功能，或请住处前台帮忙。下面的短句在电话里或店门口都能直接用。本站不推荐特定订位网站。"
+       },
+       "phrases": [
+        {
+         "ja": "予約した〇〇です。",
+         "ro": "Yoyaku shita (name) desu.",
+         "m": {
+          "en": "I have a booking under (name).",
+          "ko": "예약한 ○○입니다.",
+          "zh-Hant": "我是訂位的○○。",
+          "zh-Hans": "我是订位的○○。"
+         }
+        },
+        {
+         "ja": "10分ほど遅れます。",
+         "ro": "Juppun hodo okuremasu.",
+         "m": {
+          "en": "I'll be about 10 minutes late.",
+          "ko": "10분 정도 늦어요.",
+          "zh-Hant": "我會晚到10分鐘左右。",
+          "zh-Hans": "我会晚到10分钟左右。"
+         }
+        },
+        {
+         "ja": "予約をキャンセルしたいです。",
+         "ro": "Yoyaku o kyanseru shitai desu.",
+         "m": {
+          "en": "I'd like to cancel my booking.",
+          "ko": "예약을 취소하고 싶어요.",
+          "zh-Hant": "我想取消訂位。",
+          "zh-Hans": "我想取消订位。"
+         }
+        },
+        {
+         "ja": "人数を変えたいです。",
+         "ro": "Ninzū o kaetai desu.",
+         "m": {
+          "en": "I'd like to change the number of people.",
+          "ko": "인원을 바꾸고 싶어요.",
+          "zh-Hant": "我想更改人數。",
+          "zh-Hans": "我想更改人数。"
+         }
+        },
+        {
+         "ja": "予約していませんが、入れますか？",
+         "ro": "Yoyaku shite imasen ga, hairemasu ka?",
+         "m": {
+          "en": "We don't have a booking — do you have a table?",
+          "ko": "예약은 안 했는데 들어갈 수 있어요?",
+          "zh-Hant": "沒有訂位，可以進去嗎？",
+          "zh-Hans": "没有订位，可以进去吗？"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowds",
+   "file": "crowds.html",
+   "icon": "clock",
+   "cities": [
+    "kyoto",
+    "hiroshima",
+    "kanazawa",
+    "hyogo",
+    "gifu",
+    "yamanashi"
+   ],
+   "title": {
+    "ja": "混む名所のすいている時間と避け方｜Jimoto Japan",
+    "en": "Beat the Crowds at Japan's Big Sights | Jimoto Japan",
+    "ko": "붐비는 명소의 한산한 시간과 피하는 법 | Jimoto Japan",
+    "zh-Hant": "熱門景點的離峰時間與避開人潮 | Jimoto Japan",
+    "zh-Hans": "热门景点的错峰时间与避开人流 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "京都（清水寺・嵐山の竹林・伏見稲荷・初詣）、広島の平和記念資料館、宮島、姫路城、兼六園、白川郷のライトアップ、富士山の吉田ルート：公式や自治体が出している混雑の予測・すいている時間・決まりだけをまとめました。",
+    "en": "Kyoto (Kiyomizu-dera, Arashiyama bamboo grove, Fushimi Inari, New Year visits), Hiroshima Peace Memorial Museum, Miyajima, Himeji Castle, Kenrokuen, Shirakawa-go light-up and Mt Fuji's Yoshida Trail: only the crowd forecasts, quieter times and rules published by official bodies.",
+    "ko": "교토(기요미즈데라·아라시야마 대나무숲·후시미이나리·새해 참배), 히로시마 평화기념자료관, 미야지마, 히메지성, 겐로쿠엔, 시라카와고 라이트업, 후지산 요시다 루트: 공식·지자체가 낸 혼잡 예측·한산한 시간·규칙만 모았습니다.",
+    "zh-Hant": "京都（清水寺・嵐山竹林・伏見稻荷・新年參拜）、廣島和平紀念資料館、宮島、姬路城、兼六園、白川鄉點燈、富士山吉田路線：只整理官方和地方政府公布的人潮預測、人少的時間和規定。",
+    "zh-Hans": "京都（清水寺・岚山竹林・伏见稻荷・新年参拜）、广岛和平纪念资料馆、宫岛、姬路城、兼六园、白川乡点灯、富士山吉田路线：只整理官方和地方政府公布的人流预测、人少的时间和规定。"
+   },
+   "h1": {
+    "ja": "混む名所の避け方",
+    "en": "Avoiding the crowds",
+    "ko": "붐비는 명소 피하기",
+    "zh-Hant": "避開熱門景點的人潮",
+    "zh-Hans": "避开热门景点的人流"
+   },
+   "lead": {
+    "ja": "有名な所は、日中と連休に人が集中します。ここでは、公式のサイトや自治体が出している「混雑の予測」「すいている時間」「入るための決まり」がある所だけを載せています。行く日の情報は、それぞれの公式のページで確かめてください。",
+    "en": "Famous sights get crowded in the middle of the day and on holidays. This page lists only places where an official site or local government publishes a crowd forecast, quieter hours or entry rules. Check each official page for your date.",
+    "ko": "유명한 곳은 낮 시간과 연휴에 사람이 몰립니다. 여기에는 공식 사이트나 지자체가 내고 있는 '혼잡 예측', '한산한 시간', '입장 규칙'이 있는 곳만 실었습니다. 가는 날의 정보는 각 공식 페이지에서 확인하세요.",
+    "zh-Hant": "有名的地方白天和連假人最多。這裡只收錄官方網站或地方政府有公布「人潮預測」「人少的時間」「入場規定」的地方。去的那天的資訊，請在各官方頁面確認。",
+    "zh-Hans": "有名的地方白天和连假人最多。这里只收录官方网站或地方政府有公布“人流预测”“人少的时间”“入场规定”的地方。去的那天的信息，请在各官方页面确认。"
+   },
+   "lead_src": "https://ja.kyoto.travel/comfort/",
+   "card": {
+    "ja": "京都・広島・宮島・姫路・兼六園・白川郷・富士山の混雑と時間",
+    "en": "Kyoto, Hiroshima, Miyajima, Himeji, Fuji: crowds and times",
+    "ko": "교토·히로시마·미야지마·히메지·후지산 혼잡과 시간",
+    "zh-Hant": "京都・廣島・宮島・姬路・富士山的人潮與時間",
+    "zh-Hans": "京都・广岛・宫岛・姬路・富士山的人流与时间"
+   },
+   "sections": [
+    {
+     "id": "kyoto",
+     "h": {
+      "ja": "京都",
+      "en": "Kyoto",
+      "ko": "교토",
+      "zh-Hant": "京都",
+      "zh-Hans": "京都"
+     },
+     "items": [
+      {
+       "id": "map",
+       "cities": [
+        "kyoto"
+       ],
+       "src": [
+        "https://ja.kyoto.travel/comfort/",
+        "https://www.city.kyoto.lg.jp/sankan/page/0000360210.html",
+        "https://www.japan.travel/en/destinations/kansai/kyoto/"
+       ],
+       "checked": "2026-12-30",
+       "link": "https://ja.kyoto.travel/comfort/",
+       "t": {
+        "ja": "京都観光快適度マップ：時間帯ごとの混み具合の予測",
+        "en": "Kyoto's comfort map: crowd forecasts by time of day",
+        "ko": "교토 관광 쾌적도 맵: 시간대별 혼잡 예측",
+        "zh-Hant": "京都觀光舒適度地圖：各時段的人潮預測",
+        "zh-Hans": "京都观光舒适度地图：各时段的人流预测"
+       },
+       "d": {
+        "ja": "京都市と京都市観光協会が無料で出している地図で、竹林の小径や金閣寺の近くなど人気の所の混み具合を、時間帯ごとに5段階で予測しています。一部はライブカメラで今の様子も見られます。日本政府観光局も、この地図を使うことと、人気の寺は朝の開門すぐに行くことを勧めています。",
+        "en": "A free map from Kyoto City and the Kyoto City Tourism Association that forecasts crowding at popular spots — such as the Bamboo Grove path and the Kinkaku-ji area — on a five-level scale by time of day, with live cameras at some spots. JNTO also recommends using it and visiting popular temples right at opening time.",
+        "ko": "교토시와 교토시관광협회가 무료로 내는 지도로, 대나무숲 길이나 금각사 근처 등 인기 있는 곳의 혼잡도를 시간대별 5단계로 예측합니다. 일부는 라이브 카메라로 지금 모습도 볼 수 있습니다. 일본정부관광국도 이 지도를 쓰고, 인기 있는 절은 아침 개문 직후에 가라고 권합니다.",
+        "zh-Hant": "京都市和京都市觀光協會免費提供的地圖，以5個等級預測竹林小徑、金閣寺附近等熱門地點各時段的擁擠程度，部分地點還能用即時攝影機看現況。日本國家旅遊局也建議使用這張地圖，並在熱門寺院一開門就去。",
+        "zh-Hans": "京都市和京都市观光协会免费提供的地图，以5个等级预测竹林小径、金阁寺附近等热门地点各时段的拥挤程度，部分地点还能用实时摄像头看现况。日本国家旅游局也建议使用这张地图，并在热门寺院一开门就去。"
+       }
+      },
+      {
+       "id": "newyear",
+       "cities": [
+        "kyoto"
+       ],
+       "src": [
+        "https://www.city.kyoto.lg.jp/sankan/page/0000361164.html",
+        "https://ja.kyoto.travel/news/format.php?id=458"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "初詣：開門すぐと元日の午前が特に混む",
+        "en": "New Year visits: right after opening and the morning of 1 January are busiest",
+        "ko": "새해 참배: 개문 직후와 1월 1일 오전이 특히 붐빈다",
+        "zh-Hant": "新年參拜：剛開門和元旦上午特別擁擠",
+        "zh-Hans": "新年参拜：刚开门和元旦上午特别拥挤"
+       },
+       "d": {
+        "ja": "京都市は、八坂神社・伏見稲荷大社・北野天満宮・錦市場の年末年始の混雑の予測とライブカメラを案内し、初詣は開門直後と元日の午前が特に混むので日をずらすよう呼びかけています。",
+        "en": "Kyoto City publishes New Year crowd forecasts and live cameras for Yasaka Shrine, Fushimi Inari Taisha, Kitano Tenmangu and Nishiki Market, and notes that right after opening and the morning of 1 January are the busiest — it asks visitors to spread out their visits.",
+        "ko": "교토시는 야사카 신사·후시미이나리 대사·기타노 텐만구·니시키 시장의 연말연시 혼잡 예측과 라이브 카메라를 안내하고, 새해 참배는 개문 직후와 1월 1일 오전이 특히 붐비니 날을 바꾸라고 당부합니다.",
+        "zh-Hant": "京都市公布八坂神社、伏見稻荷大社、北野天滿宮、錦市場的年末年初人潮預測和即時攝影機，並提醒新年參拜在剛開門和元旦上午特別擁擠，請錯開日期。",
+        "zh-Hans": "京都市公布八坂神社、伏见稻荷大社、北野天满宫、锦市场的年末年初人流预测和实时摄像头，并提醒新年参拜在刚开门和元旦上午特别拥挤，请错开日期。"
+       }
+      },
+      {
+       "id": "kiyomizu",
+       "cities": [
+        "kyoto"
+       ],
+       "src": [
+        "https://ja.kyoto.travel/times/morning/article/single.php?id=85"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "清水寺：朝6時の開門すぐは人が少ない",
+        "en": "Kiyomizu-dera: quiet right after the 6:00 opening",
+        "ko": "기요미즈데라: 아침 6시 개문 직후는 사람이 적다",
+        "zh-Hant": "清水寺：早上6點剛開門時人少",
+        "zh-Hans": "清水寺：早上6点刚开门时人少"
+       },
+       "d": {
+        "ja": "京都市の公式の観光サイトは、清水寺は6時に開門し（季節で変わる）、日中はにぎわっていても朝一番は人が少なく静かに拝観できると紹介しています。",
+        "en": "Kyoto City's official tourism site notes that Kiyomizu-dera opens at 6:00 (varies by season) and, though busy by day, is quiet first thing in the morning.",
+        "ko": "교토시 공식 관광 사이트는 기요미즈데라가 6시에 개문하며(계절에 따라 다름), 낮에는 붐벼도 아침 일찍은 사람이 적어 조용히 참배할 수 있다고 소개합니다.",
+        "zh-Hant": "京都市官方觀光網站介紹，清水寺6點開門（依季節而異），白天人多，但一早人少，可以安靜參拜。",
+        "zh-Hans": "京都市官方观光网站介绍，清水寺6点开门（依季节而异），白天人多，但一早人少，可以安静参拜。"
+       }
+      },
+      {
+       "id": "arashiyama",
+       "cities": [
+        "kyoto"
+       ],
+       "src": [
+        "https://ja.kyoto.travel/tourism/article/asakanko-yorukanko/post/single.php?id=353",
+        "https://plus.kyoto.travel/entry/manner_kyoto"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "嵐山の竹林の小径：早朝か、亀山公園を通る道で",
+        "en": "Arashiyama Bamboo Grove: go early, or approach via Kameyama Park",
+        "ko": "아라시야마 대나무숲 길: 이른 아침, 또는 가메야마 공원을 지나는 길로",
+        "zh-Hant": "嵐山竹林小徑：一早去，或經龜山公園過去",
+        "zh-Hans": "岚山竹林小径：一早去，或经龟山公园过去"
+       },
+       "d": {
+        "ja": "京都市の公式サイトは、日中は混む竹林の小径も早朝は静かだと紹介し、比較的すいている亀山公園を通って竹林へ行く道を勧めています。",
+        "en": "Kyoto City's official sites say the Bamboo Grove path, crowded by day, is calm early in the morning, and suggest reaching it through the relatively quiet Kameyama Park.",
+        "ko": "교토시 공식 사이트는 낮에 붐비는 대나무숲 길도 이른 아침에는 조용하다고 소개하고, 비교적 한산한 가메야마 공원을 지나 대나무숲으로 가는 길을 권합니다.",
+        "zh-Hant": "京都市官方網站介紹，白天擁擠的竹林小徑在清晨很安靜，並建議經過人比較少的龜山公園前往竹林。",
+        "zh-Hans": "京都市官方网站介绍，白天拥挤的竹林小径在清晨很安静，并建议经过人比较少的龟山公园前往竹林。"
+       }
+      },
+      {
+       "id": "inari",
+       "cities": [
+        "kyoto"
+       ],
+       "src": [
+        "https://kyoto.travel/en/itineraries/fushimi-inari-tofukuji-hike/",
+        "https://kyoto.travel/en/news/the-fushimi-inari-taisha-shrine-area-is-currently-very-crowded/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "伏見稲荷：入口の千本鳥居の先まで登ると人が減る",
+        "en": "Fushimi Inari: crowds thin as you climb past the entrance gates",
+        "ko": "후시미이나리: 입구의 센본도리이 너머로 올라가면 사람이 줄어든다",
+        "zh-Hant": "伏見稻荷：爬過入口的千本鳥居後人會變少",
+        "zh-Hans": "伏见稻荷：爬过入口的千本鸟居后人会变少"
+       },
+       "d": {
+        "ja": "京都市の観光サイトは、伏見稲荷の周りがとても混んでいると案内しています。入口の鳥居を過ぎて山へ登る道や、東福寺へ歩く道を、混む前の時間に歩くことを紹介しています。",
+        "en": "Kyoto's official tourism site warns that the Fushimi Inari area is very crowded, and suggests hiking beyond the entrance gates up the mountain — or on towards Tofuku-ji — before the later crowds arrive.",
+        "ko": "교토시 관광 사이트는 후시미이나리 주변이 매우 붐빈다고 안내합니다. 입구의 도리이를 지나 산으로 오르는 길이나 도후쿠지로 걷는 길을 붐비기 전 시간에 걷는 것을 소개합니다.",
+        "zh-Hant": "京都市觀光網站提醒伏見稻荷一帶非常擁擠，並介紹在人潮湧入前，走過入口鳥居往山上爬，或走到東福寺的路線。",
+        "zh-Hans": "京都市观光网站提醒伏见稻荷一带非常拥挤，并介绍在人流涌入前，走过入口鸟居往山上爬，或走到东福寺的路线。"
+       }
+      },
+      {
+       "id": "station",
+       "cities": [
+        "kyoto"
+       ],
+       "src": [
+        "https://kyoto.travel/en/getting-around/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "京都駅で乗り換えず、行き先に近い駅まで電車で",
+        "en": "Skip changing at Kyoto Station: ride to the station nearest your sight",
+        "ko": "교토역에서 갈아타지 말고 목적지에 가까운 역까지 전철로",
+        "zh-Hant": "不要在京都站轉車，搭電車到離目的地近的車站",
+        "zh-Hans": "不要在京都站换乘，乘电车到离目的地近的车站"
+       },
+       "d": {
+        "ja": "京都市の観光サイトは、混雑を避けるため JR 京都駅で降りるのを避け、行き先にいちばん近い駅まで電車で行ってからそこから動くよう勧めています。",
+        "en": "Kyoto's official tourism site advises avoiding getting off at JR Kyoto Station to dodge crowds: take the train to the station closest to where you're going and continue from there.",
+        "ko": "교토시 관광 사이트는 혼잡을 피하려면 JR 교토역에서 내리지 말고, 목적지에 가장 가까운 역까지 전철로 간 뒤 거기서 움직이라고 권합니다.",
+        "zh-Hant": "京都市觀光網站建議，為了避開人潮，不要在JR京都站下車，搭電車到離目的地最近的車站再出發。",
+        "zh-Hans": "京都市观光网站建议，为了避开人流，不要在JR京都站下车，乘电车到离目的地最近的车站再出发。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "west",
+     "h": {
+      "ja": "広島・宮島・姫路・金沢",
+      "en": "Hiroshima, Miyajima, Himeji, Kanazawa",
+      "ko": "히로시마·미야지마·히메지·가나자와",
+      "zh-Hant": "廣島・宮島・姬路・金澤",
+      "zh-Hans": "广岛・宫岛・姬路・金泽"
+     },
+     "items": [
+      {
+       "id": "hpmm",
+       "cities": [
+        "hiroshima"
+       ],
+       "src": [
+        "https://hpmmuseum.jp/?lang=eng",
+        "https://hpmmuseum.jp/modules/xelfinder/index.php/view/2912/HPMM_WebTicket_Flyer_J_HQ.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "平和記念資料館：日中は混む。朝と夕方の時間帯はWEBチケットだけ",
+        "en": "Peace Memorial Museum: busy by day; early-morning and evening slots are web-ticket only",
+        "ko": "평화기념자료관: 낮에는 붐빈다. 아침과 저녁 시간대는 웹 티켓만",
+        "zh-Hant": "和平紀念資料館：白天擁擠，早上和傍晚的時段只限網路票",
+        "zh-Hans": "和平纪念资料馆：白天拥挤，早上和傍晚的时段只限网络票"
+       },
+       "d": {
+        "ja": "広島平和記念資料館は、日中は館内がたいへん混むとして、朝の開館直後と夕方の時間帯の入館を勧めています。この時間帯は前もってWEBでチケットを買った人だけが入れ、WEBチケットは早く売り切れることがあります。",
+        "en": "The Hiroshima Peace Memorial Museum says it gets very crowded during the day and recommends the early-morning and evening slots. Those slots are only for visitors who bought a web ticket in advance, and web tickets can sell out early.",
+        "ko": "히로시마 평화기념자료관은 낮에는 관내가 매우 붐빈다며 아침 개관 직후와 저녁 시간대 입관을 권합니다. 이 시간대는 미리 웹에서 티켓을 산 사람만 들어갈 수 있고, 웹 티켓은 일찍 매진될 수 있습니다.",
+        "zh-Hant": "廣島和平紀念資料館表示白天館內非常擁擠，建議在早上剛開館和傍晚的時段入館。這些時段只有事先在網路買票的人能進，網路票可能提早賣完。",
+        "zh-Hans": "广岛和平纪念资料馆表示白天馆内非常拥挤，建议在早上刚开馆和傍晚的时段入馆。这些时段只有事先在网上买票的人能进，网络票可能提前卖完。"
+       }
+      },
+      {
+       "id": "miyajima",
+       "cities": [
+        "hiroshima"
+       ],
+       "src": [
+        "https://www.city.hatsukaichi.hiroshima.jp/soshiki/41/98302.html",
+        "https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/91719.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "宮島：混む日は宮島口の道路と駐車場が朝から満杯。電車で",
+        "en": "Miyajima: on busy days the roads and car parks at Miyajimaguchi fill up early — come by train",
+        "ko": "미야지마: 붐비는 날은 미야지마구치 도로와 주차장이 아침부터 꽉 찬다. 전철로",
+        "zh-Hant": "宮島：擁擠的日子宮島口的道路和停車場一早就滿，請搭電車",
+        "zh-Hans": "宫岛：拥挤的日子宫岛口的道路和停车场一早就满，请乘电车"
+       },
+       "d": {
+        "ja": "廿日市市は、フェリー乗り場のある宮島口の混雑予想カレンダーを出しています。特に混む日は、朝8時には海側の駐車場が満車になり、9時半ごろには国道2号が渋滞すると案内しています。",
+        "en": "Hatsukaichi City publishes a crowd calendar for Miyajimaguchi, where the ferries leave. On the busiest days, it says, the seaside car parks are full by 8:00 and National Route 2 is jammed from around 9:30.",
+        "ko": "하쓰카이치시는 페리 승강장이 있는 미야지마구치의 혼잡 예상 캘린더를 냅니다. 특히 붐비는 날은 아침 8시에 바다 쪽 주차장이 만차가 되고, 9시 반쯤에는 국도 2호가 정체된다고 안내합니다.",
+        "zh-Hant": "廿日市市公布有渡輪碼頭的宮島口人潮預測日曆。特別擁擠的日子，早上8點靠海側的停車場就會停滿，9點半左右國道2號開始塞車。",
+        "zh-Hans": "廿日市市公布有渡轮码头的宫岛口人流预测日历。特别拥挤的日子，早上8点靠海侧的停车场就会停满，9点半左右国道2号开始堵车。"
+       }
+      },
+      {
+       "id": "himeji",
+       "cities": [
+        "hyogo"
+       ],
+       "src": [
+        "https://www.himejicastle.jp/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "姫路城：今の混み具合と年間の混雑予想を公式サイトで",
+        "en": "Himeji Castle: live crowd status and an annual forecast on the official site",
+        "ko": "히메지성: 지금 혼잡도와 연간 혼잡 예상을 공식 사이트에서",
+        "zh-Hant": "姬路城：官網有即時擁擠狀況和全年人潮預測",
+        "zh-Hans": "姬路城：官网有实时拥挤状况和全年人流预测"
+       },
+       "d": {
+        "ja": "姫路城の公式サイトには、天守の中の今の混み具合と、年間の混雑予想が出ています。開城は9時〜17時、入城は16時までです。",
+        "en": "Himeji Castle's official site shows how crowded the keep is right now and an annual crowd forecast. Open 9:00–17:00, last entry 16:00.",
+        "ko": "히메지성 공식 사이트에는 천수각 안의 지금 혼잡도와 연간 혼잡 예상이 나와 있습니다. 개성은 9시~17시, 입성은 16시까지입니다.",
+        "zh-Hant": "姬路城官網會顯示天守內目前的擁擠程度和全年人潮預測。開放時間9點到17點，16點停止入城。",
+        "zh-Hans": "姬路城官网会显示天守内目前的拥挤程度和全年人流预测。开放时间9点到17点，16点停止入城。"
+       }
+      },
+      {
+       "id": "kenrokuen",
+       "cities": [
+        "kanazawa"
+       ],
+       "src": [
+        "https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/info.html"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "兼六園：朝早くは無料で入れる（早朝開園）",
+        "en": "Kenrokuen: free early-morning opening",
+        "ko": "겐로쿠엔: 이른 아침에는 무료로 들어갈 수 있다 (조조 개원)",
+        "zh-Hant": "兼六園：清晨免費開放",
+        "zh-Hans": "兼六园：清晨免费开放"
+       },
+       "d": {
+        "ja": "兼六園は、有料の時間の前に無料の早朝開園をしています。始まる時間は季節で変わり（早い時期は4時から）、入口は蓮池門口と随身坂口だけ、有料の時間の15分前までに出ます。",
+        "en": "Kenrokuen opens free of charge early in the morning, before paid hours. Start times vary by season (from 4:00 at the earliest); only the Renchimon and Zuishinzaka gates are open, and you must leave 15 minutes before paid hours begin.",
+        "ko": "겐로쿠엔은 유료 시간 전에 무료 조조 개원을 합니다. 시작 시간은 계절에 따라 다르고(이른 시기는 4시부터), 입구는 렌치몬구치와 즈이진자카구치뿐이며, 유료 시간 15분 전까지 나가야 합니다.",
+        "zh-Hant": "兼六園在收費時段前有免費的清晨開放。開始時間依季節而異（最早4點），只開蓮池門口和隨身坂口，要在收費時段開始前15分鐘離園。",
+        "zh-Hans": "兼六园在收费时段前有免费的清晨开放。开始时间依季节而异（最早4点），只开莲池门口和随身坂口，要在收费时段开始前15分钟离园。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "rules",
+     "h": {
+      "ja": "予約や人数の決まりがある所",
+      "en": "Places with booking or visitor limits",
+      "ko": "예약·인원 규칙이 있는 곳",
+      "zh-Hant": "有預約或人數規定的地方",
+      "zh-Hans": "有预约或人数规定的地方"
+     },
+     "items": [
+      {
+       "id": "shirakawa",
+       "cities": [
+        "gifu"
+       ],
+       "src": [
+        "https://shirakawa-go.gr.jp/events/441/",
+        "https://www.vill.shirakawa.lg.jp/2768.htm",
+        "https://shirakawa-go.gr.jp/events/460/"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "白川郷のライトアップ（2027年は1月11・17・24・31日）：完全予約制",
+        "en": "Shirakawa-go light-up (11, 17, 24, 31 Jan 2027): reservation only",
+        "ko": "시라카와고 라이트업(2027년 1월 11·17·24·31일): 완전 예약제",
+        "zh-Hant": "白川鄉點燈（2027年1月11・17・24・31日）：完全預約制",
+        "zh-Hans": "白川乡点灯（2027年1月11・17・24・31日）：完全预约制"
+       },
+       "d": {
+        "ja": "白川郷観光協会と白川村によると、ライトアップは完全な事前予約制で、当日来ても参加できず、当日券もありません。開催日は14時以降の入場を断っています。宿泊・指定駐車場・タクシー・バスツアーなどで参加します。",
+        "en": "According to the Shirakawa-go Tourist Association and Shirakawa Village, the light-up is by advance reservation only: you can't join by just turning up, and there are no same-day tickets. On event days entry is refused after 14:00. You take part via a lodging stay, a reserved car park, taxi or a bus tour.",
+        "ko": "시라카와고 관광협회와 시라카와촌에 따르면 라이트업은 완전 사전 예약제로, 당일에 와도 참가할 수 없고 당일권도 없습니다. 개최일에는 14시 이후 입장을 거절합니다. 숙박·지정 주차장·택시·버스 투어 등으로 참가합니다.",
+        "zh-Hant": "根據白川鄉觀光協會和白川村，點燈活動是完全事先預約制，當天來也不能參加，也沒有當日票。活動日14點以後謝絕入場。可透過住宿、指定停車場、計程車、巴士旅遊團等方式參加。",
+        "zh-Hans": "根据白川乡观光协会和白川村，点灯活动是完全事先预约制，当天来也不能参加，也没有当日票。活动日14点以后谢绝入场。可通过住宿、指定停车场、出租车、巴士旅游团等方式参加。"
+       }
+      },
+      {
+       "id": "fuji",
+       "cities": [
+        "yamanashi"
+       ],
+       "src": [
+        "https://www.fujisan-climb.jp/en/yamanashi-notice/",
+        "https://www.fujisan-climb.jp/wp-content/uploads/2026/03/Yamanashi_Notice_MtFuji2026JP_EN.pdf"
+       ],
+       "checked": "2026-12-30",
+       "t": {
+        "ja": "富士山の吉田ルート：1人4,000円・1日4,000人まで・14時〜翌3時はゲートが閉まる",
+        "en": "Mt Fuji Yoshida Trail: ¥4,000 per person, 4,000 climbers a day, gate closed 14:00–3:00",
+        "ko": "후지산 요시다 루트: 1인 4,000엔·하루 4,000명까지·14시~다음 날 3시 게이트 폐쇄",
+        "zh-Hant": "富士山吉田路線：每人4,000日圓・每天上限4,000人・14點到隔天3點閘門關閉",
+        "zh-Hans": "富士山吉田路线：每人4,000日元・每天上限4,000人・14点到次日3点闸门关闭"
+       },
+       "d": {
+        "ja": "山梨県の公式サイトでは、2026年の登山期間（7月1日〜9月10日）、五合目のゲートで1人4,000円がかかり、1日4,000人までで、14時から翌3時まではゲートが閉まりました（山小屋に泊まる人を除く）。2027年は7月上旬〜9月上旬の予定で、決まりは公式サイトの発表を確かめます。",
+        "en": "Yamanashi Prefecture's official site says that in the 2026 season (1 July–10 September) the 5th-station gate charged ¥4,000 per person, allowed up to 4,000 climbers a day and was closed from 14:00 to 3:00 (except for hut guests). The 2027 season is planned for early July to early September; check the official announcement for its rules.",
+        "ko": "야마나시현 공식 사이트에 따르면 2026년 등산 기간(7월 1일~9월 10일)에는 5합목 게이트에서 1인 4,000엔이 들었고, 하루 4,000명까지이며, 14시부터 다음 날 3시까지 게이트가 닫혔습니다(산장 숙박자 제외). 2027년은 7월 초~9월 초 예정이며, 규칙은 공식 사이트 발표를 확인하세요.",
+        "zh-Hant": "根據山梨縣官網，2026年登山期間（7月1日～9月10日），五合目閘門每人收4,000日圓，每天上限4,000人，14點到隔天3點閘門關閉（住山屋者除外）。2027年預定7月上旬到9月上旬，規定請看官網公告。",
+        "zh-Hans": "根据山梨县官网，2026年登山期间（7月1日～9月10日），五合目闸门每人收4,000日元，每天上限4,000人，14点到次日3点闸门关闭（住山屋者除外）。2027年预定7月上旬到9月上旬，规定请看官网公告。"
+       }
+      },
+      {
+       "id": "reserve",
+       "internal": true,
+       "checked": "2026-12-30",
+       "link": "reserve.html",
+       "t": {
+        "ja": "予約しないと入れない所の一覧は別のページに",
+        "en": "Places that need a booking are listed on another page",
+        "ko": "예약해야 들어갈 수 있는 곳 목록은 다른 페이지에",
+        "zh-Hant": "要預約才能進去的地方，請看另一頁的一覽",
+        "zh-Hans": "要预约才能进去的地方，请看另一页的一览"
+       },
+       "d": {
+        "ja": "美術館や展望台など、予約しないと入れない所と発売日は「予約が要る所」のページにまとめています。",
+        "en": "Museums, observation decks and other places that need advance booking — with their release dates — are on our 'Book ahead' page.",
+        "ko": "미술관·전망대 등 예약해야 들어갈 수 있는 곳과 발매일은 '예약이 필요한 곳' 페이지에 정리해 두었습니다.",
+        "zh-Hant": "美術館、展望台等要預約才能進去的地方和開賣日，整理在「需要預約的地方」頁面。",
+        "zh-Hans": "美术馆、展望台等要预约才能进去的地方和开卖日，整理在“需要预约的地方”页面。"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

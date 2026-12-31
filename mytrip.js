@@ -1,4 +1,5 @@
 // Jimoto Japan：旅のメモ（mytrip.html）。保存した項目をエリアごと・日ごとに並べ、メモ・地図・書き出し・共有リンク・印刷。docs/TRIP_UGC.md
+// 「余白のある計画」のタブ：必ず（予約あり）・行けたら・自由時間に分け、決まっている時間と終電の目安を別に見せる。共有のリンク（#p=）は id と日・時刻だけ。5言語（ja・en・ko・zh-Hant・zh-Hans）。
 // scripts/trip_mytrip.py が data/sites/hotel-total/mytrip.js に写す。手で直すのはこのファイル。save.js（JJTrip）を先に読む。
 // すべてこの端末の中で動く。共有リンクは、一覧をアドレスの # の後ろに入れるだけ（# の後ろはどのサーバーにも送られない）。
 (() => {
@@ -22,7 +23,69 @@
       shared_ok: "Added {n} items", map_h: "Map", map_none: "Save places with a location and they will appear on this map.", count: "{n} items", other: "Other",
       kind_h: "Sight", kind_s: "Shop", kind_n: "Nearby", kind_p: "Theme spot", kind_a: "Area", kind_x: "" },
   };
-  const T = TX[JA ? "ja" : "en"];
+  // 韓国語・中国語（繁體・简体）：旅のメモの文言（scripts/trip_mytrip.py の ko・zh-Hant・zh-Hans のページ）
+  TX.ko = { empty: "아직 저장한 항목이 없습니다. 지역이나 테마 페이지에서 「☆ 저장」을 누르면 여기에 모입니다.",
+    start: "여행지 찾기", unplanned: "날짜 미정", day: "{n}일째", add_day: "하루 추가", rm_day: "마지막 날 빼기", note_ph: "메모 (예약 번호는 적지 마세요. 이 기기에만 저장됩니다)",
+    up: "위로", down: "아래로", del: "빼기", move: "날짜", route: "이날의 경로를 Google 지도에서",
+    clear_q: "저장한 항목과 메모를 모두 지웁니다. 괜찮습니까?", imp_ok: "{n}건을 불러왔습니다", imp_bad: "불러오지 못했습니다 (Jimoto Japan에서 내보낸 파일을 선택하세요)",
+    copy: "복사", copied: "복사했습니다", shared_h: "공유받은 여행 메모 ({n}건)", shared_add: "내 여행 메모에 추가", shared_close: "닫기",
+    shared_ok: "{n}건을 추가했습니다", map_h: "지도", map_none: "위치가 있는 항목을 저장하면 여기에 지도가 나옵니다.", count: "{n}건", other: "기타",
+    kind_h: "볼거리", kind_s: "가게", kind_n: "주변", kind_p: "테마 장소", kind_a: "지역", kind_x: "" };
+  TX["zh-Hant"] = { empty: "還沒有收藏的項目。在地區或主題頁按「☆ 收藏」，就會集中到這裡。",
+    start: "尋找目的地", unplanned: "日期未定", day: "第{n}天", add_day: "增加一天", rm_day: "移除最後一天", note_ph: "備註（請勿寫預約編號。只存在這台裝置）",
+    up: "往上", down: "往下", del: "移除", move: "日期", route: "用 Google 地圖看這天的路線",
+    clear_q: "要刪除所有收藏的項目與備註嗎？", imp_ok: "已讀入 {n} 件", imp_bad: "無法讀入（請選擇從 Jimoto Japan 匯出的檔案）",
+    copy: "複製", copied: "已複製", shared_h: "分享給你的旅程（{n} 件）", shared_add: "加入我的旅程", shared_close: "關閉",
+    shared_ok: "已加入 {n} 件", map_h: "地圖", map_none: "收藏有位置的項目後，這裡會出現地圖。", count: "{n} 件", other: "其他",
+    kind_h: "景點", kind_s: "店家", kind_n: "周邊", kind_p: "主題景點", kind_a: "地區", kind_x: "" };
+  TX["zh-Hans"] = { empty: "还没有收藏的项目。在地区或主题页点「☆ 收藏」，就会集中到这里。",
+    start: "寻找目的地", unplanned: "日期未定", day: "第{n}天", add_day: "增加一天", rm_day: "移除最后一天", note_ph: "备注（请勿写预约编号。只保存在这台设备）",
+    up: "上移", down: "下移", del: "移除", move: "日期", route: "用 Google 地图看这天的路线",
+    clear_q: "要删除所有收藏的项目与备注吗？", imp_ok: "已读入 {n} 件", imp_bad: "无法读入（请选择从 Jimoto Japan 导出的文件）",
+    copy: "复制", copied: "已复制", shared_h: "分享给你的行程（{n} 件）", shared_add: "加入我的行程", shared_close: "关闭",
+    shared_ok: "已加入 {n} 件", map_h: "地图", map_none: "收藏有位置的项目后，这里会出现地图。", count: "{n} 件", other: "其他",
+    kind_h: "景点", kind_s: "店铺", kind_n: "周边", kind_p: "主题景点", kind_a: "地区", kind_x: "" };
+  // 余白のある計画（必ず・行けたら・自由時間）の文言。圧をかける言い方（「全部回る」「急いで」など）はしない
+  const FX = {
+    ja: { lead: "予約や時間が決まっている所と、行けたら行く所を分けて、自由な時間も残せます。「行けたら」の所は、その日の気分で選べば十分です。",
+      must: "必ず（予約あり）", maybe: "行けたら", time: "予約の時間（あれば）", fixed_h: "決まっている時間", fixed_none: "この日は、時間の決まった予定はありません。", notime: "時間は未定",
+      late_h: "帰りの目安（終電・深夜）", late_en: "（英語）", src: "出典", maybe_h: "行けたら", maybe_none: "なし", free_h: "自由時間", free_add: "＋ 自由時間を入れる", free_rm: "外す", free_l: "自由時間",
+      len: { "1h": "1時間ほど", "2h": "2時間ほど", half: "半日", open: "長さは決めない" }, unplanned: "日にちが未定の所は「日程」で日を決めると、ここに入ります。",
+      print: "この計画を印刷", share: "この計画をリンクで送る", share_p: "リンクには、項目の番号・日にち・「必ず／行けたら」・予約の時間・自由時間の長さだけが入ります。名前やメモは入らず、サーバーにも保存されません。開いた人の画面で、名前を公開のページから読み込みます。",
+      shared_h: "送られてきた余白のある計画（{n}件）", loading: "名前を読み込んでいます…", unres: "（名前を読み込めませんでした。通信を確かめてください）", shared_add: "自分の旅のメモに加える", shared_ok: "{n}件を加えました", bad: "このリンクは読み込めませんでした。",
+      day_empty: "この日は、まだ何も入れていません。", pr_h: "余白のある計画", pr_note: "「行けたら」は行けなくても大丈夫な所です。時刻は目安です。終電は乗る駅の時刻表で確かめてください。" },
+    en: { lead: "Keep what is booked or fixed in time apart from the places you'd like to see if there's time, and leave free time too. The \u201cif there's time\u201d places are simply options for the day.",
+      must: "Booked / fixed", maybe: "If there's time", time: "Booking time (if any)", fixed_h: "Fixed times", fixed_none: "Nothing with a fixed time on this day.", notime: "Time not set",
+      late_h: "Getting back (last trains, late night)", late_en: "", src: "Source", maybe_h: "If there's time", maybe_none: "None", free_h: "Free time", free_add: "+ Add free time", free_rm: "Remove", free_l: "Free time",
+      len: { "1h": "About 1 hour", "2h": "About 2 hours", half: "Half a day", open: "No set length" }, unplanned: "Places without a day appear here once you give them a day under \u201cBy day\u201d.",
+      print: "Print this plan", share: "Send this plan as a link", share_p: "The link holds only item IDs, days, booked / if there's time, booking times and free-time lengths \u2014 no names or notes, and nothing is stored on a server. Names are loaded from the public pages on the other person's screen.",
+      shared_h: "A plan with free time ({n} items)", loading: "Loading names\u2026", unres: "(Couldn't load the name \u2014 check your connection)", shared_add: "Add to my trip", shared_ok: "Added {n} items", bad: "This link couldn't be read.",
+      day_empty: "Nothing on this day yet.", pr_h: "Plan with free time", pr_note: "\u201cIf there's time\u201d places are fine to skip. Times are a guide; check last trains on your station's timetable." },
+    ko: { lead: "예약이나 시간이 정해진 곳과, 시간이 되면 가는 곳을 나누고 자유 시간도 남겨 둘 수 있습니다. 「시간 되면」인 곳은 그날 기분에 따라 고르면 충분합니다.",
+      must: "꼭 (예약 있음)", maybe: "시간 되면", time: "예약 시간 (있으면)", fixed_h: "정해진 시간", fixed_none: "이날은 시간이 정해진 일정이 없습니다.", notime: "시간 미정",
+      late_h: "돌아오는 길 (막차·심야)", late_en: " (영어)", src: "출처", maybe_h: "시간 되면", maybe_none: "없음", free_h: "자유 시간", free_add: "+ 자유 시간 넣기", free_rm: "빼기", free_l: "자유 시간",
+      len: { "1h": "1시간 정도", "2h": "2시간 정도", half: "반나절", open: "길이는 정하지 않음" }, unplanned: "날짜가 미정인 곳은 「일정」에서 날짜를 정하면 여기에 들어갑니다.",
+      print: "이 계획 인쇄", share: "이 계획을 링크로 보내기", share_p: "링크에는 항목 번호·날짜·「꼭／시간 되면」·예약 시간·자유 시간의 길이만 들어갑니다. 이름이나 메모는 들어가지 않으며 서버에도 저장되지 않습니다. 받은 사람의 화면에서 이름을 공개 페이지에서 불러옵니다.",
+      shared_h: "공유받은 여유 있는 계획 ({n}건)", loading: "이름을 불러오는 중…", unres: "(이름을 불러오지 못했습니다. 연결을 확인하세요)", shared_add: "내 여행 메모에 추가", shared_ok: "{n}건을 추가했습니다", bad: "이 링크를 읽을 수 없습니다.",
+      day_empty: "이날은 아직 아무것도 넣지 않았습니다.", pr_h: "여유 있는 계획", pr_note: "「시간 되면」인 곳은 못 가도 괜찮은 곳입니다. 시각은 기준입니다. 막차는 타는 역의 시간표에서 확인하세요." },
+    "zh-Hant": { lead: "把已預約或時間固定的行程，和有空再去的地方分開，也能留下自由時間。「有空再去」的地方，當天看心情選就好。",
+      must: "一定要去（已預約）", maybe: "有空再去", time: "預約時間（若有）", fixed_h: "固定的時間", fixed_none: "這天沒有時間固定的行程。", notime: "時間未定",
+      late_h: "回程參考（末班車・深夜）", late_en: "（英文）", src: "出處", maybe_h: "有空再去", maybe_none: "無", free_h: "自由時間", free_add: "＋ 加入自由時間", free_rm: "移除", free_l: "自由時間",
+      len: { "1h": "約1小時", "2h": "約2小時", half: "半天", open: "不設長度" }, unplanned: "日期未定的地方，在「日程」決定日期後就會出現在這裡。",
+      print: "列印這份計畫", share: "用連結傳送這份計畫", share_p: "連結裡只有項目編號、日期、「一定要去／有空再去」、預約時間與自由時間長度。不含名稱與備註，也不會存在伺服器。開啟的人的畫面會從公開頁面讀入名稱。",
+      shared_h: "分享給你的留白行程（{n} 件）", loading: "正在讀入名稱…", unres: "（無法讀入名稱，請確認網路連線）", shared_add: "加入我的旅程", shared_ok: "已加入 {n} 件", bad: "無法讀取這個連結。",
+      day_empty: "這天還沒有安排。", pr_h: "留白的行程", pr_note: "「有空再去」的地方，沒去也沒關係。時間僅供參考；末班車請以搭乘車站的時刻表為準。" },
+    "zh-Hans": { lead: "把已预约或时间固定的行程，和有空再去的地方分开，也能留下自由时间。「有空再去」的地方，当天看心情选就好。",
+      must: "一定要去（已预约）", maybe: "有空再去", time: "预约时间（如有）", fixed_h: "固定的时间", fixed_none: "这天没有时间固定的行程。", notime: "时间未定",
+      late_h: "回程参考（末班车・深夜）", late_en: "（英文）", src: "出处", maybe_h: "有空再去", maybe_none: "无", free_h: "自由时间", free_add: "＋ 加入自由时间", free_rm: "移除", free_l: "自由时间",
+      len: { "1h": "约1小时", "2h": "约2小时", half: "半天", open: "不设长度" }, unplanned: "日期未定的地方，在「日程」决定日期后就会出现在这里。",
+      print: "打印这份计划", share: "用链接发送这份计划", share_p: "链接里只有项目编号、日期、「一定要去／有空再去」、预约时间与自由时间长度。不含名称与备注，也不会保存在服务器。打开的人的界面会从公开页面读入名称。",
+      shared_h: "分享给你的留白行程（{n} 件）", loading: "正在读入名称…", unres: "（无法读入名称，请检查网络连接）", shared_add: "加入我的行程", shared_ok: "已加入 {n} 件", bad: "无法读取这个链接。",
+      day_empty: "这天还没有安排。", pr_h: "留白的行程", pr_note: "「有空再去」的地方，没去也没关系。时间仅供参考；末班车请以乘车车站的时刻表为准。" },
+  };
+  const HL = document.documentElement.lang;
+  const LG = TX[HL] ? HL : (JA ? "ja" : "en");
+  const T = TX[LG], FT = FX[LG];
   const f = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const DAYC = ["#6b7785", "#d1495b", "#2e86ab", "#3b9c5a", "#e08e0b", "#7a5195", "#00897b", "#c2185b", "#5d4037", "#455a64", "#ef6c00", "#1565c0", "#558b2f", "#6a1b9a", "#ad1457"];
@@ -33,6 +96,168 @@
   const save = () => { J.store(st); };
   const all = () => Object.values(st.items);
   const dayItems = d => all().filter(x => x.d === d).sort((a, b) => a.o - b.o || a.at - b.at);
+
+  // ---------- 余白のある計画（必ず・行けたら・自由時間）：この端末だけ（localStorage の jj_trip_flex_v1） ----------
+  // {c: {項目: "m"（必ず・予約あり）| "y"（行けたら）}, tm: {項目: "HH:MM"（予約の時間）}, fr: [{i: 番号, d: 日, len: 1h|2h|half|open}]}
+  // データの形（ほかの機能、例：候補を持ち寄る旅程の下書きが使い回すときもこの形を守る）：
+  //   項目の id（k）は save.js の jj_trip_v1 と同じ（<エリア>_h-<id>・<エリア>_s-<id>・<エリア>_n-<id>・<エリア>_a・t-<テーマ>_p-<id>）。日・順は jj_trip_v1 の d・o。
+  //   共有のリンク #p= は base64url(JSON {v:1, d: 日数, i: [[k, 日(0=未定), 順, 必ず?1:0, 予約の時刻の分(なし=-1)]], f: [[日, LENS の番号]]})。名前・メモ・位置は入れない。
+  // 何も選ばない項目は「行けたら」（予定を詰め込ませない）。数えるのは件数だけ：flex_plan_made/<言語>・flex_plan_shared/<link|print>
+  const FK = "jj_trip_flex_v1", LENS = ["1h", "2h", "half", "open"];
+  const okTime = v => /^([01]?\d|2[0-3]):[0-5]\d$/.test(String(v || ""));
+  const pad = t => { const [h, m] = String(t).split(":"); return String(+h).padStart(2, "0") + ":" + m; };
+  const fid = () => Math.random().toString(36).slice(2, 8) || "f";
+  function fxLoad() {
+    let v = null; try { v = JSON.parse(localStorage.getItem(FK)); } catch (e) {}
+    const o = { c: {}, tm: {}, fr: [] };
+    if (v && typeof v === "object") {
+      for (const [k, c] of Object.entries(v.c || {})) { const kk = J.keyOf(k); if (kk && (c === "m" || c === "y")) o.c[kk] = c; }
+      for (const [k, t] of Object.entries(v.tm || {})) { const kk = J.keyOf(k); if (kk && okTime(t)) o.tm[kk] = pad(t); }
+      for (const f of (Array.isArray(v.fr) ? v.fr : []).slice(0, 60)) {
+        const d = parseInt(f && f.d, 10);
+        if (d >= 1 && d <= 14) o.fr.push({ i: String(f.i || "").replace(/[^a-z0-9]/gi, "").slice(0, 12) || fid(), d, len: LENS.includes(f.len) ? f.len : "2h" });
+      }
+    }
+    return o;
+  }
+  let fx = fxLoad(), fxMade = false;
+  const fxSave = () => { try { localStorage.setItem(FK, JSON.stringify(fx)); } catch (e) {} if (!fxMade) { fxMade = true; J.track("flex_plan_made", LG); } };
+  const clsOf = x => fx.c[x.k] || "y";
+  const byTime = (a, b) => (fx.tm[a.k] || "99") < (fx.tm[b.k] || "99") ? -1 : (fx.tm[a.k] || "99") > (fx.tm[b.k] || "99") ? 1 : a.o - b.o;
+  // 終電・深夜の目安（エリアのページの「着いてから困らないために」と同じデータ。scripts/trip_mytrip.py が mytrip_late.json に書く）
+  let LATE = null, lateP = null;
+  function loadLate() {
+    if (lateP) return;
+    lateP = fetch(J.ROOT + "mytrip_late.json").then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(d => { LATE = (d && d.a) || {}; if (view === "plan") render(); });
+  }
+  function lateLines(ys) {
+    if (!LATE) return "";
+    const seen = new Set(), out = [];
+    for (const x of ys) {
+      const a = x.a, v = a && LATE[a];
+      if (!v || seen.has(a)) continue;
+      seen.add(a);
+      const own = v[LG], txt = own || v.en || "";
+      if (!txt) continue;
+      out.push(`<li><b>${esc(x.an || a)}</b>${own || LG === "en" ? "" : `<small>${esc(FT.late_en)}</small>`} <span${own ? "" : ' lang="en"'}>${esc(txt)}</span>`
+        + (v.src && v.src[0] ? ` <a class="fx-src" href="${esc(v.src[0])}" target="_blank" rel="noopener nofollow">${esc(FT.src)}</a>` : "") + "</li>");
+    }
+    return out.length ? `<h4>${esc(FT.late_h)}</h4><ul class="fx-late">${out.join("")}</ul>` : "";
+  }
+  function prow(x) {
+    const c = clsOf(x), t = fx.tm[x.k] || "";
+    return `<li class="fx-it${c === "m" ? " fx-m" : ""}" data-k="${esc(x.k)}"><div class="fx-top">` + (c === "m" ? `<b class="fx-t">${esc(t || FT.notime)}</b>` : "")
+      + `<span class="fx-nm"><a href="${esc(href(x))}">${esc(x.n)}</a>${x.an ? `<small>${esc(x.an)}</small>` : ""}</span></div>`
+      + `<div class="fx-ctl noprint"><span class="fx-seg" role="group" aria-label="${esc(x.n)}">`
+      + [["m", FT.must], ["y", FT.maybe]].map(([v, l]) => `<button type="button" class="fx-c${c === v ? " on" : ""}" data-act="fxc" data-c="${v}" aria-pressed="${c === v}">${esc(l)}</button>`).join("") + "</span>"
+      + (c === "m" ? `<label class="fx-tm">${esc(FT.time)}<input type="time" data-act="fxt" value="${esc(t)}" step="300"></label>` : "") + `</div></li>`;
+  }
+  function planHtml() {
+    loadLate();
+    let h = `<p class="fx-lead noprint">${esc(FT.lead)}</p><div class="fx-pr fx-prh"><h2>${esc(FT.pr_h)}</h2><p>${esc(FT.pr_note)}</p></div>`;
+    for (let d = 1; d <= st.days; d++) {
+      const ys = dayItems(d), must = ys.filter(x => clsOf(x) === "m").sort(byTime), maybe = ys.filter(x => clsOf(x) !== "m"), frs = fx.fr.filter(f => f.d === d);
+      h += `<section class="mt-g fx-day" data-day="${d}" style="--dc:${DAYC[d % DAYC.length]}"><h2><i class="mt-dot"></i>${esc(f(T.day, { n: d }))}</h2>`;
+      if (!ys.length && !frs.length) h += `<p class="fx-empty">${esc(FT.day_empty)}</p>`;
+      if (ys.length) h += `<div class="fx-box fx-fixed"><h3>${esc(FT.fixed_h)}</h3>` + (must.length ? `<ol class="fx-ol">${must.map(prow).join("")}</ol>` : `<p class="fx-none">${esc(FT.fixed_none)}</p>`) + lateLines(ys) + "</div>";
+      if (ys.length) h += `<div class="fx-box fx-maybe"><h3>${esc(FT.maybe_h)}</h3>` + (maybe.length ? `<ul class="fx-ol">${maybe.map(prow).join("")}</ul>` : `<p class="fx-none">${esc(FT.maybe_none)}</p>`) + "</div>";
+      h += `<div class="fx-box fx-free"><h3>${esc(FT.free_h)}</h3>` + (frs.length ? `<ul class="fx-frl">` + frs.map(fr => `<li class="fx-fr" data-i="${esc(fr.i)}"><span class="fx-frn">${esc(FT.free_l)}</span>`
+        + `<select data-act="fxlen" class="noprint" aria-label="${esc(FT.free_l)}">${LENS.map(l => `<option value="${l}"${fr.len === l ? " selected" : ""}>${esc(FT.len[l])}</option>`).join("")}</select><span class="fx-pr">${esc(FT.len[fr.len])}</span>`
+        + `<button type="button" class="chip ghost noprint" data-act="fxrm">${esc(FT.free_rm)}</button></li>`).join("") + "</ul>" : "")
+        + `<button type="button" class="chip noprint" data-act="fxadd" data-day="${d}">${esc(FT.free_add)}</button></div></section>`;
+    }
+    const un = dayItems(0);
+    if (un.length) h += `<section class="mt-g fx-un noprint"><h2>${esc(T.unplanned)} <small>${esc(f(T.count, { n: un.length }))}</small></h2><p class="fine">${esc(FT.unplanned)}</p><ul class="fx-unl">${un.map(x => `<li><a href="${esc(href(x))}">${esc(x.n)}</a></li>`).join("")}</ul></section>`;
+    h += `<div class="fx-tools noprint"><button type="button" class="chip" data-act="fxprint">${esc(FT.print)}</button> <button type="button" class="chip" data-act="fxshare">${esc(FT.share)}</button>`
+      + `<div class="mt-sharebox fx-sharebox" hidden><p class="fine">${esc(FT.share_p)}</p><div class="mt-shrow"><input type="text" class="fx-shurl" readonly aria-label="URL"><button type="button" class="chip" data-act="fxcopy">${esc(T.copy)}</button></div></div></div>`;
+    return h;
+  }
+  // 共有のリンク（#p=）：[項目の id, 日, 順, 必ず=1, 予約の時刻（分。なしは -1）] と [日, 自由時間の長さの番号] だけ。名前・メモ・位置は入れない
+  const toMin = t => { const [a, b] = t.split(":"); return +a * 60 + +b; };
+  const fromMin = n => String(Math.floor(n / 60)).padStart(2, "0") + ":" + String(n % 60).padStart(2, "0");
+  function fxUrl() {
+    const rows = all().map(x => [x.k, x.d, x.o, clsOf(x) === "m" ? 1 : 0, fx.tm[x.k] ? toMin(fx.tm[x.k]) : -1]).slice(0, 150);
+    return location.href.split("#")[0] + "#p=" + b64e(JSON.stringify({ v: 1, d: st.days, i: rows, f: fx.fr.map(fr => [fr.d, LENS.indexOf(fr.len)]) }));
+  }
+  function fxUnpack(s) {
+    const v = JSON.parse(b64d(s));
+    if (!v || v.v !== 1 || !Array.isArray(v.i)) throw new Error("bad");
+    const items = v.i.slice(0, 150).map(r => {
+      if (!Array.isArray(r)) return null;
+      const k = J.keyOf(r[0]), d = parseInt(r[1], 10), tm = parseInt(r[4], 10);
+      if (!k || !(d >= 0 && d <= 14)) return null;
+      return { k, d, o: Number.isFinite(+r[2]) ? +r[2] : 0, m: r[3] === 1, tm: tm >= 0 && tm < 1440 ? fromMin(tm) : "" };
+    }).filter(Boolean);
+    const frs = (Array.isArray(v.f) ? v.f : []).slice(0, 60).map(r => Array.isArray(r) && r[0] >= 1 && r[0] <= 14 && LENS[r[1]] ? { i: fid(), d: parseInt(r[0], 10), len: LENS[r[1]] } : null).filter(Boolean);
+    if (!items.length && !frs.length) throw new Error("empty");
+    return { days: Math.max(1, Math.min(14, parseInt(v.d, 10) || 1)), items, frs };
+  }
+  // 名前は、開いた人の画面で公開のページから読む（save.js が項目を見つけるのと同じ決まり）
+  function pageOf(k) {
+    let m = k.match(/^([a-z0-9-]+)_(?:h|s|n)-/) || k.match(/^([a-z0-9-]+)_a$/);
+    if (m) return "area/" + m[1] + ".html";
+    m = k.match(/^t-([a-z0-9-]+)_p-/);
+    return m ? "theme/" + m[1] + ".html" : "";
+  }
+  function discover(doc, page) {
+    const out = {}, main = doc.querySelector("main[data-area-id]"), aid = main ? J.keyOf(main.dataset.areaId) : "";
+    const theme = (page.match(/^theme\/([a-z0-9_-]+)\.html$/) || [])[1] || "";
+    const llOf = el => { const v = (el && el.dataset.ll || "").split(",").map(Number); return J.okLL(v) ? v : null; };
+    const txt = el => J.clean(el && el.textContent, 80), an = J.clean((doc.querySelector("main h1") || {}).textContent, 60);
+    const add = (k, x) => { k = J.keyOf(k); if (k && !out[k]) out[k] = { k, u: page, ...x }; };
+    if (aid) {
+      add(`${aid}_a`, { n: an, ll: llOf(main), t: "a", a: aid, an });
+      doc.querySelectorAll("article.hl[data-id]").forEach(el => add(`${aid}_h-${el.dataset.id}`, { n: el.dataset.n || txt(el.querySelector("h3")), ll: llOf(el), t: "h", a: aid, an }));
+      doc.querySelectorAll("li.shop[data-id]").forEach(el => el.dataset.id && add(`${aid}_s-${el.dataset.id}`, { n: txt(el.querySelector("b")), ll: llOf(el), t: "s", a: aid, an }));
+      doc.querySelectorAll("details.nb[id^='nb-']").forEach(el => add(`${aid}_n-${el.id.slice(3)}`, { n: txt(el.querySelector(".nb-h b")), ll: llOf(el), t: "n", a: J.keyOf(el.dataset.area) || aid, an }));
+    }
+    if (theme) doc.querySelectorAll("details.th-sp[id^='sp-']").forEach(el => add(`t-${theme}_p-${el.id.slice(3)}`, { n: txt(el.querySelector(".nb-h b")), ll: llOf(el), t: "p", a: J.keyOf(el.dataset.area), an: "" }));
+    return out;
+  }
+  async function resolve(keys) {
+    const got = {}, pages = {};
+    for (const k of keys) { if (st.items[k]) { got[k] = st.items[k]; continue; } const p = pageOf(k); if (p) (pages[p] = pages[p] || []).push(k); }
+    await Promise.all(Object.keys(pages).slice(0, 20).map(p => fetch(J.LROOT + p).then(r => (r.ok ? r.text() : "")).then(html => {
+      if (!html) return;
+      const found = discover(new DOMParser().parseFromString(html, "text/html"), p);
+      for (const k of pages[p]) if (found[k] && found[k].n) got[k] = found[k];
+    }).catch(() => {})));
+    return got;
+  }
+  async function flexIn() {
+    const m = location.hash.match(/^#p=([A-Za-z0-9_-]+)$/), box = $("#mt-shared");
+    if (!m) return false;
+    let v; try { v = fxUnpack(m[1]); } catch (e) { box.innerHTML = `<p>${esc(FT.bad)}</p>`; box.hidden = false; return true; }
+    box.innerHTML = `<h2>${esc(f(FT.shared_h, { n: v.items.length }))}</h2><p class="fine">${esc(FT.loading)}</p>`; box.hidden = false;
+    const got = await resolve(v.items.map(x => x.k));
+    const nm = x => got[x.k] ? `<a href="${esc(href(got[x.k]))}">${esc(got[x.k].n)}</a>` : `<span class="fine">${esc(FT.unres)}</span>`;
+    let h = `<h2>${esc(f(FT.shared_h, { n: v.items.length }))}</h2>`;
+    for (let d = 1; d <= v.days; d++) {
+      const ys = v.items.filter(x => x.d === d).sort((a, b) => a.o - b.o), must = ys.filter(x => x.m).sort((a, b) => (a.tm || "99") < (b.tm || "99") ? -1 : 1), maybe = ys.filter(x => !x.m), frs = v.frs.filter(x => x.d === d);
+      if (!ys.length && !frs.length) continue;
+      h += `<h3>${esc(f(T.day, { n: d }))}</h3><ul class="fx-shl">` + must.map(x => `<li><b>${esc(x.tm || FT.notime)}</b> ${nm(x)} <small>${esc(FT.must)}</small></li>`).join("")
+        + maybe.map(x => `<li>${nm(x)} <small>${esc(FT.maybe)}</small></li>`).join("") + frs.map(x => `<li>${esc(FT.free_l)} <small>${esc(FT.len[x.len])}</small></li>`).join("") + "</ul>";
+    }
+    const un = v.items.filter(x => !x.d);
+    if (un.length) h += `<h3>${esc(T.unplanned)}</h3><ul class="fx-shl">` + un.map(x => `<li>${nm(x)}</li>`).join("") + "</ul>";
+    const ok = v.items.filter(x => got[x.k]);
+    h += `<p class="mt-shact"><button type="button" class="btn" id="fx-shadd"${ok.length || v.frs.length ? "" : " disabled"}>${esc(FT.shared_add)}</button> <button type="button" class="chip ghost" id="fx-shx">${esc(T.shared_close)}</button></p>`;
+    box.innerHTML = h;
+    const close = () => { box.hidden = true; history.replaceState(null, "", location.pathname + location.search); };
+    box.querySelector("#fx-shadd").addEventListener("click", () => {
+      st = J.load();
+      const n = J.merge(st, ok.map(x => ({ ...got[x.k], k: x.k, d: x.d, o: x.o, m: st.items[x.k] ? st.items[x.k].m : "", at: Date.now() })), v.days);
+      save();
+      fx = fxLoad();
+      for (const x of ok) { if (!fx.c[x.k]) fx.c[x.k] = x.m ? "m" : "y"; if (x.tm && !fx.tm[x.k]) fx.tm[x.k] = x.tm; }
+      fx.fr = fx.fr.concat(v.frs).slice(0, 60);
+      fxSave();
+      view = "plan"; try { localStorage.setItem("jj_trip_view", view); } catch (e) {}
+      render(); close(); msg.textContent = f(FT.shared_ok, { n });
+    });
+    box.querySelector("#fx-shx").addEventListener("click", close);
+    return true;
+  }
 
   // ---------- 一覧 ----------
   function row(x, n) {
@@ -61,7 +286,9 @@
     R.classList.toggle("is-empty", !xs.length);
     $("#mt-count").textContent = xs.length ? f(T.count, { n: xs.length }) : "";
     R.querySelectorAll(".mt-tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === view)));
+    $(".mt-mapsec").hidden = view === "plan"; $(".mt-tools").hidden = view === "plan" && !!xs.length;
     if (!xs.length) { list.innerHTML = `<div class="mt-empty"><p>${esc(T.empty)}</p><a class="btn" href="${esc(J.LROOT + "cities.html")}">${esc(T.start)} →</a></div>`; drawMap(); return; }
+    if (view === "plan") { list.innerHTML = planHtml(); return; }
     let h = "", n = 0;
     if (view === "area") {
       const groups = {};
@@ -92,8 +319,9 @@
   const itemOf = el => { const li = el.closest(".mt-it"); return li && st.items[li.dataset.k]; };
   function renumber(d) { dayItems(d).forEach((x, i) => { x.o = i; }); }
   list.addEventListener("click", e => {
-    const b = e.target.closest("[data-act]"); if (!b || b.tagName === "SELECT" || b.tagName === "TEXTAREA") return;
+    const b = e.target.closest("[data-act]"); if (!b || b.tagName === "SELECT" || b.tagName === "TEXTAREA" || b.tagName === "INPUT") return;
     const a = b.dataset.act;
+    if (a.startsWith("fx")) { fxClick(b, a); return; }
     if (a === "addday") { st.days = Math.min(14, st.days + 1); save(); render(); return; }
     if (a === "rmday") { st.days = Math.max(1, st.days - 1); save(); render(); return; }
     const x = itemOf(b); if (!x) return;
@@ -108,7 +336,33 @@
     if (a === "up" || a === "down") { const li = list.querySelector(`.mt-it[data-k="${CSS.escape(x.k)}"]`), nb = li && li.querySelector(`[data-act="${a}"]`);
       if (nb && !nb.disabled) nb.focus(); else if (li) { const ob = li.querySelector(`[data-act="${a === "up" ? "down" : "up"}"]`); if (ob) ob.focus(); } }
   });
+  function fxClick(b, a) {
+    const li = b.closest(".fx-it"), x = li && st.items[li.dataset.k], fr = b.closest(".fx-fr");
+    if (a === "fxc" && x) {
+      fx.c[x.k] = b.dataset.c; fxSave(); render();
+      const nb = list.querySelector(`.fx-it[data-k="${CSS.escape(x.k)}"] [data-c="${b.dataset.c}"]`); if (nb) nb.focus();
+    } else if (a === "fxadd") {
+      fx.fr.push({ i: fid(), d: parseInt(b.dataset.day, 10) || 1, len: "2h" }); fx.fr = fx.fr.slice(0, 60); fxSave(); render();
+      const sel = list.querySelector(`.fx-day[data-day="${b.dataset.day}"] .fx-fr:last-child select`); if (sel) sel.focus();
+    } else if (a === "fxrm" && fr) {
+      fx.fr = fx.fr.filter(y => y.i !== fr.dataset.i); fxSave(); render();
+    } else if (a === "fxprint") {
+      J.track("flex_plan_shared", "print"); print();
+    } else if (a === "fxshare") {
+      const box = list.querySelector(".fx-sharebox"); box.hidden = false; box.querySelector(".fx-shurl").value = fxUrl(); J.track("flex_plan_shared", "link");
+    } else if (a === "fxcopy") {
+      const out = list.querySelector(".fx-shurl"); out.select();
+      const done = () => { b.textContent = T.copied; setTimeout(() => { b.textContent = T.copy; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(out.value).then(done, () => { document.execCommand("copy"); done(); }); else { document.execCommand("copy"); done(); }
+    }
+  }
   list.addEventListener("change", e => {
+    const tmI = e.target.closest('input[data-act="fxt"]');
+    if (tmI) { const li = tmI.closest(".fx-it"), x = li && st.items[li.dataset.k]; if (!x) return;
+      if (okTime(tmI.value)) fx.tm[x.k] = pad(tmI.value); else delete fx.tm[x.k];
+      fxSave(); render(); const ni = list.querySelector(`.fx-it[data-k="${CSS.escape(x.k)}"] input[data-act="fxt"]`); if (ni) ni.focus(); return; }
+    const lenS = e.target.closest('select[data-act="fxlen"]');
+    if (lenS) { const fr = fx.fr.find(y => y.i === lenS.closest(".fx-fr").dataset.i); if (fr && LENS.includes(lenS.value)) { fr.len = lenS.value; fxSave(); render(); } return; }
     const s = e.target.closest('select[data-act="day"]'); if (!s) return;
     const x = itemOf(s); if (!x) return;
     const d = parseInt(s.value, 10) || 0;
@@ -190,7 +444,7 @@
     if (navigator.clipboard) navigator.clipboard.writeText(out.value).then(done, () => { document.execCommand("copy"); done(); }); else { document.execCommand("copy"); done(); }
   });
   $("#mt-print").addEventListener("click", () => { J.track("trip", "print"); print(); });
-  $("#mt-clear").addEventListener("click", () => { if (!confirm(T.clear_q)) return; st.items = {}; st.days = 3; save(); render(); });
+  $("#mt-clear").addEventListener("click", () => { if (!confirm(T.clear_q)) return; st.items = {}; st.days = 3; save(); fx = { c: {}, tm: {}, fr: [] }; try { localStorage.removeItem(FK); } catch (e) {} render(); });
 
   // 共有リンクで開いたとき：一覧を見せて、加えるかを選んでもらう（勝手に加えない）
   function sharedIn() {
@@ -254,8 +508,9 @@
     setTimeout(() => map && map.invalidateSize(), 60);
   }
 
-  addEventListener("storage", e => { if (e.key === "jj_trip_v1") { st = J.load(); render(); } });
-  addEventListener("hashchange", sharedIn);
+  addEventListener("storage", e => { if (e.key === "jj_trip_v1") { st = J.load(); render(); } if (e.key === FK) { fx = fxLoad(); render(); } });
+  addEventListener("hashchange", () => { flexIn().then(done => { if (!done) sharedIn(); }); });
   let rz = 0; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (map) drawMap(); }, 250); });
-  render(); sharedIn();
+  if (!["area", "day", "plan"].includes(view)) view = "area";
+  render(); flexIn().then(done => { if (!done) sharedIn(); });
 })();
