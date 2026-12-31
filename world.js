@@ -1,3 +1,4 @@
+window.JJ_AUD={"apps":{"ja":["google","apple"],"en":["google","apple"],"ko":["google","apple"],"zh-Hant":["google","apple"],"zh-Hans":["google","apple","amap","baidu"]},"maps":{"naver":{"url":"https://search.naver.com/search.naver?query={q}","needs":"name","label":{"ko":"NAVER","en":"NAVER","ja":"NAVER","zh-Hant":"NAVER","zh-Hans":"NAVER"}},"amap":{"url":"https://uri.amap.com/marker?position={lon},{lat}&name={name}&coordinate=gaode&callnative=1&src=jimotojapan","needs":"ll","label":{"zh-Hans":"高德地图","zh-Hant":"高德地圖","en":"Amap","ja":"高徳地図","ko":"가오더 지도"}},"baidu":{"url":"https://api.map.baidu.com/marker?location={lat},{lon}&title={name}&content={name}&output=html&coord_type=wgs84&src=webapp.jimotojapan.web","needs":"ll","label":{"zh-Hans":"百度地图","zh-Hant":"百度地圖","en":"Baidu Maps","ja":"百度地図","ko":"바이두 지도"}},"apple":{"url":"https://maps.apple.com/?ll={lat},{lon}&q={name}","needs":"ll","label":{"en":"Apple Maps","ja":"Apple マップ","ko":"Apple 지도","zh-Hant":"Apple 地圖","zh-Hans":"Apple 地图"}}}};
 /* Jimoto Japan：どの国の人にも使えるようにする小さな仕組み（scripts/china_ready.py が全ページに入れる。外部への送信なし）
    1. 地図アプリを選ぶ：Google マップのリンクを、Apple マップ・高徳地図（簡体字の利用者・座標のある場所）でも開ける。
       中国本土では Google マップが開けないため。選んだアプリはこの端末だけに覚える（localStorage jj_map）。
@@ -11,21 +12,21 @@
   };
   const S = {
     ja: { map: "地図アプリ", pick: "どの地図アプリで開きますか？", keep: "次からはこのアプリで開く", g: "Google マップ", a: "Apple マップ", m: "高徳地図",
-          aNote: "iPhone・中国本土でも使えます", mNote: "中国のアプリ（座標のある場所だけ）", gNote: "中国本土では開けません", close: "閉じる",
+          aNote: "iPhone・中国本土でも使えます", mNote: "中国のアプリ（座標のある場所だけ）", gNote: "中国本土の SIM では開けないことがあります", close: "閉じる",
           sug: "このページは日本語でも読めます。", sugGo: "日本語で見る", none: "", home: "", dismiss: "閉じる" },
     en: { map: "Map app", pick: "Open this place in which map app?", keep: "Always use this app", g: "Google Maps", a: "Apple Maps", m: "Amap (高德地图)",
-          aNote: "Works on iPhone, also in mainland China", mNote: "Chinese app; places with coordinates only", gNote: "Blocked in mainland China", close: "Close",
+          aNote: "Works on iPhone, also in mainland China", mNote: "Chinese app; places with coordinates only", gNote: "May not open on a mainland China SIM", close: "Close",
           sug: "This page is also available in English.", sugGo: "Read in English", none: "", home: "", dismiss: "Close" },
     "zh-Hant": { map: "地圖 App", pick: "要用哪個地圖 App 開啟？", keep: "之後都用這個 App 開啟", g: "Google 地圖", a: "Apple 地圖", m: "高德地圖",
-          aNote: "iPhone 可用，中國大陸也能開啟", mNote: "中國的 App（僅限有座標的地點）", gNote: "中國大陸無法使用", close: "關閉",
+          aNote: "iPhone 可用，中國大陸也能開啟", mNote: "中國的 App（僅限有座標的地點）", gNote: "使用中國大陸手機卡時可能無法開啟", close: "關閉",
           sug: "本頁有繁體中文版。", sugGo: "改用繁體中文", sugHome: "東京、大阪、京都的主要地區與緊急求助等頁面提供繁體中文版。", sugHomeGo: "前往繁體中文首頁",
           none: "本頁尚未提供繁體中文版，以下為英文內容。", noneJa: "本頁尚未提供繁體中文版。", home: "繁體中文首頁", en: "英文版", dismiss: "關閉" },
     "zh-Hans": { map: "地图 App", pick: "用哪个地图 App 打开？", keep: "以后都用这个 App 打开", g: "Google 地图", a: "Apple 地图", m: "高德地图",
-          aNote: "iPhone 可用，在中国大陆也能打开", mNote: "国内常用（仅限有坐标的地点）", gNote: "中国大陆无法打开", close: "关闭",
+          aNote: "iPhone 可用，在中国大陆也能打开", mNote: "中国常用（仅限有坐标的地点）", gNote: "使用中国大陆手机卡时可能打不开", close: "关闭",
           sug: "本页有简体中文版。", sugGo: "切换到简体中文", sugHome: "东京、大阪、京都的主要区域和紧急求助等页面有简体中文版。", sugHomeGo: "前往简体中文首页",
           none: "本页暂无简体中文版，以下为英文内容。", noneJa: "本页暂无简体中文版。", home: "简体中文首页", en: "英文版", dismiss: "关闭" },
     ko: { map: "지도 앱", pick: "어느 지도 앱으로 열까요?", keep: "다음부터 이 앱으로 열기", g: "Google 지도", a: "Apple 지도", m: "가오더 지도(高德地图)",
-          aNote: "iPhone에서 사용, 중국 본토에서도 열림", mNote: "중국 앱(좌표가 있는 장소만)", gNote: "중국 본토에서는 열리지 않음", close: "닫기",
+          aNote: "iPhone에서 사용, 중국 본토에서도 열림", mNote: "중국 앱(좌표가 있는 장소만)", gNote: "중국 본토 유심으로는 열리지 않을 수 있음", close: "닫기",
           sug: "이 페이지는 한국어로도 볼 수 있습니다.", sugGo: "한국어로 보기", sugHome: "도쿄·오사카·교토의 주요 지역과 긴급 상황 안내 등은 한국어로 볼 수 있습니다.", sugHomeGo: "한국어 홈으로",
           none: "이 페이지는 아직 한국어판이 없어 영어로 보여 드립니다.", noneJa: "이 페이지는 아직 한국어판이 없습니다.", home: "한국어 홈", en: "영어판", dismiss: "닫기" },
   };
@@ -78,13 +79,34 @@
   };
   const amapPt = s => { const m = String(s || "").match(LL); if (!m) return null; const [la, lo] = gcj(+m[1], +m[2]); return `${lo.toFixed(6)},${la.toFixed(6)}`; };
   const amapUrl = g => {   // 高徳地図の URI（座標は 経度,緯度 の順。coordinate=gaode＝GCJ-02。日本では WGS-84 と同じ値）
-    if (g.kind === "q") { const p = amapPt(g.q); return p ? `https://uri.amap.com/marker?position=${p}&coordinate=gaode&callnative=1&src=jimotojapan` : null; }
+    if (g.kind === "q") { const p = amapPt(g.q); return p ? `https://uri.amap.com/marker?position=${p}${CUR_NAME ? "&name=" + encodeURIComponent(CUR_NAME) : ""}&coordinate=gaode&callnative=1&src=jimotojapan` : null; }
     const t = amapPt(g.to); if (!t) return null; const f = amapPt(g.from);
     const mode = { driving: "car", walking: "walk", transit: "bus" }[g.mode] || "bus";
     return `https://uri.amap.com/navigation?${f ? "from=" + f + "&" : ""}to=${t}&mode=${mode}&coordinate=gaode&callnative=1&src=jimotojapan`;
   };
-  const apps = g => [["google", T.g, T.gNote, null], ["apple", T.a, T.aNote, g ? appleUrl(g) : ""],
-    ...(zhHans || LS.get("jj_map") === "amap" ? [["amap", T.m, T.mNote, g ? amapUrl(g) : ""]] : [])].filter(x => !g || x[0] === "google" || x[3]);
+  // 言語ごとに出すアプリ（window.JJ_AUD：scripts/china_ready.py が data/design/audience_services.json から先頭に入れる）。
+  // 无ければ今までどおり Google・Apple（简体の人は高徳も）。座標のない場所で開けないアプリは出さない。
+  const AUD = window.JJ_AUD || null;
+  let CUR_NAME = "";   // 押したリンクの近くの名前（店・見どころの行の太字・見出し。無ければページの見出し）
+  const nameNear = a => { const box = a.closest("li,article,tr,.card,details"); const b = box && box.querySelector("b,h3,h4,strong");
+    return ((b && b.textContent) || (document.querySelector("h1") || {}).textContent || "").replace(/\s+/g, " ").trim().slice(0, 60); };
+  const ptName = g => g && g.kind === "q" && !LL.test(g.q) ? g.q : "";
+  const extraUrl = (k, g) => {   // 百度など：座標が要るもの（audience_services.json の maps.<k>.url の形）
+    const M = AUD && AUD.maps[k]; if (!M || !g) return "";
+    const m = String(g.kind === "q" ? g.q : g.to).match(LL); if (M.needs === "ll" && !m) return "";
+    return M.url.replace("{lat}", m ? m[1] : "").replace("{lon}", m ? m[2] : "").replace("{q}", encodeURIComponent(ptName(g)))
+      .replace("{name}", encodeURIComponent(ptName(g) || CUR_NAME));
+  };
+  const labelOf = k => { const M = AUD && AUD.maps[k]; return M ? (M.label[pageLang] || M.label.en || k) : k; };
+  const NOTE = { baidu: { "zh-Hans": "中国常用（仅限有坐标的地点）", "zh-Hant": "中國的 App（僅限有座標的地點）" } };
+  const apps = g => {
+    let list = AUD && AUD.apps[pageLang] ? AUD.apps[pageLang].slice() : ["google", "apple"];
+    if ((zhHans || LS.get("jj_map") === "amap") && !list.includes("amap")) list.push("amap");
+    if (!list.includes("google")) list.unshift("google");
+    return list.map(k => k === "google" ? ["google", T.g, T.gNote, null] : k === "apple" ? ["apple", T.a, T.aNote, g ? appleUrl(g) : ""]
+      : k === "amap" ? ["amap", T.m, T.mNote, g ? amapUrl(g) : ""]
+      : [k, labelOf(k), (NOTE[k] || {})[pageLang] || T.mNote, g ? extraUrl(k, g) : ""]).filter(x => !g || x[0] === "google" || x[3]);
+  };
 
   const css = `.jw-sheet{position:fixed;inset:0;z-index:9999;display:flex;align-items:flex-end;justify-content:center;background:rgba(0,0,0,.35)}
 .jw-box{background:#fff;color:#1b1f1d;width:100%;max-width:480px;border-radius:16px 16px 0 0;padding:16px 16px 20px;box-shadow:0 -4px 20px rgba(0,0,0,.2);font-size:16px}
@@ -127,9 +149,10 @@
     const a = e.target.closest && e.target.closest('a[href*="google."]');
     if (!a || e.defaultPrevented || e.button > 0 || e.metaKey || e.ctrlKey || a.closest(".jw-sheet")) return;
     const g = parseG(a.href); if (!g) return;
+    CUR_NAME = nameNear(a);
     const pref = LS.get("jj_map");
-    if (pref === "apple" || pref === "amap") {
-      const url = pref === "amap" ? amapUrl(g) : appleUrl(g);
+    if (pref && pref !== "google") {
+      const url = pref === "amap" ? amapUrl(g) : pref === "apple" ? appleUrl(g) : extraUrl(pref, g);
       if (url) { e.preventDefault(); window.open(url, "_blank", "noopener"); return; }
       e.preventDefault(); sheet(g, a.href); return;   // 高徳地図で開けない（座標がない）場所は、もう一度選んでもらう
     }
@@ -138,7 +161,7 @@
 
   // フッターに「地図アプリ：Google マップ」のボタン（いつでも変えられる）
   let setBtn = null;
-  const updateSet = () => { if (!setBtn) return; const k = LS.get("jj_map") || "google"; setBtn.textContent = `${T.map}: ${({ google: T.g, apple: T.a, amap: T.m })[k] || T.g}`; };
+  const updateSet = () => { if (!setBtn) return; const k = LS.get("jj_map") || "google"; setBtn.textContent = `${T.map}: ${({ google: T.g, apple: T.a, amap: T.m })[k] || (AUD && AUD.maps[k] ? labelOf(k) : T.g)}`; };
   const fl = document.querySelector(".ft .flang");
   if (fl && document.querySelector('a[href*="google.com/maps"]') !== undefined) {
     setBtn = document.createElement("button"); setBtn.type = "button"; setBtn.className = "jw-mapset";

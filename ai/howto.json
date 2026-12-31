@@ -6,6 +6,32 @@
  "contact": "contact@reed-field.com",
  "guides": [
   {
+   "id": "tickets",
+   "title": {
+    "ja": "きっぷの買い方",
+    "en": "How to buy tickets",
+    "ko": "표 사는 법",
+    "zh-Hant": "車票怎麼買",
+    "zh-Hans": "车票怎么买"
+   },
+   "summary_en": "For each way of getting around: whether to book ahead, where to buy (machine, counter, online, IC card) and the official booking sites — JR East, smartEX, JR West, JR Kyushu, Skyliner, N'EX, highway buses. Tokyo–Kyoto example, big luggage, JR Pass, and what happened to discount ticket shops.",
+   "pages": {
+    "ja": "https://jimotojapan.jp/tickets.html",
+    "en": "https://jimotojapan.jp/en/tickets.html",
+    "ko": "https://jimotojapan.jp/ko/tickets.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/tickets.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/tickets.html"
+   },
+   "oldest_checked": "2026-12-31",
+   "sources": [
+    "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+    "https://www.westjr.co.jp/travel-information/en/train-usage-guide/howto/ticket-vending-machine/",
+    "https://www.tokyometro.jp/news/2025/219936.html",
+    "https://www.kotsu.metro.tokyo.jp/pickup_information/news/subway/2025/sub_p_2025021811899_h.html",
+    "https://www.jreast.co.jp/press/2026/20260826_ho01.pdf"
+   ]
+  },
+  {
    "id": "localbus",
    "title": {
     "ja": "路線バスの乗り方",
@@ -53,7 +79,8 @@
     "https://www.mlit.go.jp/kankocho/content/001998583.pdf",
     "https://www.japan.travel/en/guide/a-guide-to-ramen-in-japan/",
     "https://www.japan.travel/en/au/experience/cuisine/how-enjoy-ramen-local/",
-    "https://www.mlit.go.jp/kankocho/content/001998584.pdf"
+    "https://www.mlit.go.jp/kankocho/content/001998584.pdf",
+    "https://www.japan.travel/en/plan/muslim-travelers/"
    ]
   },
   {

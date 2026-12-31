@@ -199,7 +199,7 @@
    "needs": "none",
    "needs_ja": "none",
    "why_ja": "天気・警報・台風・地震の情報の大もと（国の気象庁）。民間の天気アプリより警報が確か",
-   "why_en": "The official source for warnings, typhoons and earthquakes — more reliable than generic weather apps",
+   "why_en": "The official source for warnings, typhoons and earthquakes: more reliable than generic weather apps",
    "intents": [
     "weather",
     "天気",
@@ -246,7 +246,7 @@
    "needs": "Temporary visitor status",
    "needs_ja": "短期滞在の入国",
    "why_ja": "JRの乗り放題券の公式の窓口。転売サイトより条件がはっきり",
-   "why_en": "The official seller of the JR unlimited pass — terms are clearer than resellers'",
+   "why_en": "The official seller of the JR unlimited pass: terms are clearer than resellers'",
    "intents": [
     "jr pass",
     "rail pass",
@@ -628,7 +628,7 @@
    "needs": "Overseas card (fees depend on your card)",
    "needs_ja": "海外のカード（手数料はカードによる）",
    "why_ja": "セブン-イレブンのATM。海外のカードで円を引き出せることが多い",
-   "why_en": "ATMs in 7-Eleven stores — usually the easiest place to withdraw yen with an overseas card",
+   "why_en": "ATMs in 7-Eleven stores: usually the easiest place to withdraw yen with an overseas card",
    "intents": [
     "atm",
     "cash",
@@ -666,7 +666,7 @@
    "needs": "Overseas card",
    "needs_ja": "海外のカード",
    "why_ja": "郵便局のATM。地方でもあることが多い",
-   "why_en": "Post office ATMs — often the one ATM in rural towns",
+   "why_en": "Post office ATMs: often the one ATM in rural towns",
    "intents": [
     "atm",
     "cash",
@@ -707,7 +707,7 @@
    "needs": "none",
    "needs_ja": "none",
    "why_ja": "日本人が店選びに使う口コミの定番。点数の基準が厳しく、3.5でも人気店。2025年に訪日客向けの多言語アプリ",
-   "why_en": "What Japanese people check before eating out. Strict scores — 3.5 is already very good. Multilingual app since 2025",
+   "why_en": "What Japanese people check before eating out. Strict scores: 3.5 is already very good. Multilingual app since 2025",
    "intents": [
     "restaurant",
     "レストラン",
@@ -799,7 +799,7 @@
    "needs": "none",
    "needs_ja": "none",
    "why_ja": "ベジタリアン・ヴィーガンの店に絞って探せる。日本の店は「だし」に注意",
-   "why_en": "Only vegetarian/vegan-friendly places — in Japan, dashi (fish stock) hides in many dishes",
+   "why_en": "Only vegetarian/vegan-friendly places: in Japan, dashi (fish stock) hides in many dishes",
    "intents": [
     "vegetarian",
     "vegan",
@@ -1012,7 +1012,7 @@
    "needs": "none",
    "needs_ja": "none",
    "why_ja": "地域・言語・診療科・カード払いで絞れる。Google マップでは言語が通じるかが分からない",
-   "why_en": "Filter by area, language, specialty and card payment — Google Maps can't tell you if staff speak English",
+   "why_en": "Filter by area, language, specialty and card payment: Google Maps can't tell you if staff speak English",
    "intents": [
     "doctor",
     "医者",
@@ -1145,7 +1145,7 @@
    "needs": "none",
    "needs_ja": "none",
    "why_ja": "日本語の言語データを先に入れておけば、電波がなくてもカメラで訳せる",
-   "why_en": "Download Japanese offline first — then the camera translates menus and signs with no signal",
+   "why_en": "Download Japanese offline first, then the camera translates menus and signs with no signal",
    "intents": [
     "translate",
     "翻訳",
@@ -1191,7 +1191,7 @@
    "needs": "Paid plan for all features",
    "needs_ja": "全機能は有料プラン",
    "why_ja": "日本人が使う乗換案内の多言語版。運賃・ホーム番号・JRパスで乗れる経路まで",
-   "why_en": "The multilingual version of the route app Japanese commuters use — fares and JR Pass-friendly routes",
+   "why_en": "The multilingual version of the route app Japanese commuters use: fares and JR Pass-friendly routes",
    "intents": [
     "train",
     "電車",
@@ -1326,7 +1326,7 @@
    "needs": "iPhone; card in Apple Pay to top up; no refund of balance",
    "needs_ja": "iPhone。チャージはApple Payのカード。残高の払い戻しなし",
    "why_ja": "カードを買う列に並ばず、登録もデポジットもなしで電車・コンビニに使える（180日。Androidは非対応）",
-   "why_en": "No queue, no deposit, no sign-up — tap for trains and convenience stores (valid 180 days; no Android)",
+   "why_en": "No queue, no deposit, no sign-up: tap for trains and convenience stores (valid 180 days; no Android)",
    "intents": [
     "suica",
     "スイカ",
@@ -1447,7 +1447,7 @@
    "needs": "Online card payment",
    "needs_ja": "カードの事前払い",
    "why_ja": "駅のコインロッカーが満杯でも、近くのお店に予約して預けられる。スーツケースも可の店がある",
-   "why_en": "When station lockers are full, reserve a spot at a nearby shop — some take suitcases",
+   "why_en": "When station lockers are full, reserve a spot at a nearby shop: some take suitcases",
    "intents": [
     "luggage",
     "荷物",

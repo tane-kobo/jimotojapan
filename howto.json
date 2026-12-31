@@ -1,7 +1,761 @@
 {
- "_about": "暮らしの手引き（路線バスの乗り方・食堂での注文・現金とカード・運転の書類・旅の計画の数字 plan・深夜に空港へ着いたら latenight・スマホをつなぐ sim・入れ墨と温泉 tattoo・入国 entry・IC カード ic・ごみ trash・地震とうわさ safety・中国本土のビザ visa-cn（简体だけ）・飲食店の予約 dining・混む名所 crowds）。scripts/trip_howto.py が <言語>/localbus.html・eat.html・money.html と都市のページの小さな欄に出す。5言語の文と出典・確認日をこの中に持つ（訳の欠け・出典なし・確かめ直しの期限切れは trip_howto.py の点検で 1）。japan.travel などは端末から開けず、検索結果に出た公式ページの記載で確認。観光庁の調査の数字は PDF を開いて確認。lang_only の項目は言葉そのもの（出典の要らない文）。 項目の \"widget\": \"trip_plan:<名前>\" は trip_plan.py の表（数字は plan_stats.json）。\"internal\": true はこのサイトの別のページへの案内か中立の注意書きで、外の事実を書かないので出典なし。\"link\" は言語ごとの辞書でもよい（訳のないページは英語版へ）。",
+ "_about": "暮らしの手引き（きっぷの買い方 tickets（乗り物の種類ごとの項目の文は tickets.json の kinds と同じ。ずれると python3 scripts/trip_tickets.py の点検で 1）・路線バスの乗り方・食堂での注文・現金とカード・運転の書類・旅の計画の数字 plan・深夜に空港へ着いたら latenight・スマホをつなぐ sim・入れ墨と温泉 tattoo・入国 entry・IC カード ic・ごみ trash・地震とうわさ safety・中国本土のビザ visa-cn（简体だけ）・飲食店の予約 dining・混む名所 crowds）。scripts/trip_howto.py が <言語>/localbus.html・eat.html・money.html と都市のページの小さな欄に出す。5言語の文と出典・確認日をこの中に持つ（訳の欠け・出典なし・確かめ直しの期限切れは trip_howto.py の点検で 1）。japan.travel などは端末から開けず、検索結果に出た公式ページの記載で確認。観光庁の調査の数字は PDF を開いて確認。lang_only の項目は言葉そのもの（出典の要らない文）。 項目の \"widget\": \"trip_plan:<名前>\" は trip_plan.py の表（数字は plan_stats.json）。\"internal\": true はこのサイトの別のページへの案内か中立の注意書きで、外の事実を書かないので出典なし。\"link\" は言語ごとの辞書でもよい（訳のないページは英語版へ）。",
  "recheck": 60,
  "pages": [
+  {
+   "id": "tickets",
+   "file": "tickets.html",
+   "icon": "train",
+   "cities": [
+    "tokyo",
+    "kyoto",
+    "osaka"
+   ],
+   "title": {
+    "ja": "きっぷの買い方：新幹線・空港特急・高速バス｜Jimoto Japan",
+    "en": "How to Buy Train & Bus Tickets in Japan | Jimoto Japan",
+    "ko": "일본 표 사는 법: 신칸센·공항 특급·고속버스 | Jimoto Japan",
+    "zh-Hant": "日本車票怎麼買：新幹線・機場特急・高速巴士 | Jimoto Japan",
+    "zh-Hans": "日本车票怎么买：新干线・机场特急・高速巴士 | Jimoto Japan"
+   },
+   "desc": {
+    "ja": "乗り物ごとに、予約が要るか、券売機・窓口・ネット・ICカードのどこで買うか、公式の予約サイト（えきねっと・スマートEX・e5489・JR九州・京成・高速バス）。東京→京都の新幹線の例、大きな荷物、JRパス、回数券が終わった金券ショップの今と公式の早割。",
+    "en": "For each way of getting around: whether to book ahead, where to buy (machine, counter, online, IC card) and the official booking sites — JR East, smartEX, JR West, JR Kyushu, Skyliner, N'EX, highway buses. Tokyo–Kyoto example, big luggage, JR Pass, and what happened to discount ticket shops.",
+    "ko": "교통수단별로 예약이 필요한지, 발매기·창구·인터넷·IC 카드 중 어디서 사는지, 공식 예약 사이트. 도쿄→교토 신칸센 예시, 큰 짐, JR 패스, 금권숍의 지금.",
+    "zh-Hant": "依交通工具說明是否要預約、在售票機・窗口・網路・IC卡哪裡買，以及官方預約網站。附東京→京都新幹線例子、大件行李、JR Pass、金券行的現況。",
+    "zh-Hans": "按交通工具说明是否要预约、在售票机・窗口・网上・IC卡哪里买，以及官方预约网站。附东京→京都新干线例子、大件行李、JR Pass、金券店的现状。"
+   },
+   "h1": {
+    "ja": "きっぷの買い方",
+    "en": "How to buy tickets",
+    "ko": "표 사는 법",
+    "zh-Hant": "車票怎麼買",
+    "zh-Hans": "车票怎么买"
+   },
+   "lead": {
+    "ja": "決めることは3つ：予約が要るか、どこで買うか（ICカード・券売機・窓口・ネット）、どの公式サイトか。街の電車・地下鉄・路線バスは予約不要。予約しておくとよいのは新幹線の指定席、空港の全席指定の特急、高速バス、島への船です。各エリアのページの「着き方」の行にも、同じ「きっぷの買い方」を付けています。",
+    "en": "Three things to decide: whether to book, where to buy (IC card, machine, counter or online), and which official site. City trains, subways and local buses need no booking. Worth booking: Shinkansen reserved seats, all-reserved airport expresses, highway buses and ships to the islands. Each area page shows the same “How to buy the ticket” box under every way of getting there.",
+    "ko": "정할 것은 세 가지: 예약이 필요한지, 어디서 사는지(IC 카드·발매기·창구·인터넷), 어느 공식 사이트인지. 도시의 전철·지하철·노선버스는 예약 불필요. 예약해 두면 좋은 것은 신칸센 지정석, 공항의 전석 지정 특급, 고속버스, 섬으로 가는 배입니다. 각 지역 페이지의 '오는 법' 행에도 같은 '표 사는 법'을 붙였습니다.",
+    "zh-Hant": "要決定的只有3件事：要不要預約、在哪裡買（IC卡、售票機、窗口、網路）、用哪個官方網站。市區電車、地鐵、公車不需預約。最好預約的是新幹線指定席、機場全車對號座的特急、高速巴士和往離島的船。各區域頁面的「怎麼到」每一列也附有同樣的「車票怎麼買」。",
+    "zh-Hans": "要决定的只有3件事：要不要预约、在哪里买（IC卡、售票机、窗口、网上）、用哪个官方网站。市区电车、地铁、公交不需预约。最好预约的是新干线指定席、机场全车对号座的特急、高速巴士和去离岛的船。各区域页面的“怎么到”每一行也附有同样的“车票怎么买”。"
+   },
+   "card": {
+    "ja": "予約が要るか・券売機かネットか・公式の予約サイト",
+    "en": "Book ahead or not, machine or online, official sites",
+    "ko": "예약 여부·발매기냐 인터넷이냐·공식 사이트",
+    "zh-Hant": "要不要預約、售票機還是網路、官方網站",
+    "zh-Hans": "要不要预约、售票机还是网上、官方网站"
+   },
+   "sections": [
+    {
+     "id": "local",
+     "h": {
+      "ja": "街の電車・地下鉄・バス（予約不要）",
+      "en": "City trains, subways and buses (no booking)",
+      "ko": "도시의 전철·지하철·버스(예약 불필요)",
+      "zh-Hant": "市區電車・地鐵・公車（免預約）",
+      "zh-Hans": "市区电车・地铁・公交（免预约）"
+     },
+     "items": [
+      {
+       "id": "local",
+       "t": {
+        "ja": "ICカードか券売機のきっぷで乗ります",
+        "en": "Tap an IC card or buy a ticket at the machine",
+        "ko": "IC 카드나 발매기 표로 탑니다",
+        "zh-Hant": "刷IC卡或用售票機的車票搭乘",
+        "zh-Hans": "刷IC卡或用售票机的车票乘坐"
+       },
+       "d": {
+        "ja": "交通系ICカード（使える路線で）をタッチするか、駅の券売機できっぷを買って乗ります。",
+        "en": "Tap a transit IC card (where accepted) or buy a ticket at the station machine.",
+        "ko": "교통계 IC 카드(사용 가능한 노선)를 찍거나 역 발매기에서 표를 사서 탑니다.",
+        "zh-Hant": "刷交通IC卡（可用的路線）或在車站售票機買票即可搭乘。",
+        "zh-Hans": "刷交通IC卡（可用的线路）或在车站售票机买票即可乘坐。"
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/howto/ticket-vending-machine/"
+       ],
+       "checked": "2026-12-31",
+       "link": "ic.html"
+      },
+      {
+       "id": "cards",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "SuicaとPASMOのカードは、また駅で買えます",
+        "en": "Suica and PASMO cards are on sale at stations again",
+        "ko": "Suica·PASMO 카드는 다시 역에서 살 수 있습니다",
+        "zh-Hant": "Suica、PASMO 卡又可以在車站買了",
+        "zh-Hans": "Suica、PASMO 卡又可以在车站买了"
+       },
+       "d": {
+        "ja": "半導体の不足で止まっていた無記名のSuica・PASMOのカードは、2025年3月1日に発売が再開されました。JR東日本は2026年8月26日に、ペンギンの絵のSuicaのカードは駅などの在庫がなくなり次第終わり、無地のカードに替えると発表しています（使い方は同じ）。旅行者向けの Welcome Suica と iPhone のウォレットは「Suica・ICカード」の手引きへ。",
+        "en": "Unregistered Suica and PASMO cards, suspended because of a chip shortage, went back on sale on 1 March 2025. On 26 August 2026 JR East announced that the penguin-design Suica card will end once each station's stock runs out and be replaced by a plain card (it works the same). For Welcome Suica and iPhone Wallet, see the Suica guide.",
+        "ko": "반도체 부족으로 멈췄던 무기명 Suica·PASMO 카드는 2025년 3월 1일에 판매가 재개되었습니다. JR동일본은 2026년 8월 26일, 펭귄 그림의 Suica 카드는 역 재고가 떨어지는 대로 끝나고 무늬 없는 카드로 바뀐다고 발표했습니다(사용법은 같음). Welcome Suica와 iPhone 지갑은 'Suica·IC 카드' 안내로.",
+        "zh-Hant": "因晶片短缺而停售的不記名 Suica、PASMO 卡，已於2025年3月1日恢復販售。JR東日本在2026年8月26日宣布，企鵝圖案的 Suica 卡在各車站庫存用完後就停售，改為素面卡（用法相同）。Welcome Suica 和 iPhone 錢包請看「Suica・IC卡」指南。",
+        "zh-Hans": "因芯片短缺而停售的不记名 Suica、PASMO 卡，已于2025年3月1日恢复销售。JR东日本在2026年8月26日宣布，企鹅图案的 Suica 卡在各车站库存用完后就停售，改为素面卡（用法相同）。Welcome Suica 和 iPhone 钱包请看“Suica・IC卡”指南。"
+       },
+       "link": "ic.html",
+       "src": [
+        "https://www.tokyometro.jp/news/2025/219936.html",
+        "https://www.kotsu.metro.tokyo.jp/pickup_information/news/subway/2025/sub_p_2025021811899_h.html",
+        "https://www.jreast.co.jp/press/2026/20260826_ho01.pdf",
+        "https://www.itmedia.co.jp/mobile/amp/2608/27/news070.html"
+       ]
+      },
+      {
+       "id": "machine",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "券売機は英語に切り替えられます",
+        "en": "Ticket machines switch to English",
+        "ko": "발매기는 영어로 바꿀 수 있습니다",
+        "zh-Hant": "售票機可以切換成英文",
+        "zh-Hans": "售票机可以切换成英文"
+       },
+       "d": {
+        "ja": "JR西日本の案内では、券売機は最初は日本語の画面で、英語に切り替えられます。新幹線・特急のきっぷは隣の緑色の券売機で、現金かクレジットカード（暗証番号が要ります）で買えます。ICOCAのカードはクレジットカードでは買えません。",
+        "en": "JR West says its machines start in Japanese and can be switched to English. Shinkansen and limited express tickets are sold at the green machines next to them, by cash or credit card (PIN required). ICOCA cards can't be bought by credit card.",
+        "ko": "JR서일본 안내에 따르면 발매기는 처음에 일본어 화면이고 영어로 바꿀 수 있습니다. 신칸센·특급 표는 옆의 녹색 발매기에서 현금이나 신용카드(비밀번호 필요)로 삽니다. ICOCA 카드는 신용카드로 살 수 없습니다.",
+        "zh-Hant": "依JR西日本的說明，售票機一開始是日文畫面，可切換成英文。新幹線、特急車票在旁邊的綠色售票機用現金或信用卡（需密碼）購買。ICOCA 卡不能用信用卡買。",
+        "zh-Hans": "依JR西日本的说明，售票机一开始是日文画面，可切换成英文。新干线、特急车票在旁边的绿色售票机用现金或信用卡（需密码）购买。ICOCA 卡不能用信用卡买。"
+       },
+       "src": [
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/howto/ticket-vending-machine/"
+       ]
+      },
+      {
+       "id": "bus",
+       "t": {
+        "ja": "路線バスは車内で払います",
+        "en": "Local buses: pay on board",
+        "ko": "노선버스는 차내에서 냅니다",
+        "zh-Hant": "公車在車上付款",
+        "zh-Hans": "公交在车上付款"
+       },
+       "d": {
+        "ja": "路線バスは車内で払います（現金は千円札と硬貨、ICカードは使えるバスで）。後ろから乗って降りるときに払う方式と、前から乗って先に払う方式があります。",
+        "en": "Local buses are paid on board (cash in ¥1,000 notes and coins, or an IC card where accepted). Some you board at the back and pay when you get off; others you board at the front and pay first.",
+        "ko": "노선버스는 차내에서 냅니다(현금은 1,000엔 지폐와 동전, IC 카드는 되는 버스에서). 뒷문으로 타서 내릴 때 내는 방식과 앞문으로 타서 먼저 내는 방식이 있습니다.",
+        "zh-Hant": "公車在車上付款（現金用千圓鈔和硬幣，IC卡限可用的公車）。有後門上車、下車時付款，也有前門上車先付款的方式。",
+        "zh-Hans": "公交在车上付款（现金用千元纸币和硬币，IC卡限可用的公交）。有后门上车、下车时付款，也有前门上车先付款的方式。"
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/how-to-travel-by-train-and-bus-in-japan/",
+        "https://www.kotsu.metro.tokyo.jp/enq/faq/bus.html"
+       ],
+       "checked": "2026-12-31",
+       "link": "localbus.html"
+      }
+     ]
+    },
+    {
+     "id": "shinkansen",
+     "h": {
+      "ja": "新幹線",
+      "en": "Shinkansen",
+      "ko": "신칸센",
+      "zh-Hant": "新幹線",
+      "zh-Hans": "新干线"
+     },
+     "items": [
+      {
+       "id": "tokyo-kyoto",
+       "widget": "trip_tickets:tokaido",
+       "cities": [
+        "tokyo",
+        "kyoto",
+        "osaka"
+       ],
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "例：東京から京都へ新幹線で行くとき",
+        "en": "Example: Tokyo to Kyoto by Shinkansen",
+        "ko": "예: 도쿄에서 교토까지 신칸센",
+        "zh-Hant": "例：從東京搭新幹線到京都",
+        "zh-Hans": "例：从东京坐新干线到京都"
+       },
+       "steps": {
+        "ja": [
+         "東海道新幹線（のぞみ・ひかり・こだまのどれも京都に止まります）。",
+         "ネットなら「スマートEX」（年会費無料・英語あり）で予約。駅なら東京駅・品川駅の緑色の券売機（英語に切り替え可）か窓口で、当日でも買えます。",
+         "3辺の合計が160cmを超えるスーツケースがあるなら、「特大荷物スペースつき座席」を一緒に予約します。",
+         "早く決まっているなら、21日前までの「EX早特21」（変更不可・席数限定）も調べます。"
+        ],
+        "en": [
+         "Take the Tokaido Shinkansen (every Nozomi, Hikari and Kodama stops at Kyoto).",
+         "Online: book on smartEX (free membership, English available). At the station: a green ticket machine (switch to English) or ticket office at Tokyo or Shinagawa — same-day tickets are fine.",
+         "If your suitcase is over 160 cm (three sides added), book a 'seat with oversized baggage area' at the same time.",
+         "If your dates are fixed, check 'EX Hayatoku 21' (book by 21 days before; no changes; limited seats)."
+        ],
+        "ko": [
+         "도카이도 신칸센(노조미·히카리·고다마 모두 교토에 정차).",
+         "인터넷이면 'smartEX'(연회비 무료·영어 가능)로 예약. 역에서는 도쿄역·시나가와역의 녹색 발매기(영어 전환 가능)나 창구에서 당일에도 살 수 있습니다.",
+         "세 변의 합이 160cm를 넘는 캐리어가 있으면 '특대 짐 공간 딸린 좌석'을 함께 예약합니다.",
+         "일정이 정해졌다면 21일 전까지의 'EX 하야토쿠 21'(변경 불가·좌석 한정)도 확인합니다."
+        ],
+        "zh-Hant": [
+         "搭東海道新幹線（希望號、光號、回聲號都停京都）。",
+         "網路用「smartEX」預約（免年費、有英文）。在車站可用東京站、品川站的綠色售票機（可切換英文）或窗口，當天也能買。",
+         "行李箱三邊合計超過160cm的話，要一起預約「附特大行李空間的座位」。",
+         "行程已定的話，也可查21天前截止的「EX早特21」（不可變更、座位有限）。"
+        ],
+        "zh-Hans": [
+         "坐东海道新干线（希望号、光号、回声号都停京都）。",
+         "网上用“smartEX”预约（免年费、有英文）。在车站可用东京站、品川站的绿色售票机（可切换英文）或窗口，当天也能买。",
+         "行李箱三边合计超过160cm的话，要一起预约“附特大行李空间的座位”。",
+         "行程已定的话，也可查21天前截止的“EX早特21”（不可变更、座位有限）。"
+        ]
+       },
+       "src": [
+        "https://smart-ex.jp/product/hayatoku21/",
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/howto/ticket-vending-machine/",
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+        "https://www.westjr.co.jp/travel-information/en/tickets-passes/"
+       ]
+      },
+      {
+       "id": "where",
+       "t": {
+        "ja": "駅の緑色の券売機・窓口か、ネット予約",
+        "en": "Green machines, ticket offices or online",
+        "ko": "녹색 발매기·창구 또는 인터넷 예약",
+        "zh-Hant": "綠色售票機、窗口或網路預約",
+        "zh-Hans": "绿色售票机、窗口或网上预约"
+       },
+       "d": {
+        "ja": "乗車券と新幹線の特急券が要ります。駅の緑色の券売機・窓口か、ネット予約で（発売は乗車日の1か月前から）。",
+        "en": "You need a fare ticket plus a Shinkansen ticket: buy at a green JR machine or ticket office, or book online (sales open one month ahead).",
+        "ko": "승차권과 신칸센 특급권이 필요합니다. 역의 녹색 발매기·창구나 인터넷 예약으로(발매는 승차일 1개월 전부터).",
+        "zh-Hant": "需要乘車券和新幹線特急券。可在車站綠色售票機、窗口購買，或網路預約（乘車日1個月前開賣）。",
+        "zh-Hans": "需要乘车券和新干线特急券。可在车站绿色售票机、窗口购买，或网上预约（乘车日1个月前开售）。"
+       },
+       "src": [
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/howto/ticket-vending-machine/",
+        "https://www.jreast.co.jp/multi/en/faq",
+        "https://www.jr-odekake.net/goyoyaku/e5489/reservation/"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "sites",
+       "widget": "trip_tickets:rail",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "路線ごとの公式のネット予約",
+        "en": "Official online booking, by line",
+        "ko": "노선별 공식 인터넷 예약",
+        "zh-Hant": "各路線的官方網路預約",
+        "zh-Hans": "各线路的官方网上预约"
+       },
+       "d": {
+        "ja": "東海道・山陽・九州新幹線：スマートEX（年会費無料、英語あり）。JR西日本の路線・北陸新幹線：JR西日本のネット予約（e5489／JR-WEST Online Train Reservation）。東北・上越・北陸・山形・秋田・北海道新幹線：えきねっと（JR-EAST Train Reservation。乗車日の1か月前の10時から、予約したきっぷは券売機で受け取れます）。九州・西九州新幹線とJR九州の特急：JR九州ネット列車予約。",
+        "en": "Tokaido, Sanyo and Kyushu Shinkansen: smartEX (free membership, English). JR West lines and the Hokuriku Shinkansen: JR-WEST Online Train Reservation (e5489). Tohoku, Joetsu, Hokuriku, Yamagata, Akita and Hokkaido Shinkansen: JR-EAST Train Reservation (from 10:00 one month before travel; collect tickets at machines). Kyushu and Nishi-Kyushu Shinkansen and JR Kyushu expresses: JR-KYUSHU Train Reservation.",
+        "ko": "도카이도·산요·규슈 신칸센: smartEX(연회비 무료, 영어). JR서일본 노선·호쿠리쿠 신칸센: JR-WEST Online Train Reservation(e5489). 도호쿠·조에쓰·호쿠리쿠·야마가타·아키타·홋카이도 신칸센: JR-EAST Train Reservation(승차일 1개월 전 10시부터, 표는 발매기에서 수령). 규슈·니시큐슈 신칸센과 JR규슈 특급: JR-KYUSHU Train Reservation.",
+        "zh-Hant": "東海道、山陽、九州新幹線：smartEX（免年費、有英文）。JR西日本路線、北陸新幹線：JR-WEST Online Train Reservation（e5489）。東北、上越、北陸、山形、秋田、北海道新幹線：JR-EAST Train Reservation（乘車日1個月前10點起，可在售票機取票）。九州、西九州新幹線和JR九州特急：JR-KYUSHU Train Reservation。",
+        "zh-Hans": "东海道、山阳、九州新干线：smartEX（免年费、有英文）。JR西日本线路、北陆新干线：JR-WEST Online Train Reservation（e5489）。东北、上越、北陆、山形、秋田、北海道新干线：JR-EAST Train Reservation（乘车日1个月前10点起，可在售票机取票）。九州、西九州新干线和JR九州特急：JR-KYUSHU Train Reservation。"
+       },
+       "src": [
+        "https://www.westjr.co.jp/travel-information/en/tickets-passes/",
+        "https://www.jreast.co.jp/multi/en/faq",
+        "https://www.eki-net.com/en/jreast-train-reservation/Top/Index",
+        "https://www.jrkyushu.co.jp/english/train/",
+        "https://smart-ex.jp/product/hayatoku21/"
+       ]
+      },
+      {
+       "id": "luggage",
+       "t": {
+        "ja": "大きなスーツケースは座席と一緒に予約",
+        "en": "Big suitcases: book the seat that has space",
+        "ko": "큰 캐리어는 좌석과 함께 예약",
+        "zh-Hant": "大行李箱要連同座位一起預約",
+        "zh-Hans": "大行李箱要连同座位一起预约"
+       },
+       "d": {
+        "ja": "東海道・山陽・九州・西九州新幹線では、3辺の合計が160cmを超え250cmまでの荷物は「特大荷物スペースつき座席」の予約が必要です（予約なしは1,000円）。",
+        "en": "On the Tokaido, Sanyo, Kyushu and Nishi-Kyushu Shinkansen, bags over 160 cm (up to 250 cm, three sides added) need a 'seat with oversized baggage area' booking (¥1,000 fee without one).",
+        "ko": "도카이도·산요·규슈·니시큐슈 신칸센에서는 세 변의 합이 160cm 초과 250cm 이하인 짐은 '특대 짐 공간 딸린 좌석' 예약이 필요합니다(예약 없으면 1,000엔).",
+        "zh-Hant": "東海道、山陽、九州、西九州新幹線上，三邊合計超過160cm（最多250cm）的行李須預約「附特大行李空間的座位」（未預約收1,000日圓）。",
+        "zh-Hans": "东海道、山阳、九州、西九州新干线上，三边合计超过160cm（最多250cm）的行李须预约“附特大行李空间的座位”（未预约收1,000日元）。"
+       },
+       "src": [
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/luggage/",
+        "https://www.jrkyushu.co.jp/english/guide/oversized_baggage.html"
+       ],
+       "checked": "2026-12-31",
+       "link": "luggage.html"
+      }
+     ]
+    },
+    {
+     "id": "airport",
+     "h": {
+      "ja": "空港から市内へ",
+      "en": "From the airport",
+      "ko": "공항에서 시내로",
+      "zh-Hant": "從機場到市區",
+      "zh-Hans": "从机场到市区"
+     },
+     "items": [
+      {
+       "id": "nex",
+       "t": {
+        "ja": "成田エクスプレス（成田空港）：全席指定",
+        "en": "Narita Express (Narita): all seats reserved",
+        "ko": "나리타 익스프레스(나리타): 전석 지정",
+        "zh-Hant": "成田特快（成田機場）：全車對號座",
+        "zh-Hans": "成田特快（成田机场）：全车对号座"
+       },
+       "d": {
+        "ja": "JR東日本の指定席券売機・窓口（成田空港の駅にはパスポートを読める券売機）か、ネット（えきねっと）で買います。外国のパスポートの人向けに往復の割引きっぷがあります。",
+        "en": "Buy at a JR East reserved-seat machine or ticket office (Narita Airport stations have machines that read passports) or online. A discounted round trip is sold to foreign passport holders.",
+        "ko": "JR동일본 지정석 발매기·창구(나리타공항역에는 여권을 읽는 발매기)나 인터넷으로 삽니다. 외국 여권 소지자용 왕복 할인권이 있습니다.",
+        "zh-Hant": "在JR東日本的指定席售票機、窗口（成田機場站有可讀護照的售票機）或網路購買。持外國護照者有來回優惠票。",
+        "zh-Hans": "在JR东日本的指定席售票机、窗口（成田机场站有可读护照的售票机）或网上购买。持外国护照者有往返优惠票。"
+       },
+       "src": [
+        "https://www.jreast.co.jp/multi/en/nex/tickets/",
+        "https://www.jreast.co.jp/multi/en/pass/nex.html"
+       ],
+       "checked": "2026-12-31",
+       "widget": "trip_tickets:k_nex"
+      },
+      {
+       "id": "skyliner",
+       "t": {
+        "ja": "スカイライナー（成田空港）：全席指定",
+        "en": "Skyliner (Narita): all seats reserved",
+        "ko": "스카이라이너(나리타): 전석 지정",
+        "zh-Hant": "Skyliner（成田機場）：全車對號座",
+        "zh-Hans": "Skyliner（成田机场）：全车对号座"
+       },
+       "d": {
+        "ja": "京成のネットのeチケット（駅で買うより割安）か、空港の駅の京成の窓口・券売機で買います。",
+        "en": "Buy Keisei's online e-ticket (cheaper than at the station) or at Keisei's counters and machines at the airport stations.",
+        "ko": "게이세이 인터넷 e티켓(역보다 저렴)이나 공항역의 게이세이 창구·발매기에서 삽니다.",
+        "zh-Hant": "在京成官網買電子票（比車站便宜），或在機場站的京成窗口、售票機購買。",
+        "zh-Hans": "在京成官网买电子票（比车站便宜），或在机场站的京成窗口、售票机购买。"
+       },
+       "src": [
+        "https://www.keisei.co.jp/keisei/tetudou/skyliner/e-ticket/en/faq/",
+        "https://www.narita-airport.jp/en/access/train/"
+       ],
+       "checked": "2026-12-31",
+       "widget": "trip_tickets:k_skyliner"
+      },
+      {
+       "id": "haruka",
+       "t": {
+        "ja": "特急はるか（関西空港）",
+        "en": "Haruka (Kansai Airport)",
+        "ko": "특급 하루카(간사이공항)",
+        "zh-Hant": "特急HARUKA（關西機場）",
+        "zh-Hans": "特急HARUKA（关西机场）"
+       },
+       "d": {
+        "ja": "運賃のほかに特急券が要ります（指定席と自由席）。JR西日本の緑色の券売機・窓口か、ネット予約で。短期滞在の外国の人は、海外の旅行会社で割引の WEST QR HARUKA を買えます（日本国内では売っていません）。",
+        "en": "You need a limited express ticket on top of the fare (reserved or unreserved cars): green JR West machines, ticket offices or online. Short-stay foreign visitors can buy the discounted WEST QR HARUKA from overseas travel agencies (not sold in Japan).",
+        "ko": "운임 외에 특급권이 필요합니다(지정석·자유석). JR서일본 녹색 발매기·창구나 인터넷 예약으로. 단기 체류 외국인은 해외 여행사에서 할인 WEST QR HARUKA를 살 수 있습니다(일본 국내 판매 없음).",
+        "zh-Hant": "除車資外還需特急券（指定席與自由席）。在JR西日本綠色售票機、窗口或網路購買。短期停留的外國旅客可在海外旅行社購買優惠的 WEST QR HARUKA（日本國內不販售）。",
+        "zh-Hans": "除车费外还需特急券（指定席与自由席）。在JR西日本绿色售票机、窗口或网上购买。短期停留的外国游客可在海外旅行社购买优惠的 WEST QR HARUKA（日本国内不销售）。"
+       },
+       "src": [
+        "https://www.westjr.co.jp/global/en/ticket/westqr/haruka/",
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/howto/ticket-vending-machine/"
+       ],
+       "checked": "2026-12-31",
+       "widget": "trip_tickets:k_haruka"
+      },
+      {
+       "id": "rapit",
+       "t": {
+        "ja": "南海ラピート（関西空港）",
+        "en": "Nankai Rapi:t (Kansai Airport)",
+        "ko": "난카이 라피트(간사이공항)",
+        "zh-Hant": "南海 Rapi:t（關西機場）",
+        "zh-Hans": "南海 Rapi:t（关西机场）"
+       },
+       "d": {
+        "ja": "ラピートは運賃のほかに特急券が要ります。空港急行なら特急券は要りません。",
+        "en": "The Rapi:t needs a limited express ticket on top of the fare. The Airport Express needs no express ticket.",
+        "ko": "라피트는 운임 외에 특급권이 필요합니다. 공항급행은 특급권 없이 탈 수 있습니다.",
+        "zh-Hant": "Rapi:t 除車資外還需特急券。機場急行不需特急券。",
+        "zh-Hans": "Rapi:t 除车费外还需特急券。机场急行不需特急券。"
+       },
+       "src": [
+        "https://www.nankai.co.jp/traffic/express/rapit.html"
+       ],
+       "checked": "2026-12-31",
+       "widget": "trip_tickets:k_rapit"
+      },
+      {
+       "id": "limo",
+       "t": {
+        "ja": "空港リムジンバス",
+        "en": "Airport limousine buses",
+        "ko": "공항 리무진 버스",
+        "zh-Hant": "機場利木津巴士",
+        "zh-Hans": "机场利木津巴士"
+       },
+       "d": {
+        "ja": "空港のバスのカウンター・券売機で買います。ネットでも1か月前から予約できます（満席なら乗れません）。",
+        "en": "Buy at the bus counter or ticket machine at the airport, or book online from one month ahead (if a bus is full you can't board it).",
+        "ko": "공항 버스 카운터·발매기에서 삽니다. 인터넷으로 1개월 전부터 예약할 수도 있습니다(만석이면 탈 수 없음).",
+        "zh-Hant": "在機場的巴士櫃檯或售票機購買，也可在1個月前起網路預約（客滿就無法搭乘）。",
+        "zh-Hans": "在机场的巴士柜台或售票机购买，也可在1个月前起网上预约（客满就无法乘坐）。"
+       },
+       "src": [
+        "https://www.jal.co.jp/jp/en/relations/jalmaas/collaboration/kanto/",
+        "https://www.ana.co.jp/en/jp/guide/prepare/airport-guide/access/airportlimousine/"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "ic-airport",
+       "internal": true,
+       "t": {
+        "ja": "京急・東京モノレール・地下鉄・快速などは予約不要",
+        "en": "Keikyu, Tokyo Monorail, subways and rapid trains: no booking",
+        "ko": "게이큐·도쿄 모노레일·지하철·쾌속 등은 예약 불필요",
+        "zh-Hant": "京急、東京單軌電車、地鐵、快速等免預約",
+        "zh-Hans": "京急、东京单轨电车、地铁、快速等免预约"
+       },
+       "d": {
+        "ja": "特急券の要らない列車は、街の電車と同じく交通系ICカードか券売機のきっぷで乗れます。各エリアのページの「着き方」で、その行の「きっぷの買い方」を開くと、列車ごとの決まりが出ます。",
+        "en": "Trains with no express surcharge work like city trains: IC card or a ticket from the machine. On each area page, open “How to buy the ticket” under a route to see the rule for that train.",
+        "ko": "특급권이 필요 없는 열차는 도시 전철처럼 IC 카드나 발매기 표로 탑니다. 각 지역 페이지의 '오는 법'에서 그 행의 '표 사는 법'을 열면 열차별 규칙이 나옵니다.",
+        "zh-Hant": "不需特急券的列車和市區電車一樣，刷IC卡或用售票機車票即可。在各區域頁面的「怎麼到」打開該列的「車票怎麼買」，就會顯示各列車的規定。",
+        "zh-Hans": "不需特急券的列车和市区电车一样，刷IC卡或用售票机车票即可。在各区域页面的“怎么到”打开该行的“车票怎么买”，就会显示各列车的规定。"
+       }
+      }
+     ]
+    },
+    {
+     "id": "express",
+     "h": {
+      "ja": "在来線の特急",
+      "en": "Limited express trains",
+      "ko": "재래선 특급",
+      "zh-Hant": "在來線特急",
+      "zh-Hans": "在来线特急"
+     },
+     "items": [
+      {
+       "id": "ltd",
+       "t": {
+        "ja": "運賃のほかに特急券",
+        "en": "A limited express ticket on top of the fare",
+        "ko": "운임 외에 특급권",
+        "zh-Hant": "車資之外還要特急券",
+        "zh-Hans": "车费之外还要特急券"
+       },
+       "d": {
+        "ja": "運賃のほかに特急券が要ります。駅の緑色の券売機・窓口か、その会社のネット予約で。",
+        "en": "You need a limited express ticket on top of the fare: green JR machines, ticket offices, or the railway's online booking.",
+        "ko": "운임 외에 특급권이 필요합니다. 역의 녹색 발매기·창구나 그 회사의 인터넷 예약으로.",
+        "zh-Hant": "除車資外還需特急券。可在車站綠色售票機、窗口或該公司的網路預約購買。",
+        "zh-Hans": "除车费外还需特急券。可在车站绿色售票机、窗口或该公司的网上预约购买。"
+       },
+       "src": [
+        "https://www.westjr.co.jp/travel-information/en/train-usage-guide/howto/ticket-vending-machine/",
+        "https://www.jreast.co.jp/multi/en/faq"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "kintetsu",
+       "t": {
+        "ja": "近鉄特急",
+        "en": "Kintetsu limited express",
+        "ko": "긴테쓰 특급",
+        "zh-Hant": "近鐵特急",
+        "zh-Hans": "近铁特急"
+       },
+       "d": {
+        "ja": "運賃（ICカードでも可）のほかに近鉄の特急券が要ります。ネット（チケットレス）か駅で買えます。",
+        "en": "You need a Kintetsu limited express ticket on top of the fare (an IC card is fine for the fare): online (ticketless) or at the station.",
+        "ko": "운임(IC 카드도 가능) 외에 긴테쓰 특급권이 필요합니다. 인터넷(티켓리스)이나 역에서 살 수 있습니다.",
+        "zh-Hant": "除車資（可用IC卡）外還需近鐵特急券，可網路購買（無紙化）或在車站購買。",
+        "zh-Hans": "除车费（可用IC卡）外还需近铁特急券，可网上购买（无纸化）或在车站购买。"
+       },
+       "src": [
+        "https://www.kintetsu.co.jp/foreign/english/about/howto/before.html",
+        "https://www.kintetsu.co.jp/gyoumu/ticket/e-ticket/vs/en/"
+       ],
+       "checked": "2026-12-31",
+       "widget": "trip_tickets:k_kintetsu"
+      }
+     ]
+    },
+    {
+     "id": "bus",
+     "h": {
+      "ja": "高速バス",
+      "en": "Highway buses",
+      "ko": "고속버스",
+      "zh-Hant": "高速巴士",
+      "zh-Hans": "高速巴士"
+     },
+     "items": [
+      {
+       "id": "hwybus",
+       "t": {
+        "ja": "多くは予約制",
+        "en": "Most need a booking",
+        "ko": "대부분 예약제",
+        "zh-Hant": "多為預約制",
+        "zh-Hans": "多为预约制"
+       },
+       "d": {
+        "ja": "多くは予約制です。英語でも予約できるサイト（Japan Bus Online・高速バスドットコム）か運行会社のサイトで。発売は路線により1〜6か月前から。",
+        "en": "Most need a booking: use an English booking site (Japan Bus Online, Kosokubus.com) or the operator's site. Sales open 1–6 months ahead depending on the route.",
+        "ko": "대부분 예약제입니다. 영어로 예약할 수 있는 사이트(Japan Bus Online·Kosokubus.com)나 운행 회사 사이트에서. 발매는 노선에 따라 1~6개월 전부터.",
+        "zh-Hant": "多為預約制。可在英文預約網站（Japan Bus Online、Kosokubus.com）或營運公司網站預約，依路線於1〜6個月前開賣。",
+        "zh-Hans": "多为预约制。可在英文预约网站（Japan Bus Online、Kosokubus.com）或运营公司网站预约，依线路于1〜6个月前开售。"
+       },
+       "src": [
+        "https://www.japan.travel/en/plan/getting-around/buses/",
+        "https://japanbusonline.com/en/Faq",
+        "https://www.kosokubus.com/en/"
+       ],
+       "checked": "2026-12-31",
+       "widget": "trip_tickets:k_hwybus"
+      }
+     ]
+    },
+    {
+     "id": "ferry",
+     "h": {
+      "ja": "島への船",
+      "en": "Ships to the islands",
+      "ko": "섬으로 가는 배",
+      "zh-Hant": "往離島的船",
+      "zh-Hans": "去离岛的船"
+     },
+     "items": [
+      {
+       "id": "tokaikisen",
+       "t": {
+        "ja": "伊豆大島・八丈島など（東海汽船）",
+        "en": "Izu Oshima, Hachijojima and more (Tokai Kisen)",
+        "ko": "이즈오시마·하치조지마 등(도카이 기선)",
+        "zh-Hant": "伊豆大島、八丈島等（東海汽船）",
+        "zh-Hans": "伊豆大岛、八丈岛等（东海汽船）"
+       },
+       "d": {
+        "ja": "東海汽船の大型客船・ジェット船は、ネット・電話・旅行会社で予約できます。天候で欠航・行き先変更があるので、前日と当日に運航状況を確かめます。",
+        "en": "Tokai Kisen's large ships and jet boats can be booked online, by phone or through travel agents. Sailings are cancelled or rerouted in bad weather, so check the status the day before and on the day.",
+        "ko": "도카이 기선의 대형 여객선·제트선은 인터넷·전화·여행사로 예약할 수 있습니다. 날씨로 결항·행선지 변경이 있으니 전날과 당일에 운항 상황을 확인합니다.",
+        "zh-Hant": "東海汽船的大型客船、噴射船可透過網路、電話或旅行社預約。天候不佳時會停航或變更停靠港，前一天和當天請確認航行狀況。",
+        "zh-Hans": "东海汽船的大型客船、喷射船可通过网上、电话或旅行社预约。天气不好时会停航或变更停靠港，前一天和当天请确认航行状况。"
+       },
+       "src": [
+        "https://www.tokaikisen.co.jp/boarding/timetable/",
+        "https://www.gotokyo.org/jp/plan/getting-around/going-to-islands/index.html"
+       ],
+       "checked": "2026-12-31",
+       "widget": "trip_tickets:k_tokaikisen"
+      }
+     ]
+    },
+    {
+     "id": "passes",
+     "h": {
+      "ja": "JRパスと地域のパス",
+      "en": "JR Pass and regional passes",
+      "ko": "JR 패스와 지역 패스",
+      "zh-Hant": "JR Pass 與地區周遊券",
+      "zh-Hans": "JR Pass 与地区周游券"
+     },
+     "items": [
+      {
+       "id": "jrpass",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "全国のJRパスは2026年10月1日から値上げ",
+        "en": "The nationwide JR Pass went up on 1 October 2026",
+        "ko": "전국 JR 패스는 2026년 10월 1일부터 인상",
+        "zh-Hant": "全國 JR Pass 自2026年10月1日起漲價",
+        "zh-Hans": "全国 JR Pass 自2026年10月1日起涨价"
+       },
+       "d": {
+        "ja": "日本政府観光局（JNTO）の2026年4月20日の記事では、普通車7日間は50,000円から53,000円に（14日間 80,000→84,000円、21日間 100,000→105,000円）。公式のJRパスのサイトで買う人は、期間限定で以前の値段のまま（期間は記事の時点で未発表）。買う前に公式のサイトで値段を確かめてください。",
+        "en": "According to JNTO's article of 20 April 2026, the 7-day ordinary pass went from ¥50,000 to ¥53,000 (14 days ¥80,000→¥84,000, 21 days ¥100,000→¥105,000). Buyers on the official JR Pass website keep the old price for a limited time (period not yet announced at the time). Check the price on the official site before buying.",
+        "ko": "일본정부관광국(JNTO)의 2026년 4월 20일 기사에 따르면 보통차 7일권은 50,000엔에서 53,000엔으로(14일 80,000→84,000엔, 21일 100,000→105,000엔). 공식 JR 패스 사이트에서 사면 기간 한정으로 이전 가격 그대로(기간은 기사 시점에 미발표). 사기 전에 공식 사이트에서 가격을 확인하세요.",
+        "zh-Hant": "依日本國家旅遊局（JNTO）2026年4月20日的文章，普通車7日券由50,000日圓調為53,000日圓（14日 80,000→84,000、21日 100,000→105,000）。在官方 JR Pass 網站購買者可限時維持舊價（期間在文章當時未公布）。購買前請在官網確認價格。",
+        "zh-Hans": "依日本国家旅游局（JNTO）2026年4月20日的文章，普通车7日券由50,000日元调为53,000日元（14日 80,000→84,000、21日 100,000→105,000）。在官方 JR Pass 网站购买者可限时维持旧价（期间在文章当时未公布）。购买前请在官网确认价格。"
+       },
+       "src": [
+        "https://www.japan.travel/en/ca/news/price-increases-are-coming-to-the-nationwide-japan-rail-pass-2026/"
+       ]
+      },
+      {
+       "id": "pass-seats",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "パスで座席を予約する",
+        "en": "Reserving seats with a pass",
+        "ko": "패스로 좌석 예약",
+        "zh-Hant": "用周遊券預約座位",
+        "zh-Hans": "用周游券预约座位"
+       },
+       "d": {
+        "ja": "JR東日本の指定の駅の指定席券売機は、ICチップつきのパスポートを読み取ってパスを買えます（在留カードは代わりになりません）。JR九州の案内では、JR九州レールパスで特大荷物スペースつき座席を取るときは、駅の窓口で予約します。",
+        "en": "At designated JR East stations, reserved-seat machines read IC-chip passports to sell rail passes (a residence card can't replace the passport). JR Kyushu says JR Kyushu Rail Pass holders who need a seat with an oversized-baggage area should book it at a station ticket office.",
+        "ko": "JR동일본의 지정 역 지정석 발매기는 IC칩 여권을 읽어 패스를 살 수 있습니다(재류카드로 대신할 수 없음). JR규슈 안내에 따르면 JR규슈 레일패스로 특대 짐 공간 딸린 좌석을 잡을 때는 역 창구에서 예약합니다.",
+        "zh-Hant": "JR東日本指定車站的指定席售票機可讀取含IC晶片的護照購買周遊券（在留卡不能代替）。依JR九州說明，持JR九州鐵路周遊券要訂附特大行李空間的座位時，須在車站窗口預約。",
+        "zh-Hans": "JR东日本指定车站的指定席售票机可读取含IC芯片的护照购买周游券（在留卡不能代替）。依JR九州说明，持JR九州铁路周游券要订附特大行李空间的座位时，须在车站窗口预约。"
+       },
+       "src": [
+        "https://www.jreast.co.jp/e/downloads/pdf/passport_operation_e.pdf",
+        "https://www.jrkyushu.co.jp/english/guide/oversized_baggage.html"
+       ]
+      },
+      {
+       "id": "regional",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "地域のパスは各社の公式ページで",
+        "en": "Regional passes: on each railway's official page",
+        "ko": "지역 패스는 각 회사 공식 페이지에서",
+        "zh-Hant": "地區周遊券請看各公司官網",
+        "zh-Hans": "地区周游券请看各公司官网"
+       },
+       "d": {
+        "ja": "JR東日本・JR西日本などは、地域ごとの外国人旅行者向けのパスを公式ページで案内しています。範囲と値段はパスごとに違うので、行く区間の普通のきっぷの合計と比べてから選びます。",
+        "en": "JR East, JR West and others list regional passes for foreign visitors on their official pages. Coverage and prices differ by pass, so compare with the total of ordinary tickets for your route before choosing.",
+        "ko": "JR동일본·JR서일본 등은 지역별 외국인 여행자용 패스를 공식 페이지에서 안내합니다. 범위와 가격이 패스마다 다르니, 가는 구간의 보통 표 합계와 비교해서 고릅니다.",
+        "zh-Hant": "JR東日本、JR西日本等在官網介紹各地區的外國旅客周遊券。範圍和價格各不相同，請先和行程的一般車票合計比較再選。",
+        "zh-Hans": "JR东日本、JR西日本等在官网介绍各地区的外国游客周游券。范围和价格各不相同，请先和行程的普通车票合计比较再选。"
+       },
+       "src": [
+        "https://www.jreast.co.jp/multi/en/pass/purchase.html",
+        "https://www.westjr.co.jp/travel-information/en/tickets-passes/"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "cheap",
+     "h": {
+      "ja": "金券ショップと公式の割引",
+      "en": "Discount ticket shops and official discounts",
+      "ko": "금권숍과 공식 할인",
+      "zh-Hant": "金券行與官方折扣",
+      "zh-Hans": "金券店与官方折扣"
+     },
+     "items": [
+      {
+       "id": "coupons-ended",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "格安きっぷの元だった「回数券」は、ほぼ終わりました",
+        "en": "The coupon tickets that shops used to sell have mostly ended",
+        "ko": "싼 표의 원천이던 '회수권'은 거의 끝났습니다",
+        "zh-Hant": "過去便宜車票來源的「回數券」幾乎都停售了",
+        "zh-Hans": "过去便宜车票来源的“回数券”几乎都停售了"
+       },
+       "d": {
+        "ja": "駅の近くの金券ショップの新幹線の安いきっぷは、多くが「新幹線回数券」のバラ売りでした。JR東日本の新幹線回数券は2021年6月30日、東海道・山陽新幹線の回数券は2021年3月から2022年3月にかけて順に発売が終わりました。ふつうの電車の回数券も、JR九州（2021年6月）、JR西日本のICOCAエリア（2021年）、JR東日本・JR東海・JR四国（2022年9月30日）で終わっています（各社の発表と報道）。",
+        "en": "The cheap Shinkansen tickets at discount shops near stations were mostly single sheets from 'Shinkansen coupon tickets'. JR East ended its Shinkansen coupon tickets on 30 June 2021, and Tokaido/Sanyo Shinkansen coupon tickets were phased out from March 2021 to March 2022. Ordinary coupon tickets also ended at JR Kyushu (June 2021), JR West's ICOCA area (2021), and JR East, JR Central and JR Shikoku (30 September 2022), per the railways' announcements and news reports.",
+        "ko": "역 근처 금권숍의 싼 신칸센 표는 대부분 '신칸센 회수권'을 낱장으로 판 것이었습니다. JR동일본 신칸센 회수권은 2021년 6월 30일, 도카이도·산요 신칸센 회수권은 2021년 3월~2022년 3월에 차례로 판매가 끝났습니다. 일반 열차 회수권도 JR규슈(2021년 6월), JR서일본 ICOCA 지역(2021년), JR동일본·JR도카이·JR시코쿠(2022년 9월 30일)에서 끝났습니다(각 사 발표와 보도).",
+        "zh-Hant": "車站附近金券行的便宜新幹線車票，多半是拆開賣的「新幹線回數券」。JR東日本新幹線回數券於2021年6月30日、東海道與山陽新幹線回數券於2021年3月至2022年3月陸續停售。一般電車的回數券也在JR九州（2021年6月）、JR西日本ICOCA區域（2021年）、JR東日本・JR東海・JR四國（2022年9月30日）停售（各公司公告與報導）。",
+        "zh-Hans": "车站附近金券店的便宜新干线车票，多半是拆开卖的“新干线回数券”。JR东日本新干线回数券于2021年6月30日、东海道与山阳新干线回数券于2021年3月至2022年3月陆续停售。普通电车的回数券也在JR九州（2021年6月）、JR西日本ICOCA区域（2021年）、JR东日本・JR东海・JR四国（2022年9月30日）停售（各公司公告与报道）。"
+       },
+       "src": [
+        "https://jr-central.co.jp/news/release/_pdf/000041022.pdf",
+        "https://trafficnews.jp/post/103834",
+        "https://trafficnews.jp/post/109631",
+        "https://trafficnews.jp/post/118035",
+        "https://trafficnews.jp/post/119724",
+        "https://trafficnews.jp/post/106533"
+       ]
+      },
+      {
+       "id": "shops-now",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "金券ショップで今あるもの",
+        "en": "What discount shops may still have",
+        "ko": "금권숍에 지금 있는 것",
+        "zh-Hant": "金券行現在還有什麼",
+        "zh-Hans": "金券店现在还有什么"
+       },
+       "d": {
+        "ja": "店の品ぞろえは店ごとに違い、このサイトでは確かめていません。JRの「株主優待割引券」が売られていることがあり、たとえばJR東日本の割引券は1枚で1人の片道が4割引、有効期間は7月1日から翌年6月30日です。使える列車・人数・受け取り方は、券の発行元の案内で確かめてから買ってください。",
+        "en": "Stock differs by shop and this site hasn't checked it. Some shops sell JR 'shareholder discount coupons' — JR East's, for example, takes 40% off one person's one-way trip and is valid from 1 July to 30 June the next year. Check the issuer's rules (trains, number of people, how to redeem) before buying.",
+        "ko": "가게마다 상품이 다르고, 이 사이트에서는 확인하지 않았습니다. JR '주주우대 할인권'을 파는 경우가 있는데, 예를 들어 JR동일본 할인권은 1장으로 1명의 편도가 40% 할인, 유효기간은 7월 1일부터 다음 해 6월 30일까지입니다. 쓸 수 있는 열차·인원·사용법은 발행처 안내를 확인한 뒤 사세요.",
+        "zh-Hant": "各店商品不同，本站沒有確認。有些店會賣JR的「股東優惠折扣券」，例如JR東日本的折扣券1張可讓1人單程打6折，有效期間是7月1日到隔年6月30日。可用列車、人數、使用方式請先看發行公司的說明再買。",
+        "zh-Hans": "各店商品不同，本站没有确认。有些店会卖JR的“股东优惠折扣券”，例如JR东日本的折扣券1张可让1人单程打6折，有效期间是7月1日到次年6月30日。可用列车、人数、使用方式请先看发行公司的说明再买。"
+       },
+       "src": [
+        "https://www.jreast.co.jp/company/ir/information/treat02/",
+        "https://www.jreast.co.jp/investor/treat/pdf/userguide.pdf",
+        "https://shinkansen.tabiris.com/kinken.html"
+       ]
+      },
+      {
+       "id": "official-discounts",
+       "checked": "2026-12-31",
+       "t": {
+        "ja": "いまの安く買う方法は、公式のネットの早割",
+        "en": "Today's cheaper tickets: official online early-booking fares",
+        "ko": "지금 싸게 사는 법은 공식 인터넷 조기 할인",
+        "zh-Hant": "現在便宜買的方法是官方網路早鳥價",
+        "zh-Hans": "现在便宜买的方法是官方网上早鸟价"
+       },
+       "d": {
+        "ja": "えきねっとの「トクだ値」は割引5〜30%（50%以上の商品も。トクだ値1は前日まで、14は14日前まで、列車・席数・区間限定、変更すると割引は無くなります）。スマートEXの「EX早特21」は21日前の23時30分までの予約で、のぞみ・みずほ・さくら・つばめの普通車指定席、変更不可、駅では買えません。JR九州の「ネット早特」はネット専用で、無料のJR九州WEB会員で買えます。",
+        "en": "eki-net 'Tokudane' fares are 5–30% off (some 50%+; Tokudane 1 by the day before, Tokudane 14 by 14 days before; limited trains, seats and sections; the discount is lost if you change). smartEX 'EX Hayatoku 21' must be booked by 23:30 21 days before, covers ordinary reserved seats on Nozomi, Mizuho, Sakura and Tsubame, can't be changed and isn't sold at stations. JR Kyushu 'Net Hayatoku' fares are online only, with free JR Kyushu WEB membership.",
+        "ko": "에키넷 '토쿠다네'는 5~30% 할인(50% 이상 상품도. 토쿠다네1은 전날까지, 14는 14일 전까지, 열차·좌석·구간 한정, 변경하면 할인 소멸). smartEX 'EX 하야토쿠 21'은 21일 전 23시 30분까지 예약, 노조미·미즈호·사쿠라·쓰바메 보통차 지정석, 변경 불가, 역에서는 살 수 없습니다. JR규슈 '넷 하야토쿠'는 인터넷 전용으로 무료 JR규슈 WEB 회원이면 살 수 있습니다.",
+        "zh-Hant": "えきねっと的「トクだ値」折扣5〜30%（也有50%以上的商品；トクだ値1在前一天前、14在14天前預訂，限定列車、座位數和區間，變更後折扣取消）。smartEX 的「EX早特21」須在21天前23:30前預約，適用希望號、瑞穗號、櫻花號、燕子號的普通車指定席，不可變更，車站不賣。JR九州的「網路早特」只在網路販售，免費的JR九州WEB會員即可購買。",
+        "zh-Hans": "えきねっと的“トクだ値”折扣5〜30%（也有50%以上的商品；トクだ値1在前一天前、14在14天前预订，限定列车、座位数和区间，变更后折扣取消）。smartEX 的“EX早特21”须在21天前23:30前预约，适用希望号、瑞穗号、樱花号、燕子号的普通车指定席，不可变更，车站不卖。JR九州的“网络早特”只在网上销售，免费的JR九州WEB会员即可购买。"
+       },
+       "src": [
+        "https://www.eki-net.com/top/tokudane/",
+        "https://www.jreast.co.jp/press/2026/20260807_ho02.pdf",
+        "https://smart-ex.jp/product/hayatoku21/",
+        "https://www.jrkyushu.co.jp/railway/netyoyaku/service/"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sights",
+     "h": {
+      "ja": "予約が要る名所",
+      "en": "Sights you must book",
+      "ko": "예약이 필요한 명소",
+      "zh-Hant": "需要預約的景點",
+      "zh-Hans": "需要预约的景点"
+     },
+     "items": [
+      {
+       "id": "reserve",
+       "internal": true,
+       "link": "reserve.html",
+       "t": {
+        "ja": "発売日に売り切れる所は「予約と発売日」の一覧へ",
+        "en": "Places that sell out on release day: see the booking dates list",
+        "ko": "발매일에 매진되는 곳은 '예약과 발매일' 목록으로",
+        "zh-Hant": "開賣當天就賣完的地方，請看「預約與開賣日」一覽",
+        "zh-Hans": "开售当天就卖完的地方，请看“预约与开售日”一览"
+       },
+       "d": {
+        "ja": "ジブリ美術館・ジブリパーク・桂離宮と修学院離宮・ポケモンカフェ・渋谷スカイ・東京ディズニーリゾート・USJ・首里城正殿などは、公式の発売の決まりと次の発売日を1つのページにまとめています。予約の代行サービスは紹介しません。",
+        "en": "The Ghibli Museum, Ghibli Park, Katsura and Shugakuin villas, Pokémon Café, Shibuya Sky, Tokyo Disney Resort, USJ, Shuri Castle Seiden and others are on one page with the official release rules and next sale dates. Resale and booking agents are not listed.",
+        "ko": "지브리 미술관·지브리 파크·가쓰라 리큐와 슈가쿠인 리큐·포켓몬 카페·시부야 스카이·도쿄 디즈니 리조트·USJ·슈리성 정전 등은 공식 발매 규칙과 다음 발매일을 한 페이지에 모았습니다. 예약 대행 서비스는 소개하지 않습니다.",
+        "zh-Hant": "吉卜力美術館、吉卜力公園、桂離宮與修學院離宮、寶可夢咖啡廳、澀谷SKY、東京迪士尼度假區、日本環球影城、首里城正殿等，官方開賣規定和下次開賣日都整理在同一頁。不介紹代訂服務。",
+        "zh-Hans": "吉卜力美术馆、吉卜力公园、桂离宫与修学院离宫、宝可梦咖啡厅、涩谷SKY、东京迪士尼度假区、日本环球影城、首里城正殿等，官方开售规定和下次开售日都整理在同一页。不介绍代订服务。"
+       }
+      }
+     ]
+    }
+   ]
+  },
   {
    "id": "localbus",
    "file": "localbus.html",
@@ -579,6 +1333,180 @@
        "lang_only": true
       }
      ]
+    },
+    {
+     "id": "halal",
+     "h": {
+      "ja": "ハラール・ベジタリアンと礼拝室",
+      "en": "Halal, vegetarian and prayer rooms",
+      "ko": "할랄·채식과 기도실",
+      "zh-Hant": "清真、素食與祈禱室",
+      "zh-Hans": "清真、素食与祈祷室"
+     },
+     "items": [
+      {
+       "id": "halal-cert",
+       "t": {
+        "ja": "日本には国のハラール認証機関がない",
+        "en": "Japan has no single national halal certifier",
+        "ko": "일본에는 국가 할랄 인증 기관이 없음",
+        "zh-Hant": "日本沒有國家級的清真認證機構",
+        "zh-Hans": "日本没有国家级的清真认证机构"
+       },
+       "d": {
+        "ja": "JNTO（日本政府観光局）によると、日本にはハラール認証の中心となる機関がなく、いくつかの民間の団体が認証しています。店の認証は、店の認証書と、認証した団体の公式のページで確かめてください。このサイトは店を認証・評価しません。",
+        "en": "According to JNTO (Japan National Tourism Organization), there is no central halal accreditation body in Japan; several private organisations certify. Check a restaurant's certificate and the certifying body's own website. We do not certify or rate any restaurant.",
+        "ko": "JNTO(일본정부관광국)에 따르면 일본에는 할랄 인증의 중심 기관이 없고 여러 민간 단체가 인증합니다. 가게의 인증은 인증서와 인증한 단체의 공식 페이지에서 확인하세요. 이 사이트는 가게를 인증·평가하지 않습니다.",
+        "zh-Hant": "根據 JNTO（日本國家旅遊局），日本沒有清真認證的中央機構，由數個民間團體進行認證。店家的認證請看店內的認證書，以及認證團體的官方網站。本站不認證、也不評價任何店家。",
+        "zh-Hans": "根据 JNTO（日本国家旅游局），日本没有清真认证的中央机构，由几个民间团体进行认证。店家的认证请看店内的认证书，以及认证团体的官方网站。本站不认证、也不评价任何店家。"
+       },
+       "src": [
+        "https://www.japan.travel/en/plan/muslim-travelers/",
+        "https://www.jhalal.com/en/",
+        "https://www.muslim.or.jp/"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "halal-watch",
+       "t": {
+        "ja": "調味料のアルコールと、豚肉・ラード・ゼラチンに注意",
+        "en": "Watch for alcohol in seasonings, and for pork, lard and gelatin",
+        "ko": "조미료의 알코올과 돼지고기·라드·젤라틴에 주의",
+        "zh-Hant": "注意調味料中的酒精，以及豬肉、豬油、明膠",
+        "zh-Hans": "注意调味料中的酒精，以及猪肉、猪油、明胶"
+       },
+       "d": {
+        "ja": "みりん・料理酒・しょうゆは、めんつゆなど多くの調味料のもとです。みそにも、無添加と書かれていないものにはアルコールが入っていることがあります。パン・菓子にはゼラチンや動物の脂が入っていることがあります（JNTO）。袋の食品では、豚肉とゼラチンのアレルギー表示は「推奨」で義務ではないため、書かれていないことがあります（消費者庁）。原材料で見る言葉：豚肉・ポークエキス・ラード・ゼラチン・みりん・酒・料理酒・アルコール。",
+        "en": "Mirin (sweet rice wine), cooking sake and soy sauce are the base of many seasonings such as noodle broth (mentsuyu), and some miso contains alcohol unless labelled 無添加 (additive-free). Bread, snacks and sweets may contain gelatin or animal fat (JNTO). On packaged food, pork and gelatin are only 'recommended' allergen labels, not required, so they may be missing (Consumer Affairs Agency). Words to look for in the ingredients: 豚肉 (pork), ポークエキス (pork extract), ラード (lard), ゼラチン (gelatin), みりん (mirin), 酒・料理酒 (sake), アルコール (alcohol).",
+        "ko": "미림·요리술·간장은 멘쓰유(면 국물) 등 많은 조미료의 바탕입니다. 된장(미소)도 '무첨가(無添加)'라고 적혀 있지 않으면 알코올이 들어 있을 수 있습니다. 빵·과자에는 젤라틴이나 동물성 지방이 들어 있을 수 있습니다(JNTO). 포장 식품에서 돼지고기와 젤라틴의 알레르기 표시는 '권장'이라 의무가 아니므로 적혀 있지 않을 수 있습니다(소비자청). 원재료에서 볼 말: 豚肉(돼지고기)·ポークエキス(돼지고기 엑기스)·ラード(라드)·ゼラチン(젤라틴)·みりん(미림)·酒/料理酒(술)·アルコール(알코올).",
+        "zh-Hant": "味醂、料理酒和醬油是麵露等許多調味料的基底；味噌若沒有標示「無添加」，也可能含酒精。麵包、零食和甜點可能含明膠或動物油脂（JNTO）。包裝食品中，豬肉與明膠的過敏標示只是「建議」而非義務，所以可能沒有寫出（消費者廳）。成分表要看的字：豚肉（豬肉）、ポークエキス（豬肉萃取物）、ラード（豬油）、ゼラチン（明膠）、みりん（味醂）、酒／料理酒、アルコール（酒精）。",
+        "zh-Hans": "味醂、料理酒和酱油是面露等许多调味料的基底；味噌若没有标示「無添加」，也可能含酒精。面包、零食和甜点可能含明胶或动物油脂（JNTO）。包装食品中，猪肉与明胶的过敏标示只是「推荐」而非强制，所以可能没有写出（消费者厅）。配料表要看的字：豚肉（猪肉）、ポークエキス（猪肉提取物）、ラード（猪油）、ゼラチン（明胶）、みりん（味醂）、酒／料理酒、アルコール（酒精）。"
+       },
+       "src": [
+        "https://www.japan.travel/en/plan/muslim-travelers/",
+        "https://www.caa.go.jp/policies/policy/food_labeling/food_sanitation/allergy/assets/food_labeling_cms204_260401_01.pdf"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "halal-ask",
+       "phrases": [
+        {
+         "ja": "豚肉やラード、ポークエキスは入っていますか。",
+         "ro": "Butaniku ya rādo, pōku ekisu wa haitte imasu ka?",
+         "m": {
+          "en": "Does this contain pork, lard or pork extract?",
+          "ko": "돼지고기나 라드, 돼지고기 엑기스가 들어 있나요?",
+          "zh-Hant": "有沒有加豬肉、豬油或豬肉萃取物？",
+          "zh-Hans": "有没有放猪肉、猪油或猪肉提取物？"
+         }
+        },
+        {
+         "ja": "みりんやお酒（アルコール）は使っていますか。",
+         "ro": "Mirin ya osake (arukōru) wa tsukatte imasu ka?",
+         "m": {
+          "en": "Do you use mirin or sake (alcohol)?",
+          "ko": "미림이나 술(알코올)을 쓰나요?",
+          "zh-Hant": "有用味醂或酒（酒精）嗎？",
+          "zh-Hans": "有用味醂或酒（酒精）吗？"
+         }
+        },
+        {
+         "ja": "ハラール認証のメニューはありますか。",
+         "ro": "Harāru ninshō no menyū wa arimasu ka?",
+         "m": {
+          "en": "Do you have halal-certified dishes?",
+          "ko": "할랄 인증 메뉴가 있나요?",
+          "zh-Hant": "有清真認證的餐點嗎？",
+          "zh-Hans": "有清真认证的菜吗？"
+         }
+        },
+        {
+         "ja": "魚のだしは使っていますか。",
+         "ro": "Sakana no dashi wa tsukatte imasu ka?",
+         "m": {
+          "en": "Is there fish stock (dashi) in this?",
+          "ko": "생선 육수(다시)를 쓰나요?",
+          "zh-Hant": "有用魚高湯（だし）嗎？",
+          "zh-Hans": "有用鱼高汤（だし）吗？"
+         }
+        },
+        {
+         "ja": "肉と魚を使わない料理はありますか。",
+         "ro": "Niku to sakana o tsukawanai ryōri wa arimasu ka?",
+         "m": {
+          "en": "Do you have dishes with no meat and no fish?",
+          "ko": "고기와 생선을 쓰지 않는 요리가 있나요?",
+          "zh-Hant": "有不用肉也不用魚的料理嗎？",
+          "zh-Hans": "有不用肉也不用鱼的菜吗？"
+         }
+        }
+       ],
+       "t": {
+        "ja": "店の人に見せて聞く",
+        "en": "Show the Japanese line to the staff",
+        "ko": "일본어 문장을 직원에게 보여 주고 묻기",
+        "zh-Hant": "把日文句子給店員看",
+        "zh-Hans": "把日文句子给店员看"
+       },
+       "d": {
+        "ja": "出来合いのたれの中身まで店の人が知らないこともあります。確かでないときは、ムスリム向けの案内に載っている店を選ぶのが確かです（JNTO）。",
+        "en": "Staff may not know every ingredient in ready-made sauces. If you need certainty, choose a restaurant listed in a guide for Muslim visitors (JNTO's advice).",
+        "ko": "직원이 시판 소스의 재료까지 모를 수도 있습니다. 확실해야 할 때는 무슬림 방문객용 안내에 실린 가게를 고르는 것이 확실합니다(JNTO).",
+        "zh-Hant": "店員不一定知道現成醬料的所有成分。需要確定時，選擇穆斯林旅客指南裡列出的餐廳較可靠（JNTO 的建議）。",
+        "zh-Hans": "店员不一定知道现成酱料的所有成分。需要确定时，选择穆斯林游客指南里列出的餐厅更可靠（JNTO 的建议）。"
+       },
+       "src": [
+        "https://www.japan.travel/en/plan/muslim-travelers/"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "veg",
+       "t": {
+        "ja": "ベジタリアン・ヴィーガン：魚のだしが多くの料理に入っている",
+        "en": "Vegetarian and vegan: fish stock (dashi) is in many dishes",
+        "ko": "채식·비건: 생선 육수(다시)가 많은 요리에 들어 있음",
+        "zh-Hant": "素食・純素：很多料理都有魚高湯（だし）",
+        "zh-Hans": "素食・纯素：很多菜都有鱼高汤（だし）"
+       },
+       "d": {
+        "ja": "肉や魚が見えなくても、かつお節やだしが入っていることがよくあります。納豆のたれも多くはだしです。「ベジタリアン」は広い意味で受け取られることがあるので、上の文で具体的に聞きます（JNTO）。",
+        "en": "Even when no meat or fish is visible, bonito flakes or dashi are often used; natto sauce is usually dashi. 'Vegetarian' can be understood loosely in Japan, so ask specifically with the lines above (JNTO).",
+        "ko": "고기나 생선이 보이지 않아도 가쓰오부시나 다시가 들어 있는 경우가 많습니다. 낫토 소스도 대부분 다시입니다. '베지테리언'은 넓은 뜻으로 받아들여질 수 있으니 위 문장으로 구체적으로 물어보세요(JNTO).",
+        "zh-Hant": "就算看不到肉或魚，也常用柴魚片或高湯；納豆附的醬汁多半也是高湯。在日本「素食」可能被理解得比較寬，請用上面的句子具體詢問（JNTO）。",
+        "zh-Hans": "就算看不到肉或鱼，也常用木鱼花或高汤；纳豆附的酱汁多半也是高汤。在日本「素食」可能被理解得比较宽，请用上面的句子具体询问（JNTO）。"
+       },
+       "src": [
+        "https://www.japan.travel/en/guide/vegetarian-guide/"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "prayer",
+       "widget": "audience_services:prayer",
+       "t": {
+        "ja": "空港・大きな駅の礼拝室",
+        "en": "Prayer rooms at airports and big stations",
+        "ko": "공항·큰 역의 기도실",
+        "zh-Hant": "機場與大車站的祈禱室",
+        "zh-Hans": "机场与大车站的祈祷室"
+       },
+       "d": {
+        "ja": "JNTO によると、礼拝室やモスクは大きな都市に多く、主な空港や観光地でも増えています。開いている時間は場所ごとに違うので、公式のページで確かめてから行きます。",
+        "en": "According to JNTO, prayer rooms and mosques are mostly in larger cities, and most major airports and tourist spots now offer places to pray. Hours vary, so check the official page before you go.",
+        "ko": "JNTO에 따르면 기도실과 모스크는 큰 도시에 많고, 주요 공항과 관광지에서도 늘고 있습니다. 이용 시간이 곳마다 다르니 공식 페이지에서 확인하고 가세요.",
+        "zh-Hant": "根據 JNTO，祈禱室和清真寺多在大城市，主要機場和觀光地也越來越多。開放時間各處不同，請先在官方網頁確認。",
+        "zh-Hans": "根据 JNTO，祈祷室和清真寺多在大城市，主要机场和旅游地也越来越多。开放时间各处不同，请先在官方网页确认。"
+       },
+       "src": [
+        "https://www.japan.travel/en/my/muslim-guide/salat-information/",
+        "https://www.japan.travel/en/plan/muslim-travelers/"
+       ],
+       "checked": "2026-12-31"
+      }
+     ]
     }
    ]
   },
@@ -749,17 +1677,19 @@
         "zh-Hans": "在 PayPay 商店，有时可以用自己国家的支付 App"
        },
        "d": {
-        "ja": "2026年6月29日から、Alipay+ を通じて17の国と地域の35のサービスが PayPay の店で使えるようになりました。自分のアプリが入っているかは PayPay の発表で確かめます。",
-        "en": "From 29 June 2026, 35 services from 17 countries and regions work at PayPay shops through Alipay+. Check PayPay's announcement to see whether your app is included.",
-        "ko": "2026년 6월 29일부터 Alipay+를 통해 17개 국가·지역의 35개 서비스를 PayPay 가맹점에서 쓸 수 있게 되었습니다. 내 앱이 포함되는지는 PayPay 발표에서 확인하세요.",
-        "zh-Hant": "2026年6月29日起，透過 Alipay+，17個國家和地區的35種服務可在 PayPay 商店使用。自己的 App 有沒有在內，請看 PayPay 的公告。",
-        "zh-Hans": "2026年6月29日起，通过 Alipay+，17个国家和地区的35种服务可在 PayPay 商店使用。自己的 App 是否在内，请看 PayPay 的公告。"
+        "ja": "PayPay の公式の発表では、Alipay+ と HIVEX を通じて、17の国と地域の35の決済サービスが PayPay の店で使えるようになりました（2026年6月29日。その後も追加）。使えるのは対応している店だけで、すべての PayPay の店ではありません。",
+        "en": "According to PayPay, 35 payment services from 17 countries and regions work at PayPay shops through Alipay+ and HIVEX (29 June 2026, with more added since). Only shops that accept them, not every PayPay shop.",
+        "ko": "PayPay 공식 발표에 따르면 Alipay+와 HIVEX를 통해 17개 국가·지역의 35개 결제 서비스를 PayPay 가맹점에서 쓸 수 있게 되었습니다(2026년 6월 29일, 이후에도 추가). 대응하는 가게만 되며, 모든 PayPay 가맹점은 아닙니다.",
+        "zh-Hant": "根據 PayPay 官方公告，透過 Alipay+ 與 HIVEX，17個國家和地區的35種支付服務可在 PayPay 商店使用（2026年6月29日，之後仍陸續增加）。僅限支援的商店，並非所有 PayPay 商店。",
+        "zh-Hans": "根据 PayPay 官方公告，通过 Alipay+ 和 HIVEX，17个国家和地区的35种支付服务可在 PayPay 商店使用（2026年6月29日，之后仍陆续增加）。仅限支持的商店，并非所有 PayPay 商店。"
        },
        "src": [
         "https://paypay.ne.jp/notice-merchant/20260629/n-01/",
-        "https://about.paypay.ne.jp/en/pr/20260629/01/"
+        "https://paypay.ne.jp/help-merchant/b0761/",
+        "https://paypay.ne.jp/notice-merchant/20261217/n-01/"
        ],
-       "checked": "2026-12-30"
+       "checked": "2026-12-31",
+       "widget": "audience_services:wallets"
       },
       {
        "id": "kumamoto",
@@ -786,6 +1716,113 @@
         "https://www.kyusanko.co.jp/news-group/pdf/2024/0930_bs.pdf"
        ],
        "checked": "2026-12-30"
+      }
+     ]
+    },
+    {
+     "id": "taxfree",
+     "h": {
+      "ja": "免税で買う（2026年11月からの返金の方式）",
+      "en": "Tax-free shopping (refund method from November 2026)",
+      "ko": "면세로 사기 (2026년 11월부터 환급 방식)",
+      "zh-Hant": "免稅購物（2026年11月起改為退稅制）",
+      "zh-Hans": "免税购物（2026年11月起改为退税制）"
+     },
+     "items": [
+      {
+       "id": "tf-how",
+       "t": {
+        "ja": "税込で買い、出国のときに税関の確認を受けると返金",
+        "en": "Pay the tax-included price; get the tax back after customs checks at departure",
+        "ko": "세금 포함 가격으로 사고, 출국 때 세관 확인을 받으면 환급",
+        "zh-Hant": "先以含稅價購買，出境時經海關確認後退稅",
+        "zh-Hans": "先以含税价购买，出境时经海关确认后退税"
+       },
+       "d": {
+        "ja": "2026年11月1日から、免税店（輸出物品販売場）では消費税込みの価格で買います。購入日から90日以内の出国のときに税関で持ち出しの確認を受けると、その情報をもとに、店（または店が頼む返金の事業者）が消費税相当額を返金します。",
+        "en": "Since 1 November 2026, you pay the tax-included price at tax-free shops. When customs confirms at departure, within 90 days of purchase, that you are taking the goods out of Japan, the shop (or the refund operator it uses) refunds the consumption tax.",
+        "ko": "2026년 11월 1일부터 면세점에서는 소비세를 포함한 가격으로 삽니다. 구매일로부터 90일 이내에 출국할 때 세관에서 반출 확인을 받으면, 그 정보를 바탕으로 가게(또는 가게가 맡긴 환급 사업자)가 소비세 상당액을 돌려줍니다.",
+        "zh-Hant": "自2026年11月1日起，在免稅店以含消費稅的價格購買。購買日起90天內出境時，經海關確認攜出後，店家（或店家委託的退稅業者）會依此退還消費稅相當額。",
+        "zh-Hans": "自2026年11月1日起，在免税店以含消费税的价格购买。购买日起90天内出境时，经海关确认携出后，店铺（或店铺委托的退税服务商）会据此退还消费税相当额。"
+       },
+       "src": [
+        "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6559.htm",
+        "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/format/002.htm"
+       ],
+       "checked": "2026-12-31",
+       "link": {
+        "en": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026011-052_01.pdf",
+        "zh-Hans": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026011-052_02.pdf",
+        "zh-Hant": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026011-052_03.pdf",
+        "ko": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026011-052_04.pdf",
+        "ja": "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026011-052_05.pdf"
+       }
+      },
+      {
+       "id": "tf-cond",
+       "t": {
+        "ja": "条件：パスポートと、同じ店で1日に税抜5,000円以上",
+        "en": "Conditions: your passport, and 5,000 yen or more (before tax) at one shop in a day",
+        "ko": "조건: 여권, 같은 가게에서 하루 세전 5,000엔 이상",
+        "zh-Hant": "條件：護照，以及同一家店一天未稅5,000日圓以上",
+        "zh-Hans": "条件：护照，以及同一家店一天未税5,000日元以上"
+       },
+       "d": {
+        "ja": "買うときにパスポートを見せます（Visit Japan Web でも可）。対象は、同じ人が同じ店で1日に買った税抜の合計が5,000円以上のとき。食品・化粧品などの消耗品と一般の品物の区別はなくなり、合わせて数えます。消耗品の上限（50万円）と、袋を封じる特別な包装の決まりもなくなりました。金・プラチナの地金と金貨・プラチナ貨は対象外です。",
+        "en": "Show your passport when you buy (Visit Japan Web also works). It applies when one person's purchases at one shop in a day total 5,000 yen or more before tax. Consumables (food, cosmetics and the like) and other goods are no longer separated and count together; the 500,000-yen cap on consumables and the sealed-packaging rule have been abolished. Gold and platinum bullion and coins are excluded.",
+        "ko": "살 때 여권을 보여 줍니다(Visit Japan Web도 가능). 같은 사람이 같은 가게에서 하루에 산 세전 합계가 5,000엔 이상일 때 대상입니다. 식품·화장품 같은 소모품과 일반 물품의 구분이 없어져 합쳐서 계산합니다. 소모품 상한(50만 엔)과 봉인 포장 규정도 없어졌습니다. 금·백금 지금과 금화·백금화는 대상이 아닙니다.",
+        "zh-Hant": "購買時出示護照（也可用 Visit Japan Web）。同一人在同一家店一天購買的未稅合計達5,000日圓以上即適用。食品、化妝品等消耗品與一般物品不再區分，合併計算；消耗品上限（50萬日圓）與特殊密封包裝的規定也已廢止。金、白金的金條及金幣、白金幣不適用。",
+        "zh-Hans": "购买时出示护照（也可用 Visit Japan Web）。同一人在同一家店一天购买的未税合计达5,000日元以上即适用。食品、化妆品等消耗品与一般物品不再区分，合并计算；消耗品上限（50万日元）与特殊密封包装的规定也已废止。金、铂金的金条及金币、铂金币不适用。"
+       },
+       "src": [
+        "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6559.htm",
+        "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0025012-025_03.pdf"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "tf-depart",
+       "t": {
+        "ja": "出国の日：荷物を預ける前に、税関の端末でパスポートを読み取る",
+        "en": "On departure: scan your passport at the customs kiosk before you check in",
+        "ko": "출국일: 짐을 맡기기 전에 세관 단말기에서 여권을 읽힌다",
+        "zh-Hant": "出境當天：托運行李前，先在海關自助終端掃描護照",
+        "zh-Hans": "出境当天：托运行李前，先在海关自助终端扫描护照"
+       },
+       "d": {
+        "ja": "空港・港では、チェックインの前に税関の端末でパスポートを読み取ります。「赤」と出たら税関で品物を見せるので、買った品物は手元に。税関の確認を受けた品物は日本から持ち出す必要があり、持ち出さないと消費税相当額を徴収され、罰則の対象になります。",
+        "en": "At the airport or seaport, scan your passport at the customs kiosk before check-in. If it shows red, customs will inspect the goods, so keep your purchases with you. Goods confirmed by customs must leave Japan; if they don't, the tax is collected and penalties can apply.",
+        "ko": "공항·항구에서는 체크인 전에 세관 단말기에서 여권을 읽힙니다. '빨강'이 나오면 세관에서 물품을 보여 줘야 하므로 산 물건은 손에 가지고 있습니다. 세관 확인을 받은 물품은 일본 밖으로 가지고 나가야 하며, 그렇지 않으면 소비세 상당액이 징수되고 벌칙 대상이 됩니다.",
+        "zh-Hant": "在機場或港口，辦理報到前先在海關自助終端掃描護照。顯示「紅燈」時須向海關出示物品，所以購買的物品請隨身攜帶。經海關確認的物品必須帶出日本，未帶出者會被徵收消費稅相當額，並可能受罰。",
+        "zh-Hans": "在机场或港口，办理值机前先在海关自助终端扫描护照。显示“红灯”时须向海关出示物品，所以购买的物品请随身携带。经海关确认的物品必须带出日本，未带出者会被征收消费税相当额，并可能受罚。"
+       },
+       "src": [
+        "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6559.htm",
+        "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026011-052_01.pdf"
+       ],
+       "checked": "2026-12-31"
+      },
+      {
+       "id": "tf-refund",
+       "t": {
+        "ja": "返金の受け取り方は店ごとに違う",
+        "en": "How the refund is paid depends on the shop",
+        "ko": "환급 받는 방법은 가게마다 다르다",
+        "zh-Hant": "退稅的領取方式依店家而異",
+        "zh-Hans": "退税的领取方式因店铺而异"
+       },
+       "d": {
+        "ja": "返金の方法は法律で決まっておらず、銀行振込・クレジットカードへの送金・アプリ・出国港での現金などがあります。店ごとに返金の事業者が違うことがあり、事業者ごとの登録が要ります。現金で返す事業者ばかりではありません。返金の問い合わせは税関ではなく、その事業者にします。",
+        "en": "The law does not fix the refund method: it may be a bank transfer, a payment to your credit card, an app, or cash at the departure port. Shops may use different refund operators, and you must register with each one; not all of them pay cash. Ask the operator, not customs, about your refund.",
+        "ko": "환급 방법은 법으로 정해져 있지 않아 은행 송금, 신용카드로 송금, 앱, 출국 항구에서 현금 등이 있습니다. 가게마다 환급 사업자가 다를 수 있고, 사업자마다 등록해야 합니다. 모든 사업자가 현금으로 주지는 않습니다. 환급 문의는 세관이 아니라 그 사업자에게 합니다.",
+        "zh-Hant": "退稅方式沒有法律規定，可能是銀行匯款、退到信用卡、App，或在出境港口領現金。不同店家可能委託不同的退稅業者，須分別註冊；並非所有業者都提供現金退稅。退稅問題請洽該業者，海關無法回答。",
+        "zh-Hans": "退税方式没有法律规定，可能是银行汇款、退到信用卡、App，或在出境港口领现金。不同店铺可能委托不同的退税服务商，须分别注册；并非所有服务商都提供现金退税。退税问题请咨询该服务商，海关无法解答。"
+       },
+       "src": [
+        "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6559.htm",
+        "https://www.nta.go.jp/publication/pamph/shohi/menzei/201805/pdf/0026011-052_01.pdf"
+       ],
+       "checked": "2026-12-31"
       }
      ]
     }
@@ -1431,11 +2468,11 @@
     "sapporo"
    ],
    "title": {
-    "ja": "深夜に空港へ着いたら：終電・24時間の場所｜Jimoto Japan",
-    "en": "Arriving Late at Japan's Airports | Jimoto Japan",
-    "ko": "일본 공항에 밤늦게 도착하면 | Jimoto Japan",
-    "zh-Hant": "深夜抵達日本機場時 | Jimoto Japan",
-    "zh-Hans": "深夜抵达日本机场时 | Jimoto Japan"
+    "ja": "羽田・成田・関空に深夜着いたら：終電と24時間の場所｜Jimoto Japan",
+    "en": "Late Arrival at Haneda, Narita & Kansai | Jimoto Japan",
+    "ko": "하네다·나리타 심야 도착: 막차와 24시간 시설 | Jimoto Japan",
+    "zh-Hant": "深夜抵達羽田・成田：末班車與24小時設施 | Jimoto Japan",
+    "zh-Hans": "深夜抵达羽田・成田：末班车与24小时设施 | Jimoto Japan"
    },
    "desc": {
     "ja": "羽田・成田・関空・福岡・新千歳に夜遅く着いたとき：夜も開いている場所、深夜のバス、閉まる時間、空港の近くの宿。空港の公式の案内だけ。",

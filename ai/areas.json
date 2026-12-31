@@ -97,6 +97,89 @@
     "notes": [
      "Many sights close over New Year (the Clock Tower 1–3 Jan, the Historical Village 29 Dec–3 Jan)."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Jingisukan Daruma (main shop)",
+      "name_ja": "成吉思汗だるま 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010103/1000007/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010103/1000007/"
+      ]
+     },
+     {
+      "name_en": "Aji no Sanpei",
+      "name_ja": "味の三平",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010102/1000316/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010102/1000316/"
+      ]
+     },
+     {
+      "name_en": "Sumire (Nakanoshima main shop)",
+      "name_ja": "すみれ 中の島本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010303/1000134/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010303/1000134/"
+      ]
+     },
+     {
+      "name_en": "Rokkatei Sapporo",
+      "name_ja": "六花亭 札幌本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010101/1049252/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010101/1049252/"
+      ]
+     },
+     {
+      "name_en": "Kitakaro Sapporo",
+      "name_ja": "北菓楼 札幌本館",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010102/1052084/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010102/1052084/"
+      ]
+     },
+     {
+      "name_en": "Morihico (main shop)",
+      "name_ja": "森彦 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010105/1000080/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010105/1000080/"
+      ]
+     },
+     {
+      "name_en": "Miyakoshiya Coffee (Maruyama main shop)",
+      "name_ja": "円山坂下 宮越屋珈琲 本店",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010105/1000066/",
+      "prefill": false,
+      "phone": "+81-11-641-7277",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.miyakoshiya-coffee.co.jp/shopinfo/honten"
+      ]
+     }
+    ]
    }
   },
   {
@@ -195,9 +278,65 @@
      "shopping",
      "views"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want the canal at dusk and early morning without the day-trip crowds, or plan to visit Shakotan and Yoichi"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want late nights out: Sakaimachi's shops close around 18:00"
+   ],
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Otaru Masazushi (main shop)",
+      "name_ja": "おたる政寿司 本店",
+      "channel": "online",
+      "platform": "tablecheck",
+      "listing_url": "https://www.tablecheck.com/en/shops/masazushi-honten/reserve",
+      "prefill": true,
+      "prefill_url_template": "https://www.tablecheck.com/en/shops/masazushi-honten/reserve?start_date={ymd_}&start_time={hh_mm}&num_people={n}",
+      "phone": "+81-134-64-1101",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://masazushi.co.jp/shop-honten/"
+      ]
+     },
+     {
+      "name_en": "Wakadori Jidai Naruto (main shop)",
+      "name_ja": "若鶏時代なると 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0106/A010601/1000906/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0106/A010601/1000906/"
+      ]
+     },
+     {
+      "name_en": "Amato",
+      "name_ja": "あまとう",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0106/A010601/1000959/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0106/A010601/1000959/"
+      ]
+     },
+     {
+      "name_en": "Kitaichi Hall",
+      "name_ja": "北一ホール",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0106/A010601/1000052/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0106/A010601/1000052/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "hakodate",
@@ -229,9 +368,51 @@
      "dining",
      "culture"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to start at the morning market and walk back after the night view"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want an onsen hotel: Yunokawa Onsen is on the tram line"
+   ],
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Hakodate Menchubo Ajisai (main shop)",
+      "name_ja": "函館麺厨房あじさい 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0105/A010501/1000366/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0105/A010501/1000366/"
+      ]
+     },
+     {
+      "name_en": "Lucky Pierrot Bay Area",
+      "name_ja": "ラッキーピエロ ベイエリア本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0105/A010501/1000019/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0105/A010501/1000019/"
+      ]
+     },
+     {
+      "name_en": "Hasegawa Store Bay Area",
+      "name_ja": "ハセガワストア ベイエリア店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0105/A010501/1000210/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0105/A010501/1000210/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "furano",
@@ -249,7 +430,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/furano.html",
-    "en": "https://jimotojapan.jp/en/area/furano.html"
+    "en": "https://jimotojapan.jp/en/area/furano.html",
+    "ko": "https://jimotojapan.jp/ko/area/furano.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/furano.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/furano.html"
    },
    "facts_json": "https://jimotojapan.jp/data/furano.json",
    "base_station": {
@@ -263,9 +447,13 @@
      "shopping",
      "views"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want lavender fields in the morning in July, or you're skiing"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to hop many flower farms without a car: buses are sparse"
+   ]
   },
   {
    "id": "niseko",
@@ -283,7 +471,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/niseko.html",
-    "en": "https://jimotojapan.jp/en/area/niseko.html"
+    "en": "https://jimotojapan.jp/en/area/niseko.html",
+    "ko": "https://jimotojapan.jp/ko/area/niseko.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/niseko.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/niseko.html"
    },
    "facts_json": "https://jimotojapan.jp/data/niseko.json",
    "base_station": {
@@ -297,9 +488,13 @@
      "dining",
      "views"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You ski or board, or want onsen with Mt Yotei views"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You're on a tight winter budget: Hirafu is pricey in season"
+   ]
   },
   {
    "id": "asahikawa",
@@ -317,7 +512,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/asahikawa.html",
-    "en": "https://jimotojapan.jp/en/area/asahikawa.html"
+    "en": "https://jimotojapan.jp/en/area/asahikawa.html",
+    "ko": "https://jimotojapan.jp/ko/area/asahikawa.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/asahikawa.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/asahikawa.html"
    },
    "facts_json": "https://jimotojapan.jp/data/asahikawa.json",
    "base_station": {
@@ -331,9 +529,13 @@
      "nature",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You're doing Asahiyama Zoo, Biei, Furano and Daisetsuzan by train and bus"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want sights on your doorstep: most of the sightseeing is out of town"
+   ]
   },
   {
    "id": "biei",
@@ -364,9 +566,13 @@
      "views",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want the hills at dawn and dusk after the day-trippers leave, or a night at Shirogane Onsen"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You won't drive or cycle: sights are scattered among the fields and buses are few"
+   ]
   },
   {
    "id": "noboribetsu",
@@ -398,9 +604,13 @@
      "views",
      "family"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want a big onsen hotel with several spring types, about an hour from New Chitose Airport"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to eat out at night: dinner is mostly at the hotels and shops close early"
+   ]
   },
   {
    "id": "toya",
@@ -432,18 +642,22 @@
      "views",
      "waterfront"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want a lake-view room with onsen and fireworks, and walks on Mt Usu and Showa-Shinzan"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to roam widely without a car: buses are sparse and the Showa-Shinzan bus stops in winter"
+   ]
   },
   {
    "id": "jozankei",
    "names": {
     "ja": "定山渓温泉",
     "en": "Jozankei Onsen",
-    "ko": "조잔케이 온천",
-    "zh-Hans": "定山溪温泉",
-    "zh-Hant": "定山溪溫泉"
+    "ko": "조잔케이",
+    "zh-Hans": "定山溪",
+    "zh-Hant": "定山溪"
    },
    "prefecture": {
     "ja": "北海道",
@@ -452,7 +666,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/jozankei.html",
-    "en": "https://jimotojapan.jp/en/area/jozankei.html"
+    "en": "https://jimotojapan.jp/en/area/jozankei.html",
+    "ko": "https://jimotojapan.jp/ko/area/jozankei.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/jozankei.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/jozankei.html"
    },
    "facts_json": "https://jimotojapan.jp/data/jozankei.json",
    "good_for": {
@@ -467,7 +684,7 @@
     ]
    },
    "think_twice_if": [
-    "Eating out in the evening: few restaurants — dinner is usually at the hotel",
+    "Eating out in the evening: few restaurants; dinner is usually at the hotel",
     "Daily trips into central Sapporo: about an hour each way"
    ],
    "getting_there": {
@@ -541,9 +758,13 @@
     "themes": [
      "nature"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want both the lakes and a boat: base yourself in Utoro"
+    ]
    },
-   "think_twice_if": "Vi"
+   "think_twice_if": [
+    "Visiting mid-November to April: boats stop and the lakes close"
+   ]
   },
   {
    "id": "sendai",
@@ -578,9 +799,13 @@
      "nature",
      "shopping"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want a Tohoku base for day trips to Matsushima, Yamadera and Akiu"
+    ]
    },
-   "think_twice_if": "Yo",
+   "think_twice_if": [
+    "You want old streetscapes: wartime bombing left little of the castle town standing"
+   ],
    "getting_there": {
     "checked": "2026-12-30",
     "routes": [
@@ -630,6 +855,44 @@
     "notes": [
      "Most Sendai Asaichi market stalls close on Sundays and holidays. Umami Tasuke closes on Mondays and shuts early when the meat runs out (closed 31 Dec–4 Jan)."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Umami Tasuke",
+      "name_ja": "旨味太助",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/miyagi/A0401/A040101/4000068/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/miyagi/A0401/A040101/4000068/"
+      ]
+     },
+     {
+      "name_en": "Zunda Saryo (Sendai Station)",
+      "name_ja": "ずんだ茶寮 仙台駅ずんだ小径店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/miyagi/A0401/A040101/4000101/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/miyagi/A0401/A040101/4000101/"
+      ]
+     },
+     {
+      "name_en": "Ryutei",
+      "name_ja": "中国料理 龍亭",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/miyagi/A0401/A040101/4000056/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/miyagi/A0401/A040101/4000056/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -661,9 +924,13 @@
      "temples-shrines",
      "dining"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want sunrise and dusk over the bay from your inn"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want nightlife: little is open after dark"
+   ]
   },
   {
    "id": "aomori",
@@ -695,9 +962,13 @@
      "onsen",
      "history"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You're here for Nebuta or heading to Hakkoda, Oirase or Hirosaki"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want winter buses to Oirase and Lake Towada: they stop for the season"
+   ]
   },
   {
    "id": "hirosaki",
@@ -728,9 +999,13 @@
      "dining",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want the castle and festivals after dark in blossom, Neputa or snow-lantern season"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want big-city nightlife"
+   ]
   },
   {
    "id": "towada",
@@ -781,9 +1056,13 @@
      "history",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to eat all three noodles and day-trip to Kakunodate or Koiwai"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want a string of big-ticket sights"
+   ]
   },
   {
    "id": "hiraizumi",
@@ -814,9 +1093,13 @@
      "temples-shrines",
      "nature"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You're combining it with the Genbikei and Geibikei gorges (Ichinoseki is the handier base)"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want nightlife or a food crawl"
+   ]
   },
   {
    "id": "akita",
@@ -872,9 +1155,13 @@
      "nature",
      "shopping"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want the cherry illuminations at night, or to pair it with Lake Tazawa"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want evening dining and nightlife"
+   ]
   },
   {
    "id": "yamagata",
@@ -949,9 +1236,25 @@
      "views",
      "history"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want the street at night and dawn after the day visitors leave"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to drop in unplanned in winter"
+   ],
+   "getting_there": {
+    "checked": "2026-12-30",
+    "routes": [
+     {
+      "from_en": "Oishida Station (Yamagata Shinkansen)",
+      "from_ja": "大石田駅（山形新幹線）",
+      "minutes": 36,
+      "how_en": "Local bus (Hanagasa Bus, Ginzan Line) to the Ginzan Onsen terminus. Only about 5 departures a day from Oishida, and some do not run 31 Dec–3 Jan (Obanazawa City timetable). Inn pick-ups and taxis are the alternatives",
+      "sources": []
+     }
+    ]
+   }
   },
   {
    "id": "akiu",
@@ -1002,9 +1305,13 @@
      "dining",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You're combining the castle town with Ouchi-juku or Higashiyama Onsen"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to do it all on foot: sights are spread out"
+   ]
   },
   {
    "id": "fukushima",
@@ -1182,6 +1489,95 @@
     "notes": [
      "The East Gardens close Mondays, Fridays and 28 Dec–3 Jan (open on most public holidays). The Tokyo Station Gallery and Mitsubishi Ichigokan Museum close on Mondays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Ekibenya Matsuri",
+      "name_ja": "駅弁屋 祭 グランスタ東京",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1302/A130201/13144968/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13144968&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1302/A130201/13144968/"
+      ]
+     },
+     {
+      "name_en": "Rokurinsha",
+      "name_ja": "六厘舎 東京ラーメンストリート店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1302/A130201/13093047/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13093047&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1302/A130201/13093047/"
+      ]
+     },
+     {
+      "name_en": "Taimeiken",
+      "name_ja": "たいめいけん 日本橋本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1302/A130202/13252161/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13252161&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1302/A130202/13252161/"
+      ]
+     },
+     {
+      "name_en": "Eitaro Sohonpo",
+      "name_ja": "榮太樓總本鋪 日本橋本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1302/A130202/13321153/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13321153&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1302/A130202/13321153/"
+      ]
+     },
+     {
+      "name_en": "Nihonbashi Benmatsu",
+      "name_ja": "日本橋弁松総本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1302/A130202/13011527/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13011527&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1302/A130202/13011527/"
+      ]
+     },
+     {
+      "name_en": "Café 1894, Mitsubishi Ichigokan",
+      "name_ja": "Café 1894（三菱一号館美術館）",
+      "channel": "online",
+      "platform": "ebica",
+      "listing_url": "https://booking.ebica.jp/webrsv/vacant/e014001302/2576?isfixshop=true",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://mimt.jp/cafe1894/"
+      ]
+     },
+     {
+      "name_en": "Manpuku Shokudo, Yurakucho",
+      "name_ja": "まんぷく食堂（有楽町ガード下）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1301/A130102/13010984/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13010984&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1301/A130102/13010984/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -1288,6 +1684,97 @@
     "notes": [
      "The Imperial Palace East Gardens close on Mondays and Fridays, and at 16:00 in winter."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Rengatei",
+      "name_ja": "煉瓦亭",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1301/A130101/13002430/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13002430&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1301/A130101/13002430/"
+      ]
+     },
+     {
+      "name_en": "Ginza Tenkuni",
+      "name_ja": "銀座 天國",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1301/A130103/13245114/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13245114&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1301/A130103/13245114/"
+      ]
+     },
+     {
+      "name_en": "Chikuyotei, Ginza",
+      "name_ja": "竹葉亭 銀座店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1301/A130101/13002552/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13002552&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1301/A130101/13002552/"
+      ]
+     },
+     {
+      "name_en": "Hibiya Matsumotoro",
+      "name_ja": "日比谷松本楼",
+      "channel": "online",
+      "platform": "tablecheck",
+      "listing_url": "https://www.tablecheck.com/en/shops/matsumotoro-grill/reserve",
+      "prefill": true,
+      "prefill_url_template": "https://www.tablecheck.com/en/shops/matsumotoro-grill/reserve?start_date={ymd_}&start_time={hh_mm}&num_people={n}",
+      "phone": "+81-3-3503-1452",
+      "note_en": "Bookings are for dinner (from 17:00). At lunch and tea time only one terrace table can be booked.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://matsumotoro.co.jp/contact/"
+      ]
+     },
+     {
+      "name_en": "Ginza Kimuraya",
+      "name_ja": "銀座木村家",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1301/A130101/13002417/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13002417&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1301/A130101/13002417/"
+      ]
+     },
+     {
+      "name_en": "Ginza Café Paulista",
+      "name_ja": "銀座カフェーパウリスタ",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1301/A130103/13002648/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13002648&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1301/A130103/13002648/"
+      ]
+     },
+     {
+      "name_en": "Beer Hall Lion, Ginza 7-chome",
+      "name_ja": "ビヤホールライオン 銀座七丁目店",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/tokyo/A1301/A130101/13060180/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.ginzalion.jp/shop/brand/lion/shop1.html"
+      ]
+     }
+    ]
    }
   },
   {
@@ -1331,7 +1818,7 @@
     ]
    },
    "think_twice_if": [
-    "Navigating with large luggage: Shinjuku Station is vast with dozens of exits — check which exit is nearest your hotel",
+    "Navigating with large luggage: Shinjuku Station is vast with dozens of exits; check which exit is nearest your hotel",
     "Quiet nights: the streets around Kabukicho stay busy past midnight"
    ],
    "getting_there": {
@@ -1392,6 +1879,137 @@
       "name_en": "South / New South exit (around Busta Shinjuku)",
       "exit_en": "JR Shinjuku south exit / New South gates / Busta Shinjuku",
       "walk_en": "about 3 min from the south or New South gates"
+     }
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Shinjuku Nakamuraya Manna",
+      "name_ja": "新宿中村屋 Manna",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13174647/",
+      "prefill": false,
+      "phone": "+81-3-5362-7501",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.nakamuraya.co.jp/manna/"
+      ]
+     },
+     {
+      "name_en": "Tempura Shinjuku Tsunahachi (main shop)",
+      "name_ja": "天ぷら新宿つな八 総本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13000859/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000859&visit_date={ymd}&visit_time={hhmm}",
+      "suspended": {
+       "reason": "rebuild",
+       "source": "https://www.tunahachi.co.jp/store/",
+       "checked": "2026-12-31"
+      },
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.tunahachi.co.jp/store/"
+      ]
+     },
+     {
+      "name_en": "Keika Ramen, Shinjuku Suehiro",
+      "name_ja": "桂花ラーメン 新宿末広店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13000911/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000911&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1304/A130401/13000911/"
+      ]
+     },
+     {
+      "name_en": "Oiwake Dango Honpo",
+      "name_ja": "追分だんご本舗",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13000836/",
+      "prefill": false,
+      "phone": "+81-3-3351-0101",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://oiwakedango.co.jp/"
+      ]
+     },
+     {
+      "name_en": "Takano Fruit Parlour, Shinjuku main store",
+      "name_ja": "タカノフルーツパーラー 新宿本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13004309/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13004309&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1304/A130401/13004309/"
+      ]
+     },
+     {
+      "name_en": "Shinjuku Lambre (classical-music kissaten)",
+      "name_ja": "名曲・珈琲 新宿らんぶる",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13000865/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000865&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1304/A130401/13000865/"
+      ]
+     },
+     {
+      "name_en": "Tajimaya Coffee House (main shop)",
+      "name_ja": "但馬屋珈琲店 本店",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13000747/",
+      "prefill": false,
+      "phone": "+81-3-3342-0881",
+      "note_en": "All seats are smoking seats.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tajimaya-coffeeten.com/locations"
+      ]
+     },
+     {
+      "name_en": "Beer & Café BERG",
+      "name_ja": "ビア&カフェ BERG",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13004332/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13004332&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1304/A130401/13004332/"
+      ]
+     },
+     {
+      "name_en": "Donzoko",
+      "name_ja": "どん底",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13006803/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13006803&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1304/A130401/13006803/"
+      ]
+     },
+     {
+      "name_en": "Sasamoto (Omoide Yokocho)",
+      "name_ja": "ささもと（思い出横丁）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1304/A130401/13000779/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000779&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1304/A130401/13000779/"
+      ]
      }
     ]
    }
@@ -1498,6 +2116,83 @@
     "checked": "2026-12-30",
     "notes": [
      "Mizuho's mame-daifuku in Harajuku closes on Sundays and often sells out by midday; the Nezu Museum closes on Mondays and uses timed online tickets."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Kiraku",
+      "name_ja": "喜楽",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1303/A130301/13001705/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13001705&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1303/A130301/13001705/"
+      ]
+     },
+     {
+      "name_en": "Reikyo (Taiwanese)",
+      "name_ja": "台湾料理 麗郷 渋谷",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1303/A130301/13001805/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13001805&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1303/A130301/13001805/"
+      ]
+     },
+     {
+      "name_en": "Torichiku (main shop)",
+      "name_ja": "鳥竹 総本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1303/A130301/13001702/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13001702&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1303/A130301/13001702/"
+      ]
+     },
+     {
+      "name_en": "Meikyoku Kissa Lion",
+      "name_ja": "名曲喫茶ライオン",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1303/A130301/13001723/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13001723&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1303/A130301/13001723/"
+      ]
+     },
+     {
+      "name_en": "Satei Hato",
+      "name_ja": "茶亭 羽當",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1303/A130301/13001169/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13001169&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1303/A130301/13001169/"
+      ]
+     },
+     {
+      "name_en": "Mizuho",
+      "name_ja": "瑞穂",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1306/A130601/13001154/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13001154&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1306/A130601/13001154/"
+      ]
+     }
     ]
    }
   },
@@ -1710,6 +2405,71 @@
     "notes": [
      "The Tokyo National Museum, National Museum of Western Art and Ueno Zoo close on Mondays (the next day after a holiday). The Tokyo National Museum also closes 26–31 December."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Ponta Honke",
+      "name_ja": "ぽん多本家",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131101/13003587/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003587&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131101/13003587/"
+      ]
+     },
+     {
+      "name_en": "Usagiya",
+      "name_ja": "うさぎや",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131101/13003599/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003599&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131101/13003599/"
+      ]
+     },
+     {
+      "name_en": "Mihashi",
+      "name_ja": "あんみつ みはし 上野本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131101/13003581/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003581&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131101/13003581/"
+      ]
+     },
+     {
+      "name_en": "Kojo",
+      "name_ja": "古城",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131101/13016742/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13016742&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131101/13016742/"
+      ]
+     },
+     {
+      "name_en": "Himitsudo",
+      "name_ja": "ひみつ堂",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131106/13126796/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13126796&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131106/13126796/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -1816,6 +2576,96 @@
     "notes": [
      "Kamiya Bar and Coffee Tengoku close on Tuesdays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Daikokuya Tempura",
+      "name_ja": "大黒家天麩羅 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131102/13003696/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003696&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131102/13003696/"
+      ]
+     },
+     {
+      "name_en": "Komagata Dozeu",
+      "name_ja": "駒形どぜう 浅草本店",
+      "channel": "online",
+      "platform": "toreta",
+      "listing_url": "https://yoyaku.toreta.in/dozeu/#/",
+      "prefill": false,
+      "phone": "+81-50-5448-6266",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://dozeu.com/"
+      ]
+     },
+     {
+      "name_en": "Umezono",
+      "name_ja": "梅園 浅草本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131102/13003670/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003670&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131102/13003670/"
+      ]
+     },
+     {
+      "name_en": "Funawa (main shop)",
+      "name_ja": "舟和 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131102/13003683/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003683&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131102/13003683/"
+      ]
+     },
+     {
+      "name_en": "Kameju",
+      "name_ja": "御菓子司 亀十",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131102/13003655/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003655&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131102/13003655/"
+      ]
+     },
+     {
+      "name_en": "Coffee Tengoku",
+      "name_ja": "珈琲 天国",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131102/13025425/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13025425&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131102/13025425/"
+      ]
+     },
+     {
+      "name_en": "Kamiya Bar",
+      "name_ja": "神谷バー",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1311/A131102/13003664/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13003664&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1311/A131102/13003664/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -1853,7 +2703,7 @@
     ],
     "stay_here_if": [
      "Several days in the anime, game and figure shops",
-     "JR Yamanote and Sobu lines plus the Hibiya Line and Tsukuba Express — close to Ueno, Asakusa and Tokyo Station"
+     "JR Yamanote and Sobu lines plus the Hibiya Line and Tsukuba Express: close to Ueno, Asakusa and Tokyo Station"
     ]
    },
    "think_twice_if": [
@@ -1919,6 +2769,99 @@
     "checked": "2026-12-30",
     "notes": [
      "Sudacho's old houses close on different days: Matsuya and Botan on Sundays, Isegen on Sundays and Mondays, Yabu Soba on Wednesdays. Marugo closes Mondays and Tuesdays."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Marugo",
+      "name_ja": "丸五",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1310/A131001/13000379/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000379&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1310/A131001/13000379/"
+      ]
+     },
+     {
+      "name_en": "Hitachino Brewing Lab, mAAch",
+      "name_ja": "常陸野ブルーイング・ラボ（マーチエキュート）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1310/A131002/13177793/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13177793&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1310/A131002/13177793/"
+      ]
+     },
+     {
+      "name_en": "Kanda Matsuya",
+      "name_ja": "神田まつや",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1310/A131002/13000340/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000340&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1310/A131002/13000340/"
+      ]
+     },
+     {
+      "name_en": "Kanda Yabusoba",
+      "name_ja": "かんだやぶそば",
+      "channel": "phone",
+      "listing_url": "https://tabelog.com/en/tokyo/A1310/A131002/13000334/",
+      "prefill": false,
+      "phone": "+81-3-3251-0287",
+      "note_en": "Up to 8 ground-floor seats an hour can be booked by the day before; other guests are seated in order of arrival.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.yabusoba.net/reserve/index2.html"
+      ]
+     },
+     {
+      "name_en": "Isegen",
+      "name_ja": "いせ源",
+      "channel": "online",
+      "platform": "tabelog",
+      "listing_url": "https://tabelog.com/en/tokyo/A1310/A131002/13000338/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000338&visit_date={ymd}&visit_time={hhmm}",
+      "phone": "+81-3-3251-1229",
+      "note_en": "Walk-in seats are kept even when online slots are full. Parties of 9 or more book by phone.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://isegen.com/info/"
+      ]
+     },
+     {
+      "name_en": "Botan",
+      "name_ja": "ぼたん",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1310/A131002/13000336/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000336&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1310/A131002/13000336/"
+      ]
+     },
+     {
+      "name_en": "Takemura",
+      "name_ja": "竹むら",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tokyo/A1310/A131002/13000342/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=13000342&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tokyo/A1310/A131002/13000342/"
+      ]
+     }
     ]
    }
   },
@@ -2464,6 +3407,71 @@
     "notes": [
      "Toshimaya's main shop and Chikaramochiya close on Wednesdays (Chikaramochiya also on the third Tuesday); Iwata Coffee closes on Tuesdays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Toshimaya (main shop)",
+      "name_ja": "豊島屋 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1404/A140402/14001569/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14001569&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1404/A140402/14001569/"
+      ]
+     },
+     {
+      "name_en": "Chikaramochiya",
+      "name_ja": "力餅家",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1404/A140402/14007758/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14007758&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1404/A140402/14007758/"
+      ]
+     },
+     {
+      "name_en": "Iwata Coffee",
+      "name_ja": "イワタコーヒー店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1404/A140402/14002091/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14002091&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1404/A140402/14002091/"
+      ]
+     },
+     {
+      "name_en": "Dankazura Kosuzu",
+      "name_ja": "段葛 こ寿々",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1404/A140402/14000268/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14000268&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1404/A140402/14000268/"
+      ]
+     },
+     {
+      "name_en": "Shirasuya, Koshigoe port",
+      "name_ja": "しらすや 腰越漁港前店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1404/A140403/14002304/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14002304&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1404/A140403/14002304/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -2567,6 +3575,73 @@
     "notes": [
      "Hatsuhana Soba closes on Wednesdays, Tamura Ginkatsutei on Wednesdays and Tuesday evenings, and the Hatajuku Yosegi Kaikan on Mondays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Hatsuhana Soba (main shop)",
+      "name_ja": "はつ花そば 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1410/A141001/14002450/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14002450&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1410/A141001/14002450/"
+      ]
+     },
+     {
+      "name_en": "Tamura Ginkatsu-tei",
+      "name_ja": "田むら銀かつ亭 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1410/A141001/14001492/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14001492&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1410/A141001/14001492/"
+      ]
+     },
+     {
+      "name_en": "Chimoto",
+      "name_ja": "湯もち本舗 ちもと",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1410/A141001/14011112/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14011112&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1410/A141001/14011112/"
+      ]
+     },
+     {
+      "name_en": "Amazake-chaya",
+      "name_ja": "甘酒茶屋",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kanagawa/A1410/A141001/14001260/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=14001260&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kanagawa/A1410/A141001/14001260/"
+      ]
+     },
+     {
+      "name_en": "Fujiya Hotel Lounge",
+      "name_ja": "富士屋ホテル ラウンジ",
+      "channel": "online",
+      "platform": "tablecheck",
+      "listing_url": "https://www.tablecheck.com/en/shops/fujiyahotel-lounge/reserve",
+      "prefill": true,
+      "prefill_url_template": "https://www.tablecheck.com/en/shops/fujiyahotel-lounge/reserve?start_date={ymd_}&start_time={hh_mm}&num_people={n}",
+      "phone": "+81-460-82-2211",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.fujiyahotel.jp/meal/index.html"
+      ]
+     }
+    ]
    }
   },
   {
@@ -2602,9 +3677,13 @@
      "nature",
      "onsen"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want the shrines first thing in the morning, or plan to go on to Oku-Nikko or Kinugawa"
+    ]
    },
-   "think_twice_if": "Yo",
+   "think_twice_if": [
+    "You want nightlife: the station area closes early"
+   ],
    "getting_there": {
     "checked": "2026-12-30",
     "routes": [
@@ -2662,6 +3741,68 @@
     "notes": [
      "The Akechidaira Ropeway is closed for full replacement from 16 January 2026 to 31 August 2027 (it may be extended). Lake Chuzenji cruises do not run in winter."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Ebisuya",
+      "name_ja": "元祖日光ゆば料理 恵比寿家",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tochigi/A0903/A090301/9002407/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tochigi/A0903/A090301/9002407/"
+      ]
+     },
+     {
+      "name_en": "Sannai Saryo Daikobo",
+      "name_ja": "山内茶寮 大光坊",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tochigi/A0903/A090301/9021900/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tochigi/A0903/A090301/9021900/"
+      ]
+     },
+     {
+      "name_en": "Sakaeya",
+      "name_ja": "さかえや",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tochigi/A0903/A090301/9003450/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tochigi/A0903/A090301/9003450/"
+      ]
+     },
+     {
+      "name_en": "Nikko Kanaya Hotel main dining room",
+      "name_ja": "日光金谷ホテル メインダイニング",
+      "channel": "online",
+      "platform": "tablecheck",
+      "listing_url": "https://www.tablecheck.com/en/shops/kanayahotel-nkh-dining/reserve",
+      "prefill": true,
+      "prefill_url_template": "https://www.tablecheck.com/en/shops/kanayahotel-nkh-dining/reserve?start_date={ymd_}&start_time={hh_mm}&num_people={n}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.kanayahotel.co.jp/nkh/"
+      ]
+     },
+     {
+      "name_en": "Shogetsu Himuro",
+      "name_ja": "松月氷室",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/tochigi/A0903/A090302/9003227/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/tochigi/A0903/A090302/9003227/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -2697,9 +3838,13 @@
      "onsen",
      "dining"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want Mt Fuji at dawn, before the clouds roll in, or a base before or after climbing"
+    ]
    },
-   "think_twice_if": "Yo",
+   "think_twice_if": [
+    "You want an evening scene: restaurants close early"
+   ],
    "getting_there": {
     "checked": "2026-12-30",
     "routes": [
@@ -2751,6 +3896,47 @@
     "checked": "2026-12-30",
     "notes": [
      "In summer (3 July–10 September in 2026) private cars are banned on the road to the 5th Station; change to a bus at the Fujisan Parking area."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Hoto Fudo Higashi-Koiji",
+      "name_ja": "ほうとう不動 東恋路店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/yamanashi/A1903/A190303/19004418/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=19004418&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/yamanashi/A1903/A190303/19004418/"
+      ]
+     },
+     {
+      "name_en": "Sakurai Udon (Fujiyoshida)",
+      "name_ja": "桜井うどん（富士吉田）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/yamanashi/A1903/A190301/19000357/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=19000357&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/yamanashi/A1903/A190301/19000357/"
+      ]
+     },
+     {
+      "name_en": "Shinbori Udon (Fujiyoshida)",
+      "name_ja": "しん堀うどん（富士吉田）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/yamanashi/A1903/A190301/19010173/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=19010173&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/yamanashi/A1903/A190301/19010173/"
+      ]
+     }
     ]
    }
   },
@@ -4476,7 +5662,7 @@
     ]
    },
    "think_twice_if": [
-    "You can't manage stairs — the island is mostly steps"
+    "You can't manage stairs: the island is mostly steps"
    ]
   },
   {
@@ -4515,7 +5701,7 @@
     ]
    },
    "think_twice_if": [
-    "You want an onsen inn — go up to Hakone or on to Yugawara"
+    "You want an onsen inn. Go up to Hakone or on to Yugawara"
    ]
   },
   {
@@ -4626,7 +5812,7 @@
     ]
    },
    "think_twice_if": [
-    "You want late nights — Ichibangai shops close in the early evening"
+    "You want late nights: Ichibangai shops close in the early evening"
    ]
   },
   {
@@ -4754,7 +5940,7 @@
    "names": {
     "ja": "草津温泉",
     "en": "Kusatsu Onsen",
-    "ko": "구사쓰 온천",
+    "ko": "구사쓰온천",
     "zh-Hans": "草津温泉",
     "zh-Hant": "草津溫泉"
    },
@@ -4765,7 +5951,10 @@
    "region": "kanto",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kusatsu.html",
-    "en": "https://jimotojapan.jp/en/area/kusatsu.html"
+    "en": "https://jimotojapan.jp/en/area/kusatsu.html",
+    "ko": "https://jimotojapan.jp/ko/area/kusatsu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kusatsu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kusatsu.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kusatsu.json",
    "base_station": {
@@ -5159,6 +6348,49 @@
     "notes": [
      "The 21st Century Museum's exhibition zone closes on Mondays (the next weekday if Monday is a holiday) and over New Year; the free public zone closes only over New Year. The D.T. Suzuki Museum closes on Mondays and 29 Dec–3 Jan."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Morihachi main shop",
+      "name_ja": "森八 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/ishikawa/A1701/A170101/17006809/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=17006809&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/ishikawa/A1701/A170101/17006809/"
+      ]
+     },
+     {
+      "name_en": "Amanatto Kawamura",
+      "name_ja": "甘納豆かわむら",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/ishikawa/A1701/A170101/17000514/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=17000514&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/ishikawa/A1701/A170101/17000514/"
+      ]
+     },
+     {
+      "name_en": "Akadama main shop",
+      "name_ja": "赤玉 本店",
+      "channel": "online",
+      "platform": "official",
+      "listing_url": "https://www.oden-akadama.com/pages/83/",
+      "prefill": false,
+      "phone": "+81-76-223-3330",
+      "note_en": "Bookings are by one of four time slots and take priority. A few seats are kept for walk-ins.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.oden-akadama.com/pages/83/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -5194,9 +6426,13 @@
      "dining",
      "nature"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to start at the morning markets, or use it as a base for Shirakawa-go and Okuhida"
+    ]
    },
-   "think_twice_if": "Yo",
+   "think_twice_if": [
+    "You want late nights: the town closes early"
+   ],
    "getting_there": {
     "checked": "2026-12-30",
     "routes": [
@@ -5280,9 +6516,13 @@
      "nature",
      "dining"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want day trips to Kamikochi, Azumino and the Kiso valley, or an unhurried castle-and-streets stay"
+    ]
    },
-   "think_twice_if": "Yo",
+   "think_twice_if": [
+    "You want big nightlife"
+   ],
    "getting_there": {
     "checked": "2026-12-30",
     "routes": [
@@ -5362,9 +6602,13 @@
      "dining",
      "history"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to attend the dawn service, or day-trip to Togakushi and Yudanaka"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You're here to ski. Stay in Hakuba or Nozawa instead"
+   ]
   },
   {
    "id": "karuizawa",
@@ -5396,9 +6640,13 @@
      "history",
      "onsen"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want a quiet forest hotel in highlands close to Tokyo"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want lively winter evenings: many shops close for the season"
+   ]
   },
   {
    "id": "niigata",
@@ -5429,9 +6677,13 @@
      "nightlife",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You are taking the ferry to Sado, or here for sake and local food"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want landmark sightseeing: this is a food city"
+   ]
   },
   {
    "id": "yuzawa",
@@ -5481,9 +6733,13 @@
      "history",
      "nature"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want both the gold mine and Ogi: getting around the island takes time"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to see the whole island in a day"
+   ]
   },
   {
    "id": "toyama",
@@ -5515,9 +6771,13 @@
      "culture",
      "views"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You're heading for the Alpine Route or Kurobe Gorge, or want Toyama Bay seafood"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want lots of in-city sightseeing"
+   ]
   },
   {
    "id": "tateyama",
@@ -5621,9 +6881,13 @@
      "dining",
      "temples-shrines"
     ],
-    "stay_here_if": "Yam"
+    "stay_here_if": [
+     "Yamashiro for bathhouse-hopping, Yamanaka for gorge walks"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want late nights out: street-food shops close around 17:00–18:00"
+   ]
   },
   {
    "id": "korinbo",
@@ -5719,9 +6983,13 @@
      "dining",
      "family"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want two days for the Dinosaur Museum and Ichijodani, or to go on to Mikuni and Tojinbo"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You only want a city stroll around the station"
+   ]
   },
   {
    "id": "mikuni",
@@ -5752,9 +7020,13 @@
      "views",
      "dining"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want Echizen crab at an inn, or Tojinbo at sunset"
+    ]
    },
-   "think_twice_if": "Fo"
+   "think_twice_if": [
+    "For the cliffs alone, a half day from Fukui covers it"
+   ]
   },
   {
    "id": "awara",
@@ -5844,7 +7116,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/hakuba.html",
-    "en": "https://jimotojapan.jp/en/area/hakuba.html"
+    "en": "https://jimotojapan.jp/en/area/hakuba.html",
+    "ko": "https://jimotojapan.jp/ko/area/hakuba.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/hakuba.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/hakuba.html"
    },
    "facts_json": "https://jimotojapan.jp/data/hakuba.json",
    "base_station": {
@@ -5856,16 +7131,20 @@
      "nature",
      "views"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You're here to ski or hike. Stay near the Happo bus terminal"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want temples and city strolls"
+   ]
   },
   {
    "id": "nozawa",
    "names": {
     "ja": "野沢温泉",
     "en": "Nozawa Onsen",
-    "ko": "노자와 온천",
+    "ko": "노자와온센",
     "zh-Hans": "野泽温泉",
     "zh-Hant": "野澤溫泉"
    },
@@ -5876,7 +7155,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/nozawa.html",
-    "en": "https://jimotojapan.jp/en/area/nozawa.html"
+    "en": "https://jimotojapan.jp/en/area/nozawa.html",
+    "ko": "https://jimotojapan.jp/ko/area/nozawa.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/nozawa.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/nozawa.html"
    },
    "facts_json": "https://jimotojapan.jp/data/nozawa.json",
    "base_station": {
@@ -5889,9 +7171,13 @@
      "nature",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want both bath-hopping and skiing, or to see the Dosojin festival (tickets go to village guests)"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You dislike very hot baths"
+   ]
   },
   {
    "id": "yudanaka",
@@ -5922,9 +7208,13 @@
      "nature",
      "family"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to stay in Shibu and do the nine-bath circuit"
+    ]
    },
-   "think_twice_if": "Th"
+   "think_twice_if": [
+    "The monkey park alone is an easy day trip from Nagano"
+   ]
   },
   {
    "id": "tsumago",
@@ -6047,9 +7337,13 @@
      "dining",
      "history"
     ],
-    "stay_here_if": "Wit"
+    "stay_here_if": [
+     "Within day-trip range of Nagano; Nagano or Yudanaka are convenient bases"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You care for neither chestnuts nor Hokusai"
+   ]
   },
   {
    "id": "gifu",
@@ -6080,9 +7374,13 @@
      "views",
      "dining"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to watch the cormorant fishing and stay by the Nagara River"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to go inside the castle keep (closed until about November 2027)"
+   ]
   },
   {
    "id": "gero",
@@ -6113,9 +7411,13 @@
      "dining",
      "family"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want a direct-from-Nagoya onsen night, or to pair it with Takayama"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want a packed sightseeing day: there isn't much to see"
+   ]
   },
   {
    "id": "shirakawago",
@@ -6143,9 +7445,13 @@
      "views",
      "nature"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to sleep in a gassho farmhouse inn and walk the village at dusk and dawn without the crowds"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want dining choice: almost everything shuts by late afternoon"
+   ]
   },
   {
    "id": "gujo",
@@ -6450,9 +7756,13 @@
      "dining",
      "views"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want an evening at the cormorant fishing, or two days for the castle and Meiji-mura"
+    ]
    },
-   "think_twice_if": "Fo"
+   "think_twice_if": [
+    "For the castle alone, it is an easy day trip from Nagoya"
+   ]
   },
   {
    "id": "ghibli",
@@ -6580,6 +7890,156 @@
     "notes": [
      "Kuromon Market mostly closes around 17:00 and many stalls shut on Sundays and holidays. Usami-tei Matsubaya closes Sundays and holidays, Jiyuken Mondays and Imai Wednesdays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Jiyuken (Namba main shop)",
+      "name_ja": "自由軒 難波本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27001310/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001310&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27001310/"
+      ]
+     },
+     {
+      "name_en": "Usamitei Matsubaya",
+      "name_ja": "うさみ亭マツバヤ",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270201/27000931/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27000931&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270201/27000931/"
+      ]
+     },
+     {
+      "name_en": "Dotonbori Imai (main shop)",
+      "name_ja": "道頓堀 今井 本店",
+      "channel": "phone",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27001289/",
+      "prefill": false,
+      "phone": "+81-6-6211-0319",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.d-imai.com/shops/"
+      ]
+     },
+     {
+      "name_en": "Okonomiyaki Mizuno",
+      "name_ja": "お好み焼 美津の",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27001278/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001278&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27001278/"
+      ]
+     },
+     {
+      "name_en": "Hokkyokusei (Shinsaibashi main shop)",
+      "name_ja": "北極星 心斎橋本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27001274/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001274&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27001274/"
+      ]
+     },
+     {
+      "name_en": "Meoto Zenzai",
+      "name_ja": "夫婦善哉",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27015375/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27015375&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27015375/"
+      ]
+     },
+     {
+      "name_en": "Rikuro Ojisan (Namba main shop)",
+      "name_ja": "りくろーおじさんの店 なんば本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27002336/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27002336&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27002336/"
+      ]
+     },
+     {
+      "name_en": "Marufuku Coffee (Sennichimae main shop)",
+      "name_ja": "丸福珈琲店 千日前本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27001450/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001450&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27001450/"
+      ]
+     },
+     {
+      "name_en": "Arabiya Coffee",
+      "name_ja": "アラビヤコーヒー",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27001511/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001511&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27001511/"
+      ]
+     },
+     {
+      "name_en": "Junkissa American",
+      "name_ja": "純喫茶アメリカン",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27005758/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27005758&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27005758/"
+      ]
+     },
+     {
+      "name_en": "Takoume (main shop)",
+      "name_ja": "たこ梅 本店",
+      "channel": "phone",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27013511/",
+      "prefill": false,
+      "phone": "+81-6-6211-6201",
+      "note_en": "Bookings by phone only (after 15:00), from one week ahead. Tables are limited to 90 minutes.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.takoume.jp/store/"
+      ]
+     },
+     {
+      "name_en": "Kushikatsu Daruma (Dotonbori)",
+      "name_ja": "串かつだるま 道頓堀店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27121895/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27121895&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27121895/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -6683,6 +8143,95 @@
     "checked": "2026-12-30",
     "notes": [
      "The Osamu Tezuka Manga Museum in Takarazuka is closed for equipment upgrades from 1 December 2026 to 4 March 2027."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Hanshin Meibutsu Ikayaki",
+      "name_ja": "阪神名物いか焼き",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270101/27105269/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27105269&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270101/27105269/"
+      ]
+     },
+     {
+      "name_en": "Okonomiyaki Kiji (main shop)",
+      "name_ja": "お好み焼 きじ 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270101/27000297/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27000297&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270101/27000297/"
+      ]
+     },
+     {
+      "name_en": "Negiyaki Yamamoto (main shop)",
+      "name_ja": "ねぎ焼やまもと 本店",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270302/27000981/",
+      "prefill": false,
+      "phone": "+81-6-6308-4625",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.negiyaki-yamamoto.com/tenpo/"
+      ]
+     },
+     {
+      "name_en": "Nakamuraya (Tenjinbashi-suji)",
+      "name_ja": "中村屋（天神橋筋）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270103/27003769/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27003769&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270103/27003769/"
+      ]
+     },
+     {
+      "name_en": "Kushikatsu Matsuba (main shop)",
+      "name_ja": "串かつ 松葉 総本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270101/27001927/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001927&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270101/27001927/"
+      ]
+     },
+     {
+      "name_en": "Kissa Madura",
+      "name_ja": "喫茶マヅラ",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270101/27004819/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27004819&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270101/27004819/"
+      ]
+     },
+     {
+      "name_en": "Kiyasu Sohonpo (main shop)",
+      "name_ja": "喜八洲総本舗 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270302/27004531/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27004531&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270302/27004531/"
+      ]
+     }
     ]
    }
   },
@@ -7048,6 +8597,59 @@
     "notes": [
      "The Kyoto Railway Museum closes Wednesdays (open on holidays and in spring and summer school breaks) and 30 Dec–1 Jan. Shinpuku Saikan's main shop closes Wednesdays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Shinpuku Saikan (main shop)",
+      "name_ja": "新福菜館 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260101/26000791/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000791&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260101/26000791/"
+      ]
+     },
+     {
+      "name_en": "Honke Daiichi Asahi (Takabashi)",
+      "name_ja": "本家第一旭 たかばし本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260101/26000873/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000873&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260101/26000873/"
+      ]
+     },
+     {
+      "name_en": "Nakamura Tokichi (Kyoto Station)",
+      "name_ja": "中村藤吉 京都駅店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260101/26005903/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26005903&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260101/26005903/"
+      ]
+     },
+     {
+      "name_en": "Shogoin Yatsuhashi Sohonten (main shop)",
+      "name_ja": "聖護院八ッ橋総本店 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260302/26001809/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26001809&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260302/26001809/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -7152,6 +8754,105 @@
     "notes": [
      "Izuu closes Tuesdays, Kissa Soiree Mondays, and Kyogoku Kaneyo Wednesdays and Tuesday evenings."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Izuu",
+      "name_ja": "いづう",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260301/26000585/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000585&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260301/26000585/"
+      ]
+     },
+     {
+      "name_en": "Kyogoku Kaneyo",
+      "name_ja": "京極かねよ",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260201/26001330/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26001330&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260201/26001330/"
+      ]
+     },
+     {
+      "name_en": "Kagizen Yoshifusa (Shijo main shop)",
+      "name_ja": "鍵善良房 四条本店",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260301/26001887/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.kagizen.co.jp/pages/shops-honten"
+      ]
+     },
+     {
+      "name_en": "Gion Tsujiri & Saryo Tsujiri",
+      "name_ja": "祇園辻利 祇園本店・茶寮都路里",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260301/26000408/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.giontsujiri.co.jp/faq/"
+      ]
+     },
+     {
+      "name_en": "Salon de Café Francois",
+      "name_ja": "フランソア喫茶室",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260201/26000900/",
+      "prefill": false,
+      "cash_only": true,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://francois1934.com/"
+      ]
+     },
+     {
+      "name_en": "Kissa Soirée",
+      "name_ja": "喫茶ソワレ",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260201/26000763/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000763&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260201/26000763/"
+      ]
+     },
+     {
+      "name_en": "Inoda Coffee (main shop)",
+      "name_ja": "イノダコーヒ本店",
+      "channel": "walkin",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260202/26000412/",
+      "prefill": false,
+      "phone": "+81-75-221-0507",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.inoda-coffee.co.jp/shop/honten/"
+      ]
+     },
+     {
+      "name_en": "Kyogoku Stand",
+      "name_ja": "京極スタンド",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260201/26000665/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000665&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260201/26000665/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -7245,6 +8946,97 @@
     "notes": [
      "The Sagano Romantic Train's current cars retired on 29 Dec 2026; no service until the new train from 1 Mar 2027. Hogon-in's garden opens only in spring and autumn."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Nishiyama Sodo",
+      "name_ja": "西山艸堂",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260403/26000714/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000714&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260403/26000714/"
+      ]
+     },
+     {
+      "name_en": "Shoraian",
+      "name_ja": "松籟庵",
+      "channel": "online",
+      "platform": "resreserve",
+      "listing_url": "https://res-reserve.com/ja/restaurants/shoraian",
+      "prefill": false,
+      "phone": "+81-75-861-0123",
+      "note_en": "Friday to Sunday and holiday dinners need a booking by 17:00 the day before. Children below junior-high age are not admitted.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.shoraian.jp/%E3%81%94%E4%BA%88%E7%B4%84-%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/"
+      ]
+     },
+     {
+      "name_en": "Taisho Hanana",
+      "name_ja": "鯛匠HANANA",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260403/26007108/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26007108&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260403/26007108/"
+      ]
+     },
+     {
+      "name_en": "Nakamuraya Sohonten",
+      "name_ja": "中村屋総本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260403/26006957/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26006957&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260403/26006957/"
+      ]
+     },
+     {
+      "name_en": "Kotokiki Chaya",
+      "name_ja": "本家桜もち 琴きき茶屋",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260403/26000715/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000715&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260403/26000715/"
+      ]
+     },
+     {
+      "name_en": "Oimatsu (Arashiyama)",
+      "name_ja": "老松 嵐山店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260403/26000713/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000713&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260403/26000713/"
+      ]
+     },
+     {
+      "name_en": "eX cafe Kyoto Arashiyama",
+      "name_ja": "eX cafe 京都嵐山本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260403/26005251/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26005251&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260403/26005251/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -7337,6 +9129,59 @@
     "checked": "2026-12-30",
     "notes": [
      "Most temples close around 17:00; Muro-ji closes at 16:00 from December to March. Temple interiors are off-limits in the evening."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Nakatanidou",
+      "name_ja": "中谷堂",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/nara/A2901/A290101/29000222/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=29000222&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/nara/A2901/A290101/29000222/"
+      ]
+     },
+     {
+      "name_en": "Izasa (Nakatani Honpo)",
+      "name_ja": "ゐざさ（中谷本舗）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/nara/A2901/A290101/29001038/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=29001038&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/nara/A2901/A290101/29001038/"
+      ]
+     },
+     {
+      "name_en": "Hiraso",
+      "name_ja": "柿の葉ずし 平宗",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/nara/A2901/A290101/29000753/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=29000753&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/nara/A2901/A290101/29000753/"
+      ]
+     },
+     {
+      "name_en": "Kakinoha-sushi Honpo Tanaka",
+      "name_ja": "柿の葉すし本舗たなか",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/nara/A2901/A290101/29006750/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=29006750&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/nara/A2901/A290101/29006750/"
+      ]
+     }
     ]
    }
   },
@@ -7483,7 +9328,72 @@
    },
    "think_twice_if": [
     "Late nights out: Osaka and Kobe have far more going on after dark"
-   ]
+   ],
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Gozasōrō",
+      "name_ja": "御座候",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hyogo/A2805/A280501/28023627/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=28023627&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hyogo/A2805/A280501/28023627/"
+      ]
+     },
+     {
+      "name_en": "Oden Teishu",
+      "name_ja": "おでん 停主",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hyogo/A2805/A280501/28006597/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=28006597&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hyogo/A2805/A280501/28006597/"
+      ]
+     },
+     {
+      "name_en": "Hamamoto Coffee",
+      "name_ja": "はまもとコーヒー",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hyogo/A2805/A280501/28001845/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=28001845&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hyogo/A2805/A280501/28001845/"
+      ]
+     },
+     {
+      "name_en": "Yokoi (Akashi)",
+      "name_ja": "よこ井（明石）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hyogo/A2804/A280401/28001777/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=28001777&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hyogo/A2804/A280401/28001777/"
+      ]
+     },
+     {
+      "name_en": "Iseya Honten (Tamatsubaki)",
+      "name_ja": "伊勢屋本店（玉椿）",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hyogo/A2805/A280501/28013841/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=28013841&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hyogo/A2805/A280501/28013841/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "ise",
@@ -7519,7 +9429,7 @@
     ]
    },
    "think_twice_if": [
-    "Night-time strolling — most of Oharaimachi and Okage Yokocho closes around 17:00"
+    "Night-time strolling: most of Oharaimachi and Okage Yokocho closes around 17:00"
    ]
   },
   {
@@ -7556,7 +9466,7 @@
     ]
    },
    "think_twice_if": [
-    "Turning up at oyster or ama huts without booking — both require reservations"
+    "Turning up at oyster or ama huts without booking: both require reservations"
    ]
   },
   {
@@ -7710,6 +9620,83 @@
     "checked": "2026-12-30",
     "notes": [
      "Daimaru Shinsaibashi is open every day except 1–2 January (10:00–20:00 on 3–4 Jan 2027). Osaka Shochikuza on Dotonbori closed in May 2026."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Hokkyokusei (Shinsaibashi main shop)",
+      "name_ja": "北極星 心斎橋本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270202/27001274/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001274&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270202/27001274/"
+      ]
+     },
+     {
+      "name_en": "Meijiken",
+      "name_ja": "明治軒",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270201/27001834/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001834&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270201/27001834/"
+      ]
+     },
+     {
+      "name_en": "Usamitei Matsubaya",
+      "name_ja": "うさみ亭マツバヤ",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270201/27000931/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27000931&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270201/27000931/"
+      ]
+     },
+     {
+      "name_en": "Kogaryu (Amerikamura main shop)",
+      "name_ja": "大阪アメリカ村 甲賀流 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270201/27001436/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001436&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270201/27001436/"
+      ]
+     },
+     {
+      "name_en": "Nagasakido (Shinsaibashi main shop)",
+      "name_ja": "長﨑堂 心斎橋本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270201/27001437/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27001437&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270201/27001437/"
+      ]
+     },
+     {
+      "name_en": "Riro Coffee Kissa",
+      "name_ja": "リロ珈琲喫茶",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/osaka/A2701/A270201/27105524/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=27105524&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/osaka/A2701/A270201/27105524/"
+      ]
+     }
     ]
    }
   },
@@ -8140,7 +10127,7 @@
     ]
    },
    "think_twice_if": [
-    "You want quiet nights — the streets round Tenma Station stay noisy late"
+    "You want quiet nights: the streets round Tenma Station stay noisy late"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -8189,7 +10176,7 @@
    "closing_days": {
     "checked": "2026-12-30",
     "notes": [
-     "The Osaka Museum of Housing and Living is closed for renovation 1 Sep–31 Dec 2026 (and normally on Tuesdays). The Mint's cherry-blossom walk needs advance registration."
+     "The Osaka Museum of Housing and Living is closed for renovation until 5 January 2027 (and normally on Tuesdays). The Mint's cherry-blossom walk needs advance registration."
     ]
    }
   },
@@ -8333,7 +10320,7 @@
     ]
    },
    "think_twice_if": [
-    "Nightlife on the doorstep — evenings are quiet; go to Kitashinchi or Fukushima"
+    "Nightlife on the doorstep: evenings are quiet; go to Kitashinchi or Fukushima"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -8423,7 +10410,7 @@
     ]
    },
    "think_twice_if": [
-    "You want quiet nights — Sakaisuji is busy with traffic and the Namba side stays lively"
+    "You want quiet nights: Sakaisuji is busy with traffic and the Namba side stays lively"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -8516,7 +10503,7 @@
     ]
    },
    "think_twice_if": [
-    "You want nightlife nearby — it's a quiet office district after dark"
+    "You want nightlife nearby: it's a quiet office district after dark"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -8606,7 +10593,7 @@
     ]
    },
    "think_twice_if": [
-    "Strolling and grazing — it's residential and offices, quiet early at night"
+    "Strolling and grazing: it's residential and offices, quiet early at night"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -8696,7 +10683,7 @@
     ]
    },
    "think_twice_if": [
-    "You mind smoke and smells — yakiniku smoke drifts round the station and clings to clothes"
+    "You mind smoke and smells: yakiniku smoke drifts round the station and clings to clothes"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -8792,8 +10779,8 @@
     ]
    },
    "think_twice_if": [
-    "A tight budget — many places are expensive, some introduction-only",
-    "Eating out on Sundays — many places shut"
+    "A tight budget: many places are expensive, some introduction-only",
+    "Eating out on Sundays: many places shut"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -8884,7 +10871,7 @@
     ]
    },
    "think_twice_if": [
-    "You want nightlife on the doorstep — many places close at weekends"
+    "You want nightlife on the doorstep: many places close at weekends"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -9231,7 +11218,7 @@
     ]
    },
    "think_twice_if": [
-    "You want quiet nights — bars on the west side stay open late"
+    "You want quiet nights: bars on the west side stay open late"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -9555,6 +11542,97 @@
     "notes": [
      "Kyoto City Zoo, the Lake Biwa Canal Museum and Shugakuin Imperial Villa close on Mondays; Okutan closes Thursdays, Grill Kodakara Tuesdays and Wednesdays, Hinode Udon Sundays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Okutan Nanzenji",
+      "name_ja": "総本家ゆどうふ 奥丹 南禅寺",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260301/26001834/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26001834&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260301/26001834/"
+      ]
+     },
+     {
+      "name_en": "Nanzenji Junsei",
+      "name_ja": "南禅寺 順正",
+      "channel": "online",
+      "platform": "official",
+      "listing_url": "https://to-fu.co.jp/reserve/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://to-fu.co.jp/"
+      ]
+     },
+     {
+      "name_en": "Hinode Udon",
+      "name_ja": "日の出うどん",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260301/26000815/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000815&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260301/26000815/"
+      ]
+     },
+     {
+      "name_en": "Grill Kodakara",
+      "name_ja": "グリル小宝",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260301/26000009/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26000009&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260301/26000009/"
+      ]
+     },
+     {
+      "name_en": "Rokusei",
+      "name_ja": "六盛",
+      "channel": "online",
+      "platform": "tablecheck",
+      "listing_url": "https://www.tablecheck.com/ja/rokusei/reserve/message",
+      "prefill": false,
+      "phone": "+81-75-751-6171",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.rokusei.co.jp/"
+      ]
+     },
+     {
+      "name_en": "Nadai Omen (Ginkakuji)",
+      "name_ja": "名代おめん 銀閣寺本店",
+      "channel": "phone",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260302/26001803/",
+      "prefill": false,
+      "phone": "+81-75-771-8994",
+      "note_en": "Book by calling the shop. Email and phone-booking services such as AutoReserve are not accepted.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://omen.co.jp/pages/shops/"
+      ]
+     },
+     {
+      "name_en": "Rokusei Soufflé Café Saniwa",
+      "name_ja": "六盛 スフレ・カフェコーナー茶庭",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260302/26026465/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26026465&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260302/26026465/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -9595,7 +11673,7 @@
     ]
    },
    "think_twice_if": [
-    "You want plenty of evening dining — tea shops and cafés close by late afternoon"
+    "You want plenty of evening dining: tea shops and cafés close by late afternoon"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -9811,6 +11889,59 @@
       "walk_en": "e.g. an inn 7 min from Keihan Fukakusa"
      }
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Nezameya",
+      "name_ja": "祢ざめ家",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260601/26003540/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26003540&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260601/26003540/"
+      ]
+     },
+     {
+      "name_en": "Vermillion - cafe.",
+      "name_ja": "Vermillion - cafe.",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260601/26027542/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26027542&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260601/26027542/"
+      ]
+     },
+     {
+      "name_en": "Komusubi",
+      "name_ja": "古民家カフェ こむすび",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260601/26040105/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26040105&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260601/26040105/"
+      ]
+     },
+     {
+      "name_en": "Inari Saryo",
+      "name_ja": "稲荷茶寮",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/kyoto/A2601/A260601/26030122/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=26030122&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/kyoto/A2601/A260601/26030122/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -9941,7 +12072,7 @@
     ]
    },
    "think_twice_if": [
-    "Evening dining and bars — it quietens early; head to Shijo or Kitaoji"
+    "Evening dining and bars: it quietens early; head to Shijo or Kitaoji"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -10030,7 +12161,7 @@
     ]
    },
    "think_twice_if": [
-    "Nightlife on the doorstep — evenings are quiet; Keihan to Gion-Shijo for bars"
+    "Nightlife on the doorstep: evenings are quiet; Keihan to Gion-Shijo for bars"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -10119,7 +12250,7 @@
     ]
    },
    "think_twice_if": [
-    "Evening dining or shopping — shops close by late afternoon and last buses are early"
+    "Evening dining or shopping: shops close by late afternoon and last buses are early"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -10205,8 +12336,8 @@
     ]
    },
    "think_twice_if": [
-    "You avoid mountain paths and steps — the Kurama–Kibune route crosses a ridge",
-    "Evening dining — almost nothing is open after dusk"
+    "You avoid mountain paths and steps: the Kurama–Kibune route crosses a ridge",
+    "Evening dining: almost nothing is open after dusk"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -10290,7 +12421,7 @@
     ]
    },
    "think_twice_if": [
-    "You dislike hills — it's uphill all the way to Kiyomizu-dera"
+    "You dislike hills: it's uphill all the way to Kiyomizu-dera"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -10466,7 +12597,7 @@
     ]
    },
    "think_twice_if": [
-    "You want a rail station nearby — buses serve the area, and Keihan Demachiyanagi is some distance"
+    "You want a rail station nearby: buses serve the area, and Keihan Demachiyanagi is some distance"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -10633,7 +12764,7 @@
       "from_en": "Sannomiya (central Kobe)",
       "from_ja": "三宮（神戸の中心）",
       "minutes": 35,
-      "how_en": "Bus; or Kobe Electric Railway, changing at Tanigami and Arimaguchi",
+      "how_en": "Train: Hokushin Line to Tanigami, then Kobe Electric Railway, changing again at Arimaguchi (¥720 one way). Buses also run",
       "sources": []
      },
      {
@@ -10681,7 +12812,7 @@
     ]
    },
    "think_twice_if": [
-    "Crab at New Year — fishing pauses from late December to mid-January and some inns exclude crab plans"
+    "Crab at New Year: fishing pauses from late December to mid-January and some inns exclude crab plans"
    ]
   },
   {
@@ -10700,7 +12831,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/awaji.html",
-    "en": "https://jimotojapan.jp/en/area/awaji.html"
+    "en": "https://jimotojapan.jp/en/area/awaji.html",
+    "ko": "https://jimotojapan.jp/ko/area/awaji.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/awaji.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/awaji.html"
    },
    "facts_json": "https://jimotojapan.jp/data/awaji.json",
    "good_for": {
@@ -10714,7 +12848,7 @@
     ]
    },
    "think_twice_if": [
-    "Seeing a lot without a car — there's no railway and island buses are limited"
+    "Seeing a lot without a car: there's no railway and island buses are limited"
    ]
   },
   {
@@ -10773,7 +12907,7 @@
     ]
    },
    "think_twice_if": [
-    "You want many big sights — Akashi centres on its market, dumplings and castle park"
+    "You want many big sights: Akashi centres on its market, dumplings and castle park"
    ]
   },
   {
@@ -10906,7 +13040,7 @@
     ]
    },
    "think_twice_if": [
-    "You want nightlife — even the station area is quiet at night"
+    "You want nightlife, even the station area is quiet at night"
    ]
   },
   {
@@ -10990,7 +13124,7 @@
     ]
    },
    "think_twice_if": [
-    "Nightlife — the castle town goes quiet early"
+    "Nightlife: the castle town goes quiet early"
    ]
   },
   {
@@ -11027,7 +13161,7 @@
     ]
    },
    "think_twice_if": [
-    "Staying by the station — the old town is about 2 km away"
+    "Staying by the station: the old town is about 2 km away"
    ]
   },
   {
@@ -11046,7 +13180,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/nagahama.html",
-    "en": "https://jimotojapan.jp/en/area/nagahama.html"
+    "en": "https://jimotojapan.jp/en/area/nagahama.html",
+    "ko": "https://jimotojapan.jp/ko/area/nagahama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/nagahama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/nagahama.html"
    },
    "facts_json": "https://jimotojapan.jp/data/nagahama.json",
    "base_station": {
@@ -11063,7 +13200,7 @@
     ]
    },
    "think_twice_if": [
-    "Night strolling — Kurokabe shops mostly close by 18:00"
+    "Night strolling: Kurokabe shops mostly close by 18:00"
    ]
   },
   {
@@ -11124,7 +13261,7 @@
     ]
    },
    "think_twice_if": [
-    "Coming for pandas — all of Adventure World's giant pandas returned to China in June 2025"
+    "Coming for pandas: all of Adventure World's giant pandas returned to China in June 2025"
    ]
   },
   {
@@ -11162,7 +13299,7 @@
     ]
    },
    "think_twice_if": [
-    "A rushed day trip — it's about 1h40 each way from Namba, leaving little time on the mountain"
+    "A rushed day trip: it's about 1h40 each way from Namba, leaving little time on the mountain"
    ]
   },
   {
@@ -11322,6 +13459,32 @@
    "base_station": {
     "name_ja": "宮島口",
     "name_en": "Miyajimaguchi"
+   },
+   "good_for": {
+    "themes": [
+     "history",
+     "culture",
+     "nature"
+    ],
+    "stay_here_if": [
+     "Crossing first thing in the morning before the crowds",
+     "Seeing the evening illumination (from 30 min after sunset to 23:00)"
+    ]
+   },
+   "think_twice_if": [
+    "Your trip centres on Hiroshima city: Miyajima is an easy day trip from Hiroshima Station"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Hiroshima Station",
+      "from_ja": "広島駅",
+      "minutes": 30,
+      "how_en": "JR Sanyo Line to Miyajimaguchi (no change), then by ferry from Miyajimaguchi pier",
+      "sources": []
+     }
+    ]
    }
   },
   {
@@ -11359,7 +13522,7 @@
     ]
    },
    "think_twice_if": [
-    "Sleeping in an old townscape — Kurashiki's Bikan district has more atmosphere"
+    "Sleeping in an old townscape: Kurashiki's Bikan district has more atmosphere"
    ]
   },
   {
@@ -11398,7 +13561,7 @@
     ]
    },
    "think_twice_if": [
-    "A lively night out — Okayama has more"
+    "A lively night out: Okayama has more"
    ]
   },
   {
@@ -11502,9 +13665,9 @@
    "names": {
     "ja": "鳥取駅",
     "en": "Tottori Station",
-    "ko": "돗토리역",
-    "zh-Hans": "鸟取站",
-    "zh-Hant": "鳥取站"
+    "ko": "돗토리",
+    "zh-Hans": "鸟取",
+    "zh-Hant": "鳥取"
    },
    "prefecture": {
     "ja": "鳥取県",
@@ -11513,7 +13676,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/tottori.html",
-    "en": "https://jimotojapan.jp/en/area/tottori.html"
+    "en": "https://jimotojapan.jp/en/area/tottori.html",
+    "ko": "https://jimotojapan.jp/ko/area/tottori.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/tottori.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/tottori.html"
    },
    "facts_json": "https://jimotojapan.jp/data/tottori.json",
    "base_station": {
@@ -11642,7 +13808,7 @@
     ]
    },
    "think_twice_if": [
-    "A hot-spring inn — Tamatsukuri Onsen is close"
+    "A hot-spring inn: Tamatsukuri Onsen is close"
    ]
   },
   {
@@ -11681,7 +13847,7 @@
     ]
    },
    "think_twice_if": [
-    "Evenings out — Matsue has more"
+    "Evenings out: Matsue has more"
    ]
   },
   {
@@ -11792,7 +13958,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/onomichi.html",
-    "en": "https://jimotojapan.jp/en/area/onomichi.html"
+    "en": "https://jimotojapan.jp/en/area/onomichi.html",
+    "ko": "https://jimotojapan.jp/ko/area/onomichi.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/onomichi.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/onomichi.html"
    },
    "facts_json": "https://jimotojapan.jp/data/onomichi.json",
    "base_station": {
@@ -11812,7 +13981,7 @@
     ]
    },
    "think_twice_if": [
-    "Stairs are hard for you — the hillside sights involve many steps"
+    "Stairs are hard for you: the hillside sights involve many steps"
    ]
   },
   {
@@ -12055,7 +14224,7 @@
     ]
    },
    "think_twice_if": [
-    "Late-night eating — most udon shops close by mid-afternoon"
+    "Late-night eating: most udon shops close by mid-afternoon"
    ]
   },
   {
@@ -12074,7 +14243,10 @@
    "region": "shikoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/matsuyama.html",
-    "en": "https://jimotojapan.jp/en/area/matsuyama.html"
+    "en": "https://jimotojapan.jp/en/area/matsuyama.html",
+    "ko": "https://jimotojapan.jp/ko/area/matsuyama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/matsuyama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/matsuyama.html"
    },
    "facts_json": "https://jimotojapan.jp/data/matsuyama.json",
    "base_station": {
@@ -12094,7 +14266,7 @@
     ]
    },
    "think_twice_if": [
-    "A hot-spring inn — stay in Dogo"
+    "A hot-spring inn. Stay in Dogo"
    ]
   },
   {
@@ -12222,7 +14394,7 @@
     ]
    },
    "think_twice_if": [
-    "Monday-only visits — most sites are closed"
+    "Monday-only visits: most sites are closed"
    ]
   },
   {
@@ -12241,9 +14413,50 @@
    "region": "shikoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/shodoshima.html",
-    "en": "https://jimotojapan.jp/en/area/shodoshima.html"
+    "en": "https://jimotojapan.jp/en/area/shodoshima.html",
+    "ko": "https://jimotojapan.jp/ko/area/shodoshima.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/shodoshima.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/shodoshima.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/shodoshima.json"
+   "facts_json": "https://jimotojapan.jp/data/shodoshima.json",
+   "good_for": {
+    "themes": [
+     "nature",
+     "dining"
+    ],
+    "stay_here_if": [
+     "A day trip from Takamatsu or Okayama"
+    ]
+   },
+   "think_twice_if": [
+    "Circling the island without a car: it is large and buses are infrequent"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Takamatsu Port",
+      "from_ja": "高松港",
+      "minutes": 60,
+      "fare_yen": 700,
+      "how_en": "Shikoku Ferry to Tonosho Port (adult ¥700 one way, ¥1,330 return); the fast boat is ¥1,400 one way",
+      "sources": [
+       "https://www.shikokuferry.com/route2/",
+       "https://www.shikokuferry.com/route4/"
+      ]
+     },
+     {
+      "from_en": "Shin-Okayama Port",
+      "from_ja": "新岡山港",
+      "minutes": 70,
+      "fare_yen": 1300,
+      "how_en": "Ryobi Ferry to Tonosho Port (adult ¥1,300 one way including a ¥100 fuel surcharge)",
+      "sources": [
+       "https://ryobi-shodoshima.jp/timetable/timetable_okayama"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "teshima",
@@ -12270,7 +14483,7 @@
    "names": {
     "ja": "道後温泉",
     "en": "Dogo Onsen",
-    "ko": "도고 온천",
+    "ko": "도고온천",
     "zh-Hans": "道后温泉",
     "zh-Hant": "道後溫泉"
    },
@@ -12281,7 +14494,10 @@
    "region": "shikoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/dogo.html",
-    "en": "https://jimotojapan.jp/en/area/dogo.html"
+    "en": "https://jimotojapan.jp/en/area/dogo.html",
+    "ko": "https://jimotojapan.jp/ko/area/dogo.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/dogo.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/dogo.html"
    },
    "facts_json": "https://jimotojapan.jp/data/dogo.json",
    "base_station": {
@@ -12300,7 +14516,7 @@
     ]
    },
    "think_twice_if": [
-    "Bar-hopping — Matsuyama's Okaido has more"
+    "Bar-hopping: Matsuyama's Okaido has more"
    ]
   },
   {
@@ -12387,7 +14603,7 @@
     ]
    },
    "think_twice_if": [
-    "Quiet nights — Hirome Market is loud until late"
+    "Quiet nights: Hirome Market is loud until late"
    ]
   },
   {
@@ -12490,7 +14706,7 @@
     ],
     "stay_here_if": [
      "The shortest trips to the airport and shinkansen",
-     "Day trips around Kyushu — Nagasaki, Kumamoto, Beppu"
+     "Day trips around Kyushu: Nagasaki, Kumamoto, Beppu"
     ]
    },
    "think_twice_if": [
@@ -12545,6 +14761,97 @@
     "checked": "2026-12-30",
     "notes": [
      "Many long-running shops close on Sundays (Yanagibashi Market on Sundays and holidays, Shin-Miura on Sundays)."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Shin-Miura Hakata main restaurant",
+      "name_ja": "新三浦 博多本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400106/40000986/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40000986&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400106/40000986/"
+      ]
+     },
+     {
+      "name_en": "Houn-tei Nakasu main shop",
+      "name_ja": "宝雲亭 中洲本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400102/40000125/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40000125&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400102/40000125/"
+      ]
+     },
+     {
+      "name_en": "Hakata Daruma main shop",
+      "name_ja": "博多だるま 総本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400103/40000113/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40000113&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400103/40000113/"
+      ]
+     },
+     {
+      "name_en": "Ichiran head-office main shop",
+      "name_ja": "一蘭 本社総本店",
+      "channel": "online",
+      "platform": "tablecheck",
+      "listing_url": "https://www.tablecheck.com/en/shops/ichiran-souhonten/reserve",
+      "prefill": true,
+      "prefill_url_template": "https://www.tablecheck.com/en/shops/ichiran-souhonten/reserve?start_date={ymd_}&start_time={hh_mm}&num_people={n}",
+      "note_en": "This is paid-in-advance priority entry by card, not a seat reservation. No phone bookings.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://ichiran.com/yusen-service.html"
+      ]
+     },
+     {
+      "name_en": "Ishimura Manseido main shop",
+      "name_ja": "石村萬盛堂 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400102/40023243/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40023243&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400102/40023243/"
+      ]
+     },
+     {
+      "name_en": "Café Brasileiro",
+      "name_ja": "ブラジレイロ",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400106/40002461/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40002461&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400106/40002461/"
+      ]
+     },
+     {
+      "name_en": "Inaba Udon",
+      "name_ja": "因幡うどん",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400103/40006634/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40006634&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400103/40006634/"
+      ]
+     }
     ]
    }
   },
@@ -12640,6 +14947,84 @@
     "notes": [
      "Ganso Motoyoshiya (Yanagawa) closes Mondays; ShinShin's Tenjin main shop is listed as closed Sundays."
     ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Kokin-chan yatai",
+      "name_ja": "屋台 小金ちゃん",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400103/40000201/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40000201&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400103/40000201/"
+      ]
+     },
+     {
+      "name_en": "Hakata Ramen ShinShin, Tenjin main shop",
+      "name_ja": "博多らーめん ShinShin 天神本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400103/40004980/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40004980&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400103/40004980/"
+      ]
+     },
+     {
+      "name_en": "Ganso Nagahamaya",
+      "name_ja": "元祖長浜屋",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400104/40006844/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40006844&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400104/40006844/"
+      ]
+     },
+     {
+      "name_en": "Coffee Bimi",
+      "name_ja": "珈琲美美",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400105/40000004/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40000004&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400105/40000004/"
+      ]
+     },
+     {
+      "name_en": "Inaba Udon",
+      "name_ja": "因幡うどん",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4001/A400103/40006634/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=40006634&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/fukuoka/A4001/A400103/40006634/"
+      ]
+     },
+     {
+      "name_en": "Ganso Motoyoshiya (Yanagawa)",
+      "name_ja": "元祖本吉屋 本店（柳川）",
+      "channel": "phone",
+      "listing_url": "https://tabelog.com/en/fukuoka/A4008/A400806/40001048/",
+      "prefill": false,
+      "phone": "+81-944-72-6155",
+      "note_en": "Bookings by phone only. The main shop does not take bookings for weekends or public holidays.",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://www.motoyoshiya.jp/reserve/"
+      ]
+     }
+    ]
    }
   },
   {
@@ -12647,7 +15032,7 @@
    "names": {
     "ja": "別府",
     "en": "Beppu",
-    "ko": "벳부",
+    "ko": "벳푸",
     "zh-Hans": "别府",
     "zh-Hant": "別府"
    },
@@ -12658,7 +15043,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/beppu.html",
-    "en": "https://jimotojapan.jp/en/area/beppu.html"
+    "en": "https://jimotojapan.jp/en/area/beppu.html",
+    "ko": "https://jimotojapan.jp/ko/area/beppu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/beppu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/beppu.html"
    },
    "facts_json": "https://jimotojapan.jp/data/beppu.json",
    "base_station": {
@@ -12678,7 +15066,7 @@
     ]
    },
    "think_twice_if": [
-    "You don't care for hot springs — most of the sights are baths"
+    "You don't care for hot springs: most of the sights are baths"
    ]
   },
   {
@@ -12717,7 +15105,7 @@
     ]
    },
    "think_twice_if": [
-    "Evenings out — the Yunotsubo-kaido shops close by late afternoon"
+    "Evenings out: the Yunotsubo-kaido shops close by late afternoon"
    ]
   },
   {
@@ -12760,7 +15148,7 @@
     ]
    },
    "think_twice_if": [
-    "You struggle with slopes — the Minamiyamate and Higashiyamate hills are steep"
+    "You struggle with slopes: the Minamiyamate and Higashiyamate hills are steep"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -12847,7 +15235,7 @@
     ]
    },
    "think_twice_if": [
-    "A hot-spring inn stay — sleep in Kurokawa or Aso instead"
+    "A hot-spring inn stay: sleep in Kurokawa or Aso instead"
    ]
   },
   {
@@ -12884,12 +15272,12 @@
      "views"
     ],
     "stay_here_if": [
-     "Eating your way round Tenmonkan — kurobuta, shirokuma, shochu",
+     "Eating your way round Tenmonkan: kurobuta, shirokuma, shochu",
      "A base for day trips to Sakurajima, Ibusuki, Kirishima and Chiran"
     ]
    },
    "think_twice_if": [
-    "A hot-spring inn stay — Ibusuki or Kirishima is better"
+    "A hot-spring inn stay: Ibusuki or Kirishima is better"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -12971,7 +15359,7 @@
     ]
    },
    "think_twice_if": [
-    "Evening food and drink — the approach shuts by late afternoon; most people visit as a day trip from Hakata or Tenjin"
+    "Evening food and drink: the approach shuts by late afternoon; most people visit as a day trip from Hakata or Tenjin"
    ]
   },
   {
@@ -13007,7 +15395,7 @@
     ]
    },
    "think_twice_if": [
-    "Seeking an old townscape — the centre is commercial"
+    "Seeking an old townscape: the centre is commercial"
    ]
   },
   {
@@ -13043,7 +15431,7 @@
     ]
    },
    "think_twice_if": [
-    "Avoiding nightlife crowds — Nakasu is Kyushu's largest entertainment district"
+    "Avoiding nightlife crowds: Nakasu is Kyushu's largest entertainment district"
    ]
   },
   {
@@ -13126,7 +15514,7 @@
     ]
    },
    "think_twice_if": [
-    "Big-city nightlife — Kokura has far more"
+    "Big-city nightlife: Kokura has far more"
    ]
   },
   {
@@ -13159,7 +15547,7 @@
     ]
    },
    "think_twice_if": [
-    "Looking for nightlife — the town goes quiet after dark"
+    "Looking for nightlife: the town goes quiet after dark"
    ]
   },
   {
@@ -13202,7 +15590,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/arita.html",
-    "en": "https://jimotojapan.jp/en/area/arita.html"
+    "en": "https://jimotojapan.jp/en/area/arita.html",
+    "ko": "https://jimotojapan.jp/ko/area/arita.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/arita.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/arita.html"
    },
    "facts_json": "https://jimotojapan.jp/data/arita.json",
    "base_station": {
@@ -13218,7 +15609,7 @@
     ]
    },
    "think_twice_if": [
-    "Looking for evening dining and bars — nights are quiet"
+    "Looking for evening dining and bars: nights are quiet"
    ]
   },
   {
@@ -13226,7 +15617,7 @@
    "names": {
     "ja": "武雄温泉",
     "en": "Takeo Onsen",
-    "ko": "다케오 온천",
+    "ko": "다케오온천",
     "zh-Hans": "武雄温泉",
     "zh-Hant": "武雄溫泉"
    },
@@ -13237,7 +15628,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/takeo.html",
-    "en": "https://jimotojapan.jp/en/area/takeo.html"
+    "en": "https://jimotojapan.jp/en/area/takeo.html",
+    "ko": "https://jimotojapan.jp/ko/area/takeo.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/takeo.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/takeo.html"
    },
    "facts_json": "https://jimotojapan.jp/data/takeo.json",
    "base_station": {
@@ -13254,7 +15648,7 @@
     ]
    },
    "think_twice_if": [
-    "Wanting a big nightlife spa — the town is quiet"
+    "Wanting a big nightlife spa: the town is quiet"
    ]
   },
   {
@@ -13290,7 +15684,7 @@
     ]
    },
    "think_twice_if": [
-    "A long list of sights — they're few and clustered in the spa town"
+    "A long list of sights: they're few and clustered in the spa town"
    ]
   },
   {
@@ -13324,7 +15718,7 @@
     ]
    },
    "think_twice_if": [
-    "Booking last-minute during Kunchi — rooms in town go fast"
+    "Booking last-minute during Kunchi: rooms in town go fast"
    ]
   },
   {
@@ -13357,7 +15751,7 @@
     ]
    },
    "think_twice_if": [
-    "If thrill rides are the main goal — the focus is the townscape and flower and light events"
+    "If thrill rides are the main goal: the focus is the townscape and flower and light events"
    ]
   },
   {
@@ -13396,9 +15790,41 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/goto.html",
-    "en": "https://jimotojapan.jp/en/area/goto.html"
+    "en": "https://jimotojapan.jp/en/area/goto.html",
+    "ko": "https://jimotojapan.jp/ko/area/goto.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/goto.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/goto.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/goto.json"
+   "facts_json": "https://jimotojapan.jp/data/goto.json",
+   "good_for": {
+    "themes": [
+     "culture",
+     "nature"
+    ],
+    "stay_here_if": [
+     "Churches and the history of the hidden Christians",
+     "Quiet beaches"
+    ]
+   },
+   "think_twice_if": [
+    "Touring the island without a car: buses are few"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Nagasaki Port",
+      "from_ja": "長崎港",
+      "minutes": 85,
+      "fare_yen": 9510,
+      "how_en": "Kyushu Shosen jetfoil to Fukue Port (adult ¥9,510 one way with the web pre-payment discount, October 2026; fuel surcharges change monthly). Ferries also run; fares change monthly, see Kyushu Shosen's fare table",
+      "sources": [
+       "https://kyusho.co.jp/routes",
+       "https://kyusho.co.jp/discounts/8658"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "sasebo",
@@ -13433,7 +15859,7 @@
     ]
    },
    "think_twice_if": [
-    "Hopping between lookouts without a car — buses are infrequent"
+    "Hopping between lookouts without a car: buses are infrequent"
    ]
   },
   {
@@ -13534,7 +15960,7 @@
     ]
    },
    "think_twice_if": [
-    "If seeing the crater is essential — at alert level 2 you can't approach Nakadake's crater (December 2026)"
+    "If seeing the crater is essential: at alert level 2 you can't approach Nakadake's crater (December 2026)"
    ]
   },
   {
@@ -13567,8 +15993,8 @@
     ]
    },
    "think_twice_if": [
-    "Seeing a lot around without a car — only a few buses a day",
-    "Bars and nightlife — shops close by early evening"
+    "Seeing a lot around without a car: only a few buses a day",
+    "Bars and nightlife: shops close by early evening"
    ]
   },
   {
@@ -13705,7 +16131,7 @@
     ]
    },
    "think_twice_if": [
-    "Seeing much without a car — sights beyond the shrine are far from stations"
+    "Seeing much without a car: sights beyond the shrine are far from stations"
    ]
   },
   {
@@ -13772,7 +16198,7 @@
     ]
    },
    "think_twice_if": [
-    "Travelling without a car — temples are far apart and buses limited"
+    "Travelling without a car: temples are far apart and buses limited"
    ]
   },
   {
@@ -13828,7 +16254,7 @@
     ]
    },
    "think_twice_if": [
-    "A car-free day trip — buses are few and the gorge, shrine and Amano-Iwato fill a whole day"
+    "A car-free day trip: buses are few and the gorge, shrine and Amano-Iwato fill a whole day"
    ]
   },
   {
@@ -13895,7 +16321,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/ibusuki.html",
-    "en": "https://jimotojapan.jp/en/area/ibusuki.html"
+    "en": "https://jimotojapan.jp/en/area/ibusuki.html",
+    "ko": "https://jimotojapan.jp/ko/area/ibusuki.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/ibusuki.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/ibusuki.html"
    },
    "facts_json": "https://jimotojapan.jp/data/ibusuki.json",
    "base_station": {
@@ -13914,7 +16343,7 @@
     ]
    },
    "think_twice_if": [
-    "Seeing a lot without a car — the Ibusuki-Makurazaki Line and buses are infrequent"
+    "Seeing a lot without a car: the Ibusuki-Makurazaki Line and buses are infrequent"
    ]
   },
   {
@@ -13951,7 +16380,7 @@
     ]
    },
    "think_twice_if": [
-    "If climbing is the goal — Shinmoedake is at alert level 2 and trails are restricted"
+    "If climbing is the goal: Shinmoedake is at alert level 2 and trails are restricted"
    ]
   },
   {
@@ -13970,7 +16399,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/yakushima.html",
-    "en": "https://jimotojapan.jp/en/area/yakushima.html"
+    "en": "https://jimotojapan.jp/en/area/yakushima.html",
+    "ko": "https://jimotojapan.jp/ko/area/yakushima.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/yakushima.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/yakushima.html"
    },
    "facts_json": "https://jimotojapan.jp/data/yakushima.json",
    "good_for": {
@@ -13984,9 +16416,24 @@
     ]
    },
    "think_twice_if": [
-    "A day trip to Jomon Sugi — ferry and trail times don't fit",
+    "A day trip to Jomon Sugi: ferry and trail times don't fit",
     "If walking in rain is a deal-breaker"
-   ]
+   ],
+   "getting_there": {
+    "checked": "2026-12-30",
+    "routes": [
+     {
+      "from_en": "Kagoshima Port (South Pier)",
+      "from_ja": "鹿児島港（南埠頭）",
+      "minutes": 240,
+      "fare_yen": 7000,
+      "how_en": "Orita Kisen's Ferry Yakushima 2 to Miyanoura Port (2nd class adult ¥7,000 one way, fuel surcharge included)",
+      "sources": [
+       "https://ferryyakusima2.com/timetable/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "amami",
@@ -14004,9 +16451,57 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/amami.html",
-    "en": "https://jimotojapan.jp/en/area/amami.html"
+    "en": "https://jimotojapan.jp/en/area/amami.html",
+    "ko": "https://jimotojapan.jp/ko/area/amami.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/amami.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/amami.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/amami.json"
+   "facts_json": "https://jimotojapan.jp/data/amami.json",
+   "good_for": {
+    "themes": [
+     "nature",
+     "culture"
+    ],
+    "stay_here_if": [
+     "Forests and mangroves",
+     "Quiet beaches"
+    ]
+   },
+   "think_twice_if": [
+    "Touring the whole island without driving: it is large and the airport has few taxis"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Haneda Airport",
+      "from_ja": "羽田空港",
+      "minutes": 140,
+      "how_en": "Direct flight to Amami Airport",
+      "sources": [
+       "https://www.amami-tourism.org/access/"
+      ]
+     },
+     {
+      "from_en": "Narita Airport",
+      "from_ja": "成田空港",
+      "minutes": 175,
+      "how_en": "Direct flight to Amami Airport",
+      "sources": [
+       "https://www.amami-tourism.org/access/"
+      ]
+     },
+     {
+      "from_en": "Itami Airport",
+      "from_ja": "伊丹空港",
+      "minutes": 110,
+      "how_en": "Direct flight to Amami Airport",
+      "sources": [
+       "https://www.amami-tourism.org/access/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "tanegashima",
@@ -14044,9 +16539,53 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/yoron.html",
-    "en": "https://jimotojapan.jp/en/area/yoron.html"
+    "en": "https://jimotojapan.jp/en/area/yoron.html",
+    "ko": "https://jimotojapan.jp/ko/area/yoron.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/yoron.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/yoron.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/yoron.json"
+   "facts_json": "https://jimotojapan.jp/data/yoron.json",
+   "good_for": {
+    "themes": [],
+    "stay_here_if": [
+     "Coral-reef seas on a quiet island"
+    ]
+   },
+   "think_twice_if": [
+    "Night dining and shopping: shops are few and nights are quiet"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Naha Airport",
+      "from_ja": "那覇空港",
+      "minutes": 40,
+      "how_en": "Daily direct Ryukyu Air Commuter flights to Yoron Airport",
+      "sources": [
+       "https://www.yorontou.info/access/"
+      ]
+     },
+     {
+      "from_en": "Kagoshima Airport",
+      "from_ja": "鹿児島空港",
+      "minutes": 100,
+      "how_en": "Daily direct flights to Yoron Airport",
+      "sources": [
+       "https://www.yorontou.info/access/"
+      ]
+     },
+     {
+      "from_en": "Motobu Port",
+      "from_ja": "本部港",
+      "minutes": 150,
+      "how_en": "A-Line or Marix Line ferry to Yoron Port (alternating daily; also from Naha Port)",
+      "sources": [
+       "https://www.yorontou.info/access/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "naha",
@@ -14088,7 +16627,7 @@
     ]
    },
    "think_twice_if": [
-    "You're here for the beach — Onna and the northern resorts are on the water"
+    "You're here for the beach: Onna and the northern resorts are on the water"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -14136,6 +16675,59 @@
     "checked": "2026-12-30",
     "notes": [
      "Makishi Public Market closes on the fourth Sunday of each month (except December); Hanagasa Shokudo closes on Thursdays and Jacky's Steakhouse on Wednesdays."
+    ]
+   },
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Jack's Steak House",
+      "name_ja": "ジャッキーステーキハウス",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/okinawa/A4701/A470101/47000054/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=47000054&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/okinawa/A4701/A470101/47000054/"
+      ]
+     },
+     {
+      "name_en": "Shuri Soba",
+      "name_ja": "首里そば",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/okinawa/A4701/A470102/47000012/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=47000012&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/okinawa/A4701/A470102/47000012/"
+      ]
+     },
+     {
+      "name_en": "Hanagasa Shokudo",
+      "name_ja": "花笠食堂",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/okinawa/A4701/A470101/47000192/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=47000192&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/okinawa/A4701/A470101/47000192/"
+      ]
+     },
+     {
+      "name_en": "Pork Tamago Onigiri, Makishi Market",
+      "name_ja": "ポーたま 牧志市場店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/okinawa/A4701/A470101/47015021/",
+      "prefill": true,
+      "prefill_url_template": "https://tabelog.com/en/booking/form_course/new?member={n}&rcd=47015021&visit_date={ymd}&visit_time={hhmm}",
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/okinawa/A4701/A470101/47015021/"
+      ]
+     }
     ]
    }
   },
@@ -14188,7 +16780,10 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/onna.html",
-    "en": "https://jimotojapan.jp/en/area/onna.html"
+    "en": "https://jimotojapan.jp/en/area/onna.html",
+    "ko": "https://jimotojapan.jp/ko/area/onna.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/onna.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/onna.html"
    },
    "facts_json": "https://jimotojapan.jp/data/onna.json",
    "good_for": {
@@ -14200,7 +16795,7 @@
     ]
    },
    "think_twice_if": [
-    "Centring a trip on Naha's streets — it's over an hour by bus"
+    "Centring a trip on Naha's streets: it's over an hour by bus"
    ]
   },
   {
@@ -14230,7 +16825,7 @@
     ]
    },
    "think_twice_if": [
-    "Packing much into a day trip from Naha — about 2 hours each way by car"
+    "Packing much into a day trip from Naha: about 2 hours each way by car"
    ]
   },
   {
@@ -14249,7 +16844,10 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/miyako.html",
-    "en": "https://jimotojapan.jp/en/area/miyako.html"
+    "en": "https://jimotojapan.jp/en/area/miyako.html",
+    "ko": "https://jimotojapan.jp/ko/area/miyako.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/miyako.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/miyako.html"
    },
    "facts_json": "https://jimotojapan.jp/data/miyako.json",
    "good_for": {
@@ -14263,7 +16861,7 @@
     ]
    },
    "think_twice_if": [
-    "Travelling without car or bike — buses are infrequent"
+    "Travelling without car or bike: buses are infrequent"
    ]
   },
   {
@@ -14282,7 +16880,10 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/ishigaki.html",
-    "en": "https://jimotojapan.jp/en/area/ishigaki.html"
+    "en": "https://jimotojapan.jp/en/area/ishigaki.html",
+    "ko": "https://jimotojapan.jp/ko/area/ishigaki.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/ishigaki.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/ishigaki.html"
    },
    "facts_json": "https://jimotojapan.jp/data/ishigaki.json",
    "good_for": {
@@ -14296,7 +16897,7 @@
     ]
    },
    "think_twice_if": [
-    "Seeing the north of the island without a car — buses are few"
+    "Seeing the north of the island without a car: buses are few"
    ]
   },
   {
@@ -14328,9 +16929,9 @@
    "names": {
     "ja": "慶良間諸島（渡嘉敷・座間味）",
     "en": "Kerama Islands",
-    "ko": "게라마 제도（도카시키·자마미）",
-    "zh-Hans": "庆良间诸岛（渡嘉敷・座间味）",
-    "zh-Hant": "慶良間諸島（渡嘉敷・座間味）"
+    "ko": "게라마 제도",
+    "zh-Hans": "庆良间群岛",
+    "zh-Hant": "慶良間群島"
    },
    "prefecture": {
     "ja": "沖縄県",
@@ -14339,9 +16940,42 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kerama.html",
-    "en": "https://jimotojapan.jp/en/area/kerama.html"
+    "en": "https://jimotojapan.jp/en/area/kerama.html",
+    "ko": "https://jimotojapan.jp/ko/area/kerama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kerama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kerama.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/kerama.json"
+   "facts_json": "https://jimotojapan.jp/data/kerama.json",
+   "good_for": {
+    "themes": [
+     "nature"
+    ],
+    "stay_here_if": [
+     "A day trip from Naha to swim or snorkel",
+     "Whale watching in winter"
+    ]
+   },
+   "think_twice_if": [
+    "Night dining and shopping: island shops are few and nights are quiet",
+    "A schedule that cannot absorb a cancelled boat (stay in Naha the night before your flight home)"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Naha Tomari Port",
+      "from_ja": "那覇・泊港",
+      "minutes": 40,
+      "fare_yen": 3300,
+      "how_en": "To Tokashiki: fast boat Marine Liner Tokashiki (adult ¥3,300 one way, ¥6,270 return from Naha, from 1 Oct 2026); Ferry Tokashiki ¥2,200. To Zamami: fast boat Queen Zamami from Tomari's north pier (¥3,950 one way, ¥7,510 return); Ferry Zamami ¥2,900. A ¥100 island entry tax applies for Zamami",
+      "sources": [
+       "https://www.vill.tokashiki.okinawa.jp/material/files/group/1/unntinnkaitei2.pdf",
+       "https://www.vill.tokashiki.okinawa.jp/soshiki/sitekanri/5/78.html",
+       "https://www.vill.zamami.okinawa.jp/sempaku/ryokin_jikoku/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "taketomi",
@@ -14359,9 +16993,40 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/taketomi.html",
-    "en": "https://jimotojapan.jp/en/area/taketomi.html"
+    "en": "https://jimotojapan.jp/en/area/taketomi.html",
+    "ko": "https://jimotojapan.jp/ko/area/taketomi.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/taketomi.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/taketomi.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/taketomi.json"
+   "facts_json": "https://jimotojapan.jp/data/taketomi.json",
+   "good_for": {
+    "themes": [
+     "culture"
+    ],
+    "stay_here_if": [
+     "A day trip to walk the village",
+     "The quiet village at dusk and dawn (stay overnight)"
+    ]
+   },
+   "think_twice_if": [
+    "Night dining and shopping: shops are few and nights are quiet"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Ishigaki Port Island Terminal",
+      "from_ja": "石垣港離島ターミナル",
+      "minutes": 15,
+      "fare_yen": 970,
+      "how_en": "Anei Kanko fast boat to Taketomi Higashi Port (adult ¥970 one way, ¥1,880 return, fuel surcharge included, from 1 April 2026)",
+      "sources": [
+       "https://aneikankou.co.jp/files/manager/pdf/price/price20260401.pdf",
+       "https://aneikankou.co.jp/files/manager/pdf/timetable/2026.10.1-2027.3.31.pdf"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "iriomote",
@@ -14379,9 +17044,39 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/iriomote.html",
-    "en": "https://jimotojapan.jp/en/area/iriomote.html"
+    "en": "https://jimotojapan.jp/en/area/iriomote.html",
+    "ko": "https://jimotojapan.jp/ko/area/iriomote.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/iriomote.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/iriomote.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/iriomote.json"
+   "facts_json": "https://jimotojapan.jp/data/iriomote.json",
+   "good_for": {
+    "themes": [
+     "nature"
+    ],
+    "stay_here_if": [
+     "Forests, rivers and mangroves"
+    ]
+   },
+   "think_twice_if": [
+    "Getting around without a car: the island is large and buses are few"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Ishigaki Port Island Terminal",
+      "from_ja": "石垣港離島ターミナル",
+      "minutes": 40,
+      "fare_yen": 2520,
+      "how_en": "Anei Kanko fast boats to Ohara (adult ¥2,520 one way, ¥4,880 return) or Uehara (¥3,290 one way, ¥6,370 return); fuel surcharge included, from 1 April 2026",
+      "sources": [
+       "https://aneikankou.co.jp/files/manager/pdf/price/price20260401.pdf",
+       "https://aneikankou.co.jp/files/manager/pdf/timetable/2026.10.1-2027.3.31.pdf"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "yomitan",
@@ -14495,7 +17190,7 @@
     ]
    },
    "think_twice_if": [
-    "Without a car — buses on and around the island are limited"
+    "Without a car: buses on and around the island are limited"
    ]
   },
   {
@@ -14534,9 +17229,36 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/irabu.html",
-    "en": "https://jimotojapan.jp/en/area/irabu.html"
+    "en": "https://jimotojapan.jp/en/area/irabu.html",
+    "ko": "https://jimotojapan.jp/ko/area/irabu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/irabu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/irabu.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/irabu.json"
+   "facts_json": "https://jimotojapan.jp/data/irabu.json",
+   "good_for": {
+    "themes": [],
+    "stay_here_if": [
+     "A drive from Miyako for beaches and sunsets"
+    ]
+   },
+   "think_twice_if": [
+    "Getting around without a car: the island assumes you drive"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Miyako Airport",
+      "from_ja": "宮古空港",
+      "minutes": 45,
+      "how_en": "By car across the Irabu Bridge to Toguchi or Sawada beach (Miyako tourism association estimate)",
+      "sources": [
+       "https://miyako-island.net/beach_and_spot/beach_spot_004/",
+       "https://miyako-island.net/beach_and_spot/beach_spot_006/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "kohama",
@@ -14728,9 +17450,73 @@
      "dining",
      "local-life"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want to walk underground to both Sapporo Station and Susukino, with three subway lines on the doorstep"
+    ]
    },
-   "think_twice_if": "Yo"
+   "think_twice_if": [
+    "You want to step straight onto the airport train: the Rapid Airport leaves from Sapporo Station, one subway stop away"
+   ],
+   "reservations": {
+    "how": "channel: online (book on the platform's page; prefill true = a link carrying date/time/party in a verified format exists (prefill_url_template); it does not mean the shop takes online booking, and the platform shows a notice if it does not; false = the user picks them on the page), phone, groups (groups only), walkin (no reservations), unknown (booking method not verified: check the official site or the listing page). Channels are recorded only from official sites or sources whose terms allow reuse. We never book on anyone's behalf.",
+    "places": [
+     {
+      "name_en": "Miyoshino (Tanukikoji)",
+      "name_ja": "みよしの 狸小路店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010103/1015748/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010103/1015748/"
+      ]
+     },
+     {
+      "name_en": "Kitakaro Sapporo",
+      "name_ja": "北菓楼 札幌本館",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010102/1052084/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010102/1052084/"
+      ]
+     },
+     {
+      "name_en": "Parfait, Coffee, Sake, Sato (main shop)",
+      "name_ja": "パフェ、珈琲、酒、佐藤 本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010102/1077806/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010102/1077806/"
+      ]
+     },
+     {
+      "name_en": "Junkissa Olympia",
+      "name_ja": "純喫茶オリンピア",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010101/1009396/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010101/1009396/"
+      ]
+     },
+     {
+      "name_en": "Rokkatei Sapporo",
+      "name_ja": "六花亭 札幌本店",
+      "channel": "unknown",
+      "listing_url": "https://tabelog.com/en/hokkaido/A0101/A010101/1049252/",
+      "prefill": false,
+      "checked": "2026-12-31",
+      "sources": [
+       "https://tabelog.com/en/hokkaido/A0101/A010101/1049252/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "nakajima-koen",
@@ -15141,9 +17927,13 @@
      "views",
      "nature"
     ],
-    "stay_here_if": "You"
+    "stay_here_if": [
+     "You want the steps quiet at opening time"
+    ]
    },
-   "think_twice_if": "Lo"
+   "think_twice_if": [
+    "Long stairs are hard for you"
+   ]
   },
   {
    "id": "centrair",
@@ -15513,7 +18303,7 @@
     ]
    },
    "think_twice_if": [
-    "You hate crowds — peak-blossom weekends are packed"
+    "You hate crowds: peak-blossom weekends are packed"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -17213,7 +20003,7 @@
     ]
    },
    "think_twice_if": [
-    "You want the tuna auction — that's at Toyosu"
+    "You want the tuna auction: that's at Toyosu"
    ],
    "getting_there": {
     "checked": "2026-12-30",
@@ -17566,7 +20356,7 @@
     ]
    },
    "think_twice_if": [
-    "You want classic sights by the station — Akabane is mainly taverns and neighbourhood walks"
+    "You want classic sights by the station: Akabane is mainly taverns and neighbourhood walks"
    ],
    "getting_there": {
     "checked": "2026-12-30",

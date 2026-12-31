@@ -452,6 +452,7 @@ table.wt tr.now{background:var(--surface-2);font-weight:700}table.wt tr.now th::
 dialog.pf{border:none;border-radius:var(--r-l);box-shadow:var(--shadow-2);max-width:560px;width:calc(100% - 24px);padding:var(--s5);background:var(--surface);color:var(--ink)}
 dialog.pf::backdrop{background:rgb(10 14 18/.5)}dialog.pf h2{margin:0 0 var(--s2);font-size:var(--fs-20)}
 .pf-g{display:flex;flex-wrap:wrap;gap:6px}.pf-g .chip.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.pf-g .chip,.trip .pf-g button.chip{white-space:normal;max-inline-size:100%;overflow-wrap:anywhere;text-align:start}   /* 長い場所の名前（例：新宿の「Tokyo Metropolitan Government Building: entry / line」）が 390px ではみ出さないよう折り返す */
 dialog.pf select{font:inherit;padding:6px var(--s2);border-radius:var(--r-s);border:1px solid var(--line-strong);background:var(--surface);color:var(--ink)}
 .pf-act{margin-top:var(--s4);display:flex;gap:var(--s2);align-items:center}.pf-act .btn{min-height:44px}
 /* エリアのページの目次（上に固定）とまとまり */
@@ -710,6 +711,18 @@ html.hb-off .sbar.show{transform:translateY(110%)}
 .ctx-note[hidden]{display:none}
 .ctx-note button{margin-left:var(--s2)}
 
+/* 読む人ごとのサービス（scripts/audience_services.py）：自分の国の決済アプリの一覧・地図の追加のリンク */
+.aus-w{margin-block:var(--s3,12px);padding:12px 14px;border:1px solid var(--ln,#d8dfdb);border-radius:12px;background:var(--bg2,#f7f9f8)}
+.aus-w h3{font-size:1rem;margin:0 0 6px}
+.aus-w p{margin:0 0 6px}
+.aus-wl{display:flex;flex-wrap:wrap;gap:6px 8px;list-style:none;margin:6px 0;padding:0}
+.aus-wl li{padding:4px 10px;border:1px solid var(--ln,#d8dfdb);border-radius:999px;background:#fff;font-size:.95rem}
+.aus-m[data-map]{white-space:nowrap}
+.aus-w h4{margin:12px 0 4px;font-size:.95rem}
+.aus-none{list-style:none;color:var(--sub,#555);font-size:.92rem}
+.aus-pl{margin:6px 0;padding-inline-start:1.1em}
+.aus-pl a{display:inline-flex;align-items:center;min-height:44px}
+
 /* 宿探しの出張モード（scripts/trip_finder.py・trip_biz.py）と出張の手引き（biz.html） */
 .sf-pu{margin:10px 0 4px}
 .sf-pu .pl{margin-top:8px}
@@ -745,6 +758,111 @@ html.hb-off .sbar.show{transform:translateY(110%)}
   .sf-why,.sf-facts,.sf-est{font-size:9.5pt;margin:2px 0}
   #sf-res h2{font-size:14pt;margin:0 0 6px}
 }
+
+/* 飲食店の予約の案内（scripts/trip_book.py）：店ごとの予約の箱・行く日の欄・予約の前の注意 */
+details.bk{margin:8px 0 2px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px;max-inline-size:100%}
+details.bk>summary{display:flex;align-items:center;gap:6px;min-height:44px;padding:4px 12px;cursor:pointer;list-style:none;font-weight:600}
+details.bk>summary::-webkit-details-marker{display:none}
+details.bk>summary::after{content:"";width:8px;height:8px;margin-inline-start:auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);opacity:.6}
+details.bk[open]>summary::after{transform:rotate(-135deg)}
+.bk-b{display:inline-block;font-size:12px;font-weight:700;line-height:1.5;padding:1px 8px;border-radius:999px;background:light-dark(#eef6f6,#16302f);color:light-dark(#0b5e66,#8fd6dc)}
+.bk-b.bk-online{background:light-dark(#eef7ee,#15301a);color:light-dark(#1f6b2a,#9fe0a8)}
+.bk-b.bk-walkin,.bk-b.bk-groups{background:light-dark(#f2f2f4,#26282c);color:light-dark(#3d4148,#d6d8dc)}
+.bk-b.bk-unknown{background:light-dark(#fff4e5,#3a2a10);color:light-dark(#8a4b00,#ffc777)}
+.bk-in{padding:2px 12px 10px;border-top:1px solid var(--line)}
+.bk-in p{margin:.5em 0;line-height:1.6;overflow-wrap:anywhere}
+.bk-note{font-size:13px}
+.bk-cash{font-size:13px;font-weight:600}
+a.bk-open,a.bk-call,a.bk-info{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:10px;background:light-dark(#fff,#1b1f24);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+a.bk-open{background:light-dark(#0b5e66,#8fd6dc);color:light-dark(#fff,#0d1b1c);border-color:transparent}
+.bk-in .fine a{display:inline-flex;align-items:center;min-height:44px}
+.bk-sel{font-weight:600}
+.bk-say{margin:.4em 0;padding:8px 10px;border-radius:10px;background:light-dark(#f6f7f9,#1b1f24)}
+.bk-say .pl{margin:0 0 4px;font-size:12px;color:var(--sub)}
+.bk-ja{font-size:17px;font-weight:600;margin:0}
+.bk-pick{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:end;margin:8px 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.bk-pick .pl{inline-size:100%;margin:0;font-size:13px;color:var(--sub)}
+.bk-pick label{display:flex;flex-direction:column;gap:2px;font-size:13px}
+.bk-pick input,.bk-pick select{min-height:44px;font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:light-dark(#fff,#1b1f24);color:inherit;max-inline-size:100%}
+.bk-pick .bk-tz{inline-size:100%;margin:0}
+details.bk-notes{margin:0 0 12px;font-size:14px}
+details.bk-notes>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+details.bk-notes li{margin:.3em 0;line-height:1.6}
+details.bk-notes li a{display:inline-flex;align-items:center;min-height:44px}
+
+/* カレンダーに入れる（cal.js）・飛行機の入力（flight.js）。build がほかの hotel-total-*.css と一緒に style.css に入れる。左右は論理的な指定（右から左の言語でも崩れない） */
+.jc{background:var(--card);border:1px solid var(--line);border-radius:var(--r,12px);padding:12px 14px;margin-block:16px}
+.jc-h{font-size:18px;margin:0 0 4px}
+.jc-f{display:flex;flex-wrap:wrap;gap:10px 16px;margin-block:8px}
+.jc-l{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:14px;min-inline-size:min(100%,180px)}
+.jc-l input,.jc-l select{min-block-size:44px;font-size:16px;max-inline-size:100%}
+.jc-ck{display:flex;align-items:flex-start;gap:8px;min-block-size:44px;padding-block:8px;font-size:14px;line-height:1.45}
+.jc-ck input{inline-size:20px;block-size:20px;flex:none;margin:2px 0 0}
+.jc-need{background:var(--soft);border-radius:10px;padding:10px 12px;font-weight:600}
+.jc-sum{font-weight:700;margin-block:8px 4px}
+.jc .btn{min-block-size:48px}
+.jc-d{margin-block:8px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--card)}
+.jc-d>summary{min-block-size:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+.jc-how dt{font-weight:700;margin-block-start:6px}.jc-how dd{margin:0 0 6px;margin-inline-start:0;font-size:14px}
+.jc-one{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:8px}
+.jc-one li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;border-block-end:1px solid var(--line);padding-block-end:8px;font-size:14px}
+.jc-w{color:var(--sub);font-size:13px}
+.jc-ls{display:flex;flex-wrap:wrap;gap:6px;margin-inline-start:auto}
+.jc-ls a{display:inline-flex;align-items:center;min-block-size:44px;padding-inline:12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-weight:600;font-size:13px}
+/* 飛行機 */
+.jf{margin-block:14px;border:1px solid var(--line);border-radius:var(--r,12px);padding:0 14px;background:var(--card)}
+.jf>summary{min-block-size:52px;display:flex;align-items:center;font-weight:800;font-size:16px;cursor:pointer}
+.jf h3{font-size:16px;margin-block:14px 4px}
+.jf-paste{background:var(--soft);border-radius:12px;padding:10px 12px;margin-block:8px}
+.jf-ta{inline-size:100%;box-sizing:border-box;min-block-size:96px;font-size:16px;padding:10px;border:1px solid var(--fline,var(--line));border-radius:10px;background:var(--field,var(--card));color:var(--ink)}
+.jf-acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.jf-file{position:relative;display:inline-flex;align-items:center;min-block-size:44px;cursor:pointer;white-space:normal;line-height:1.3}
+.jf-file input{position:absolute;inset:0;opacity:0;inline-size:100%;cursor:pointer}
+.jf-cards{list-style:none;margin:6px 0;padding:0;display:grid;gap:8px}
+.jf-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:14px}
+.jf-cn{font-weight:700}
+.jf-leg{border:1px solid var(--line);border-radius:12px;padding:8px 12px 4px;margin:0 0 12px;min-inline-size:0}
+.jf-leg legend{font-weight:800;padding-inline:6px}
+.jf-row{margin-block:8px}
+.jf-two{display:flex;flex-wrap:wrap;gap:10px 16px}
+.jf-lb{display:block;font-weight:700;font-size:14px;margin-block-end:4px}
+.jf-tiles,.jf-chips,.jf-alsug,.jf-sug{display:flex;flex-wrap:wrap;gap:6px}
+.jf-alsug:not(:empty),.jf-sug:not(:empty){margin-block:6px}
+.jf-tile,.jf-chip{display:inline-flex;align-items:center;gap:6px;min-block-size:44px;padding-inline:12px;margin:0;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font-weight:600;font-size:14px;cursor:pointer;text-align:start;line-height:1.25}
+.jf-tile{flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding-block:4px}
+.jf-tile small,.jf-chip small{color:var(--sub);font-weight:500;font-size:12px}
+.jf-tile.on,.jf-chip.on{background:var(--ac);border-color:var(--ac);color:var(--ac-ink)}
+.jf-tile.on small,.jf-chip.on small{color:inherit}
+.jf-als,.jf-aps{margin-block-start:6px;inline-size:100%;max-inline-size:360px;min-block-size:44px;font-size:16px;box-sizing:border-box}
+.jf-no{display:flex;align-items:center;gap:4px}
+.jf-pre{font-weight:800;min-inline-size:2ch}
+.jf-num{inline-size:9ch;min-block-size:44px;font-size:16px}
+.jf-warn{color:light-dark(#9a3412,#fdba74);font-weight:600}
+.jf-warn:empty{display:none}
+.jf-links a{display:inline-flex;align-items:center;min-block-size:44px}
+@media print{.jc,.jf{display:none!important}}
+/* やること一覧：期限 */
+.rd .due{font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap;background:var(--soft);color:var(--ink)}
+.rd .due.late{background:light-dark(#fde2e2,#4a1d1d);color:light-dark(#9b1c1c,#fca5a5)}
+.rd .dates{display:flex;flex-wrap:wrap;gap:10px 16px}
+.jf-off{min-block-size:44px;font-size:16px;max-inline-size:100%}
+/* サイト全体の h2・label・input の決まりより優先する */
+.trip .jc .jc-h{margin:0 0 4px}
+.trip .jc .jc-ck,.trip .jf .jc-ck{display:flex;flex-direction:row;flex-wrap:nowrap;align-items:flex-start;gap:8px}
+.trip .jc .jc-ck input{display:inline-block;inline-size:20px;block-size:20px;min-block-size:0;flex:none;margin:2px 0 0}
+.trip .jf h3{margin-block:14px 4px}
+.trip .jc .jc-ck>span{flex:1 1 auto;min-inline-size:0}
+.jc-more{margin-block:12px 0;font-weight:600}
+.trip .jf .jf-clear,.trip .jf .jf-cancel,.trip .jf .jf-file{min-block-size:44px}
+/* いちばん上の1つのボタン（日付があれば並べる） */
+.jc-main{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 12px}
+.jc-main .jc-l{margin:0}
+.trip .jc .jc-gop{margin:0}
+.trip .jc .jc-go{min-block-size:48px;padding-inline:20px;font-size:16px}
+.jc-sum{margin-block:6px 0}
+.jc-opt{margin-block-start:10px}
+.jc-h3{font-size:15px;margin:14px 0 4px}
+.trip .jc .jc-sum{font-weight:400}
 
 /* 旅の候補を持ち寄るリンク（scripts/trip_cand.py・cand.js・cand-page.js）。scripts/build_pages.py が style.css の後ろにつなぐ */
 .cand-row{margin:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -1015,6 +1133,9 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .dp>small{display:block;color:var(--sub);font-size:12.5px}
 .dp>p{margin:4px 0;font-size:14px;line-height:1.6}
 .dp.shop{border-left:3px solid var(--ac)}
+.dp.shop.susp{border-inline-start-color:var(--warn)}
+.dp-susp{margin:6px 0;font-size:14px;font-weight:600}
+.dp-susp a{color:var(--warn);background:var(--warn-soft);border-radius:6px;padding:2px 8px;display:inline-block;text-decoration:none}
 .cal th.cal-m{white-space:nowrap;width:5.5em;vertical-align:top;color:var(--ac)}
 .cal td p{margin:2px 0 0;font-size:14px;line-height:1.55}
 .cal .cal-w{font-size:13px;color:var(--sub)}
@@ -1051,6 +1172,87 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .arr details.steps ol{margin:4px 0 0;padding-left:1.4em}
 .arr details.steps li{display:list-item;margin:2px 0}
 .arr .st-ph{margin:6px 0 4px;max-width:260px}.arr .st-ph img{width:100%;height:auto;max-height:320px;object-fit:contain;border-radius:6px;display:block;background:var(--soft)}.arr .st-ph figcaption{font-size:.72em;opacity:.75;line-height:1.35;margin-top:2px}
+
+/* 催し：エリアのページの「この時期の催し」と events.html（scripts/trip_events.py） */
+.evb{margin:18px 0 6px;padding:14px 14px 6px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.evb h3{margin:0 0 2px;font-size:18px;line-height:1.4}
+.evb-p{margin:0 0 8px;font-size:13px;color:var(--sub)}
+.evl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.evl.evl-more{max-height:none}
+.ev{border-top:1px solid var(--line);padding:10px 0 4px}
+.evl>.ev:first-child{border-top:0;padding-top:2px}
+.evs .ev{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.ev p{margin:0 0 4px;line-height:1.55}
+.ev-d{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px}
+.ev-d time{font-weight:700}
+.ev-c{font-size:12px;font-weight:600;color:var(--sub);background:var(--soft);border-radius:8px;padding:1px 8px}
+.ev-trip{font-size:12px;font-weight:700;color:var(--ac-ink);background:var(--ac);border-radius:8px;padding:1px 8px}
+.ev.in-trip{box-shadow:inset 3px 0 0 var(--ac)}
+.evb .ev.in-trip{padding-left:10px}
+.ev-t{font-size:16px}
+.ev-v,.ev-s{font-size:14px;color:var(--sub)}
+.ev-s{color:var(--ink)}
+.ev-v a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 2px}
+.ev-n{font-size:12px;color:var(--sub)}
+.ev-a{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px!important}
+.ev-o,.ev-cal{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border-radius:10px;font:inherit;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer}
+.ev-o{background:var(--ac-soft);color:var(--ac)}
+.ev-o small{font-weight:400;color:var(--sub);font-size:12px}
+.ev-cal{background:transparent;color:var(--ink);border:1px solid var(--fline)}
+.ev-ck{font-size:12px;color:var(--sub)}
+.evb-all{margin:8px 0 6px;font-size:15px}
+.evb-all a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.evf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 12px;margin:12px 0;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.evf label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--sub)}
+.evf select{min-height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--field);border:1px solid var(--fline);border-radius:10px;padding:0 10px}
+.evf .evf-trip{flex-direction:row;align-items:center;gap:8px;min-height:44px;color:var(--ink);font-size:15px}
+.evf .evf-trip input{width:22px;height:22px}
+.evf-tr{font-size:14px;color:var(--sub)}
+.evf-tr a{display:inline-flex;align-items:center;min-height:44px}
+.evs h2{font-size:18px;margin:20px 0 8px}
+.evp .crumbs a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center}
+.evf .evf-trip{grid-column:1/-1;flex-wrap:nowrap}
+.evb .ev-o small{display:none}
+.evb .ev-s{font-size:13px}
+.evb .ev-ck{flex-basis:100%;margin-top:-4px}
+
+/* 体験の層（scripts/trip_exp.py） */
+.xp{margin:0 0 18px}
+.xp .xp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.xp .xp-chips a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;box-sizing:border-box}
+.xp .xp-i>b{font-size:15px}
+.xp .traps h4,.xp .xp-book h4{margin:4px 0 8px;font-size:15px}
+.xp .traps li{display:block}
+.xp .traps li b{display:block;margin-bottom:2px}
+.xp .xp-rule{margin:8px 0 4px}
+.xp .xp-safe{margin-top:14px}
+.xp .xp-book{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 12px}
+.xp .xp-ops{margin:4px 0 8px;padding-inline-start:1.2em}
+.xp .xp-ops li{margin:2px 0;line-height:1.5}
+.xp .xp-ops a{display:block;padding:10px 0;min-height:44px;box-sizing:border-box}
+.xp .xp-pl a{min-height:44px;min-width:44px;justify-content:center;display:inline-flex;align-items:center;box-sizing:border-box}
+.xp .xp-pl{display:flex;flex-wrap:wrap;gap:6px}
+.xp .xp-src>summary{cursor:pointer;font-size:13px;color:var(--sub);padding:12px 0;min-height:44px;box-sizing:border-box}
+/* トレンドレーダー（scripts/trend_boost.py）：伸びているもののラベルと、公式で確かめた「要確認」 */
+.xp .trend-l{display:inline-block;margin:2px 0 4px;padding:2px 8px;border-radius:10px;background:#eef5ff;color:#1d4f91;font-size:12px;line-height:1.5}
+.xp .trend-l small{font-size:11px;color:var(--sub)}
+.xp .trend-l a{color:inherit}
+.xp .trend-flag{display:block;margin:4px 0;padding:6px 8px;border-left:3px solid #b3261e;background:#fdf0ef;font-size:13px;line-height:1.5}
+.xp .trend-flag b{color:#b3261e}
+.xp .xp-spot{border:2px solid var(--accent,#0a7);border-radius:12px;padding:10px 14px;margin:0 0 14px}
+.xp .xp-spot h4{margin:2px 0 6px;font-size:16px}
+.xp .xp-sig{margin:6px 0;padding-inline-start:1.2em;font-size:14px}
+.xp .xp-sig li{margin:2px 0}
+.xp .xp-sig a{display:inline-block;padding:10px 0}
+.xp .xp-sig time{color:var(--sub);font-size:13px}
+.xp .xp-spot-r{margin:8px 0 0;padding:0;list-style:none}
+.xp .xp-spot-r li b{display:block}
+.xp .xp-more>summary{cursor:pointer;font-weight:600;padding:12px 0;min-height:44px;box-sizing:border-box}
+.xp .xp-spot .chip-s{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;box-sizing:border-box;text-decoration:none}
+.xp .xp-ph{margin:0 0 8px}
+.xp .xp-ph img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
+.xp .xp-grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.xp .xp-grp .chip-s{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
 
 /* 行き先を探す（cities.html・areas.html・入口の地図）：日本地図＋地方ごとの一覧。scripts/trip_explore.py */
 [data-r=hokkaido]{--rc:#6f9fd6}[data-r=tohoku]{--rc:#7fbf8c}[data-r=kanto]{--rc:#eea85c}[data-r=chubu]{--rc:#a993d8}[data-r=kansai]{--rc:#e5857f}
@@ -1204,7 +1406,7 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .fd-a a,.fd-more a,.fd-know a{min-height:44px;display:inline-flex;align-items:center}
 .fd-nh{margin:var(--s2) 0 var(--s1);font-size:var(--fs-12);color:var(--ink-3)}
 .fd-near{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0}
-.fd-near .chip{min-height:44px;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.fd-near .chip{min-height:44px;display:inline-flex;align-items:center;gap:6px;text-decoration:none;white-space:normal;max-width:100%;flex-wrap:wrap}
 .fd-more{margin:var(--s2) 0 0}
 .fd-know{margin:var(--s3) 0 0;padding:var(--s2) var(--s3);background:var(--surface-2);border-radius:var(--r-s);font-size:var(--fs-14);line-height:1.65}
 .fd-know b{color:var(--brand);margin-right:4px}
@@ -1225,6 +1427,14 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .trip .fd .fd-c,.trip .fd .fd-near .chip{min-height:44px;padding-top:0;padding-bottom:0}
 .trip .fd button.fd-c[aria-pressed="true"]{border-color:var(--brand);background:var(--brand);color:var(--brand-ink)}
 .trip .fd button.fd-c[aria-pressed="true"] .ic-s{color:var(--brand-ink)}
+.trip .fd .fd-caution{margin:.6rem 0 .2rem;padding:.6rem .8rem;border:1px solid var(--line,#d8d8d8);border-left:4px solid var(--warn,#b45309);border-radius:6px;background:var(--card,#fff)}
+.trip .fd .fd-caution h3{margin:0 0 .3rem;font-size:1rem}
+.trip .fd .fd-caution ul{margin:0;padding-left:1.2rem}
+.trip .fd .fd-caution li{margin:.15rem 0;line-height:1.55}
+.trip .fd .fd-csrc{margin-top:.3rem;font-size:.85rem}
+.trip .fd .fd-hv{margin:.8rem 0;padding-top:.6rem;border-top:1px solid var(--line,#e2e2e2)}
+.trip .fd .fd-hv h4{margin:0 0 .1rem}
+.trip .fd .fd-hn{margin:.3rem 0;padding-left:1.2rem;font-size:.92rem}
 
 /* 宿探し（stay.html、scripts/trip_finder.py）。1画面1つの質問、押すところは44px以上 */
 .sf button{margin:0;transition:none}
@@ -1564,6 +1774,22 @@ a.lgb:hover{border-color:var(--brand)}
 .lgb small{color:var(--ink-2)}
 .nb-h .lgb,.dp .lgb{align-self:flex-start;width:auto;max-width:100%}
 
+/* JRパスは得？（scripts/trip_jrpass.py） */
+.jp-res{background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:var(--r,14px);padding:12px 14px;margin:12px 0}
+.jp-res h2{margin-top:0}
+.jp-big{font-size:1.25rem;font-weight:700;line-height:1.45;margin:.2em 0}.jp-big.win{color:#0a6b3d}.jp-big.lose{color:#8a3b00}
+.jp-sub{margin:.2em 0 .6em;color:var(--sub,#555)}
+.jp-warn{font-size:.9rem;background:light-dark(#fffaf0,#2b2510);border-radius:8px;padding:6px 10px}
+.jp-days{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:.6em 0}.jp-days span{font-weight:600}
+.jp-days label,.jp-rt{display:inline-flex;align-items:center;gap:4px;min-height:44px}
+.jp-mine,.jp-legs,.jp-reg{list-style:none;padding:0;margin:.4em 0}
+.jp-mine li,.jp-legs li{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line,#ddd);padding:6px 0}
+.jp-mine li>span,.jp-legs li>span{flex:1;min-width:0}.jp-mine small,.jp-legs small,.jp-reg small{display:block;color:var(--sub,#555);font-size:.82rem}
+.jp .jp-legs button.chip{min-height:44px!important;min-width:64px}.jp-legs .chip[aria-pressed=true]{background:var(--ac,#e0412f);color:#fff;border-color:transparent}
+.jp-reg li{border-top:1px solid var(--line,#ddd);padding:6px 0}.jp-reg .win{color:#0a6b3d;font-weight:700}.jp-reg .lose{color:#8a3b00;font-weight:700}.jp-reg .out{color:var(--sub,#666);font-size:.85rem}
+.jp-f{display:block;margin:.4em 0}.jp-f span{display:block;font-size:.9rem;margin-bottom:4px}.jp-f input{width:100%;min-height:44px;font-size:16px;padding:0 10px;border:1px solid var(--line,#ccc);border-radius:10px}
+.wy-jrp a{display:inline-flex;align-items:center;min-height:44px}
+
 /* ほかのエリアへの行き方（scripts/build_trip.py の sec_links）。欄が狭いとき（スマホ・地図と並ぶ画面）はカードにする */
 #links{container-type:inline-size}
 .tb.lk th small,.tb.lk td small{display:block;font-size:12px;color:var(--sub);font-weight:400;margin-top:2px}
@@ -1698,6 +1924,17 @@ a.lgb:hover{border-color:var(--brand)}
 .md-arts small{font-size:12px;color:var(--ink-3)}
 .md-t{font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--ink-3);text-transform:uppercase}
 .md-arts .md-why{margin:4px 0 0}
+
+/* 近くの便利マップ（scripts/trip_near.py） */
+.nr-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:.6em 0}
+.nr-c{background:var(--card,#fff);border:1px solid var(--line,#ddd);border-radius:var(--r,14px);padding:10px 12px}
+.nr-c h3{font-size:1rem;margin:0 0 .3em;display:flex;align-items:center;gap:6px}.nr-c h3 em{font-style:normal;color:var(--sub,#555);font-size:.85rem;margin-left:auto}
+.nr-c ul{list-style:none;padding:0;margin:0}.nr-c li{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line,#eee);padding:4px 0}
+.nr-c li>span:first-child{flex:1;min-width:0}.nr-c li b{display:block;font-weight:600;overflow-wrap:anywhere}.nr-c li small{display:block;color:var(--sub,#555);font-size:.8rem}
+.nr-m{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}.nr-m a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 8px;font-size:.85rem}
+.nr-all{min-height:44px;display:inline-flex;align-items:center}
+.nr-c li:has(.nr-m a+a){flex-wrap:wrap;row-gap:0}.nr-c li:has(.nr-m a+a)>span:first-child{flex-basis:100%}.nr-c li:has(.nr-m a+a) .nr-m{justify-content:flex-start;margin-left:-8px}
+.nr-c li b{line-height:1.45}
 
 /* 人に届くための部品（scripts/trip_reach.py・docs/REACH.md） */
 /* エリアの「要点」：引用できる短い問いと答え（確認日つき） */
@@ -1871,6 +2108,15 @@ main.split>.decide{grid-area:decide}
 .dp-more>summary{cursor:pointer;display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--brand)}
 .dp-more>p{margin:0 0 4px;font-size:14px}
 
+/* 旅のメモ：回る順番（data/design/hotel-total-mytrip.js の orderRoute） */
+.mt-ord{margin:.5em 0}.mt-ord .chip{min-height:44px}
+.mt-okmsg{font-size:.9rem;background:light-dark(#eef7f1,#14301f);border-radius:8px;padding:6px 10px;margin:.4em 0}
+.mt-legs{margin:.3em 0;font-size:.92rem}.mt-legs summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+.mt-legs ol{margin:.2em 0;padding-left:1.4em}.mt-legs li{margin:.25em 0}.mt-legs small{display:block;color:var(--sub,#555)}
+.mt-maps{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:.3em 0 .6em}.mt-maps b{width:100%;font-size:.88rem;margin-bottom:2px}
+.mt .mt-maps a.mini{display:inline-flex;margin-block:0;padding-block:0;align-items:center;min-height:44px;padding:0 10px;border:1px solid var(--line,#ddd);border-radius:999px;font-size:.85rem;text-decoration:none}
+.mt-off{margin:.5em 0}.mt .mt-off button.chip{min-height:44px}.mt-offon{margin:.2em 0}
+
 /* ☆保存・役に立った・情報が違う（save.js）と旅のメモ（mytrip.html）。docs/TRIP_UGC.md */
 .sv-act{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:8px}
 .sv-act.sv-in{margin-top:0}
@@ -1961,6 +2207,7 @@ body.has-slbar #sv-toast{bottom:calc(96px + env(safe-area-inset-bottom))}
 @media (max-width:560px){.mt-top{flex-wrap:wrap}.mt-ctl{width:100%;justify-content:flex-start;padding-left:34px}}
 @media print{
   header.bar,footer.ft,.mt-tabs,.mt-tools,.mt-ctl,.mt-days,.mt-route,.mt-local,.mt-map,#sv-toast,.cta-bar,.sos,.mt-shared{display:none!important}
+  .noprint,.mt-ord,.mt-maps,.mt-okmsg,.mt-off,.mt-rec{display:none!important}.mt-legs>ol{display:block!important}.mt-legs summary{min-height:0}
   .mt-svgmap{display:block!important;break-inside:avoid}
   .mt-note{display:none}.mt-pnote{display:block;margin:4px 0 0;font-size:12pt;white-space:pre-wrap}.mt-pnote:empty{display:none}
   .mt-it{break-inside:avoid;border-left-width:6px}
@@ -2246,6 +2493,97 @@ body.has-slbar #sv-toast{bottom:calc(96px + env(safe-area-inset-bottom))}
 .rkmini-b{display:block;width:100%;min-height:0;padding:0;margin:0;border:0;background:none;color:inherit;font:inherit;cursor:zoom-in;border-radius:12px;box-shadow:none}
 .rkmini-b:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 
+/* 2つの宿をくらべる（compare.html）：泊数・人数のボタン・候補から選ぶ・お金以外もくらべる（レーダーと表）。2026-12-31
+   系列の色は dataviz の既定の2色（青・橙。明るい／暗い画面それぞれの段で確かめたもの）。橙は明るい画面で 3:1 未満のため、表（文字）と凡例の名前を必ず出す。
+   宿Bは線を点線にして、色だけで見分けない。 */
+.trip .cq-step{display:flex;flex-direction:column;gap:var(--s1)}
+.trip .cq-step-l{font-size:var(--fs-14);font-weight:600;color:var(--ink-2)}
+.trip .cq-step .stp{display:inline-flex;align-items:center;gap:var(--s2)}
+.trip .cq-step .stp .chip{min-width:44px;min-height:44px;justify-content:center;font-size:20px;padding:0}
+.trip .cq-step .stp .chip:disabled{opacity:.4;cursor:default}
+.trip .cq-step output{min-width:3.5em;text-align:center;font-size:var(--fs-20);font-weight:700}
+.trip .cq-trip .grid{column-gap:var(--s4);row-gap:var(--s3)}
+@media (max-width:420px){.trip .cq-step output{min-width:2.2em}.trip .cq-step .stp{gap:var(--s1)}}
+.trip .cq-pick{margin:var(--s3) 0;padding:var(--s3);border:1px solid var(--line);border-radius:var(--r);background:var(--surface-2)}
+.trip .cq-pick-h{margin:0 0 var(--s2);font-weight:700;font-size:var(--fs-14)}
+.trip .cq-filt{display:flex;flex-wrap:wrap;gap:var(--s2);margin:0 0 var(--s2)}
+.trip .cq-filt .chip{min-height:44px;font-size:var(--fs-14);font-weight:500}
+.trip .cq-filt .chip[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--ac-ink)}
+.trip .cq-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s2)}
+.trip .cq-it{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:52px;padding:var(--s2) var(--s3);text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--r-s);cursor:pointer}
+.trip .cq-it:hover{border-color:var(--brand)}
+.trip .cq-it b{font-size:var(--fs-16);line-height:1.35}
+.trip .cq-it small{font-size:var(--fs-12);color:var(--ink-2);line-height:1.4}
+.trip .cq-more{margin-top:var(--s2);min-height:44px}
+.trip .cq-psrc{margin:var(--s2) 0 0}
+.trip .cq-chosen{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s2)}
+.trip .cq-chosen b{font-size:var(--fs-16)}
+.trip .cq-chosen small{flex-basis:100%;color:var(--ink-2);font-size:var(--fs-12)}
+.trip .cq-chosen .chip{min-height:44px}
+.trip .cq-match{display:flex;flex-wrap:wrap;gap:var(--s2);align-items:center;margin:var(--s1) 0 var(--s2)}
+.trip .cq-match .chip{min-height:44px}
+.trip .cq-nnote{margin:var(--s1) 0 var(--s2)}
+.trip .cq-exn{display:inline-block;margin:0 0 var(--s2);padding:2px 10px;border-radius:999px;background:var(--warn-soft);color:var(--warn);font-size:var(--fs-12);font-weight:700}
+/* お金以外もくらべる */
+.trip .cm{--sa:light-dark(#257de0,#338ced);--sb:light-dark(#f47230,#e76624);margin-top:var(--s5)}
+.trip .cm h2{margin-top:0}
+.trip .cm-w{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2);margin:var(--s3) 0}
+.trip .cm-w-l{font-size:var(--fs-14);font-weight:600;color:var(--ink-2);flex-basis:100%}
+.trip .cm-w .chip{min-height:44px}
+.trip .cm-w .chip[aria-pressed=true]{background:var(--ac);border-color:var(--ac);color:var(--ac-ink)}
+.trip .cm-ap{display:flex;flex-direction:column;gap:var(--s1);max-width:22em;font-size:var(--fs-14);font-weight:600;margin:0 0 var(--s3)}
+.trip .cm-ap select{min-height:44px}
+.trip .cm-sum{font-weight:700;margin:var(--s2) 0 var(--s3)}
+.trip .cm-fig{margin:0 0 var(--s3);padding:var(--s3);border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.trip .cm-fig[hidden]{display:none}
+.trip .cm-lg{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font-size:var(--fs-14);color:var(--ink)}
+.trip .cm-k{display:inline-flex;align-items:center;gap:6px}
+.trip .cm-k i{display:inline-block;width:18px;height:0;border-top:3px solid var(--sa)}
+.trip .cm-k.b i{border-top:3px dashed var(--sb)}
+.trip .cm-radar{display:block;width:100%;max-width:460px;height:auto;margin:var(--s2) auto 0;overflow:visible}
+.trip .cm-grid{fill:none;stroke:var(--line);stroke-width:1}
+.trip .cm-ax{stroke:var(--line);stroke-width:1}
+.trip .cm-lab{fill:var(--ink-2);font-size:17px}
+.trip .cm-lab.em{fill:var(--ink);font-weight:700}
+.trip .cm-lab.off{fill:var(--ink-3);text-decoration:line-through}
+.trip .cm-p{stroke-width:2;stroke-linejoin:round}
+.trip .cm-p.a{fill:color-mix(in srgb,var(--sa) 14%,transparent);stroke:var(--sa)}
+.trip .cm-p.b{fill:color-mix(in srgb,var(--sb) 12%,transparent);stroke:var(--sb);stroke-dasharray:6 4}
+.trip .cm-m circle{stroke:var(--surface);stroke-width:2}
+.trip .cm-m.a circle{fill:var(--sa)}.trip .cm-m.b circle{fill:var(--sb)}
+.trip .cm-m circle.hit{fill:transparent;stroke:none}
+.trip .cm-m:hover circle:not(.hit){r:6}
+.trip .cm-t th[scope=row]{text-align:left;font-weight:600;min-width:7.5em}
+.trip .cm-t th[scope=row] small{display:block;font-weight:400;font-size:var(--fs-12);color:var(--ink-3);line-height:1.4;margin-top:2px}
+.trip .cm-t td{vertical-align:top;font-size:var(--fs-14);line-height:1.45}
+.trip .cm-v{display:block}
+.trip .cm-s{display:block;height:6px;margin:6px 0 2px;border-radius:3px;background:var(--surface-3);overflow:hidden;max-width:8em}
+.trip .cm-s i{display:block;height:100%;border-radius:3px;background:var(--brand)}
+.trip .cm-pt{font-size:var(--fs-12);color:var(--ink-2)}
+.trip .cm-na{color:var(--ink-3);font-size:var(--fs-12)}
+.trip .cm-win{font-size:var(--fs-14)}
+.trip .cm-t tr.em th[scope=row]>span:first-child{color:var(--ink)}
+.trip .cm-t tr.off{opacity:.6}
+.trip .cm-star{display:inline-block;margin-left:4px;padding:0 6px;border-radius:999px;background:var(--brand-soft);color:var(--brand-strong);font-size:11px;font-weight:700}
+.trip .cm-star.off{background:var(--surface-3);color:var(--ink-2)}
+.trip .cm-sw{display:inline-block;width:14px;height:0;border-top:3px solid var(--sa);margin-right:6px;vertical-align:middle}
+.trip .cm-sw.b{border-top:3px dashed var(--sb)}
+.trip .cm-both .cm-v::before{content:none}
+/* スマホ：1項目ずつのカード（宿A・宿B を左右に、有利を下に） */
+@media(max-width:600px){
+.trip .cm-t,.trip .cm-t tbody{display:block;width:100%}
+.trip .cm-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.trip .cm-t tr{display:grid;grid-template-columns:1fr 1fr;gap:var(--s1) var(--s3);padding:var(--s3) 0;border-bottom:1px solid var(--line)}
+.trip .cm-t th[scope=row]{grid-column:1/-1;padding:0;border:0;min-width:0;background:none}
+.trip .cm-t td{display:block;padding:0;border:0;min-width:0}
+.trip .cm-t td[data-h]::before{content:attr(data-h);display:block;font-size:var(--fs-12);font-weight:600;color:var(--ink-3);margin-bottom:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trip .cm-t td.cm-both,.trip .cm-t td.cm-win{grid-column:1/-1}
+.trip .cm-t td.cm-win{display:flex;gap:var(--s2);align-items:baseline}
+.trip .cm-t td.cm-win::before{display:inline;margin:0}
+.trip .cm-s{max-width:none}
+}
+@media (forced-colors:active){.trip .cm-p.a,.trip .cm-p.b{stroke:CanvasText}.trip .cm-s i{background:CanvasText}}
+
 /* テーマで探す（scripts/trip_themes.py）：入口のカード・時期で選ぶ・テーマの地図・スポットのカード・エリアのページの札 */
 .th .th-jump{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;margin:0 0 8px;scrollbar-width:none}
 .th .th-jump a{flex:none;font-size:14px;font-weight:600;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink-2);background:var(--surface)}
@@ -2291,9 +2629,38 @@ body.has-slbar #sv-toast{bottom:calc(96px + env(safe-area-inset-bottom))}
 .thchips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 0}
 .thchips .pl{font-size:13px;font-weight:700;color:var(--ink-2);margin-right:2px}
 .thchips .chip{display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:13.5px;font-weight:600;color:var(--brand)}
+.thchips .chip{white-space:normal;max-inline-size:100%;overflow-wrap:anywhere;text-align:start}   /* 長いテーマ名（例：浅草の「Swordsmiths, knife forges…」）が 390px で横にはみ出さないよう折り返す */
 .thchips .chip:hover{border-color:var(--brand)}
 .thchips .chip-all{background:var(--brand-soft);border-color:transparent}
 @media(max-width:760px){.th-cards{grid-template-columns:1fr}.thmap-l{height:360px}.th-card b{font-size:16px}}
+
+/* きっぷの買い方（scripts/trip_tickets.py）：行き方の各行・「数字で見る」の乗り物のカードの下の開閉の箱 */
+details.tk{margin:8px 0 2px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:14px;max-inline-size:100%}
+details.tk>summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-height:44px;padding:4px 12px;cursor:pointer;list-style:none;font-weight:600}
+details.tk>summary::-webkit-details-marker{display:none}
+details.tk>summary::after{content:"";width:8px;height:8px;margin-inline-start:auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);opacity:.6}
+details.tk[open]>summary::after{transform:rotate(-135deg)}
+.tk-s{margin-inline-end:4px}
+.tk-b{display:inline-block;font-size:12px;font-weight:700;line-height:1.5;padding:1px 8px;border-radius:999px;background:light-dark(#eef6f6,#16302f);color:light-dark(#0b5e66,#8fd6dc)}
+.tk-b.tk-nex,.tk-b.tk-skyliner,.tk-b.tk-rapit,.tk-b.tk-hwybus{background:light-dark(#fff4e5,#3a2a10);color:light-dark(#8a4b00,#ffc777)}
+.tk-b.tk-local,.tk-b.tk-citybus,.tk-b.tk-limo{background:light-dark(#eef7ee,#15301a);color:light-dark(#1f6b2a,#9fe0a8)}
+.tk-p{padding:2px 12px 10px;border-top:1px solid var(--line)}
+.tk-l{margin:.5em 0;line-height:1.6}
+.tk-l b{font-size:12px;margin-inline-end:4px}
+.tk-sites{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:.6em 0}
+.tk-h{inline-size:100%;font-size:12px;color:var(--sub)}
+a.tk-site,a.tk-route{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;padding:4px 12px;border:1px solid var(--line);border-radius:10px;background:light-dark(#fff,#1b1f24);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+a.tk-site small{font-weight:400;font-size:11px;color:var(--sub)}
+.tk-go{margin:.4em 0}
+.tk-more a,.tk-note a,.tk-l a{display:inline-flex;align-items:center;min-height:44px}
+.tk-note{font-size:13px;color:var(--sub);margin:8px 0 0}
+.glance dl>div details.tk{margin-top:6px;text-align:start}
+.glance dl>div details.tk>summary{padding:2px 8px;font-size:13px}
+a.gl-off{display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:600}
+td details.tk{min-inline-size:220px}
+/* 「数字で見る」は2〜4列のカード。開いたらそのカードを横いっぱいにして読める幅に */
+.glance dl>div:has(details.tk[open]){grid-column:1/-1}
+.glance dl>div details.tk:not([open]) .tk-b{display:none}
 
 /* 使いやすさの仕上げ（2026-12-30。tools/ux_check.py の「迷う・見づらい」をひな形でまとめて直す。docs/PRINCIPLES.md 6a）
    見た目の大きさは変えず、押せる範囲だけを padding と負の margin で 44px 以上（地図の印は 24px 以上）に広げる */
@@ -2380,6 +2747,46 @@ h2>a.more{min-height:46px;min-width:46px;justify-content:center}
 .srp-f>button.btn,.jjs-f>button.btn{min-height:46px}
 nav ol>li>a:only-child{display:inline-flex;align-items:center;min-height:44px}
 
+/* よく比べられる2つのエリアの比較（scripts/trip_vs.py）。押す所は 44px 以上（docs/PRINCIPLES.md 6a） */
+.acmp-ans ul{margin:.25rem 0 .75rem;padding-inline-start:1.2rem}
+.acmp-ans li{margin:.2rem 0}
+.acmp-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:700px){.acmp-g{grid-template-columns:1fr}}
+.acmp-c{border:1px solid var(--line,#ddd);border-radius:6px;padding:4px 14px 10px}
+.acmp-c h3{margin:0}
+.acmp-c dl{margin:0}
+.acmp-c dl>div{padding:6px 0;border-top:1px solid var(--line,#eee)}
+.acmp-c dt{font-size:var(--fs-12,.8rem);color:var(--ink-3,#666)}
+.acmp-c dd{margin:0}
+.acmp-c h3 a,.acmp-more a,.acmp-link a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.acmp-more a{margin-inline-end:16px}
+.acmp-link{margin:.5rem 0 0}
+
+/* 行き方の比べ表（scripts/trip_ways.py） */
+.wy-hub{margin:.9rem 0 1.1rem}.wy-hub h3{font-size:1rem;margin:.2rem 0 .4rem}
+.wy-t{width:100%;font-size:.92rem;border-collapse:collapse}.wy-t th[scope=row]{text-align:left;min-width:6.5em;vertical-align:top}.wy-t th[scope=row] b{display:block}
+.wy-t td{vertical-align:top;white-space:nowrap}
+.wy-t small{display:block;font-weight:400;color:var(--mut,#555);font-size:.78rem;line-height:1.3;white-space:normal}
+.wy-est{display:inline!important;color:var(--mut,#555)}
+.wy-how{max-width:16em}
+.wy-nd{color:var(--mut,#666);font-size:.8rem}
+.wy-b{display:inline-block;margin:.15rem .25rem 0 0;padding:.05rem .45rem;border-radius:.6rem;font-size:.74rem;font-weight:700;line-height:1.5;border:1px solid currentColor}
+.wy-b-cheap{color:#0a6b3d}.wy-b-fast{color:#8a3b00}.wy-b-xf{color:#1d4f91}
+.wy-src summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+@media (max-width:560px){
+ .wy .scroll{overflow:visible}
+ .wy-t,.wy-t tbody,.wy-t tr,.wy-t th,.wy-t td{display:block;width:auto}
+ .wy-t thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .wy-t tr{border:1px solid var(--line,#ddd);border-radius:.6rem;padding:.5rem .65rem;margin:0 0 .55rem}
+ .wy-t th[scope=row]{border:0;padding:0 0 .3rem}.wy-t th[scope=row] b{display:inline;margin-right:.35rem}
+ .wy-t td{display:flex;justify-content:space-between;gap:.6rem;border:0;padding:.15rem 0;text-align:right;white-space:normal}
+ .wy-t td::before{content:attr(data-l);color:var(--mut,#555);font-size:.82rem;text-align:left}
+ .wy-t td small{display:inline;margin-left:.3rem}
+ .wy-t td>span{flex:1 1 auto;min-width:0;text-align:right}
+ .wy-how{display:none!important}
+}
+.wy-t td small.wy-fo{display:block;text-align:right;font-size:.75rem;color:var(--mut,#555);white-space:normal}
+
 /* だれと行く・移動手段（scripts/trip_who.py） */
 .whop .lead{font-size:17px;line-height:1.7}
 .wcards,.whome{display:grid;gap:var(--s3);margin:var(--s4) 0}
@@ -2458,6 +2865,20 @@ p>a.mini{white-space:normal}
 p.fine.cq-bad{margin:6px 0 0;color:#b3261e!important;font-weight:600}
 /* 宿探しの質問1：「旅の目的」のボタンのすぐ下に見出しが詰まっていた */
 #sf-q1h{margin-top:20px}
+
+/* 2026-12-31 オーナー「もっとプロフェッショナルに。子供っぽい・AIで作らせた感」への見た目の直し（docs/STYLE.md 5）。
+   文字が主役・余白・色を絞る（Reed Field の作り直しにそろえる）。ほかの css の後に読まれる（名前の順）ので、ここで上書きする。
+   - 角丸を小さく（12px → 6px）、影をほぼ無くす
+   - 色の付いた角丸の四角に入れたアイコン（アイコンのタイル）をやめ、線のアイコンを文字の色で小さく */
+:root{--r-s:4px;--r:6px;--r-l:8px;
+  --shadow-1:none;--shadow:0 1px 2px rgb(16 24 32/.04);--shadow-2:0 2px 10px rgb(16 24 32/.08)}
+.door-ic,.wc-ic,.bi,.in-pick .bi,.in-t>summary .bi{background:none;border-radius:0;width:28px;height:28px;color:var(--ink-2)}
+@media(max-width:860px){.door-ic{width:24px;height:24px}}
+.door{box-shadow:none}
+.door:hover{box-shadow:none}
+.door-go{font-weight:600}
+.gs-ft{border-radius:var(--r-s)}
+.sn-fc{border-radius:var(--r)}
 
 /* scripts/area_guide.py・trip_chrome.py の icon_css() が作る */
 :where(.icm){display:inline-block;width:20px;height:20px}

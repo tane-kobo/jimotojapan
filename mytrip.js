@@ -14,14 +14,18 @@
       clear_q: "保存した項目とメモをすべて消します。よろしいですか？", imp_ok: "{n}件を読み込みました", imp_bad: "読み込めませんでした（Jimoto Japan で書き出したファイルを選んでください）",
       copy: "コピー", copied: "コピーしました", shared_h: "共有された旅のメモ（{n}件）", shared_add: "自分の旅のメモに加える", shared_close: "閉じる",
       shared_ok: "{n}件を加えました", map_h: "地図", map_none: "位置の分かる項目を保存すると、ここに地図が出ます。", count: "{n}件", other: "そのほか",
-      kind_h: "見どころ", kind_s: "店", kind_n: "周辺", kind_p: "テーマのスポット", kind_a: "エリア", kind_x: "" },
+      kind_h: "見どころ", kind_s: "店", kind_n: "周辺", kind_p: "テーマのスポット", kind_a: "エリア", kind_x: "",
+      ord: "回る順番に並べる", ord_done: "近い順に並べ替えました（直線距離の計算。元に戻すには「上へ・下へ」で動かします）", ord_need: "位置の分かる所が2か所以上あると、回る順番に並べられます。", leg: "次まで{d}・徒歩なら約{m}分（直線×1.3の目安）", leg_far: "次まで{d}（歩くと遠いので、電車・バスが便利）", km: "約{n} km", m: "約{n} m", ord_maps: "順番どおりに地図で開く", ord_leg: "{a}→{b}", ord_total: "合計 {d}", ord_nopos: "位置の分からない所（{n}か所）は最後に置きました",
+      off: "通信がなくても開けるようにする", off_ok: "この端末に {n} ページを控えました。電波がない所でも、旅のメモと☆保存したページが開けます（写真と地図の絵は除く。控えはこの端末の中だけ）。", off_up: "控えを新しくする", off_rm: "控えを消す", off_rmok: "控えを消しました", off_no: "このブラウザでは使えません（印刷するか、ファイルに書き出してください）", off_busy: "控えています…", off_on: "通信なしで開ける：{n} ページ" },
     en: { empty: "Nothing saved yet. Tap \u201c\u2606 Save\u201d on an area, a sight or a shop and it will appear here.",
       start: "Find a destination", unplanned: "Not scheduled", day: "Day {n}", add_day: "Add a day", rm_day: "Remove last day", note_ph: "Notes (don't add booking numbers \u2014 saved on this device only)",
       up: "Move up", down: "Move down", del: "Remove", move: "Day", route: "Route for this day in Google Maps",
       clear_q: "Delete all saved items and notes?", imp_ok: "Imported {n} items", imp_bad: "Couldn't read that file (choose a file exported from Jimoto Japan).",
       copy: "Copy", copied: "Copied", shared_h: "A shared trip ({n} items)", shared_add: "Add to my trip", shared_close: "Close",
       shared_ok: "Added {n} items", map_h: "Map", map_none: "Save places with a location and they will appear on this map.", count: "{n} items", other: "Other",
-      kind_h: "Sight", kind_s: "Shop", kind_n: "Nearby", kind_p: "Theme spot", kind_a: "Area", kind_x: "" },
+      kind_h: "Sight", kind_s: "Shop", kind_n: "Nearby", kind_p: "Theme spot", kind_a: "Area", kind_x: "",
+      ord: "Put in visiting order", ord_done: "Sorted by distance (straight-line calculation; use Move up / Move down to change it).", ord_need: "Save at least two places with a location to sort them into a route.", leg: "{d} to the next stop · ~{m} min on foot (straight line ×1.3)", leg_far: "{d} to the next stop (far to walk — a train or bus is easier)", km: "~{n} km", m: "~{n} m", ord_maps: "Open the stops in order in a map app", ord_leg: "{a} → {b}", ord_total: "Total {d}", ord_nopos: "{n} places without a location were put last",
+      off: "Make it work offline", off_ok: "Saved {n} pages on this device. Your trip notes and ☆-saved pages open without a signal (photos and map tiles excluded; stored only on this device).", off_up: "Update the offline copy", off_rm: "Delete the offline copy", off_rmok: "Offline copy deleted", off_no: "This browser can't do this (print it or export a file instead)", off_busy: "Saving…", off_on: "Available offline: {n} pages" },
   };
   // 韓国語・中国語（繁體・简体）：旅のメモの文言（scripts/trip_mytrip.py の ko・zh-Hant・zh-Hans のページ）
   TX.ko = { empty: "아직 저장한 항목이 없습니다. 지역이나 테마 페이지에서 「☆ 저장」을 누르면 여기에 모입니다.",
@@ -30,21 +34,27 @@
     clear_q: "저장한 항목과 메모를 모두 지웁니다. 괜찮습니까?", imp_ok: "{n}건을 불러왔습니다", imp_bad: "불러오지 못했습니다 (Jimoto Japan에서 내보낸 파일을 선택하세요)",
     copy: "복사", copied: "복사했습니다", shared_h: "공유받은 여행 메모 ({n}건)", shared_add: "내 여행 메모에 추가", shared_close: "닫기",
     shared_ok: "{n}건을 추가했습니다", map_h: "지도", map_none: "위치가 있는 항목을 저장하면 여기에 지도가 나옵니다.", count: "{n}건", other: "기타",
-    kind_h: "볼거리", kind_s: "가게", kind_n: "주변", kind_p: "테마 장소", kind_a: "지역", kind_x: "" };
+    kind_h: "볼거리", kind_s: "가게", kind_n: "주변", kind_p: "테마 장소", kind_a: "지역", kind_x: "",
+    ord: "도는 순서로 정렬", ord_done: "가까운 순으로 정렬했습니다(직선거리 계산. 「위로·아래로」로 바꿀 수 있습니다).", ord_need: "위치가 있는 곳이 2곳 이상이면 도는 순서로 정렬할 수 있습니다.", leg: "다음까지 {d}·걸으면 약 {m}분(직선×1.3 기준)", leg_far: "다음까지 {d}(걷기엔 멀어서 전철·버스가 편리)", km: "약 {n}km", m: "약 {n}m", ord_maps: "순서대로 지도에서 열기", ord_leg: "{a} → {b}", ord_total: "합계 {d}", ord_nopos: "위치를 모르는 곳({n}곳)은 마지막에 두었습니다",
+      off: "인터넷 없이도 열 수 있게 하기", off_ok: "이 기기에 {n}페이지를 저장했습니다. 전파가 없는 곳에서도 여행 메모와 ☆ 저장한 페이지를 열 수 있습니다(사진과 지도 그림 제외. 이 기기 안에만 저장).", off_up: "저장본 새로 고치기", off_rm: "저장본 지우기", off_rmok: "저장본을 지웠습니다", off_no: "이 브라우저에서는 쓸 수 없습니다(인쇄하거나 파일로 내보내세요)", off_busy: "저장하는 중…", off_on: "오프라인으로 열 수 있음: {n}페이지" };
   TX["zh-Hant"] = { empty: "還沒有收藏的項目。在地區或主題頁按「☆ 收藏」，就會集中到這裡。",
     start: "尋找目的地", unplanned: "日期未定", day: "第{n}天", add_day: "增加一天", rm_day: "移除最後一天", note_ph: "備註（請勿寫預約編號。只存在這台裝置）",
     up: "往上", down: "往下", del: "移除", move: "日期", route: "用 Google 地圖看這天的路線",
     clear_q: "要刪除所有收藏的項目與備註嗎？", imp_ok: "已讀入 {n} 件", imp_bad: "無法讀入（請選擇從 Jimoto Japan 匯出的檔案）",
     copy: "複製", copied: "已複製", shared_h: "分享給你的旅程（{n} 件）", shared_add: "加入我的旅程", shared_close: "關閉",
     shared_ok: "已加入 {n} 件", map_h: "地圖", map_none: "收藏有位置的項目後，這裡會出現地圖。", count: "{n} 件", other: "其他",
-    kind_h: "景點", kind_s: "店家", kind_n: "周邊", kind_p: "主題景點", kind_a: "地區", kind_x: "" };
+    kind_h: "景點", kind_s: "店家", kind_n: "周邊", kind_p: "主題景點", kind_a: "地區", kind_x: "",
+    ord: "依參觀順序排列", ord_done: "已依距離由近到遠排列（直線距離計算。可用「往上・往下」調整）。", ord_need: "收藏2個以上有位置的地點，就能排出參觀順序。", leg: "到下一站{d}・步行約{m}分（直線×1.3估算）", leg_far: "到下一站{d}（步行較遠，搭電車・巴士較方便）", km: "約{n}公里", m: "約{n}公尺", ord_maps: "依順序在地圖開啟", ord_leg: "{a} → {b}", ord_total: "合計 {d}", ord_nopos: "沒有位置的地點（{n}處）放在最後",
+      off: "讓它在沒有網路時也能開啟", off_ok: "已在這台裝置存下 {n} 頁。沒有訊號的地方也能開啟旅程備註與收藏的頁面（不含照片與地圖圖塊。只存在這台裝置）。", off_up: "更新離線副本", off_rm: "刪除離線副本", off_rmok: "已刪除離線副本", off_no: "這個瀏覽器無法使用（請列印或匯出檔案）", off_busy: "儲存中…", off_on: "可離線開啟：{n} 頁" };
   TX["zh-Hans"] = { empty: "还没有收藏的项目。在地区或主题页点「☆ 收藏」，就会集中到这里。",
     start: "寻找目的地", unplanned: "日期未定", day: "第{n}天", add_day: "增加一天", rm_day: "移除最后一天", note_ph: "备注（请勿写预约编号。只保存在这台设备）",
     up: "上移", down: "下移", del: "移除", move: "日期", route: "用 Google 地图看这天的路线",
     clear_q: "要删除所有收藏的项目与备注吗？", imp_ok: "已读入 {n} 件", imp_bad: "无法读入（请选择从 Jimoto Japan 导出的文件）",
     copy: "复制", copied: "已复制", shared_h: "分享给你的行程（{n} 件）", shared_add: "加入我的行程", shared_close: "关闭",
     shared_ok: "已加入 {n} 件", map_h: "地图", map_none: "收藏有位置的项目后，这里会出现地图。", count: "{n} 件", other: "其他",
-    kind_h: "景点", kind_s: "店铺", kind_n: "周边", kind_p: "主题景点", kind_a: "地区", kind_x: "" };
+    kind_h: "景点", kind_s: "店铺", kind_n: "周边", kind_p: "主题景点", kind_a: "地区", kind_x: "",
+    ord: "按游览顺序排列", ord_done: "已按距离由近到远排列（直线距离计算。可用「上移・下移」调整）。", ord_need: "收藏2个以上有位置的地点，就能排出游览顺序。", leg: "到下一站{d}・步行约{m}分钟（直线×1.3估算）", leg_far: "到下一站{d}（步行较远，乘电车・巴士较方便）", km: "约{n}公里", m: "约{n}米", ord_maps: "按顺序在地图打开", ord_leg: "{a} → {b}", ord_total: "合计 {d}", ord_nopos: "没有位置的地点（{n}处）放在最后",
+      off: "让它在没有网络时也能打开", off_ok: "已在这台设备存下 {n} 页。没有信号的地方也能打开行程备注与收藏的页面（不含照片与地图图块。只保存在这台设备）。", off_up: "更新离线副本", off_rm: "删除离线副本", off_rmok: "已删除离线副本", off_no: "这个浏览器无法使用（请打印或导出文件）", off_busy: "保存中…", off_on: "可离线打开：{n} 页" };
   // 余白のある計画（必ず・行けたら・自由時間）の文言。圧をかける言い方（「全部回る」「急いで」など）はしない
   const FX = {
     ja: { lead: "予約や時間が決まっている所と、行けたら行く所を分けて、自由な時間も残せます。「行けたら」の所は、その日の気分で選べば十分です。",
@@ -154,7 +164,7 @@
   }
   function planHtml() {
     loadLate();
-    let h = `<p class="fx-lead noprint">${esc(FT.lead)}</p><div class="fx-pr fx-prh"><h2>${esc(FT.pr_h)}</h2><p>${esc(FT.pr_note)}</p></div>`;
+    let h = `<p class="fx-lead noprint">${esc(FT.lead)}</p><div class="fx-cal noprint" id="fx-cal"></div><div class="fx-pr fx-prh"><h2>${esc(FT.pr_h)}</h2><p>${esc(FT.pr_note)}</p></div>`;
     for (let d = 1; d <= st.days; d++) {
       const ys = dayItems(d), must = ys.filter(x => clsOf(x) === "m").sort(byTime), maybe = ys.filter(x => clsOf(x) !== "m"), frs = fx.fr.filter(f => f.d === d);
       h += `<section class="mt-g fx-day" data-day="${d}" style="--dc:${DAYC[d % DAYC.length]}"><h2><i class="mt-dot"></i>${esc(f(T.day, { n: d }))}</h2>`;
@@ -171,6 +181,23 @@
     h += `<div class="fx-tools noprint"><button type="button" class="chip" data-act="fxprint">${esc(FT.print)}</button> <button type="button" class="chip" data-act="fxshare">${esc(FT.share)}</button>`
       + `<div class="mt-sharebox fx-sharebox" hidden><p class="fine">${esc(FT.share_p)}</p><div class="mt-shrow"><input type="text" class="fx-shurl" readonly aria-label="URL"><button type="button" class="chip" data-act="fxcopy">${esc(T.copy)}</button></div></div></div>`;
     return h;
+  }
+  // カレンダーに入れる（cal.js の JJCal）：旅の1日目からの日付で、必ず（時刻あり＝その時刻・なし＝終日）と、日ごとの「行けたら・自由時間」のメモ1件、飛行機
+  function calPanel() {
+    const C = window.JJCal, el = document.getElementById("fx-cal");
+    if (!C || !el) return;
+    C.panel(el, { sig: "mytrip", more: C.readyUrl(), empty: C.T().none_plan, file: "jimoto-trip", name: document.title.split("|")[0].trim(), toggles: ["maybe", "notes", "flights"], events: (start, o) => {
+      const t = C.T(), evs = [], abs = x => { try { return new URL(href(x), location.href).href; } catch (e) { return ""; } };
+      for (let d = 1; d <= st.days; d++) {
+        const date = C.addDays(start, d - 1), ys = dayItems(d);
+        ys.filter(x => clsOf(x) === "m").forEach(x => evs.push({ id: x.k, title: x.n, date, time: fx.tm[x.k] || "", loc: [x.n, x.an].filter(Boolean).join(", "), ll: x.ll, url: abs(x),
+          desc: [t.booked, o.notes && x.m ? x.m : ""].filter(Boolean).join("\n") }));
+        const my = ys.filter(x => clsOf(x) !== "m"), frs = fx.fr.filter(r => r.d === d);
+        if (o.maybe && (my.length || frs.length)) evs.push({ id: "day" + d + "-maybe", title: f(t.maybe_t, { d: f(t.day, { n: d }), n: my.length + frs.length }), date,
+          desc: [t.maybe_d + ":", ...my.map(x => "・" + x.n + (x.an ? "（" + x.an + "）" : "") + (o.notes && x.m ? " — " + x.m : "") + "\n  " + abs(x)), ...frs.map(r => "・" + f(t.free, { l: FT.len[r.len] }))].join("\n") });
+      }
+      return evs;
+    } });
   }
   // 共有のリンク（#p=）：[項目の id, 日, 順, 必ず=1, 予約の時刻（分。なしは -1）] と [日, 自由時間の長さの番号] だけ。名前・メモ・位置は入れない
   const toMin = t => { const [a, b] = t.split(":"); return +a * 60 + +b; };
@@ -281,6 +308,50 @@
     if (pts.length > 2) u.searchParams.set("waypoints", pts.slice(1, -1).slice(0, 8).join("|"));
     return u.toString();
   }
+  // ---------- 回る順番（この端末の中だけで計算：近い順 → 2-opt。直線距離。外のサービスに送らない） ----------
+  const hav = (a, b) => { const R0 = 6371000, r = Math.PI / 180, dl = (b[0] - a[0]) * r, dn = (b[1] - a[1]) * r;
+    const h = Math.sin(dl / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dn / 2) ** 2; return 2 * R0 * Math.asin(Math.sqrt(h)); };
+  function orderRoute(ps) {   // ps：位置のある項目。最初の項目から始める（いまの1番目を出発点に）
+    if (ps.length < 3) return ps.slice();
+    const left = ps.slice(1), path = [ps[0]];
+    while (left.length) { const cur = path[path.length - 1]; let bi = 0;
+      for (let i = 1; i < left.length; i++) if (hav(cur.ll, left[i].ll) < hav(cur.ll, left[bi].ll)) bi = i;
+      path.push(left.splice(bi, 1)[0]); }
+    const d = (i, j) => hav(path[i].ll, path[j].ll);
+    for (let improved = true, guard = 0; improved && guard < 50; guard++) { improved = false;   // 2-opt（道の端は固定しない片道の形）
+      for (let i = 1; i < path.length - 1; i++) for (let k = i + 1; k < path.length; k++) {
+        const before = d(i - 1, i) + (k + 1 < path.length ? d(k, k + 1) : 0), after = d(i - 1, k) + (k + 1 < path.length ? d(i, k + 1) : 0);
+        if (after + 1e-6 < before) { path.splice(i, k - i + 1, ...path.slice(i, k + 1).reverse()); improved = true; } } }
+    return path;
+  }
+  const distTxt = m => m >= 1000 ? f(T.km, { n: (m / 1000).toFixed(m >= 10000 ? 0 : 1) }) : f(T.m, { n: Math.max(50, Math.round(m / 50) * 50) });
+  function legsHtml(ys) {
+    const ps = ys.filter(x => x.ll); if (ps.length < 2) return "";
+    let tot = 0, h = "";
+    for (let i = 0; i < ps.length - 1; i++) { const m = hav(ps[i].ll, ps[i + 1].ll); tot += m;
+      const w = Math.round(m * 1.3 / 80);
+      h += `<li>${esc(f(T.ord_leg, { a: ps[i].n, b: ps[i + 1].n }))}<small>${esc(m * 1.3 <= 2500 ? f(T.leg, { d: distTxt(m), m: Math.max(1, w) }) : f(T.leg_far, { d: distTxt(m) }))}</small></li>`; }
+    return `<details class="mt-legs"><summary>${esc(f(T.ord_total, { d: distTxt(tot) }))}</summary><ol>${h}</ol></details>`;
+  }
+  // 地図のリンク：Google は経由地つき1本、Apple は区間ごと、简体は高德（座標の目印）、韓国語は NAVER（名前で検索）を1か所ずつ（audience_services.json と同じ形）
+  function mapLinks(ys) {
+    const ps = ys.filter(x => x.ll); if (ps.length < 2) return "";
+    const g = routeUrl(ys), out = [];
+    if (g) out.push(`<a class="mini" href="${esc(g)}" target="_blank" rel="noopener" data-goatcounter-click="/hotel-total/out/gmaps-mytrip">Google</a>`);
+    const ap = []; for (let i = 0; i < ps.length - 1 && i < 9; i++) ap.push(`<a class="mini" href="${esc(`https://maps.apple.com/?saddr=${ps[i].ll.join(",")}&daddr=${ps[i + 1].ll.join(",")}&dirflg=w`)}" target="_blank" rel="noopener" data-goatcounter-click="/hotel-total/out/apple-maps">Apple ${i + 1}→${i + 2}</a>`);
+    out.push(...ap);
+    if (LG === "zh-Hans") ps.slice(0, 10).forEach((x, i) => out.push(`<a class="mini" href="${esc(`https://uri.amap.com/marker?position=${x.ll[1]},${x.ll[0]}&name=${encodeURIComponent(x.n)}&coordinate=gaode&callnative=1&src=jimotojapan`)}" target="_blank" rel="noopener nofollow" data-goatcounter-click="/hotel-total/out/amap">高德 ${i + 1}</a>`));
+    if (LG === "ko") ps.slice(0, 10).forEach((x, i) => out.push(`<a class="mini" href="${esc("https://search.naver.com/search.naver?query=" + encodeURIComponent(x.n))}" target="_blank" rel="noopener nofollow" data-goatcounter-click="/hotel-total/out/naver">NAVER ${i + 1}</a>`));
+    return `<div class="mt-maps"><b>${esc(T.ord_maps)}</b>${out.join("")}</div>`;
+  }
+  function orderDay(d) {
+    renumber(d);
+    const ys = dayItems(d), ps = ys.filter(x => x.ll), no = ys.filter(x => !x.ll);
+    const path = orderRoute(ps).concat(no);
+    path.forEach((x, i) => { x.o = i; });
+    save(); J.track("route_order", String(ps.length > 9 ? "10+" : ps.length));
+    return no.length;
+  }
   function render() {
     const xs = all();
     R.classList.toggle("is-empty", !xs.length);
@@ -288,8 +359,8 @@
     R.querySelectorAll(".mt-tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === view)));
     $(".mt-mapsec").hidden = view === "plan"; $(".mt-tools").hidden = view === "plan" && !!xs.length;
     if (!xs.length) { list.innerHTML = `<div class="mt-empty"><p>${esc(T.empty)}</p><a class="btn" href="${esc(J.LROOT + "cities.html")}">${esc(T.start)} →</a></div>`; drawMap(); return; }
-    if (view === "plan") { list.innerHTML = planHtml(); return; }
-    let h = "", n = 0;
+    if (view === "plan") { list.innerHTML = planHtml(); calPanel(); return; }
+    let h = xs.some(x => x.d > 0) ? `<div class="fx-cal noprint" id="fx-cal"></div>` : "", n = 0;   // 日にちが決まった所があれば、どの見方でも一番上に「カレンダーに入れる」
     if (view === "area") {
       const groups = {};
       for (const x of xs.sort((a, b) => a.at - b.at)) { const g = x.an || (x.t === "p" ? T.kind_p : T.other); (groups[g] = groups[g] || []).push(x); }
@@ -298,17 +369,20 @@
       }
     } else {
       for (let d = 1; d <= st.days; d++) {
-        const ys = dayItems(d), ru = routeUrl(ys);
+        const ys = dayItems(d);
         h += `<section class="mt-g mt-dayg" data-day="${d}" style="--dc:${DAYC[d % DAYC.length]}"><h2><i class="mt-dot"></i>${esc(f(T.day, { n: d }))} <small>${esc(f(T.count, { n: ys.length }))}</small></h2>`
           + `<ol class="mt-ol mt-drop" data-day="${d}">` + ys.map(x => row(x, ++n)).join("") + "</ol>"
-          + (ru ? `<p class="mt-route"><a class="mini" href="${esc(ru)}" target="_blank" rel="noopener" data-goatcounter-click="/hotel-total/out/gmaps-mytrip">${esc(T.route)} →</a></p>` : "") + "</section>";
+          + (ys.filter(x => x.ll).length >= 2 ? `<p class="mt-ord noprint"><button type="button" class="chip" data-act="ord" data-day="${d}">${esc(T.ord)}</button></p>` + legsHtml(ys) + `<div class="noprint">${mapLinks(ys)}</div>`
+             : ys.length >= 2 ? `<p class="fine noprint">${esc(T.ord_need)}</p>` : "") + "</section>";
       }
       const un = dayItems(0);
-      if (un.length) h += `<section class="mt-g mt-dayg" data-day="0"><h2>${esc(T.unplanned)} <small>${esc(f(T.count, { n: un.length }))}</small></h2><ol class="mt-ol mt-drop" data-day="0">` + un.map(x => row(x, ++n)).join("") + "</ol></section>";
+      if (un.length) h += `<section class="mt-g mt-dayg" data-day="0"><h2>${esc(T.unplanned)} <small>${esc(f(T.count, { n: un.length }))}</small></h2><ol class="mt-ol mt-drop" data-day="0">` + un.map(x => row(x, ++n)).join("") + "</ol>"
+        + (un.filter(x => x.ll).length >= 2 ? `<p class="mt-ord noprint"><button type="button" class="chip" data-act="ord" data-day="0">${esc(T.ord)}</button></p>` + legsHtml(un) + `<div class="noprint">${mapLinks(un)}</div>` : "") + "</section>";
       h += `<p class="mt-days"><button type="button" class="chip" data-act="addday">+ ${esc(T.add_day)}</button>`
         + (st.days > 1 && !dayItems(st.days).length ? ` <button type="button" class="chip ghost" data-act="rmday">${esc(T.rm_day)}</button>` : "") + "</p>";
     }
     list.innerHTML = h;
+    calPanel();
     // 一番上の「上へ」・一番下の「下へ」は押せない形に（押しても何も起きないボタンを残さない。PRINCIPLES 6a）
     list.querySelectorAll(".mt-ol").forEach(ol => { const its = ol.querySelectorAll(":scope > .mt-it");
       its.forEach((li, i) => { const u = li.querySelector('[data-act="up"]'), d = li.querySelector('[data-act="down"]'); if (u) u.disabled = i === 0; if (d) d.disabled = i === its.length - 1; }); });
@@ -324,6 +398,9 @@
     if (a.startsWith("fx")) { fxClick(b, a); return; }
     if (a === "addday") { st.days = Math.min(14, st.days + 1); save(); render(); return; }
     if (a === "rmday") { st.days = Math.max(1, st.days - 1); save(); render(); return; }
+    if (a === "ord") { const d = parseInt(b.dataset.day, 10) || 0, no = orderDay(d); render();
+      const sec = list.querySelector(`.mt-dayg[data-day="${d}"]`); if (sec) { const p = document.createElement("p"); p.className = "mt-okmsg"; p.setAttribute("role", "status");
+        p.textContent = T.ord_done + (no ? " " + f(T.ord_nopos, { n: no }) : ""); sec.querySelector("h2").after(p); const bt = sec.querySelector('[data-act="ord"]'); if (bt) bt.focus(); } return; }
     const x = itemOf(b); if (!x) return;
     if (a === "del") { delete st.items[x.k]; J.track("unsave", x.k); }
     if (a === "up" || a === "down") {
@@ -444,7 +521,50 @@
     if (navigator.clipboard) navigator.clipboard.writeText(out.value).then(done, () => { document.execCommand("copy"); done(); }); else { document.execCommand("copy"); done(); }
   });
   $("#mt-print").addEventListener("click", () => { J.track("trip", "print"); print(); });
-  $("#mt-clear").addEventListener("click", () => { if (!confirm(T.clear_q)) return; st.items = {}; st.days = 3; save(); fx = { c: {}, tm: {}, fr: [] }; try { localStorage.removeItem(FK); } catch (e) {} render(); });
+  $("#mt-clear").addEventListener("click", () => { if (!confirm(T.clear_q)) return; st.items = {}; st.days = 3; save(); fx = { c: {}, tm: {}, fr: [] }; try { localStorage.removeItem(FK); } catch (e) {} offDrop(true); render(); });
+
+  // ---------- 通信がなくても開ける（sw.js。押したときだけ登録。控えは Cache Storage の jj-off-pages、この端末の中だけ） ----------
+  const OFFC = "jj-off-pages", SWU = J.ROOT + "sw.js", offOK = "serviceWorker" in navigator && "caches" in window && location.protocol !== "file:";
+  const offBox = document.createElement("div"); offBox.className = "mt-off noprint";
+  $(".mt-tb").after(offBox);
+  function offUrls() {
+    const u = new Set([location.href.split("#")[0], J.MROOT + "mytrip.html", J.ROOT + "save.js", J.ROOT + "mytrip.js", J.ROOT + "style.css", J.ROOT + "signal.js", J.ROOT + "flight.js", J.ROOT + "cal.js",
+      J.ROOT + "vendor/leaflet/leaflet.js", J.ROOT + "vendor/leaflet/leaflet.css"]);
+    for (const x of all()) if (x.u && J.okPath(x.u)) u.add(J.LROOT + x.u);
+    return [...u];
+  }
+  async function offDraw() {
+    if (!offOK) { offBox.innerHTML = `<p class="fine">${esc(T.off_no)}</p>`; return; }
+    const reg = await navigator.serviceWorker.getRegistration(J.ROOT).catch(() => null), has = reg && await caches.has(OFFC);
+    const n = has ? (await (await caches.open(OFFC)).keys()).filter(r => /\.html$|\/$/.test(new URL(r.url).pathname)).length : 0;
+    offBox.innerHTML = has ? `<p class="fine mt-offon">${esc(f(T.off_on, { n }))}</p><button type="button" class="chip" data-off="save">${esc(T.off_up)}</button> <button type="button" class="chip ghost" data-off="rm">${esc(T.off_rm)}</button>`
+      : `<button type="button" class="chip" data-off="save">${esc(T.off)}</button>`;
+  }
+  async function offSave() {
+    const msg = $("#mt-msg"); msg.textContent = T.off_busy;
+    try {
+      await navigator.serviceWorker.register(SWU, { scope: J.ROOT });
+      const c = await caches.open(OFFC); await c.keys().then(ks => Promise.all(ks.map(k => c.delete(k))));
+      const us = offUrls(); let n = 0;
+      const parts = new Set();   // ページが読む同じサイトの CSS・JS も控える（外のホストのものは入れない）
+      for (const u of us) { try { const res = await fetch(u, { cache: "no-cache" }); if (!res.ok) continue;
+        if (/\.html$/.test(new URL(u).pathname)) { n++; const tx = await res.clone().text();
+          for (const m of tx.matchAll(/<(?:script[^>]*\ssrc|link[^>]*rel="stylesheet"[^>]*\shref)="([^"#?]+\.(?:js|css))"/g)) { const a = new URL(m[1], u); if (a.origin === location.origin) parts.add(a.href); } }
+        await c.put(u, res); } catch (e) {} }
+      for (const u of parts) { if (us.includes(u)) continue; try { const res = await fetch(u, { cache: "no-cache" }); if (res.ok) await c.put(u, res); } catch (e) {} }
+      msg.textContent = f(T.off_ok, { n }); J.track("trip", "offline");
+    } catch (e) { msg.textContent = T.off_no; }
+    offDraw();
+  addEventListener("beforeprint", () => list.querySelectorAll(".mt-legs").forEach(d => { d.open = true; }));
+  }
+  async function offDrop(quiet) {
+    if (!offOK) return;
+    try { await caches.delete(OFFC); const reg = await navigator.serviceWorker.getRegistration(J.ROOT); if (reg && /\/sw\.js$/.test((reg.active || reg.installing || reg.waiting || {}).scriptURL || "")) await reg.unregister(); } catch (e) {}
+    if (!quiet) $("#mt-msg").textContent = T.off_rmok;
+    offDraw();
+  }
+  offBox.addEventListener("click", e => { const b = e.target.closest("[data-off]"); if (!b) return; if (b.dataset.off === "save") offSave(); else offDrop(false); });
+  offDraw();
 
   // 共有リンクで開いたとき：一覧を見せて、加えるかを選んでもらう（勝手に加えない）
   function sharedIn() {

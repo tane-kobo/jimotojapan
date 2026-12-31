@@ -1,21 +1,22 @@
 // scripts/build_ready.py が作る（手で直さない）。答えとチェックは localStorage にだけ保存する
 (() => {
   const $ = id => document.getElementById(id), KEY = "ready.v1";
-  let S = { p: { visa: "", ap: "", len: "", style: [] }, done: {} };
+  let S = { p: { visa: "", ap: "", len: "", style: [], rail: "" }, done: {} };
   try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.p && s.done) S = s; } catch (e) {}
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
   const form = $("prof"), items = [...document.querySelectorAll("li.it")];
   // フォームへ復元
-  form.querySelectorAll("input").forEach(i => { i.checked = i.name === "style" ? S.p.style.includes(i.value) : S.p[i.name] === i.value; });
+  form.querySelectorAll("input[name]").forEach(i => { i.checked = i.name === "style" ? S.p.style.includes(i.value) : S.p[i.name] === i.value; });
   items.forEach(li => { li.querySelector("input[type=checkbox]").checked = !!S.done[li.dataset.id]; });
   function visible(li) {
     const P = S.p, d = li.dataset;
     if (d.len && !(P.len && d.len.split(" ").includes(P.len))) return false;
     if (d.visa && !(P.visa && d.visa.split(" ").includes(P.visa))) return false;
     if (d.style && !P.style.some(s => d.style.split(" ").includes(s))) return false;
+    if (d.rail && !(P.rail && d.rail.split(" ").includes(P.rail))) return false;
     return true;
   }
-  function apply() {
+  let apply = function () {
     let n = 0, dn = 0;
     items.forEach(li => {
       const v = visible(li); li.hidden = !v;
@@ -38,10 +39,11 @@
       box.innerHTML = src ? src.outerHTML.replace(" hidden", "") : "";
       if (src) { const li = box.closest("li.it"); if (li && !li.dataset.auto) { li.querySelector("details").open = true; li.dataset.auto = "1"; } }
     }
-  }
-  form.addEventListener("change", () => {
+  };
+  form.addEventListener("change", e => {
+    if (e.target.type === "date") return;
     const f = new FormData(form);
-    S.p = { visa: f.get("visa") || "", ap: f.get("ap") || "", len: f.get("len") || "", style: f.getAll("style") };
+    S.p = { visa: f.get("visa") || "", ap: f.get("ap") || "", len: f.get("len") || "", style: f.getAll("style"), rail: f.get("rail") || "" };
     save(); apply();
     if (typeof signalLater === "function") signalLater(() => signal("ready", [S.p.visa || "x", S.p.ap || "x", S.p.len || "x", S.p.style.sort().join("_") || "x"].join("-")));
   });
@@ -87,5 +89,45 @@
     if (typeof signal === "function") signal("ready_action", "print");
     setTimeout(() => { print(); setTimeout(() => { b.textContent = READY_UI.print; b.removeAttribute("aria-busy"); }, 1500); }, 60);
   });
+  // ---------- 旅の日にち → 項目ごとの期限・カレンダー・飛行機（cal.js・flight.js。この端末だけ） ----------
+  const C = window.JJCal, FLm = window.JJFlight, ds = $("rd-s"), de = $("rd-e");
+  const dueOf = li => {
+    const v = li.dataset.due, D = C ? C.getDates() : {};
+    if (!v) return "";
+    const [r, n] = v.split(":"), base = r === "a" ? D.s : D.e;
+    return base ? C.addDays(base, +n) : "";
+  };
+  const fmtD = d => { try { return new Intl.DateTimeFormat(document.documentElement.lang, { month: "short", day: "numeric", weekday: "short", timeZone: "UTC" }).format(new Date(d + "T00:00:00Z")); } catch (e) { return d; } };
+  function dues() {
+    if (!C) return;
+    const D = C.getDates(), today = C.today();
+    if (ds) ds.value = D.s; if (de) de.value = D.e;
+    const ob = C.getFlights().legs.find(l => l.dir === "out");   // 行きの便の到着空港 → 「到着する空港」（まだ選んでいなければ）
+    if (ob && ob.to && !S.p.ap) { const r = form.querySelector(`input[name="ap"][value="${ob.to.toLowerCase()}"]`); if (r) { r.checked = true; S.p.ap = r.value; save(); ap0(); } }
+    items.forEach(li => {
+      const sp = li.querySelector(".due"), d = dueOf(li);
+      if (!sp) return;
+      sp.hidden = !d;
+      if (!d) return;
+      const late = d < today && !li.classList.contains("done"), U = READY_UI.due;
+      sp.textContent = d === today ? U.today : late ? U.late.replace("{d}", fmtD(d)) : (li.dataset.due.endsWith(":0") ? U.on : U.by).replace("{d}", fmtD(d));
+      sp.classList.toggle("late", late);
+    });
+    if (C) C.panel($("rd-cal"), { sig: "ready", dateInput: false, file: "japan-trip-todo", name: READY_UI.cal_name, empty: READY_UI.cal_empty, toggles: ["flights"], events: () => {
+      const out = [], today = C.today();
+      items.forEach(li => {
+        if (li.hidden || li.classList.contains("done")) return;
+        const d = dueOf(li); if (!d) return;
+        const how = li.querySelectorAll(".ib > p")[1], src = li.querySelector(".srcs a");
+        out.push({ id: "todo-" + li.dataset.id, title: li.querySelector(".tt").textContent, date: d < today ? today : d,
+          desc: (how ? how.textContent.replace(/\s+/g, " ").trim() : "") + (src ? "\n" + src.href : ""), url: location.href.split("#")[0] });
+      });
+      return out;
+    } });
+  }
+  [ds, de].forEach(i => i && i.addEventListener("change", () => { if (C) C.setDates({ s: ds.value, e: de.value }); dues(); }));
+  if (FLm && FLm.form) FLm.form($("rd-fl"), () => { dues(); });
+  const ap0 = apply;
+  apply = () => { ap0(); dues(); };
   apply();
 })();

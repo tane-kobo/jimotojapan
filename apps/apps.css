@@ -54,3 +54,4 @@ a.go.tel:after{content:none}
 .back{margin-top:36px;font-size:14px}
 .back a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:600px){.apps .bar nav{display:none}.apps .search button{padding:0 14px}.svc{padding:14px}}
+.apps .anote{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.14);font-size:.92rem;line-height:1.6}

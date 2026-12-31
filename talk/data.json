@@ -141,16 +141,16 @@
    "es": "Muestra dónde te duele, tus síntomas, los medicamentos que tomas y tus alergias a fármacos. Los números de emergencia están arriba."
   },
   "why_h": {
-   "en": "Why not just use a translation app?",
-   "ko": "번역 앱으로는 안 될까요?",
-   "zh-Hant": "為什麼不直接用翻譯 App？",
-   "zh-Hans": "为什么不直接用翻译 App？",
-   "th": "ทำไมไม่ใช้แอปแปลภาษาเลย?",
-   "vi": "Sao không dùng ứng dụng dịch?",
-   "id": "Mengapa tidak pakai aplikasi terjemahan saja?",
-   "fr": "Pourquoi pas une appli de traduction ?",
-   "de": "Warum nicht einfach eine Übersetzungs-App?",
-   "es": "¿Por qué no usar una app de traducción?"
+   "en": "Where a translation app falls short",
+   "ko": "번역 앱만으로는 부족한 점",
+   "zh-Hant": "只用翻譯 App 不夠的地方",
+   "zh-Hans": "只用翻译 App 不够的地方",
+   "th": "ข้อจำกัดของแอปแปลภาษา",
+   "vi": "Khi ứng dụng dịch không đủ",
+   "id": "Saat aplikasi terjemahan saja tidak cukup",
+   "fr": "Les limites d'une appli de traduction",
+   "de": "Wo eine Übersetzungs-App nicht reicht",
+   "es": "Dónde no basta una app de traducción"
   },
   "why1": {
    "en": "“Vegetarian” or “no pork” is often understood too narrowly in Japan. Fish stock (dashi), pork broth, lard, gelatin and cooking sake are not seen as “meat” or “alcohol”. The card names each of them.",

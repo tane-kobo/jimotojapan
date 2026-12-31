@@ -224,6 +224,7 @@
     document.querySelector(".cd-tools").hidden = !st.items.length;
     const sh = $("cd-share");
     sh.hidden = !st.items.length;
+    calPanel(st);
     const mt = mtLink(st);
     $("cd-mt").hidden = !mt.u;
     if (mt.u) { $("cd-mta").setAttribute("href", mt.u); $("cd-mts").textContent = mt.skip ? fmt(U.mt_skip, { n: mt.skip }) : ""; }
@@ -259,6 +260,24 @@
       const bl = browserLang();
       $("cd-lang").innerHTML = bl && bl !== L && C.langs[bl] ? `<p class="cd-lv"><a href="${esc(C.langs[bl] + hs)}" lang="${esc(bl)}" hreflang="${esc(bl)}">${esc(VIEW[bl])} →</a></p>` : "";
     });
+  }
+  // カレンダーに入れる（cal.js の JJCal）：日程のたたき台を、旅の1日目からの日付で。日付・通知はこの端末だけ（リンクには入れない）
+  function calPanel(st) {
+    const Cl = window.JJCal, el = $("cd-cal");
+    if (!Cl || !el) return;
+    el.hidden = !loaded || !st.items.some(it => it.d);
+    if (el.hidden) return;
+    Cl.panel(el, { sig: "cand", more: Cl.readyUrl(), file: "jimoto-plan", name: document.title.split("|")[0].trim(), toggles: ["maybe", "flights"], events: (start, o) => {
+      const t = Cl.T(), evs = [];
+      for (let d = 1; d <= st.days; d++) {
+        const date = Cl.addDays(start, d - 1), its = st.items.filter(it => it.d === d).sort((a, b) => a.o - b.o), I = it => info(it.k);
+        its.filter(it => it.c && I(it)).forEach(it => { const x = I(it); evs.push({ id: it.k, title: x.n, date, time: it.tm >= 0 ? hhmm(it.tm) : "", loc: x.n, ll: x.la != null ? [x.la, x.lo] : null, desc: t.booked }); });
+        const my = its.filter(it => !it.c && I(it)), frs = st.f.filter(x => x.d === d && !x.x);
+        if (o.maybe && (my.length || frs.length)) evs.push({ id: "cand-day" + d, title: fmt(t.maybe_t, { d: fmt(t.day, { n: d }), n: my.length + frs.length }), date,
+          desc: [t.maybe_d + ":", ...my.map(it => "・" + I(it).n), ...frs.map(x => "・" + fmt(t.free, { l: U.lens[x.len] }))].join("\n") });
+      }
+      return evs;
+    } });
   }
   // 旅のメモ（mytrip.html）の「余白のある計画」へ：mytrip の共有リンク #p=（{v:1,d,i:[[id,日,順,必ず,分]],f:[[日,長さ]]}）を作って開く（取り込むかは開いた先で選ぶ）。
   // id は旅のメモの書き方（エリア <id>_a・見どころ <エリア>_h-<id>）。名所（s.）・会場（v.）は旅のメモにない種類なので写さない

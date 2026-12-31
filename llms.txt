@@ -8,6 +8,7 @@ Full site in: ja, en. Main pages also in: ko, zh-Hans, zh-Hant. Run by Reed Fiel
 - [Area summaries (JSON)](https://jimotojapan.jp/ai/areas.json): 374 areas — names in 5 languages, what each area is good for, main station, airport/shinkansen travel times and fares with sources and checked dates, where hotels cluster (station exit and walk), closing days. Each entry links to its page.
 - [How-to guides (JSON)](https://jimotojapan.jp/ai/howto.json): index of practical guides with summaries, sources and checked dates.
 - Per-area facts (JSON): https://jimotojapan.jp/data/<area-id>.json (lodging tax, taxi fare zone, nearby stations, sights).
+- Restaurant reservations: in areas.json, `reservations.places` gives each listed restaurant's booking channel (online / phone / groups only / walk-in / unknown), its listing URL (Tabelog pages follow https://tabelog.com/{en|kr|tw|cn}/<pref>/<area>/<sub-area>/<id>/) and, where verified from an official source, phone, notes, source and checked date. `unknown` means the method was not verified; the link is given so the user can check. `prefill` is true only where a link format carrying date, time and party size was verified in a real browser (`prefill_url_template`: {ymd}=YYYYMMDD, {ymd_}=YYYY-MM-DD, {hhmm}, {hh_mm}, {n}); It does not mean the shop takes online booking; Tabelog shows a notice when it does not. Otherwise send users to the page to choose them. Jimoto Japan does not book on anyone's behalf.
 
 ## Key pages
 - [All areas](https://jimotojapan.jp/en/areas.html)
