@@ -81,6 +81,11 @@
   let opened = [];
   addEventListener("beforeprint", () => { opened = [...document.querySelectorAll("li.it details:not([open])")]; opened.forEach(d => d.open = true); });
   addEventListener("afterprint", () => { opened.forEach(d => d.open = false); opened = []; });
-  $("print").addEventListener("click", () => { if (typeof signal === "function") signal("ready_action", "print"); print(); });
+  // 押したことが分かるように、ボタンの文字を変えてから印刷の画面を開く（閉じたら元に戻す）
+  $("print").addEventListener("click", () => {
+    const b = $("print"); b.textContent = READY_UI.printing; b.setAttribute("aria-busy", "true");
+    if (typeof signal === "function") signal("ready_action", "print");
+    setTimeout(() => { print(); setTimeout(() => { b.textContent = READY_UI.print; b.removeAttribute("aria-busy"); }, 1500); }, 60);
+  });
   apply();
 })();

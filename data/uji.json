@@ -10,8 +10,20 @@
  ],
  "page_en": "https://jimotojapan.jp/en/area/uji.html",
  "page_ja": "https://jimotojapan.jp/area/uji.html",
- "generated": "2026-12-30",
- "lodging_tax": [],
+ "lodging_tax": [
+  {
+   "id": "uji-city",
+   "name_ja": "宇治市",
+   "name_en": "Uji City",
+   "kind": "lodging",
+   "status": "none",
+   "current": null,
+   "upcoming": [],
+   "price_basis": "",
+   "source_url": "",
+   "checked": "2026-12-29"
+  }
+ ],
  "taxi_fare": null,
  "base_station": {
   "name_ja": "宇治",

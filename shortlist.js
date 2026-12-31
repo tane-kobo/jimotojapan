@@ -83,7 +83,7 @@
     const shin = d => d.s.shin >= 0.8 ? T.slc_shin_y : d.s.shin >= 0.6 ? T.slc_shin_m : T.slc_shin_n;
     return [
       R.any && { k: "fit", l: T.slc_fit, v: A.map(d => { const p = Math.round((fitOf(d.i) || 0) * 100); return `<b>${p}%</b><span class="prbar"><i style="width:${p}%"></i></span>`; }), s: A.map(d => fitOf(d.i)) },
-      A.some(d => d.px || d.hp) && { k: "px", l: T.ag_hotel_px, v: A.map(d => d.hp ? `<span class="hp">${esc(d.hp)}</span>` : d.px ? `<span class="px">${"¥".repeat(d.px)}<span class="dim">${"¥".repeat(3 - d.px)}</span></span><br><small>${esc(T["px_" + d.px])}</small>` : "—"), s: A.map(() => null) },
+      A.some(d => d.px || d.hp) && { k: "px", l: T.ag_hotel_px, v: A.map(d => d.hp ? `<span class="hp">${esc(d.hp)}</span>` : d.px ? `<span class="px">${"¥".repeat(d.px)}${d.px < 3 ? `<span class="dim" data-y="${"¥".repeat(3 - d.px)}" aria-hidden="true"></span>` : ""}</span><br><small>${esc(T["px_" + d.px])}</small>` : "—"), s: A.map(() => null) },
       { k: "walk", l: T.slc_walk, v: A.map(d => esc(d.x.wk)), s: A.map(d => d.x.wk) },
       { k: "air", l: T.slc_air, v: A.map(d => `${esc(d.s.air >= 0.8 ? T.slc_air_y : T.slc_air_n)}<br>${esc(shin(d))}`), s: A.map(d => d.s.air + d.s.shin) },
       { k: "tr", l: T.slc_tr, v: A.map(d => esc(d.x.lg ? f(T.slc_tr_n, { n: d.x.lg }) : T.slc_tr_0) + (d.x.gt ? `<br><small>${esc(T.slc_tr_g)}</small>` : "")), s: A.map(d => -(d.x.lg + (d.x.gt ? 1 : 0))) },
@@ -208,7 +208,7 @@
         }
       }
       const cls = on.has(q.d.i) ? " on" : top.has(q.d.i) ? " top" : "";
-      h += `<a href="../area/${esc(q.d.i)}.html"><circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${cls ? 7 : 5.5}" class="cpt${cls}"><title>${esc(q.d.n)}</title></circle></a>`;
+      h += `<a href="../area/${esc(q.d.i)}.html"><circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="13" class="chit"/><circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${cls ? 7 : 5.5}" class="cpt${cls}"><title>${esc(q.d.n)}</title></circle></a>`;
       if (put) {
         boxes.push([put[0], put[1], put[0] + w, put[1] + hh]);
         const tx = put[2] === "start" ? put[0] + 3 : put[2] === "end" ? put[0] + w - 3 : put[0] + w / 2;
@@ -216,7 +216,7 @@
           const lx = clamp(q.x, put[0], put[0] + w), ly = clamp(q.y, put[1], put[1] + hh);
           lines += `<line x1="${q.x.toFixed(1)}" y1="${q.y.toFixed(1)}" x2="${lx.toFixed(1)}" y2="${ly.toFixed(1)}" class="cld"/>`;
         }
-        lab += `<a href="../area/${esc(q.d.i)}.html"><text x="${tx.toFixed(1)}" y="${(put[1] + hh - 4).toFixed(1)}" text-anchor="${put[2]}" class="cl${cls}" style="font-size:${fs}px">${esc(nm)}</text></a>`;
+        lab += `<a href="../area/${esc(q.d.i)}.html"><rect x="${put[0].toFixed(1)}" y="${(put[1] - 5).toFixed(1)}" width="${w.toFixed(1)}" height="${hh + 10}" class="chit"/><text x="${tx.toFixed(1)}" y="${(put[1] + hh - 4).toFixed(1)}" text-anchor="${put[2]}" class="cl${cls}" style="font-size:${fs}px">${esc(nm)}</text></a>`;
       }
     }
     return h + lines + lab + "</svg>";

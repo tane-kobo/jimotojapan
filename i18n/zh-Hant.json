@@ -298,7 +298,7 @@
   "kids_note": "帶小孩：小孩同床的條件與兒童價各飯店不同，請在訂房畫面把小孩加進人數確認。",
   "seniors_note": "帶長輩：離車站近、轉乘少的地方排在前面。有些溫泉街坡道和樓梯多，順便確認旅館有沒有接送會更安心。",
   "privacy": "你選的內容只在這台裝置上使用，不會傳送（只匿名計算進行到第幾題）。",
-  "pf_more": "",
+  "pf_more": "更多：也告訴我們年齡層和居住的國家／地區（用來挑選訂房網站）",
   "more": "看其他城市與地區",
   "more_d": "各城市的地區一覽（英文）",
   "rakuten_cr": "飯店一覽：樂天旅遊（{date} 時點）",
@@ -348,5 +348,14 @@
  "cj_city_yokohama": "橫濱",
  "cj_city_kobe": "神戶",
  "cj_city_nara": "奈良",
- "cj_city_hiroshima": "廣島"
+ "cj_city_hiroshima": "廣島",
+ "cj_city_nagoya": "名古屋",
+ "cj_city_kanazawa": "金澤",
+ "cj_city_naha": "那霸（沖繩）",
+ "cj_city_lead2": "依地區整理住車站哪一側、從機場怎麼去。",
+ "cj_city_desc2": "{city}適合住宿的地區：住車站哪個出口一側、從機場怎麼去、要多久與多少錢。",
+ "cj_city_other_h": "其他地區（英文頁面）",
+ "cj_city_title2": "{city}住哪裡：地區與機場交通 | Jimoto Japan",
+ "cj_steps_h": "到月台的步驟",
+ "ag_ph_taken": "{y} 年 {m} 月拍攝（現在的標示可能已不同）"
 }

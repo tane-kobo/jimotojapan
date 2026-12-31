@@ -295,7 +295,7 @@
   "kids_note": "带孩子：孩子同床的条件与儿童价各酒店不同，请在预订页面把孩子加进人数确认。",
   "seniors_note": "带老人：离车站近、换乘少的地方排在前面。有些温泉街坡道和台阶多，顺便确认旅馆有没有接送会更安心。",
   "privacy": "你选的内容只在这台设备上使用，不会发送（只匿名统计进行到第几题）。",
-  "pf_more": "",
+  "pf_more": "更多：也告诉我们年龄段和居住的国家／地区（用来挑选订房网站）",
   "more": "看其他城市与区域",
   "more_d": "各城市的区域一览（英文）",
   "rakuten_cr": "酒店一览：乐天旅游（{date} 时点）",
@@ -345,5 +345,14 @@
  "cj_city_yokohama": "横滨",
  "cj_city_kobe": "神户",
  "cj_city_nara": "奈良",
- "cj_city_hiroshima": "广岛"
+ "cj_city_hiroshima": "广岛",
+ "cj_city_nagoya": "名古屋",
+ "cj_city_kanazawa": "金泽",
+ "cj_city_naha": "那霸（冲绳）",
+ "cj_city_lead2": "按区域整理住车站哪一侧、从机场怎么去。",
+ "cj_city_desc2": "{city}适合住宿的区域：住车站哪个出口一侧、从机场怎么去、要多久和多少钱。",
+ "cj_city_other_h": "其他区域（英文页面）",
+ "cj_city_title2": "{city}住哪里：区域与机场交通 | Jimoto Japan",
+ "cj_steps_h": "到站台的步骤",
+ "ag_ph_taken": "{y} 年 {m} 月拍摄（现在的标识可能已不同）"
 }

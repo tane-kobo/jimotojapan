@@ -985,6 +985,8 @@
  "ag_acc_walk": "Getting around",
  "ag_acc_from": "To other areas",
  "ag_about_min": "about {n} min",
+ "ag_steps": "Step by step to the platform or stop",
+ "ag_ph_taken": "Photo taken {m}/{y} (signs may have changed since)",
  "ag_to": "To",
  "ag_train": "Train",
  "ag_taxi_h": "Taxi (approx.)",

@@ -50,16 +50,29 @@
       const t = d / 1000 / v * 60 + dw;
       adj[a].push([b, t, 0]); adj[b].push([a, t, 0]);
     }
-    // 快速・特急（追加料金なし）の停車駅どうしの区間と、路線の名前だけが変わる直通（scripts/rail_time.py が rail.json に足す）
-    if (r.exp) for (let k = 0; k < r.exp.length; k += 3) { const a = r.exp[k], b = r.exp[k + 1], t = r.exp[k + 2] / 10; adj[a].push([b, t, 0]); adj[b].push([a, t, 0]); }
-    if (r.thr) for (let k = 0; k < r.thr.length; k += 2) { const a = r.thr[k], b = r.thr[k + 1]; adj[a].push([b, 0, 0]); adj[b].push([a, 0, 0]); }
+    // 快速・特急（追加料金なし）の停車駅どうしの区間（種類 3）と、路線の名前だけが変わる直通（4：列車の種類は自由／5：種類を保つ）。scripts/rail_time.py が rail.json に足す
+    if (r.exp) for (let k = 0; k < r.exp.length; k += 3) { const a = r.exp[k], b = r.exp[k + 1], t = r.exp[k + 2] / 10; adj[a].push([b, t, 3]); adj[b].push([a, t, 3]); }
+    if (r.thr) for (let k = 0; k < r.thr.length; k += 2) { const a = r.thr[k], b = r.thr[k + 1]; adj[a].push([b, 0, 4]); adj[b].push([a, 0, 4]); }
+    if (r.thk) for (let k = 0; k < r.thk.length; k += 2) { const a = r.thk[k], b = r.thk[k + 1]; adj[a].push([b, 0, 5]); adj[b].push([a, 0, 5]); }
+    const cont = new Set(r.expc || []);
+    // 分かれ道の向きのある直通（7：端→分かれ道の駅／8：分かれ道の駅→端）。分かれ道の駅からは「進む側の隣の駅」（dnb）へだけ直通の列車が進む。dend：その隣の駅で終わる
+    const dnb = new Map(), dend = new Set(), dkeep = new Set();
+    if (r.thd) for (let k = 0; k < r.thd.length; k += 5) {
+      const a = r.thd[k], b = r.thd[k + 1]; adj[a].push([b, 0, 7]); adj[b].push([a, 0, 8]); dnb.set(b, r.thd[k + 2]);
+      if (r.thd[k + 3]) dend.add(b); if (r.thd[k + 4]) dkeep.add(b);
+    }
+    const dside = new Map();   // 分かれ道の駅 → 直通の列車が進む側の隣の駅（速い列車の次の停車駅を含む）。終わる直通は dnb だけ
+    if (r.thn) for (let k = 0; k < r.thn.length; k += 2) { const b = r.thn[k]; if (!dside.has(b)) dside.set(b, new Set()); dside.get(b).add(r.thn[k + 1]); }
+    for (const [b, nb] of dnb) if (!dside.has(b)) dside.set(b, new Set([nb]));
+    // 速い列車の区間とだけの直通（9：速い列車の側→直通先／10：逆）
+    if (r.thx) for (let k = 0; k < r.thx.length; k += 2) { const a = r.thx[k], b = r.thx[k + 1]; adj[a].push([b, 0, 9]); adj[b].push([a, 0, 10]); }
     for (let k = 0; k < r.xfer.length; k += 4) {
       const a = r.xfer[k], b = r.xfer[k + 1], t = r.xfer[k + 2] / 10, g = r.xfer[k + 3];
       adj[a].push([b, t, 1 + g]); adj[b].push([a, t, 1 + g]);
     }
     const grid = new Map(), key = (a, o) => `${Math.floor(a / 0.01)},${Math.floor(o / 0.012)}`;
     for (let i = 0; i < N; i++) { const k = key(lat[i], lon[i]); if (!grid.has(k)) grid.set(k, []); grid.get(k).push(i); }
-    return { N, name, line, lat, lon, adj, grid, key };
+    return { N, name, line, lat, lon, adj, grid, key, cont, dnb, dend, dkeep, dside };
   }
   function near(a, o, R) {
     const G = S.g, out = [], ga = Math.floor(a / 0.01), go = Math.floor(o / 0.012), sa = Math.ceil(R / 1100) + 1, so = Math.ceil(R / 1000) + 1;
@@ -69,19 +82,57 @@
     }
     return out.sort((x, y) => x[1] - y[1]);
   }
-  // 二分ヒープの Dijkstra（出発点は「歩き＋待ち」を足した複数の駅）
+  // 二分ヒープの Dijkstra（出発点は「歩き＋待ち」を足した複数の駅）。
+  // 状態＝駅×乗っている列車（s：0 乗る前・乗り換えのあと／1 各駅停車／2 速い列車／3 直通の列車がここで終わった）×分かれ道の印
+  // （f：1 分かれ道の直通で来た＝次は進む側の隣の駅へだけ／2 分かれ道の駅へ、進む側の隣の駅から来た＝直通に乗り継げる）。
+  // 同じ駅で各駅停車 ⇔ 速い列車に乗り継ぐのは乗り換え（SAME_XFER 分・回数に数える）
+  const SAME_XFER = 5, NS = 12;
   function dijkstra(srcs) {
-    const G = S.g, D = new Float64Array(G.N).fill(Infinity), P = new Int32Array(G.N).fill(-1), PT = new Int8Array(G.N);
+    const G = S.g, M = G.N * NS, D = new Float64Array(M).fill(Infinity), P = new Int32Array(M).fill(-1), PT = new Int8Array(M);
     const h = [];
     const push = (d, n) => { h.push([d, n]); let i = h.length - 1; while (i > 0) { const p = (i - 1) >> 1; if (h[p][0] <= h[i][0]) break; [h[p], h[i]] = [h[i], h[p]]; i = p; } };
     const pop = () => { const top = h[0], last = h.pop(); if (h.length) { h[0] = last; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < h.length && h[l][0] < h[m][0]) m = l; if (r < h.length && h[r][0] < h[m][0]) m = r; if (m === i) break; [h[m], h[i]] = [h[i], h[m]]; i = m; } } return top; };
-    for (const [n, c] of srcs) if (c < D[n]) { D[n] = c; push(c, n); }
+    for (const [n, c] of srcs) if (c < D[n * NS]) { D[n * NS] = c; push(c, n * NS); }
     while (h.length) {
-      const [d, u] = pop();
-      if (d > D[u] || d > 240) continue;
-      for (const [v, w, t] of G.adj[u]) { const nd = d + w; if (nd < D[v]) { D[v] = nd; P[v] = u; PT[v] = t; push(nd, v); } }
+      const [d, us] = pop();
+      if (d > D[us] || d > 240) continue;
+      const u = (us / NS) | 0, s = us % 4, f = ((us % NS) / 4) | 0;
+      for (const [v, w, t] of G.adj[u]) {
+        let ns = 0, nf = 0, chg = false;
+        if (t === 0 || t === 3) {
+          if (f === 1 && !G.dside.get(u).has(v)) continue;
+          ns = t === 0 ? 1 : 2;
+          chg = s === 3 || (s !== 0 && s !== ns && !G.cont.has(u));
+          if (f === 1 && G.dend.has(u)) ns = 3;
+          if (G.dside.has(v) && G.dside.get(v).has(u)) nf = 2;
+        } else if (t === 1 || t === 2) ns = 0;
+        else if (s === 3) continue;   // 終わった直通の列車から、さらに直通はしない
+        else if (t === 4) ns = 0;
+        else if (t === 5) ns = s;
+        else if (t === 7) { ns = G.dkeep.has(v) ? s : 0; nf = 1; }
+        else if (t === 8) { if (f !== 2) continue; ns = G.dkeep.has(u) ? s : 0; }
+        else if (t === 9) { if (s === 1) continue; ns = 1; }
+        else if (t === 10) { if (s === 2) continue; ns = 2; }
+        const nd = d + w + (chg ? SAME_XFER : 0), vs = v * NS + nf * 4 + ns;
+        if (nd < D[vs]) { D[vs] = nd; P[vs] = us; PT[vs] = chg ? 20 + t : t; push(nd, vs); }
+      }
     }
-    return { D, P, PT };
+    // 駅ごとの最短（3つの状態のうち）と、そこまでの経路（[駅, 種類]。6＝同じ駅での乗り換え）
+    const best = new Float64Array(G.N).fill(Infinity), bs = new Int32Array(G.N).fill(-1);
+    for (let i = 0; i < M; i++) { const n = (i / NS) | 0; if (D[i] < best[n]) { best[n] = D[i]; bs[n] = i; } }
+    const path = n => {
+      const out = []; let x = bs[n];
+      while (x !== -1) {
+        const t = PT[x], nn = (x / NS) | 0;
+        if (t >= 20) { out.unshift([nn, t - 20]); out.unshift([-1, 6]); }   // 乗り換えの印（前の駅で）
+        else out.unshift([nn, P[x] === -1 ? 0 : t]);
+        x = P[x];
+      }
+      // 乗り換えの印を、前の駅の番号にする
+      for (let k = 0; k < out.length; k++) if (out[k][1] === 6) out[k][0] = out[k - 1][0];
+      return out;
+    };
+    return { D: best, path };
   }
   // 1つの出発点から、行き先ごとの「最善の時間と経路」
   function solve(o, dests) {
@@ -99,8 +150,7 @@
         if (t < best.t) best = { t, end: n, endWalk: walkMin(d) };
       }
       if (best.end !== undefined) {
-        const path = []; let n = best.end;
-        while (n !== -1) { path.unshift([n, R.PT[n]]); n = R.P[n]; }
+        const path = R.path(best.end);
         best.path = path; best.startWalk = srcWalk.get(path[0][0]) ?? 0;
       }
       return best;
@@ -112,19 +162,25 @@
     if (!b.path) return { list: [U.rt_none], lines: [], stations: [] };
     const G = S.g, out = [], usedLines = [], stations = [];
     out.push(fmt(U.rt_walk, { min: mins(b.startWalk) }));
-    let i = 0; const p = b.path;
+    let i = 0; const p = b.path, ride = t => t === 0 || t === 3 || (t >= 4 && t <= 10 && t !== 6);
     while (i < p.length) {
       let j = i;
-      while (j + 1 < p.length && p[j + 1][1] === 0) j++;
-      const a = p[i][0], z = p[j][0], ln = G.line[a];
+      while (j + 1 < p.length && ride(p[j + 1][1])) j++;
+      let fk = i + 1; while (fk <= j && p[fk][1] !== 0 && p[fk][1] !== 3) fk++;
+      const a = p[i][0], z = p[j][0], ln = G.line[fk <= j ? p[fk][0] : a];   // 乗る路線は最初の区間の路線（直通・乗り換えの印の駅は別の路線のことがある）
       const nm = n => stName(S.rail.names[G.name[n]], S.rail.ops[S.rail.lines[G.line[n]][0]]);
       if (j > i) {
-        let t = 0; for (let k = i + 1; k <= j; k++) { const e = G.adj[p[k - 1][0]].find(x => x[0] === p[k][0] && x[2] === 0); t += e ? e[1] : 0; }
+        let t = 0; for (let k = i + 1; k <= j; k++) { const e = G.adj[p[k - 1][0]].find(x => x[0] === p[k][0] && x[2] === p[k][1]); t += e ? e[1] : 0; }
         let s = fmt(U.rt_ride, { line: lineName(ln), a: nm(a), b: nm(z), n: j - i, min: mins(t) });
         out.push(s); usedLines.push(ln); stations.push(S.rail.names[G.name[a]], S.rail.names[G.name[z]]);
       }
+      if (j + 1 < p.length && p[j + 1][1] === 6) {   // 同じ駅で、各駅停車 ⇔ 速い列車（快速など）に乗り換え
+        out.push(fmt(U.rt_xfer, { st: nm(z), min: mins(SAME_XFER) }));
+        i = j + 1;
+        continue;
+      }
       if (j + 1 < p.length) {
-        const nx = p[j + 1], e = G.adj[z].find(x => x[0] === nx[0] && x[2] > 0);
+        const nx = p[j + 1], e = G.adj[z].find(x => x[0] === nx[0] && (x[2] === 1 || x[2] === 2));
         let s = fmt(U.rt_xfer, { st: nm(z), min: mins(e ? e[1] : 6) });
         if (nx[1] === 2) s += ` <span class="w">(${esc(U.rt_gate)})</span>`;
         out.push(s);
@@ -154,7 +210,22 @@
   }
   function drawMap() {
     const box = $("mapw"), m = S.map;
-    if (!m) { box.innerHTML = ""; return; }
+    if (!m) {   // 地図のデータが読めない・ないエリア（回線・遮断など）：地図の代わりに近くの駅の一覧から選ぶ（外の地図の画像に頼らない）
+      if (!S.g || !S.area) { box.innerHTML = ""; return; }
+      const seen = new Set(), bs = [];
+      for (const [n] of near(S.area.base.lat, S.area.base.lon, 3000)) {
+        const k = S.rail.names[S.g.name[n]], v = stName(k, S.rail.ops[S.rail.lines[S.g.line[n]][0]]);
+        if (seen.has(v)) continue; seen.add(v);
+        bs.push(`<button type="button" class="chip" data-n="${n}">${esc(v)}</button>`);
+        if (bs.length >= 10) break;
+      }
+      box.innerHTML = bs.length ? `<div class="mapl"><p class="hint">${esc(U.map_list || "")}</p>${bs.join(" ")}</div>` : "";
+      box.querySelectorAll("button[data-n]").forEach(btn => btn.addEventListener("click", () => {
+        const n = +btn.dataset.n; S.method = "map"; S.st = null; setPin(S.g.lat[n], S.g.lon[n], true);
+        box.querySelectorAll("button[data-n]").forEach(x => x.setAttribute("aria-pressed", String(x === btn)));
+      }));
+      return;
+    }
     const P = proj(m.base), parts = [`<rect width="${W}" height="${W}" class="bg"/>`];
     for (const r of [20 * WALK, 10 * WALK]) parts.push(`<circle cx="${W / 2}" cy="${W / 2}" r="${(r * P.s).toFixed(1)}" class="ring"/>`);
     const rp = { s: [], j: [], o: [] };

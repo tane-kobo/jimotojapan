@@ -49,8 +49,11 @@
       sec.hidden = (cat && sec.dataset.cat !== cat) || n === 0;
     });
   }
+  // 押したら「何語が出ているか」を書く（すでに選んでいるボタンを押しても、反応が見える。読み上げにも伝わる）
+  const st = document.querySelector(".sg-st");
   document.querySelectorAll(".filters .chip").forEach(b => b.addEventListener("click", () => {
-    cat = b.dataset.cat; document.querySelectorAll(".filters .chip").forEach(x => x.classList.toggle("on", x === b)); filt();
+    cat = b.dataset.cat; document.querySelectorAll(".filters .chip").forEach(x => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); }); filt();
+    if (st) st.textContent = st.dataset.t.replace("{c}", b.textContent.trim()).replace("{n}", [...document.querySelectorAll("section.cat:not([hidden]) li:not([hidden])")].length);
   }));
   $("f").addEventListener("input", filt);
 })();

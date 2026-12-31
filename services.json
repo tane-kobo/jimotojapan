@@ -949,8 +949,8 @@
    "what_en": "Phone help for tourism, illness, accidents, disasters (EN/ZH/KO)",
    "official_public": true,
    "affiliate": false,
-   "verified": false,
-   "checked": null,
+   "verified": true,
+   "checked": "2026-12-31",
    "kind": "site",
    "platforms": [
     "web"

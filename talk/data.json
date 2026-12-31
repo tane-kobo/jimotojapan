@@ -1101,6 +1101,42 @@
    "de": "Google Übersetzer öffnen",
    "es": "Abrir Google Traductor"
   },
+  "next_h": {
+   "en": "If something else comes up",
+   "ko": "다른 일이 생기면",
+   "zh-Hant": "遇到其他狀況時",
+   "zh-Hans": "遇到其他情况时",
+   "th": "ถ้ามีเรื่องอื่นเกิดขึ้น",
+   "vi": "Nếu có chuyện khác xảy ra",
+   "id": "Jika ada hal lain",
+   "fr": "Si autre chose arrive",
+   "de": "Wenn etwas anderes passiert",
+   "es": "Si ocurre algo más"
+  },
+  "med_next": {
+   "en": "Feeling unwell or had a reaction: the medical card",
+   "ko": "몸이 안 좋거나 반응이 나타났다면: 의료 카드",
+   "zh-Hant": "身體不適或出現過敏反應：就醫卡",
+   "zh-Hans": "身体不适或出现过敏反应：就医卡",
+   "th": "รู้สึกไม่สบายหรือมีอาการแพ้: การ์ดการแพทย์",
+   "vi": "Thấy không khỏe hoặc bị dị ứng: thẻ y tế",
+   "id": "Merasa tidak enak badan atau ada reaksi: kartu medis",
+   "fr": "Malaise ou réaction : la carte médicale",
+   "de": "Unwohl oder eine Reaktion: die Arztkarte",
+   "es": "Si te sientes mal o tienes una reacción: la tarjeta médica"
+  },
+  "now_next": {
+   "en": "Lost something, missed the last train, or need a number: help during your stay",
+   "ko": "분실물·막차·연락처가 필요할 때: 체류 중 도움말 (영어)",
+   "zh-Hant": "遺失物品、錯過末班車或需要電話號碼：旅途中的協助（英文）",
+   "zh-Hans": "遗失物品、错过末班车或需要电话号码：旅途中的帮助（英文）",
+   "th": "ของหาย ตกรถเที่ยวสุดท้าย หรือต้องการเบอร์โทร: ความช่วยเหลือระหว่างเที่ยว (ภาษาอังกฤษ)",
+   "vi": "Mất đồ, lỡ chuyến tàu cuối hoặc cần số điện thoại: hỗ trợ trong chuyến đi (tiếng Anh)",
+   "id": "Kehilangan barang, ketinggalan kereta terakhir, atau perlu nomor telepon: bantuan selama di Jepang (bahasa Inggris)",
+   "fr": "Objet perdu, dernier train manqué ou numéro utile : l'aide pendant le séjour (en anglais)",
+   "de": "Etwas verloren, letzten Zug verpasst oder eine Nummer nötig: Hilfe während der Reise (Englisch)",
+   "es": "Si pierdes algo, pierdes el último tren o necesitas un número: ayuda durante el viaje (en inglés)"
+  },
   "packaged": {
    "en": "Allergens on packaged food",
    "ko": "포장 식품의 알레르기 표시",
@@ -5792,9 +5828,9 @@
     "https://www.japan.travel/en/plan/hotline/",
     "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/iryo_hoken/medical_info_eng/japan_visitor_hotline"
    ],
-   "checked": "2026-12-29",
-   "status": "verified_search",
-   "status_note": "JNTO・東京都の掲載を検索で確認"
+   "checked": "2026-12-31",
+   "status": "verified",
+   "status_note": "2026-12-31 JNTO の公式ページを直接開いて確認（050-3816-2787・24時間365日・英語・中国語・韓国語）"
   },
   {
    "id": "emergency",

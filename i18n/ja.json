@@ -982,6 +982,8 @@
  "ag_acc_walk": "エリア内の移動",
  "ag_acc_from": "ほかのエリアへ",
  "ag_about_min": "約{n}分",
+ "ag_steps": "乗り場までの順番",
+ "ag_ph_taken": "{y}年{m}月撮影（今の表示と違うことがあります）",
  "ag_to": "行き先",
  "ag_train": "電車など",
  "ag_taxi_h": "タクシー（目安）",

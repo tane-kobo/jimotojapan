@@ -82,6 +82,9 @@
         + (st.days > 1 && !dayItems(st.days).length ? ` <button type="button" class="chip ghost" data-act="rmday">${esc(T.rm_day)}</button>` : "") + "</p>";
     }
     list.innerHTML = h;
+    // 一番上の「上へ」・一番下の「下へ」は押せない形に（押しても何も起きないボタンを残さない。PRINCIPLES 6a）
+    list.querySelectorAll(".mt-ol").forEach(ol => { const its = ol.querySelectorAll(":scope > .mt-it");
+      its.forEach((li, i) => { const u = li.querySelector('[data-act="up"]'), d = li.querySelector('[data-act="down"]'); if (u) u.disabled = i === 0; if (d) d.disabled = i === its.length - 1; }); });
     drawMap();
   }
 
@@ -102,7 +105,8 @@
       [ys[i].o, ys[j].o] = [ys[j].o, ys[i].o];
     }
     save(); render();
-    if (a === "up" || a === "down") { const nb = list.querySelector(`.mt-it[data-k="${CSS.escape(x.k)}"] [data-act="${a}"]`); if (nb) nb.focus(); }
+    if (a === "up" || a === "down") { const li = list.querySelector(`.mt-it[data-k="${CSS.escape(x.k)}"]`), nb = li && li.querySelector(`[data-act="${a}"]`);
+      if (nb && !nb.disabled) nb.focus(); else if (li) { const ob = li.querySelector(`[data-act="${a === "up" ? "down" : "up"}"]`); if (ob) ob.focus(); } }
   });
   list.addEventListener("change", e => {
     const s = e.target.closest('select[data-act="day"]'); if (!s) return;

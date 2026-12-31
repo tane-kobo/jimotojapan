@@ -1567,6 +1567,27 @@
    "secondary_url": "https://www.town.shirahama.wakayama.jp/material/files/group/12/sankousiryou1.pdf",
    "verified": false,
    "unverified_note": "2026-12-29 再検索でも別府市公式の税率ページは見つからず。白浜町の検討資料（他市比較表）と報道（data-max.co.jp）で確認。別府市公式・施行日は未確認（報道では『可決されれば翌年3月施行』）。境界は資料表記どおり6,000円以下/6,001-50,000円/50,001円以上。"
+  },
+  {
+   "id": "uji-city",
+   "name_ja": "宇治市",
+   "name_en": "Uji City",
+   "level": "city",
+   "applies_with": [],
+   "kind": "lodging",
+   "basis": "per person per night",
+   "price_basis": "",
+   "brackets": [],
+   "rate_percent": null,
+   "cap": null,
+   "exemptions": "",
+   "effective_from": null,
+   "future": [],
+   "source_url": "",
+   "secondary_url": "https://honichi.com/news/2026/06/01/accommodation-tax2026/",
+   "verified": false,
+   "unverified_note": "宇治市の宿泊税は確認できず（京都市の宿泊税は京都市内の宿だけ。2026年5月時点の導入予定の一覧にも京都府内の自治体はない）。",
+   "record_status": "none_found"
   }
  ],
  "within_note": "within：市町村の税がある地域での都道府県税の額（同じ記録の exemptions・unverified_note の記載から）。unverified=true は合計の扱いが確認できていない組み合わせ（総額に入れない）。",

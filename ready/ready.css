@@ -66,3 +66,23 @@
   a{color:#000}
   .srcs a:after{content:" (" attr(href) ")";font-size:11px;overflow-wrap:anywhere}
 }
+
+/* 韓国語・中国語のページ（page_cjk） */
+.rdc .lead{font-size:16px}
+.rc-nums ul{list-style:none;margin:12px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.rc-nums li{background:var(--soft);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.rc-nums b{font-size:22px;line-height:1.2}.rc-nums span{font-size:13px;color:var(--sub);line-height:1.45}
+.rc-nav{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.rdc a[href^="tel:"]{display:inline-flex;align-items:center;min-height:44px}
+.rdc .crumbs a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center}
+.rc-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-weight:600;font-size:14px;text-decoration:none}
+.rcs{display:grid;gap:10px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+.rc h3{font-size:16px;margin:0 0 4px;line-height:1.45}.rc p{margin:.35em 0;font-size:15px}
+.rc-how b{margin-right:6px}
+.rc-src{font-size:12px;color:var(--sub)}.rc-src a{display:inline-flex;align-items:center;min-height:44px;padding:0;margin-right:10px;overflow-wrap:anywhere}
+.rc .tel{font-weight:700;font-size:17px;display:inline-block;padding:6px 0}
+.rc-more a{display:inline-flex;align-items:center;min-height:44px;padding:0;font-weight:700}
+.rc-fold{margin:20px 0;border:1px solid var(--line);border-radius:var(--r);padding:0 14px;background:var(--card)}
+.rc-fold>summary{min-height:48px;display:flex;align-items:center;font-weight:800;cursor:pointer}
+.rc-fold .rcs{padding-bottom:12px}
