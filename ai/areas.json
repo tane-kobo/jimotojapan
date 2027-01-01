@@ -969,7 +969,10 @@
    "region": "tohoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/aomori.html",
-    "en": "https://jimotojapan.jp/en/area/aomori.html"
+    "en": "https://jimotojapan.jp/en/area/aomori.html",
+    "ko": "https://jimotojapan.jp/ko/area/aomori.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/aomori.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/aomori.html"
    },
    "facts_json": "https://jimotojapan.jp/data/aomori.json",
    "base_station": {
@@ -1168,7 +1171,10 @@
    "region": "tohoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kakunodate.html",
-    "en": "https://jimotojapan.jp/en/area/kakunodate.html"
+    "en": "https://jimotojapan.jp/en/area/kakunodate.html",
+    "ko": "https://jimotojapan.jp/ko/area/kakunodate.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kakunodate.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kakunodate.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kakunodate.json",
    "base_station": {
@@ -5723,7 +5729,10 @@
    "region": "kanto",
    "pages": {
     "ja": "https://jimotojapan.jp/area/odawara.html",
-    "en": "https://jimotojapan.jp/en/area/odawara.html"
+    "en": "https://jimotojapan.jp/en/area/odawara.html",
+    "ko": "https://jimotojapan.jp/ko/area/odawara.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/odawara.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/odawara.html"
    },
    "facts_json": "https://jimotojapan.jp/data/odawara.json",
    "base_station": {
@@ -6701,9 +6710,9 @@
    "names": {
     "ja": "新潟駅",
     "en": "Niigata Station",
-    "ko": "니가타역",
-    "zh-Hans": "新潟站",
-    "zh-Hant": "新潟站"
+    "ko": "니가타",
+    "zh-Hans": "新潟",
+    "zh-Hant": "新潟"
    },
    "prefecture": {
     "ja": "新潟県",
@@ -6712,7 +6721,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/niigata.html",
-    "en": "https://jimotojapan.jp/en/area/niigata.html"
+    "en": "https://jimotojapan.jp/en/area/niigata.html",
+    "ko": "https://jimotojapan.jp/ko/area/niigata.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/niigata.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/niigata.html"
    },
    "facts_json": "https://jimotojapan.jp/data/niigata.json",
    "base_station": {
@@ -6813,9 +6825,9 @@
    "names": {
     "ja": "富山駅",
     "en": "Toyama Station",
-    "ko": "도야마역",
-    "zh-Hans": "富山站",
-    "zh-Hant": "富山站"
+    "ko": "도야마",
+    "zh-Hans": "富山",
+    "zh-Hant": "富山"
    },
    "prefecture": {
     "ja": "富山県",
@@ -6824,7 +6836,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/toyama.html",
-    "en": "https://jimotojapan.jp/en/area/toyama.html"
+    "en": "https://jimotojapan.jp/en/area/toyama.html",
+    "ko": "https://jimotojapan.jp/ko/area/toyama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/toyama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/toyama.html"
    },
    "facts_json": "https://jimotojapan.jp/data/toyama.json",
    "base_station": {
@@ -6923,9 +6938,9 @@
    "names": {
     "ja": "加賀温泉郷",
     "en": "Kaga Onsen",
-    "ko": "가가 온천",
-    "zh-Hans": "加贺温泉乡",
-    "zh-Hant": "加賀溫泉鄉"
+    "ko": "가가",
+    "zh-Hans": "加贺",
+    "zh-Hant": "加賀"
    },
    "prefecture": {
     "ja": "石川県",
@@ -6934,7 +6949,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kaga.html",
-    "en": "https://jimotojapan.jp/en/area/kaga.html"
+    "en": "https://jimotojapan.jp/en/area/kaga.html",
+    "ko": "https://jimotojapan.jp/ko/area/kaga.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kaga.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kaga.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kaga.json",
    "base_station": {
@@ -7063,9 +7081,9 @@
    "names": {
     "ja": "三国・東尋坊",
     "en": "Mikuni / Tojinbo",
-    "ko": "미쿠니·도진보",
-    "zh-Hans": "三国・东寻坊",
-    "zh-Hant": "三國・東尋坊"
+    "ko": "미쿠니",
+    "zh-Hans": "三国",
+    "zh-Hant": "三國"
    },
    "prefecture": {
     "ja": "福井県",
@@ -7074,7 +7092,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/mikuni.html",
-    "en": "https://jimotojapan.jp/en/area/mikuni.html"
+    "en": "https://jimotojapan.jp/en/area/mikuni.html",
+    "ko": "https://jimotojapan.jp/ko/area/mikuni.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/mikuni.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/mikuni.html"
    },
    "facts_json": "https://jimotojapan.jp/data/mikuni.json",
    "base_station": {
@@ -13252,7 +13273,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/omihachiman.html",
-    "en": "https://jimotojapan.jp/en/area/omihachiman.html"
+    "en": "https://jimotojapan.jp/en/area/omihachiman.html",
+    "ko": "https://jimotojapan.jp/ko/area/omihachiman.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/omihachiman.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/omihachiman.html"
    },
    "facts_json": "https://jimotojapan.jp/data/omihachiman.json",
    "base_station": {
@@ -17426,9 +17450,9 @@
    "names": {
     "ja": "古宇利島・今帰仁",
     "en": "Kouri Island / Nakijin",
-    "ko": "고우리섬·나키진",
-    "zh-Hans": "古宇利岛・今归仁",
-    "zh-Hant": "古宇利島・今歸仁"
+    "ko": "고우리섬",
+    "zh-Hans": "古宇利岛",
+    "zh-Hant": "古宇利島"
    },
    "prefecture": {
     "ja": "沖縄県",
@@ -17437,7 +17461,10 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kouri.html",
-    "en": "https://jimotojapan.jp/en/area/kouri.html"
+    "en": "https://jimotojapan.jp/en/area/kouri.html",
+    "ko": "https://jimotojapan.jp/ko/area/kouri.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kouri.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kouri.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kouri.json",
    "good_for": {
@@ -18243,7 +18270,10 @@
    "region": "tohoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/yamadera.html",
-    "en": "https://jimotojapan.jp/en/area/yamadera.html"
+    "en": "https://jimotojapan.jp/en/area/yamadera.html",
+    "ko": "https://jimotojapan.jp/ko/area/yamadera.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/yamadera.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/yamadera.html"
    },
    "facts_json": "https://jimotojapan.jp/data/yamadera.json",
    "base_station": {
