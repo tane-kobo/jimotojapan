@@ -863,6 +863,7 @@ details.bk-notes li a{display:inline-flex;align-items:center;min-height:44px}
 .jc-opt{margin-block-start:10px}
 .jc-h3{font-size:15px;margin:14px 0 4px}
 .trip .jc .jc-sum{font-weight:400}
+.jc-need-d input{outline:2px solid var(--ac,#c0392b);outline-offset:1px}
 
 /* 旅の候補を持ち寄るリンク（scripts/trip_cand.py・cand.js・cand-page.js）。scripts/build_pages.py が style.css の後ろにつなぐ */
 .cand-row{margin:8px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -1038,6 +1039,12 @@ details.bk-notes li a{display:inline-flex;align-items:center;min-height:44px}
 .trip .cand a.cd-wa,.trip .cand a.cd-wa:visited{color:#fff}
 @media print{.cd-other>summary,.cd-mtb,.cd-pl2,.cd-my{display:none!important}.cand{padding-bottom:0}}
 .jjc-toast[hidden],.cd-tools[hidden],.cd-share[hidden],.cd-cmp[hidden],.cd-qr[hidden],.cand-see[hidden],.cd-bar[hidden],.cd-histd[hidden],.cd-mtb[hidden]{display:none!important}
+/* 宿へ進む道（たたみの外）と「宿を決める」（2027-01-01 利用確認） */
+.cd-stay{margin:4px 0}
+.cd-stay a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.cd-stayb{margin:18px 0}
+.cd-stayl{list-style:none;padding:0;margin:6px 0;display:flex;flex-wrap:wrap;gap:6px 14px}
+.cd-stayl a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 
 /* 中国語（繁體・简体）・韓国語のページ（scripts/trip_cjk.py）と、ページの中のその言語の部分。
    字は端末に入っている字体だけを使う（外から読み込まない。中国本土でも開ける・速い）。lang の付け方で字体が変わる */
@@ -1199,6 +1206,11 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .ev-o{background:var(--ac-soft);color:var(--ac)}
 .ev-o small{font-weight:400;color:var(--sub);font-size:12px}
 .ev-cal{background:transparent;color:var(--ink);border:1px solid var(--fline)}
+.ev-msg{margin:6px 0 0!important;padding:8px 10px;border-radius:8px;background:#eef7ee;color:#1f5a2a;font-size:14px}
+.ev-pick{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.ev-pick label{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px}
+.ev-pick input[type=date]{min-height:44px;font:inherit;padding:0 8px;border:1px solid var(--fline);border-radius:8px}
+.ev-pgo{min-height:44px}
 .ev-ck{font-size:12px;color:var(--sub)}
 .evb-all{margin:8px 0 6px;font-size:15px}
 .evb-all a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
@@ -2261,6 +2273,8 @@ body.has-slbar #sv-toast{bottom:calc(96px + env(safe-area-inset-bottom))}
   .fx-day:not(:has(.fx-it,.fx-fr)),.fx-free:not(:has(.fx-fr)),.fx-frn,.fx-empty{display:none!important}
 }
 .sv-wp .sv-more{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.mt-stay{display:flex;flex-wrap:wrap;gap:4px 16px;margin:2px 0 0}
+.mt-stay a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
 
 /* サイト内検索（search.js・search.html）。docs/TRIP_UGC.md */
 .trip .bar nav.mainnav .jjs-b{width:auto;display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:0;padding:0 var(--s3);border:0;border-radius:var(--r-s);background:none;color:var(--ink-2);font-size:15px;font-weight:600;cursor:pointer;box-shadow:none;white-space:nowrap}

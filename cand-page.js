@@ -2,7 +2,7 @@
 // 手で直すのはこのファイル（build で data/sites/hotel-total/cand-page.js に写す）。状態の読み書き・まとめ方・リンクの形は cand.js（window.JJC）。
 // 同時に編集するのではなく、LINE などでリンクを交代で送り合う。画面のいちばん上に3つの手順、変更があれば「送り返す」を目立たせる。
 // 事実はサイトの公開データだけ：finder/<言語>.json・finder/biz-<言語>.json・finder/cand-<言語>.json。
-// 送るのは匿名の件数だけ：cand_share・cand_open_shared・cand_merge・cand_comment（item/plan）・cand_plan_edit（種類）。ひとこと・呼び名・日程の中身は送らない。
+// 送るのは匿名の件数だけ：cand_compare（くらべる表が画面に入った。候補の数 2/3/4+）・cand_share・cand_open_shared・cand_merge・cand_comment（item/plan）・cand_plan_edit（種類）。ひとこと・呼び名・日程の中身は送らない。
 (() => {
   "use strict";
   const U = typeof CAND_UI !== "undefined" ? CAND_UI : null, C = typeof CAND_CFG !== "undefined" ? CAND_CFG : null, J = window.JJC;
@@ -58,6 +58,15 @@
     st.items.forEach(it => { if (it.k[0] !== "a") return; const a = A[it.k.slice(2)]; if (a && a.i !== I.area && km(a.la, a.lo, I.la, I.lo) <= 60) out.push(fmt(U.s_km, { a: a.n, km: km(a.la, a.lo, I.la, I.lo).toFixed(1) })); });
     return out;
   }
+  // 宿探しへの道（泊まるエリアは宿探しの結果、会場は会場の近くの宿）。名所などは null
+  const stayHref = I => I && I.t === "a" ? `${C.stay}?d=a:${I.a.i}&step=2` : I && I.t === "v" ? `${C.stay}?pu=biz&v=${I.v.i}&step=r` : null;
+  // 候補の一覧の下の「宿を決める」：泊まるエリアの候補ごとの宿探しと、2軒の宿をくらべる画面（compare.html）
+  function stayBox(st) {
+    const as = st.items.map(it => info(it.k)).filter(I => I && I.t === "a");
+    if (!as.length) return "";
+    return `<p class="fine">${esc(U.stay_p)}</p><ul class="cd-stayl">` + as.slice(0, 6).map(I => `<li><a href="${esc(stayHref(I))}">${esc(fmt(U.stay_in, { n: I.n }))} →</a></li>`).join("") + "</ul>"
+      + (C.cmp ? `<p><a class="chip" href="${esc(C.cmp)}?area=${esc(as[0].a.i)}">${esc(U.stay_cmp)} →</a></p>` : "");
+  }
   const tally = it => { const c = { 3: 0, 2: 0, 1: 0 }; it.r.forEach(x => { if (x[1]) c[x[1]]++; }); return c; };
 
   // ---------- 描く ----------
@@ -85,6 +94,10 @@
     o += `<div class="cd-pl cd-noprint"><select data-day="${esc(it.k)}" aria-label="${esc(U.day_l + "：" + nm)}">${dayOpts(it.d, st.days)}</select>`;
     if (it.d) o += `<span class="cd-seg" role="group" aria-label="${esc(U.must + " / " + U.maybe)}"><button type="button" data-cls="1" data-k="${esc(it.k)}" aria-pressed="${it.c === 1}">${esc(U.must)}</button><button type="button" data-cls="0" data-k="${esc(it.k)}" aria-pressed="${it.c !== 1}">${esc(U.maybe)}</button></span>`;
     o += "</div>";
+    // ◎○△と宿へ進む道は、たたみの外（2027-01-01 利用確認の観察：「くわしく・ひとこと」を開かないと見えなかった。D-20270101-01）
+    o += `<div class="cd-my cd-noprint" role="group" aria-label="${esc(U.rx_h)}">` + [3, 2, 1].map(v => `<button type="button" class="cd-rb r${v}" data-rx="${v}" data-k="${esc(it.k)}" aria-pressed="${mine === v}">${SYM[v]} ${esc(U.rx[v])}</button>`).join("") + "</div>";
+    const stayA = stayHref(I);
+    if (stayA) o += `<p class="cd-stay cd-noprint"><a href="${esc(stayA)}">${esc(I.t === "v" ? U.stay_v : U.stay)} →</a></p>`;
     o += `<details class="cd-more"><summary>${esc(fmt(U.more, { n: ncm }))}${tl ? ` <span class="cd-tl0">${esc(tl)}</span>` : ""}</summary>`;
     if (it.d && (it.c || n > 1)) {
       o += `<div class="cd-pl2 cd-noprint">`;
@@ -92,8 +105,7 @@
       if (n > 1) o += `<span class="cd-ord"><button type="button" data-mv="-1" data-k="${esc(it.k)}" aria-label="${esc(fmt(U.up_l, { n: nm }))}"${pos === 0 ? " disabled" : ""}>▲</button><button type="button" data-mv="1" data-k="${esc(it.k)}" aria-label="${esc(fmt(U.down_l, { n: nm }))}"${pos === n - 1 ? " disabled" : ""}>▼</button></span>`;
       o += "</div>";
     }
-    o += `<p class="cd-rxs"><b>${esc(U.rx_by)}</b> ${rxs || `<span class="fine">${esc(U.rx_none)}</span>`}</p>`
-      + `<div class="cd-my cd-noprint" role="group" aria-label="${esc(U.rx_h)}">` + [3, 2, 1].map(v => `<button type="button" class="cd-rb r${v}" data-rx="${v}" data-k="${esc(it.k)}" aria-pressed="${mine === v}">${SYM[v]} ${esc(U.rx[v])}</button>`).join("") + "</div>";
+    o += `<p class="cd-rxs"><b>${esc(U.rx_by)}</b> ${rxs || `<span class="fine">${esc(U.rx_none)}</span>`}</p>`;
     o += `<h4>${esc(U.cm_h)}</h4>` + cmBox(st, it.k);
     const fx = I ? facts(I, st) : [];
     if (by) fx.unshift(fmt(U.added_by, { x: who(st, by) }));
@@ -105,7 +117,7 @@
     }
     const own = by === st.me || !by;
     o += `<p class="cd-acts cd-noprint">`
-      + (I && I.t === "a" ? `<a href="${esc(C.stay)}?d=a:${esc(I.a.i)}&amp;step=2">${esc(U.stay)} →</a>` : I && I.t === "v" ? `<a href="${esc(C.stay)}?pu=biz&amp;v=${esc(I.v.i)}&amp;step=r">${esc(U.stay_v)} →</a>` : I ? `<a href="${esc(areaHref(I.area))}">${esc(U.guide)} →</a>` : "")
+      + (I && I.t !== "a" && I.t !== "v" ? `<a href="${esc(areaHref(I.area))}">${esc(U.guide)} →</a>` : "<span></span>")
       + `<span class="cd-actb"><button type="button" class="chip ghost" data-prop="${esc(it.k)}" aria-expanded="${propOpen === it.k}">${esc(U.pr_btn)}</button>`
       + `<button type="button" class="chip ghost" data-rm="${esc(it.k)}" aria-label="${esc(fmt(own ? U.rm_l : U.rm_prop_l, { n: nm }))}">${esc(own ? U.rm : U.rm_prop)}</button></span></p>`;
     if (propOpen === it.k) o += `<div class="cd-propf cd-noprint"><label>${esc(U.pr_move_l)} <select id="cd-prd">${dayOpts(it.d === 1 ? 2 : 1, st.days)}</select></label> <button type="button" class="chip" data-prsend="move" data-k="${esc(it.k)}">${esc(U.pr_send)}</button> <button type="button" class="chip" data-prsend="rm" data-k="${esc(it.k)}">${esc(U.pr_rm_btn)}</button></div>`;
@@ -127,6 +139,14 @@
     if (un.length) o += `<section class="cd-day cd-und"><h3>${esc(U.undec)}</h3><p class="fine">${esc(U.undec_e)}</p><div class="cd-grid">${un.map(it => card(it, st, 0, 1)).join("")}</div></section>`;
     o += `<section class="cd-allcm${st.m.some(x => !x.k) ? "" : " cd-noprint"}"><h3>${esc(U.cm_all)}</h3>${cmBox(st, "")}</section>`;
     return o;
+  }
+  // くらべる表が実際に画面に入ったら1回だけ数える（少人数の利用確認の「くらべた」の段。D-20270101-01）。数えるのは候補の数の区分だけ
+  let cmpIO = null;
+  function watchCmp(st) {
+    if (cmpIO || !("IntersectionObserver" in window)) return;
+    const n = st.items.filter(it => info(it.k)).length;
+    cmpIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { sig("cand_compare", n >= 4 ? "4plus" : String(n)); cmpIO.disconnect(); } }, { threshold: 0.5 });
+    cmpIO.observe($("cd-cmp"));
   }
   function compare(st) {
     const its = st.items.filter(it => info(it.k));
@@ -217,8 +237,11 @@
       st.items.forEach(it => { const c = tally(it); if (info(it.k) && (c[3] > tv[0] || (c[3] === tv[0] && c[2] > tv[1]))) { top = it; tv = [c[3], c[2]]; } });
       list.innerHTML = (top && tv[0] + tv[1] ? `<p class="cd-top">${esc(fmt(U.top, { n: info(top.k).n, a: tv[0], b: tv[1] }))}</p>` : "") + plan(st);
     }
+    const sb = loaded ? stayBox(st) : "";
+    $("cd-stay").hidden = !sb; $("cd-stayb").innerHTML = sb;
     const cmp = loaded ? compare(st) : "";
     $("cd-cmp").hidden = !cmp; $("cd-cmpt").innerHTML = cmp;
+    if (cmp) watchCmp(st);
     const hh = hist(st); $("cd-hist").hidden = !hh; $("cd-histl").innerHTML = hh;
     $("cd-est").textContent = loaded && st.items.length ? U.est : "";
     document.querySelector(".cd-tools").hidden = !st.items.length;

@@ -47,10 +47,11 @@
     const keys = [p.party === "seniors" || p.age === "65+" ? "seniors" : p.party, ...(p.interests || [])];
     // 関係の深い節に印を付け、すぐ飛べるリンクを出す（並びは変えない・隠さない。たたんである節はひらく）
     const seen = new Set(), jumps = [];
-    document.querySelectorAll(".hl").forEach(x => x.classList.remove("hl"));
+    // 印は fy-mk で探す（.hl だけで探すと、見どころのカード article.hl の形まで外れ、「＋ 候補」も付かなくなる。2027-01-01 利用確認の観察で発見）
+    document.querySelectorAll(".fy-mk").forEach(x => x.classList.remove("hl", "fy-mk"));
     for (const k of keys) for (const id of ORDER[k] || []) {
       const el = document.getElementById(id); if (!el || seen.has(id)) continue; seen.add(id);
-      el.classList.add("hl"); if (el.tagName === "DETAILS") el.open = true;
+      el.classList.add("hl", "fy-mk"); if (el.tagName === "DETAILS") el.open = true;
       const t = el.querySelector("h2"); if (t) jumps.push(`<a class="chip" href="#${id}">${esc(t.textContent)}</a>`);
     }
     if (jumps.length) body.insertAdjacentHTML("beforeend", `<p class="fy-jump">${jumps.slice(0, 5).join("")}</p>`);

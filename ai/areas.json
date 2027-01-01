@@ -264,7 +264,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/otaru.html",
-    "en": "https://jimotojapan.jp/en/area/otaru.html"
+    "en": "https://jimotojapan.jp/en/area/otaru.html",
+    "ko": "https://jimotojapan.jp/ko/area/otaru.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/otaru.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/otaru.html"
    },
    "facts_json": "https://jimotojapan.jp/data/otaru.json",
    "base_station": {
@@ -354,7 +357,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/hakodate.html",
-    "en": "https://jimotojapan.jp/en/area/hakodate.html"
+    "en": "https://jimotojapan.jp/en/area/hakodate.html",
+    "ko": "https://jimotojapan.jp/ko/area/hakodate.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/hakodate.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/hakodate.html"
    },
    "facts_json": "https://jimotojapan.jp/data/hakodate.json",
    "base_station": {
@@ -553,7 +559,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/biei.html",
-    "en": "https://jimotojapan.jp/en/area/biei.html"
+    "en": "https://jimotojapan.jp/en/area/biei.html",
+    "ko": "https://jimotojapan.jp/ko/area/biei.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/biei.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/biei.html"
    },
    "facts_json": "https://jimotojapan.jp/data/biei.json",
    "base_station": {
@@ -590,7 +599,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/noboribetsu.html",
-    "en": "https://jimotojapan.jp/en/area/noboribetsu.html"
+    "en": "https://jimotojapan.jp/en/area/noboribetsu.html",
+    "ko": "https://jimotojapan.jp/ko/area/noboribetsu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/noboribetsu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/noboribetsu.html"
    },
    "facts_json": "https://jimotojapan.jp/data/noboribetsu.json",
    "base_station": {
@@ -628,7 +640,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/toya.html",
-    "en": "https://jimotojapan.jp/en/area/toya.html"
+    "en": "https://jimotojapan.jp/en/area/toya.html",
+    "ko": "https://jimotojapan.jp/ko/area/toya.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/toya.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/toya.html"
    },
    "facts_json": "https://jimotojapan.jp/data/toya.json",
    "base_station": {
@@ -736,7 +751,7 @@
    "names": {
     "ja": "知床（斜里・ウトロ）",
     "en": "Shiretoko (Shari / Utoro)",
-    "ko": "시레토코（샤리·우토로）",
+    "ko": "시레토코(샤리·우토로)",
     "zh-Hans": "知床（斜里・宇登吕）",
     "zh-Hant": "知床（斜里・宇登呂）"
    },
@@ -747,7 +762,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/shiretoko.html",
-    "en": "https://jimotojapan.jp/en/area/shiretoko.html"
+    "en": "https://jimotojapan.jp/en/area/shiretoko.html",
+    "ko": "https://jimotojapan.jp/ko/area/shiretoko.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/shiretoko.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/shiretoko.html"
    },
    "facts_json": "https://jimotojapan.jp/data/shiretoko.json",
    "base_station": {
@@ -911,7 +929,10 @@
    "region": "tohoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/matsushima.html",
-    "en": "https://jimotojapan.jp/en/area/matsushima.html"
+    "en": "https://jimotojapan.jp/en/area/matsushima.html",
+    "ko": "https://jimotojapan.jp/ko/area/matsushima.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/matsushima.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/matsushima.html"
    },
    "facts_json": "https://jimotojapan.jp/data/matsushima.json",
    "base_station": {
@@ -986,7 +1007,10 @@
    "region": "tohoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/hirosaki.html",
-    "en": "https://jimotojapan.jp/en/area/hirosaki.html"
+    "en": "https://jimotojapan.jp/en/area/hirosaki.html",
+    "ko": "https://jimotojapan.jp/ko/area/hirosaki.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/hirosaki.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/hirosaki.html"
    },
    "facts_json": "https://jimotojapan.jp/data/hirosaki.json",
    "base_station": {
@@ -1080,7 +1104,10 @@
    "region": "tohoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/hiraizumi.html",
-    "en": "https://jimotojapan.jp/en/area/hiraizumi.html"
+    "en": "https://jimotojapan.jp/en/area/hiraizumi.html",
+    "ko": "https://jimotojapan.jp/ko/area/hiraizumi.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/hiraizumi.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/hiraizumi.html"
    },
    "facts_json": "https://jimotojapan.jp/data/hiraizumi.json",
    "base_station": {
@@ -1292,7 +1319,10 @@
    "region": "tohoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/aizu.html",
-    "en": "https://jimotojapan.jp/en/area/aizu.html"
+    "en": "https://jimotojapan.jp/en/area/aizu.html",
+    "ko": "https://jimotojapan.jp/ko/area/aizu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/aizu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/aizu.html"
    },
    "facts_json": "https://jimotojapan.jp/data/aizu.json",
    "base_station": {
@@ -5434,7 +5464,10 @@
    "region": "kanto",
    "pages": {
     "ja": "https://jimotojapan.jp/area/shin-yokohama.html",
-    "en": "https://jimotojapan.jp/en/area/shin-yokohama.html"
+    "en": "https://jimotojapan.jp/en/area/shin-yokohama.html",
+    "ko": "https://jimotojapan.jp/ko/area/shin-yokohama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/shin-yokohama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/shin-yokohama.html"
    },
    "facts_json": "https://jimotojapan.jp/data/shin-yokohama.json",
    "base_station": {
@@ -5490,7 +5523,10 @@
    "region": "kanto",
    "pages": {
     "ja": "https://jimotojapan.jp/area/minatomirai.html",
-    "en": "https://jimotojapan.jp/en/area/minatomirai.html"
+    "en": "https://jimotojapan.jp/en/area/minatomirai.html",
+    "ko": "https://jimotojapan.jp/ko/area/minatomirai.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/minatomirai.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/minatomirai.html"
    },
    "facts_json": "https://jimotojapan.jp/data/minatomirai.json",
    "base_station": {
@@ -5557,7 +5593,10 @@
    "region": "kanto",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kannai.html",
-    "en": "https://jimotojapan.jp/en/area/kannai.html"
+    "en": "https://jimotojapan.jp/en/area/kannai.html",
+    "ko": "https://jimotojapan.jp/ko/area/kannai.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kannai.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kannai.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kannai.json",
    "base_station": {
@@ -5630,9 +5669,9 @@
    "names": {
     "ja": "江の島・藤沢",
     "en": "Enoshima / Fujisawa",
-    "ko": "에노시마",
-    "zh-Hans": "江之岛",
-    "zh-Hant": "江之島"
+    "ko": "에노시마·후지사와",
+    "zh-Hans": "江之岛・藤泽",
+    "zh-Hant": "江之島・藤澤"
    },
    "prefecture": {
     "ja": "神奈川県",
@@ -5641,7 +5680,10 @@
    "region": "kanto",
    "pages": {
     "ja": "https://jimotojapan.jp/area/enoshima.html",
-    "en": "https://jimotojapan.jp/en/area/enoshima.html"
+    "en": "https://jimotojapan.jp/en/area/enoshima.html",
+    "ko": "https://jimotojapan.jp/ko/area/enoshima.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/enoshima.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/enoshima.html"
    },
    "facts_json": "https://jimotojapan.jp/data/enoshima.json",
    "base_station": {
@@ -6192,7 +6234,7 @@
    "names": {
     "ja": "栄（名古屋）",
     "en": "Sakae (Nagoya)",
-    "ko": "사카에（나고야）",
+    "ko": "사카에(나고야)",
     "zh-Hans": "荣（名古屋）",
     "zh-Hant": "榮（名古屋）"
    },
@@ -6203,7 +6245,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/sakae.html",
-    "en": "https://jimotojapan.jp/en/area/sakae.html"
+    "en": "https://jimotojapan.jp/en/area/sakae.html",
+    "ko": "https://jimotojapan.jp/ko/area/sakae.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/sakae.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/sakae.html"
    },
    "facts_json": "https://jimotojapan.jp/data/sakae.json",
    "base_station": {
@@ -6589,7 +6634,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/nagano.html",
-    "en": "https://jimotojapan.jp/en/area/nagano.html"
+    "en": "https://jimotojapan.jp/en/area/nagano.html",
+    "ko": "https://jimotojapan.jp/ko/area/nagano.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/nagano.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/nagano.html"
    },
    "facts_json": "https://jimotojapan.jp/data/nagano.json",
    "base_station": {
@@ -6725,7 +6773,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/sado.html",
-    "en": "https://jimotojapan.jp/en/area/sado.html"
+    "en": "https://jimotojapan.jp/en/area/sado.html",
+    "ko": "https://jimotojapan.jp/ko/area/sado.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/sado.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/sado.html"
    },
    "facts_json": "https://jimotojapan.jp/data/sado.json",
    "good_for": {
@@ -6739,7 +6790,23 @@
    },
    "think_twice_if": [
     "You want to see the whole island in a day"
-   ]
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Niigata Port",
+      "from_ja": "新潟港",
+      "minutes": 67,
+      "fare_yen": 8200,
+      "how_en": "Sado Kisen jetfoil to Ryotsu Port (adult ¥8,200 one way); car ferry 2nd class ¥3,520 (January–March 2027 fares)",
+      "sources": [
+       "https://www.sadokisen.co.jp/faretables/niigata_jetfoil?ym=202701",
+       "https://www.sadokisen.co.jp/faretables/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "toyama",
@@ -7184,9 +7251,9 @@
    "names": {
     "ja": "湯田中・渋温泉（スノーモンキー）",
     "en": "Yudanaka & Shibu Onsen (Snow Monkeys)",
-    "ko": "유다나카·시부 온천（원숭이 온천）",
-    "zh-Hans": "汤田中・涩温泉（雪猴）",
-    "zh-Hant": "湯田中・澀溫泉（雪猴）"
+    "ko": "유다나카·시부 온천",
+    "zh-Hans": "汤田中・涩温泉",
+    "zh-Hant": "湯田中・澀溫泉"
    },
    "prefecture": {
     "ja": "長野県",
@@ -7195,7 +7262,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/yudanaka.html",
-    "en": "https://jimotojapan.jp/en/area/yudanaka.html"
+    "en": "https://jimotojapan.jp/en/area/yudanaka.html",
+    "ko": "https://jimotojapan.jp/ko/area/yudanaka.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/yudanaka.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/yudanaka.html"
    },
    "facts_json": "https://jimotojapan.jp/data/yudanaka.json",
    "base_station": {
@@ -7435,7 +7505,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/shirakawago.html",
-    "en": "https://jimotojapan.jp/en/area/shirakawago.html"
+    "en": "https://jimotojapan.jp/en/area/shirakawago.html",
+    "ko": "https://jimotojapan.jp/ko/area/shirakawago.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/shirakawago.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/shirakawago.html"
    },
    "facts_json": "https://jimotojapan.jp/data/shirakawago.json",
    "good_for": {
@@ -7685,7 +7758,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kanayama.html",
-    "en": "https://jimotojapan.jp/en/area/kanayama.html"
+    "en": "https://jimotojapan.jp/en/area/kanayama.html",
+    "ko": "https://jimotojapan.jp/ko/area/kanayama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kanayama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kanayama.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kanayama.json",
    "base_station": {
@@ -7743,7 +7819,10 @@
    "region": "chubu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/inuyama.html",
-    "en": "https://jimotojapan.jp/en/area/inuyama.html"
+    "en": "https://jimotojapan.jp/en/area/inuyama.html",
+    "ko": "https://jimotojapan.jp/ko/area/inuyama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/inuyama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/inuyama.html"
    },
    "facts_json": "https://jimotojapan.jp/data/inuyama.json",
    "base_station": {
@@ -9307,7 +9386,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/himeji.html",
-    "en": "https://jimotojapan.jp/en/area/himeji.html"
+    "en": "https://jimotojapan.jp/en/area/himeji.html",
+    "ko": "https://jimotojapan.jp/ko/area/himeji.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/himeji.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/himeji.html"
    },
    "facts_json": "https://jimotojapan.jp/data/himeji.json",
    "base_station": {
@@ -9411,7 +9493,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/ise.html",
-    "en": "https://jimotojapan.jp/en/area/ise.html"
+    "en": "https://jimotojapan.jp/en/area/ise.html",
+    "ko": "https://jimotojapan.jp/ko/area/ise.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/ise.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/ise.html"
    },
    "facts_json": "https://jimotojapan.jp/data/ise.json",
    "base_station": {
@@ -9420,6 +9505,8 @@
    },
    "good_for": {
     "themes": [
+     "temples-shrines",
+     "dining",
      "history",
      "culture"
     ],
@@ -9448,7 +9535,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/toba.html",
-    "en": "https://jimotojapan.jp/en/area/toba.html"
+    "en": "https://jimotojapan.jp/en/area/toba.html",
+    "ko": "https://jimotojapan.jp/ko/area/toba.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/toba.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/toba.html"
    },
    "facts_json": "https://jimotojapan.jp/data/toba.json",
    "base_station": {
@@ -9457,6 +9547,8 @@
    },
    "good_for": {
     "themes": [
+     "dining",
+     "family",
      "culture",
      "nature"
     ],
@@ -11665,6 +11757,7 @@
     "themes": [
      "temples-shrines",
      "history",
+     "dining",
      "culture"
     ],
     "stay_here_if": [
@@ -12153,7 +12246,8 @@
     "themes": [
      "temples-shrines",
      "nature",
-     "history"
+     "history",
+     "dining"
     ],
     "stay_here_if": [
      "A calm riverside residential area rather than the tourist core",
@@ -12242,7 +12336,8 @@
    "good_for": {
     "themes": [
      "temples-shrines",
-     "nature"
+     "nature",
+     "dining"
     ],
     "stay_here_if": [
      "A quiet night in the valley and Sanzen-in first thing",
@@ -12328,7 +12423,8 @@
    "good_for": {
     "themes": [
      "temples-shrines",
-     "nature"
+     "nature",
+     "dining"
     ],
     "stay_here_if": [
      "A quiet night at a mountain inn",
@@ -12735,7 +12831,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/arima.html",
-    "en": "https://jimotojapan.jp/en/area/arima.html"
+    "en": "https://jimotojapan.jp/en/area/arima.html",
+    "ko": "https://jimotojapan.jp/ko/area/arima.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/arima.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/arima.html"
    },
    "facts_json": "https://jimotojapan.jp/data/arima.json",
    "base_station": {
@@ -12793,7 +12892,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kinosaki.html",
-    "en": "https://jimotojapan.jp/en/area/kinosaki.html"
+    "en": "https://jimotojapan.jp/en/area/kinosaki.html",
+    "ko": "https://jimotojapan.jp/ko/area/kinosaki.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kinosaki.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kinosaki.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kinosaki.json",
    "base_station": {
@@ -12803,6 +12905,7 @@
    "good_for": {
     "themes": [
      "onsen",
+     "dining",
      "culture",
      "history"
     ],
@@ -12839,6 +12942,7 @@
    "facts_json": "https://jimotojapan.jp/data/awaji.json",
    "good_for": {
     "themes": [
+     "dining",
      "nature",
      "culture"
     ],
@@ -12900,7 +13004,9 @@
    },
    "good_for": {
     "themes": [
-     "history"
+     "dining",
+     "history",
+     "museums"
     ],
     "stay_here_if": [
      "An inexpensive base between Kobe, Himeji and Awaji"
@@ -13032,6 +13138,7 @@
    "good_for": {
     "themes": [
      "history",
+     "dining",
      "culture"
     ],
     "stay_here_if": [
@@ -13116,7 +13223,9 @@
    },
    "good_for": {
     "themes": [
-     "history"
+     "history",
+     "dining",
+     "nature"
     ],
     "stay_here_if": [
      "Touring Hikone, Nagahama and Omi-Hachiman",
@@ -13153,7 +13262,9 @@
    "good_for": {
     "themes": [
      "history",
-     "nature"
+     "dining",
+     "nature",
+     "culture"
     ],
     "stay_here_if": [
      "Seeing the Sagicho bonfires at night",
@@ -13192,7 +13303,9 @@
    },
    "good_for": {
     "themes": [
-     "history"
+     "history",
+     "dining",
+     "culture"
     ],
     "stay_here_if": [
      "Touring Chikubushima and the north of the lake",
@@ -13253,7 +13366,9 @@
    "good_for": {
     "themes": [
      "onsen",
-     "nature"
+     "waterfront",
+     "nature",
+     "dining"
     ],
     "stay_here_if": [
      "Onsen and beach together",
@@ -13280,7 +13395,10 @@
    "region": "kansai",
    "pages": {
     "ja": "https://jimotojapan.jp/area/koyasan.html",
-    "en": "https://jimotojapan.jp/en/area/koyasan.html"
+    "en": "https://jimotojapan.jp/en/area/koyasan.html",
+    "ko": "https://jimotojapan.jp/ko/area/koyasan.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/koyasan.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/koyasan.html"
    },
    "facts_json": "https://jimotojapan.jp/data/koyasan.json",
    "base_station": {
@@ -13289,6 +13407,7 @@
    },
    "good_for": {
     "themes": [
+     "temples-shrines",
      "history",
      "culture",
      "nature"
@@ -13442,9 +13561,9 @@
    "names": {
     "ja": "宮島口",
     "en": "Miyajimaguchi (for Miyajima)",
-    "ko": "미야지마구치",
-    "zh-Hans": "宫岛口",
-    "zh-Hant": "宮島口"
+    "ko": "미야지마구치(미야지마 방면)",
+    "zh-Hans": "宫岛口（前往宫岛）",
+    "zh-Hant": "宮島口（前往宮島）"
    },
    "prefecture": {
     "ja": "広島県",
@@ -13453,7 +13572,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/miyajima.html",
-    "en": "https://jimotojapan.jp/en/area/miyajima.html"
+    "en": "https://jimotojapan.jp/en/area/miyajima.html",
+    "ko": "https://jimotojapan.jp/ko/area/miyajima.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/miyajima.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/miyajima.html"
    },
    "facts_json": "https://jimotojapan.jp/data/miyajima.json",
    "base_station": {
@@ -13464,7 +13586,8 @@
     "themes": [
      "history",
      "culture",
-     "nature"
+     "nature",
+     "dining"
     ],
     "stay_here_if": [
      "Crossing first thing in the morning before the crowds",
@@ -13503,7 +13626,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/okayama.html",
-    "en": "https://jimotojapan.jp/en/area/okayama.html"
+    "en": "https://jimotojapan.jp/en/area/okayama.html",
+    "ko": "https://jimotojapan.jp/ko/area/okayama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/okayama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/okayama.html"
    },
    "facts_json": "https://jimotojapan.jp/data/okayama.json",
    "base_station": {
@@ -13541,7 +13667,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kurashiki.html",
-    "en": "https://jimotojapan.jp/en/area/kurashiki.html"
+    "en": "https://jimotojapan.jp/en/area/kurashiki.html",
+    "ko": "https://jimotojapan.jp/ko/area/kurashiki.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kurashiki.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kurashiki.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kurashiki.json",
    "base_station": {
@@ -13689,6 +13818,7 @@
    "good_for": {
     "themes": [
      "nature",
+     "dining",
      "museums"
     ],
     "stay_here_if": [
@@ -13788,7 +13918,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/matsue.html",
-    "en": "https://jimotojapan.jp/en/area/matsue.html"
+    "en": "https://jimotojapan.jp/en/area/matsue.html",
+    "ko": "https://jimotojapan.jp/ko/area/matsue.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/matsue.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/matsue.html"
    },
    "facts_json": "https://jimotojapan.jp/data/matsue.json",
    "base_station": {
@@ -13816,7 +13949,7 @@
    "names": {
     "ja": "出雲大社",
     "en": "Izumo Taisha",
-    "ko": "이즈모 타이샤",
+    "ko": "이즈모타이샤",
     "zh-Hans": "出云大社",
     "zh-Hant": "出雲大社"
    },
@@ -13827,7 +13960,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/izumo.html",
-    "en": "https://jimotojapan.jp/en/area/izumo.html"
+    "en": "https://jimotojapan.jp/en/area/izumo.html",
+    "ko": "https://jimotojapan.jp/ko/area/izumo.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/izumo.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/izumo.html"
    },
    "facts_json": "https://jimotojapan.jp/data/izumo.json",
    "base_station": {
@@ -13928,8 +14064,8 @@
     "ja": "隠岐諸島",
     "en": "Oki Islands",
     "ko": "오키 제도",
-    "zh-Hans": "隐岐诸岛",
-    "zh-Hant": "隱岐諸島"
+    "zh-Hans": "隐岐群岛",
+    "zh-Hant": "隱岐群島"
    },
    "prefecture": {
     "ja": "島根県",
@@ -13938,9 +14074,40 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/oki.html",
-    "en": "https://jimotojapan.jp/en/area/oki.html"
+    "en": "https://jimotojapan.jp/en/area/oki.html",
+    "ko": "https://jimotojapan.jp/ko/area/oki.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/oki.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/oki.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/oki.json"
+   "facts_json": "https://jimotojapan.jp/data/oki.json",
+   "good_for": {
+    "themes": [
+     "waterfront",
+     "nature"
+    ],
+    "stay_here_if": [
+     "Walking among cliffs and grazing land"
+    ]
+   },
+   "think_twice_if": [
+    "A day trip: sailings are few, so plan to stay overnight"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Shichirui Port",
+      "from_ja": "七類港",
+      "minutes": 145,
+      "fare_yen": 3870,
+      "how_en": "Oki Kisen ferry to Saigo Port (2nd class adult ¥3,870 one way). The Rainbow Jet fast boat is ¥7,360 and must be booked (fares revised 1 June 2026)",
+      "sources": [
+       "https://www.oki-kisen.co.jp/fare/",
+       "https://www.oki-kisen.co.jp/timetable/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "onomichi",
@@ -14024,7 +14191,10 @@
    "region": "chugoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/hatchobori.html",
-    "en": "https://jimotojapan.jp/en/area/hatchobori.html"
+    "en": "https://jimotojapan.jp/en/area/hatchobori.html",
+    "ko": "https://jimotojapan.jp/ko/area/hatchobori.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/hatchobori.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/hatchobori.html"
    },
    "facts_json": "https://jimotojapan.jp/data/hatchobori.json",
    "base_station": {
@@ -14204,7 +14374,10 @@
    "region": "shikoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/takamatsu.html",
-    "en": "https://jimotojapan.jp/en/area/takamatsu.html"
+    "en": "https://jimotojapan.jp/en/area/takamatsu.html",
+    "ko": "https://jimotojapan.jp/ko/area/takamatsu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/takamatsu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/takamatsu.html"
    },
    "facts_json": "https://jimotojapan.jp/data/takamatsu.json",
    "base_station": {
@@ -14386,7 +14559,10 @@
    "facts_json": "https://jimotojapan.jp/data/naoshima.json",
    "good_for": {
     "themes": [
-     "views"
+     "museums",
+     "waterfront",
+     "views",
+     "history"
     ],
     "stay_here_if": [
      "A day each for Chichu and the Art House Project",
@@ -14421,6 +14597,7 @@
    "facts_json": "https://jimotojapan.jp/data/shodoshima.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "nature",
      "dining"
     ],
@@ -14583,7 +14760,10 @@
    "region": "shikoku",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kochi.html",
-    "en": "https://jimotojapan.jp/en/area/kochi.html"
+    "en": "https://jimotojapan.jp/en/area/kochi.html",
+    "ko": "https://jimotojapan.jp/ko/area/kochi.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kochi.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kochi.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kochi.json",
    "base_station": {
@@ -15075,8 +15255,8 @@
     "ja": "湯布院",
     "en": "Yufuin",
     "ko": "유후인",
-    "zh-Hans": "由布院",
-    "zh-Hant": "由布院"
+    "zh-Hans": "汤布院",
+    "zh-Hant": "湯布院"
    },
    "prefecture": {
     "ja": "大分県",
@@ -15085,7 +15265,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/yufuin.html",
-    "en": "https://jimotojapan.jp/en/area/yufuin.html"
+    "en": "https://jimotojapan.jp/en/area/yufuin.html",
+    "ko": "https://jimotojapan.jp/ko/area/yufuin.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/yufuin.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/yufuin.html"
    },
    "facts_json": "https://jimotojapan.jp/data/yufuin.json",
    "base_station": {
@@ -15215,7 +15398,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kumamoto.html",
-    "en": "https://jimotojapan.jp/en/area/kumamoto.html"
+    "en": "https://jimotojapan.jp/en/area/kumamoto.html",
+    "ko": "https://jimotojapan.jp/ko/area/kumamoto.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kumamoto.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kumamoto.html"
    },
    "facts_json": "https://jimotojapan.jp/data/kumamoto.json",
    "base_station": {
@@ -15340,7 +15526,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/dazaifu.html",
-    "en": "https://jimotojapan.jp/en/area/dazaifu.html"
+    "en": "https://jimotojapan.jp/en/area/dazaifu.html",
+    "ko": "https://jimotojapan.jp/ko/area/dazaifu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/dazaifu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/dazaifu.html"
    },
    "facts_json": "https://jimotojapan.jp/data/dazaifu.json",
    "base_station": {
@@ -15349,6 +15538,7 @@
    },
    "good_for": {
     "themes": [
+     "temples-shrines",
      "history",
      "street-food",
      "museums"
@@ -15387,6 +15577,8 @@
    },
    "good_for": {
     "themes": [
+     "dining",
+     "history",
      "markets"
     ],
     "stay_here_if": [
@@ -15414,7 +15606,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/nakasu.html",
-    "en": "https://jimotojapan.jp/en/area/nakasu.html"
+    "en": "https://jimotojapan.jp/en/area/nakasu.html",
+    "ko": "https://jimotojapan.jp/ko/area/nakasu.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/nakasu.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/nakasu.html"
    },
    "facts_json": "https://jimotojapan.jp/data/nakasu.json",
    "base_station": {
@@ -15423,7 +15618,9 @@
    },
    "good_for": {
     "themes": [
-     "nightlife"
+     "dining",
+     "nightlife",
+     "culture"
     ],
     "stay_here_if": [
      "Walking to and from the yatai at night",
@@ -15498,7 +15695,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/mojiko.html",
-    "en": "https://jimotojapan.jp/en/area/mojiko.html"
+    "en": "https://jimotojapan.jp/en/area/mojiko.html",
+    "ko": "https://jimotojapan.jp/ko/area/mojiko.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/mojiko.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/mojiko.html"
    },
    "facts_json": "https://jimotojapan.jp/data/mojiko.json",
    "base_station": {
@@ -15507,6 +15707,8 @@
    },
    "good_for": {
     "themes": [
+     "history",
+     "dining",
      "views"
     ],
     "stay_here_if": [
@@ -15533,7 +15735,10 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/yanagawa.html",
-    "en": "https://jimotojapan.jp/en/area/yanagawa.html"
+    "en": "https://jimotojapan.jp/en/area/yanagawa.html",
+    "ko": "https://jimotojapan.jp/ko/area/yanagawa.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/yanagawa.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/yanagawa.html"
    },
    "facts_json": "https://jimotojapan.jp/data/yanagawa.json",
    "base_station": {
@@ -15541,7 +15746,11 @@
     "name_en": "Nishitetsu-Yanagawa"
    },
    "good_for": {
-    "themes": [],
+    "themes": [
+     "waterfront",
+     "dining",
+     "history"
+    ],
     "stay_here_if": [
      "Joining or watching the Hakushu Festival night parade"
     ]
@@ -15602,6 +15811,8 @@
    },
    "good_for": {
     "themes": [
+     "culture",
+     "history",
      "shopping"
     ],
     "stay_here_if": [
@@ -15640,7 +15851,9 @@
    },
    "good_for": {
     "themes": [
-     "onsen"
+     "onsen",
+     "history",
+     "nature"
     ],
     "stay_here_if": [
      "Bathing at Motoyu from 6:30 a.m.",
@@ -15676,7 +15889,9 @@
    },
    "good_for": {
     "themes": [
-     "onsen"
+     "onsen",
+     "dining",
+     "culture"
     ],
     "stay_here_if": [
      "Bathing at Siebold-no-Yu from 6:00",
@@ -15711,7 +15926,11 @@
     "name_en": "Karatsu"
    },
    "good_for": {
-    "themes": [],
+    "themes": [
+     "history",
+     "culture",
+     "dining"
+    ],
     "stay_here_if": [
      "Seeing the night float parade at Kunchi",
      "Being at Yobuko's 7:30 morning market"
@@ -15745,7 +15964,11 @@
     "name_en": "Huis Ten Bosch"
    },
    "good_for": {
-    "themes": [],
+    "themes": [
+     "family",
+     "views",
+     "nature"
+    ],
     "stay_here_if": [
      "Staying for the evening lights and returning the next day"
     ]
@@ -15798,6 +16021,7 @@
    "facts_json": "https://jimotojapan.jp/data/goto.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "culture",
      "nature"
     ],
@@ -15851,6 +16075,8 @@
    },
    "good_for": {
     "themes": [
+     "dining",
+     "waterfront",
      "views"
     ],
     "stay_here_if": [
@@ -15952,7 +16178,8 @@
    "good_for": {
     "themes": [
      "nature",
-     "views"
+     "views",
+     "temples-shrines"
     ],
     "stay_here_if": [
      "Seeing the cloud sea from the caldera rim at dawn",
@@ -15985,7 +16212,8 @@
    "good_for": {
     "themes": [
      "onsen",
-     "nature"
+     "nature",
+     "views"
     ],
     "stay_here_if": [
      "Hopping between several open-air baths",
@@ -16090,6 +16318,8 @@
    },
    "good_for": {
     "themes": [
+     "history",
+     "dining",
      "onsen"
     ],
     "stay_here_if": [
@@ -16125,7 +16355,11 @@
     "name_en": "Usa"
    },
    "good_for": {
-    "themes": [],
+    "themes": [
+     "temples-shrines",
+     "dining",
+     "history"
+    ],
     "stay_here_if": [
      "Basing yourself for Kunisaki's temples by car"
     ]
@@ -16159,6 +16393,8 @@
    },
    "good_for": {
     "themes": [
+     "history",
+     "dining",
      "onsen"
     ],
     "stay_here_if": [
@@ -16191,6 +16427,8 @@
    "facts_json": "https://jimotojapan.jp/data/kunisaki.json",
    "good_for": {
     "themes": [
+     "temples-shrines",
+     "history",
      "nature"
     ],
     "stay_here_if": [
@@ -16241,12 +16479,17 @@
    "region": "kyushu",
    "pages": {
     "ja": "https://jimotojapan.jp/area/takachiho.html",
-    "en": "https://jimotojapan.jp/en/area/takachiho.html"
+    "en": "https://jimotojapan.jp/en/area/takachiho.html",
+    "ko": "https://jimotojapan.jp/ko/area/takachiho.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/takachiho.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/takachiho.html"
    },
    "facts_json": "https://jimotojapan.jp/data/takachiho.json",
    "good_for": {
     "themes": [
-     "nature"
+     "nature",
+     "history",
+     "temples-shrines"
     ],
     "stay_here_if": [
      "Seeing both the night kagura and the dawn cloud sea at Kunimigaoka",
@@ -16372,6 +16615,7 @@
    "good_for": {
     "themes": [
      "onsen",
+     "temples-shrines",
      "nature"
     ],
     "stay_here_if": [
@@ -16408,7 +16652,8 @@
    "good_for": {
     "themes": [
      "nature",
-     "onsen"
+     "onsen",
+     "waterfront"
     ],
     "stay_here_if": [
      "Climbing to Jomon Sugi (the pre-dawn start needs a night before)",
@@ -16459,6 +16704,7 @@
    "facts_json": "https://jimotojapan.jp/data/amami.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "nature",
      "culture"
     ],
@@ -16546,7 +16792,9 @@
    },
    "facts_json": "https://jimotojapan.jp/data/yoron.json",
    "good_for": {
-    "themes": [],
+    "themes": [
+     "waterfront"
+    ],
     "stay_here_if": [
      "Coral-reef seas on a quiet island"
     ]
@@ -16753,6 +17001,7 @@
    "good_for": {
     "themes": [
      "shopping",
+     "waterfront",
      "nightlife"
     ],
     "stay_here_if": [
@@ -16788,6 +17037,7 @@
    "facts_json": "https://jimotojapan.jp/data/onna.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "nature"
     ],
     "stay_here_if": [
@@ -16818,7 +17068,11 @@
    },
    "facts_json": "https://jimotojapan.jp/data/motobu.json",
    "good_for": {
-    "themes": [],
+    "themes": [
+     "family",
+     "waterfront",
+     "dining"
+    ],
     "stay_here_if": [
      "Seeing the aquarium at opening or late in the day",
      "Taking an early boat to Minna Island"
@@ -16852,6 +17106,7 @@
    "facts_json": "https://jimotojapan.jp/data/miyako.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "nature",
      "dining"
     ],
@@ -16888,6 +17143,7 @@
    "facts_json": "https://jimotojapan.jp/data/ishigaki.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "dining",
      "nature"
     ],
@@ -16948,6 +17204,7 @@
    "facts_json": "https://jimotojapan.jp/data/kerama.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "nature"
     ],
     "stay_here_if": [
@@ -17001,6 +17258,7 @@
    "facts_json": "https://jimotojapan.jp/data/taketomi.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "culture"
     ],
     "stay_here_if": [
@@ -17052,6 +17310,7 @@
    "facts_json": "https://jimotojapan.jp/data/iriomote.json",
    "good_for": {
     "themes": [
+     "waterfront",
      "nature"
     ],
     "stay_here_if": [
@@ -17183,7 +17442,9 @@
    "facts_json": "https://jimotojapan.jp/data/kouri.json",
    "good_for": {
     "themes": [
-     "views"
+     "waterfront",
+     "views",
+     "dining"
     ],
     "stay_here_if": [
      "Touring the north with Nakijin and Motobu"
@@ -17236,7 +17497,9 @@
    },
    "facts_json": "https://jimotojapan.jp/data/irabu.json",
    "good_for": {
-    "themes": [],
+    "themes": [
+     "waterfront"
+    ],
     "stay_here_if": [
      "A drive from Miyako for beaches and sunsets"
     ]
@@ -17276,9 +17539,41 @@
    "region": "okinawa",
    "pages": {
     "ja": "https://jimotojapan.jp/area/kohama.html",
-    "en": "https://jimotojapan.jp/en/area/kohama.html"
+    "en": "https://jimotojapan.jp/en/area/kohama.html",
+    "ko": "https://jimotojapan.jp/ko/area/kohama.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/kohama.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/kohama.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/kohama.json"
+   "facts_json": "https://jimotojapan.jp/data/kohama.json",
+   "good_for": {
+    "themes": [
+     "waterfront",
+     "nature"
+    ],
+    "stay_here_if": [
+     "A day trip from Ishigaki by bicycle",
+     "A quiet stay at a resort hotel"
+    ]
+   },
+   "think_twice_if": [
+    "Night dining and shopping: shops are few and nights are quiet"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Ishigaki Port Island Terminal",
+      "from_ja": "石垣港離島ターミナル",
+      "minutes": 25,
+      "fare_yen": 1720,
+      "how_en": "Anei Kanko fast boat to Kohama Port (adult ¥1,720 one way, ¥3,340 return, fuel surcharge included, from 1 April 2026)",
+      "sources": [
+       "https://aneikankou.co.jp/files/manager/pdf/price/price20260401.pdf",
+       "https://aneikankou.co.jp/files/manager/pdf/timetable/2026.10.1-2027.3.31.pdf"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "kumejima",
@@ -17425,7 +17720,7 @@
    "names": {
     "ja": "大通（札幌）",
     "en": "Odori (Sapporo)",
-    "ko": "오도리（삿포로）",
+    "ko": "오도리(삿포로)",
     "zh-Hans": "大通（札幌）",
     "zh-Hant": "大通（札幌）"
    },
@@ -17436,7 +17731,10 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/odori.html",
-    "en": "https://jimotojapan.jp/en/area/odori.html"
+    "en": "https://jimotojapan.jp/en/area/odori.html",
+    "ko": "https://jimotojapan.jp/ko/area/odori.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/odori.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/odori.html"
    },
    "facts_json": "https://jimotojapan.jp/data/odori.json",
    "base_station": {
@@ -17798,9 +18096,40 @@
    "region": "hokkaido",
    "pages": {
     "ja": "https://jimotojapan.jp/area/rishiri.html",
-    "en": "https://jimotojapan.jp/en/area/rishiri.html"
+    "en": "https://jimotojapan.jp/en/area/rishiri.html",
+    "ko": "https://jimotojapan.jp/ko/area/rishiri.html",
+    "zh-Hans": "https://jimotojapan.jp/zh-hans/area/rishiri.html",
+    "zh-Hant": "https://jimotojapan.jp/zh-hant/area/rishiri.html"
    },
-   "facts_json": "https://jimotojapan.jp/data/rishiri.json"
+   "facts_json": "https://jimotojapan.jp/data/rishiri.json",
+   "good_for": {
+    "themes": [
+     "waterfront",
+     "nature"
+    ],
+    "stay_here_if": [
+     "Summer walks among flowers and mountain views"
+    ]
+   },
+   "think_twice_if": [
+    "A winter visit: ponds and lookouts close for snow, and sailings are often cancelled"
+   ],
+   "getting_there": {
+    "checked": "2027-01-01",
+    "routes": [
+     {
+      "from_en": "Wakkanai Port",
+      "from_ja": "稚内港",
+      "minutes": 100,
+      "fare_yen": 3590,
+      "how_en": "Heartland Ferry to Oshidomari on Rishiri (2nd class adult ¥3,590 one way); to Kafuka on Rebun, ¥3,950",
+      "sources": [
+       "https://heartlandferry.jp/faretable/",
+       "https://heartlandferry.jp/timetable/"
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "hachinohe",
@@ -19903,7 +20232,8 @@
     "themes": [
      "shopping",
      "local-life",
-     "nightlife"
+     "nightlife",
+     "culture"
     ],
     "stay_here_if": [
      "You want an unpolished neighbourhood close to Shinjuku",
@@ -20530,7 +20860,9 @@
    },
    "good_for": {
     "themes": [
-     "nature"
+     "culture",
+     "nature",
+     "dining"
     ],
     "stay_here_if": [
      "You want to watch the festival fireworks to the end",

@@ -14,7 +14,7 @@
       clear_q: "保存した項目とメモをすべて消します。よろしいですか？", imp_ok: "{n}件を読み込みました", imp_bad: "読み込めませんでした（Jimoto Japan で書き出したファイルを選んでください）",
       copy: "コピー", copied: "コピーしました", shared_h: "共有された旅のメモ（{n}件）", shared_add: "自分の旅のメモに加える", shared_close: "閉じる",
       shared_ok: "{n}件を加えました", map_h: "地図", map_none: "位置の分かる項目を保存すると、ここに地図が出ます。", count: "{n}件", other: "そのほか",
-      kind_h: "見どころ", kind_s: "店", kind_n: "周辺", kind_p: "テーマのスポット", kind_a: "エリア", kind_x: "",
+      kind_h: "見どころ", kind_s: "店", kind_n: "周辺", kind_p: "テーマのスポット", kind_a: "エリア", kind_x: "", stay: "このエリアで宿を探す", stay_cmp: "宿をくらべる",
       ord: "回る順番に並べる", ord_done: "近い順に並べ替えました（直線距離の計算。元に戻すには「上へ・下へ」で動かします）", ord_need: "位置の分かる所が2か所以上あると、回る順番に並べられます。", leg: "次まで{d}・徒歩なら約{m}分（直線×1.3の目安）", leg_far: "次まで{d}（歩くと遠いので、電車・バスが便利）", km: "約{n} km", m: "約{n} m", ord_maps: "順番どおりに地図で開く", ord_leg: "{a}→{b}", ord_total: "合計 {d}", ord_nopos: "位置の分からない所（{n}か所）は最後に置きました",
       off: "通信がなくても開けるようにする", off_ok: "この端末に {n} ページを控えました。電波がない所でも、旅のメモと☆保存したページが開けます（写真と地図の絵は除く。控えはこの端末の中だけ）。", off_up: "控えを新しくする", off_rm: "控えを消す", off_rmok: "控えを消しました", off_no: "このブラウザでは使えません（印刷するか、ファイルに書き出してください）", off_busy: "控えています…", off_on: "通信なしで開ける：{n} ページ" },
     en: { empty: "Nothing saved yet. Tap \u201c\u2606 Save\u201d on an area, a sight or a shop and it will appear here.",
@@ -23,7 +23,7 @@
       clear_q: "Delete all saved items and notes?", imp_ok: "Imported {n} items", imp_bad: "Couldn't read that file (choose a file exported from Jimoto Japan).",
       copy: "Copy", copied: "Copied", shared_h: "A shared trip ({n} items)", shared_add: "Add to my trip", shared_close: "Close",
       shared_ok: "Added {n} items", map_h: "Map", map_none: "Save places with a location and they will appear on this map.", count: "{n} items", other: "Other",
-      kind_h: "Sight", kind_s: "Shop", kind_n: "Nearby", kind_p: "Theme spot", kind_a: "Area", kind_x: "",
+      kind_h: "Sight", kind_s: "Shop", kind_n: "Nearby", kind_p: "Theme spot", kind_a: "Area", kind_x: "", stay: "Find hotels in this area", stay_cmp: "Compare hotels",
       ord: "Put in visiting order", ord_done: "Sorted by distance (straight-line calculation; use Move up / Move down to change it).", ord_need: "Save at least two places with a location to sort them into a route.", leg: "{d} to the next stop · ~{m} min on foot (straight line ×1.3)", leg_far: "{d} to the next stop (far to walk — a train or bus is easier)", km: "~{n} km", m: "~{n} m", ord_maps: "Open the stops in order in a map app", ord_leg: "{a} → {b}", ord_total: "Total {d}", ord_nopos: "{n} places without a location were put last",
       off: "Make it work offline", off_ok: "Saved {n} pages on this device. Your trip notes and ☆-saved pages open without a signal (photos and map tiles excluded; stored only on this device).", off_up: "Update the offline copy", off_rm: "Delete the offline copy", off_rmok: "Offline copy deleted", off_no: "This browser can't do this (print it or export a file instead)", off_busy: "Saving…", off_on: "Available offline: {n} pages" },
   };
@@ -34,7 +34,7 @@
     clear_q: "저장한 항목과 메모를 모두 지웁니다. 괜찮습니까?", imp_ok: "{n}건을 불러왔습니다", imp_bad: "불러오지 못했습니다 (Jimoto Japan에서 내보낸 파일을 선택하세요)",
     copy: "복사", copied: "복사했습니다", shared_h: "공유받은 여행 메모 ({n}건)", shared_add: "내 여행 메모에 추가", shared_close: "닫기",
     shared_ok: "{n}건을 추가했습니다", map_h: "지도", map_none: "위치가 있는 항목을 저장하면 여기에 지도가 나옵니다.", count: "{n}건", other: "기타",
-    kind_h: "볼거리", kind_s: "가게", kind_n: "주변", kind_p: "테마 장소", kind_a: "지역", kind_x: "",
+    kind_h: "볼거리", kind_s: "가게", kind_n: "주변", kind_p: "테마 장소", kind_a: "지역", kind_x: "", stay: "이 지역에서 숙소 찾기", stay_cmp: "숙소 비교",
     ord: "도는 순서로 정렬", ord_done: "가까운 순으로 정렬했습니다(직선거리 계산. 「위로·아래로」로 바꿀 수 있습니다).", ord_need: "위치가 있는 곳이 2곳 이상이면 도는 순서로 정렬할 수 있습니다.", leg: "다음까지 {d}·걸으면 약 {m}분(직선×1.3 기준)", leg_far: "다음까지 {d}(걷기엔 멀어서 전철·버스가 편리)", km: "약 {n}km", m: "약 {n}m", ord_maps: "순서대로 지도에서 열기", ord_leg: "{a} → {b}", ord_total: "합계 {d}", ord_nopos: "위치를 모르는 곳({n}곳)은 마지막에 두었습니다",
       off: "인터넷 없이도 열 수 있게 하기", off_ok: "이 기기에 {n}페이지를 저장했습니다. 전파가 없는 곳에서도 여행 메모와 ☆ 저장한 페이지를 열 수 있습니다(사진과 지도 그림 제외. 이 기기 안에만 저장).", off_up: "저장본 새로 고치기", off_rm: "저장본 지우기", off_rmok: "저장본을 지웠습니다", off_no: "이 브라우저에서는 쓸 수 없습니다(인쇄하거나 파일로 내보내세요)", off_busy: "저장하는 중…", off_on: "오프라인으로 열 수 있음: {n}페이지" };
   TX["zh-Hant"] = { empty: "還沒有收藏的項目。在地區或主題頁按「☆ 收藏」，就會集中到這裡。",
@@ -43,7 +43,7 @@
     clear_q: "要刪除所有收藏的項目與備註嗎？", imp_ok: "已讀入 {n} 件", imp_bad: "無法讀入（請選擇從 Jimoto Japan 匯出的檔案）",
     copy: "複製", copied: "已複製", shared_h: "分享給你的旅程（{n} 件）", shared_add: "加入我的旅程", shared_close: "關閉",
     shared_ok: "已加入 {n} 件", map_h: "地圖", map_none: "收藏有位置的項目後，這裡會出現地圖。", count: "{n} 件", other: "其他",
-    kind_h: "景點", kind_s: "店家", kind_n: "周邊", kind_p: "主題景點", kind_a: "地區", kind_x: "",
+    kind_h: "景點", kind_s: "店家", kind_n: "周邊", kind_p: "主題景點", kind_a: "地區", kind_x: "", stay: "在這個地區找住宿", stay_cmp: "比較住宿",
     ord: "依參觀順序排列", ord_done: "已依距離由近到遠排列（直線距離計算。可用「往上・往下」調整）。", ord_need: "收藏2個以上有位置的地點，就能排出參觀順序。", leg: "到下一站{d}・步行約{m}分（直線×1.3估算）", leg_far: "到下一站{d}（步行較遠，搭電車・巴士較方便）", km: "約{n}公里", m: "約{n}公尺", ord_maps: "依順序在地圖開啟", ord_leg: "{a} → {b}", ord_total: "合計 {d}", ord_nopos: "沒有位置的地點（{n}處）放在最後",
       off: "讓它在沒有網路時也能開啟", off_ok: "已在這台裝置存下 {n} 頁。沒有訊號的地方也能開啟旅程備註與收藏的頁面（不含照片與地圖圖塊。只存在這台裝置）。", off_up: "更新離線副本", off_rm: "刪除離線副本", off_rmok: "已刪除離線副本", off_no: "這個瀏覽器無法使用（請列印或匯出檔案）", off_busy: "儲存中…", off_on: "可離線開啟：{n} 頁" };
   TX["zh-Hans"] = { empty: "还没有收藏的项目。在地区或主题页点「☆ 收藏」，就会集中到这里。",
@@ -52,7 +52,7 @@
     clear_q: "要删除所有收藏的项目与备注吗？", imp_ok: "已读入 {n} 件", imp_bad: "无法读入（请选择从 Jimoto Japan 导出的文件）",
     copy: "复制", copied: "已复制", shared_h: "分享给你的行程（{n} 件）", shared_add: "加入我的行程", shared_close: "关闭",
     shared_ok: "已加入 {n} 件", map_h: "地图", map_none: "收藏有位置的项目后，这里会出现地图。", count: "{n} 件", other: "其他",
-    kind_h: "景点", kind_s: "店铺", kind_n: "周边", kind_p: "主题景点", kind_a: "地区", kind_x: "",
+    kind_h: "景点", kind_s: "店铺", kind_n: "周边", kind_p: "主题景点", kind_a: "地区", kind_x: "", stay: "在这个区域找住宿", stay_cmp: "比较住宿",
     ord: "按游览顺序排列", ord_done: "已按距离由近到远排列（直线距离计算。可用「上移・下移」调整）。", ord_need: "收藏2个以上有位置的地点，就能排出游览顺序。", leg: "到下一站{d}・步行约{m}分钟（直线×1.3估算）", leg_far: "到下一站{d}（步行较远，乘电车・巴士较方便）", km: "约{n}公里", m: "约{n}米", ord_maps: "按顺序在地图打开", ord_leg: "{a} → {b}", ord_total: "合计 {d}", ord_nopos: "没有位置的地点（{n}处）放在最后",
       off: "让它在没有网络时也能打开", off_ok: "已在这台设备存下 {n} 页。没有信号的地方也能打开行程备注与收藏的页面（不含照片与地图图块。只保存在这台设备）。", off_up: "更新离线副本", off_rm: "删除离线副本", off_rmok: "已删除离线副本", off_no: "这个浏览器无法使用（请打印或导出文件）", off_busy: "保存中…", off_on: "可离线打开：{n} 页" };
   // 余白のある計画（必ず・行けたら・自由時間）の文言。圧をかける言い方（「全部回る」「急いで」など）はしない
@@ -298,6 +298,8 @@
       + (view === "day" ? `<button type="button" class="mt-ib" data-act="up" aria-label="${esc(T.up)}">↑</button><button type="button" class="mt-ib" data-act="down" aria-label="${esc(T.down)}">↓</button>` : "")
       + `<button type="button" class="mt-ib mt-del" data-act="del" aria-label="${esc(T.del)}">×</button></div></div>`
       + `<textarea class="mt-note" data-act="note" rows="${x.m ? 2 : 1}" maxlength="500" placeholder="${esc(T.note_ph)}" aria-label="${esc(T.note_ph)}">${esc(x.m)}</textarea>`
+      // 保存した泊まるエリアから宿へ（2027-01-01 利用確認の観察：旅のメモから宿の予約へ進む道が無かった）
+      + (x.t === "a" && x.a ? `<p class="mt-stay noprint"><a href="${esc(J.MROOT + "stay.html?d=a:" + x.a + "&step=2")}">${esc(T.stay)} →</a><a href="${esc(J.MROOT + "compare.html?area=" + x.a)}">${esc(T.stay_cmp)} →</a></p>` : "")
       + `<p class="mt-pnote">${esc(x.m)}</p></li>`;
   }
   function routeUrl(xs) {
