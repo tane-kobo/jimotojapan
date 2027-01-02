@@ -8,9 +8,10 @@
 //        F: [[番号, 日, 長さ 0..3, 消した(1)]]（自由時間）, M: [[番号 "B4", id（""=計画全体）, ひとこと]], P: [[番号, 0=日を変える/1=外す, id, 日, 0=未定/1=OK/2=見送り, 決めた人]],
 //        H: [[番号, 種類, id, 日, 文字]]（変更の記録）, G: {id: 外した時計}, N: {印: 呼び名}, X: [消したひとことの番号] }
 //    版1（最初の形・読むだけ）：#1~a.shinjuku_A3B1~v.bigsight_B0
-//    候補の id：a.<エリア>・v.<会場>・h.<エリア>.<見どころ>・s.<エリア>.<名所の番号>。印は A〜Z の1文字（本人が選ぶ）、呼び名は本人が入れる10字まで（任意）。
+//    候補の id：a.<エリア>・v.<会場>・h.<エリア>.<見どころ>・s.<エリア>.<名所の番号>・o.<エリア>.<店>・n.<エリア>.<周辺>・t.<テーマ>.<スポット>（o・n・t は 2027-01-01 から）。印は A〜Z の1文字（本人が選ぶ）、呼び名は本人が入れる10字まで（任意）。
 //    ひとことは80字まで。URL・メールアドレス・電話番号のような並びは、入れたときに［…］に置き換える。リンクの中身は受け取った人に全部見える（画面に書く）。
-// 2. 「＋ 旅の候補に足す」のボタン：[data-cand="<id>"] の button に文字と状態を付け、エリアのページと見どころにはここでボタンを足す。
+// 2. 「＋ 旅に足す」のボタン（2027-01-01 まで「＋ 旅の候補に足す」）：[data-cand="<id>"] の button に文字と状態を付け、エリア・見どころ・店・周辺（エリアのページ）とテーマのスポット（テーマのページ）にはここでボタンを足す。
+//    足した所はいつも候補リストへ（オーナーの決定。前は店・周辺・テーマのスポットだけ旅のメモへ入っていた）。
 // 送るのは匿名の件数だけ（signal.js）：cand_add（種類-場所）。ひとこと・呼び名・日程は送らない。
 (() => {
   "use strict";
@@ -21,20 +22,20 @@
   const DIR = { ja: "", en: "en/", ko: "ko/", "zh-Hant": "zh-hant/", "zh-Hans": "zh-hans/" }[LANG];
   const LIST_URL = ROOT + DIR + "cand.html";
   const TX = {
-    ja: { add: "＋ 旅の候補に足す", added: "✓ 旅の候補に入っています", add_s: "＋ 候補", added_s: "✓ 候補", tip: "同行者とリンクで送り合って、日程のたたき台を作るリストに足します（端末の中だけ・登録なし）",
+    ja: { add: "＋ 旅に足す", added: "✓ 旅に入っています", add_s: "＋ 旅に足す", added_s: "✓ 旅に入っています", tip: "同行者とリンクで送り合って、日程のたたき台を作るリストに足します（端末の中だけ・登録なし）",
       toast: "旅の候補に足しました（{n}件）", rm: "旅の候補から外しました", see: "候補リストを見る", see_n: "旅の候補リスト（{n}）", max: "候補は{n}件までです" },
-    en: { add: "+ Add to trip shortlist", added: "✓ On your trip shortlist", add_s: "+ Shortlist", added_s: "✓ Shortlisted", tip: "Adds to a list you pass back and forth by link with your companions to draft the trip (on this device, no sign-up)",
+    en: { add: "+ Add to trip", added: "✓ In your trip", add_s: "+ Add to trip", added_s: "✓ In your trip", tip: "Adds to a list you pass back and forth by link with your companions to draft the trip (on this device, no sign-up)",
       toast: "Added to your trip shortlist ({n})", rm: "Removed from your trip shortlist", see: "See the shortlist", see_n: "Trip shortlist ({n})", max: "Up to {n} options" },
-    ko: { add: "＋ 여행 후보에 더하기", added: "✓ 여행 후보에 있음", add_s: "＋ 후보", added_s: "✓ 후보", tip: "일행과 링크를 주고받으며 일정 초안을 만드는 리스트에 더합니다(이 기기에만 저장, 가입 없음)",
+    ko: { add: "＋ 여행에 더하기", added: "✓ 여행에 들어 있음", add_s: "＋ 여행에 더하기", added_s: "✓ 여행에 들어 있음", tip: "일행과 링크를 주고받으며 일정 초안을 만드는 리스트에 더합니다(이 기기에만 저장, 가입 없음)",
       toast: "여행 후보에 더했습니다({n}개)", rm: "여행 후보에서 뺐습니다", see: "후보 리스트 보기", see_n: "여행 후보 리스트({n})", max: "후보는 {n}개까지입니다" },
-    "zh-Hant": { add: "＋ 加入旅行候選", added: "✓ 已在旅行候選", add_s: "＋ 候選", added_s: "✓ 候選", tip: "加入和同行的人用連結輪流傳送、一起排行程草稿的清單（只存在這台裝置，不用註冊）",
+    "zh-Hant": { add: "＋ 加入旅程", added: "✓ 已在旅程裡", add_s: "＋ 加入旅程", added_s: "✓ 已在旅程裡", tip: "加入和同行的人用連結輪流傳送、一起排行程草稿的清單（只存在這台裝置，不用註冊）",
       toast: "已加入旅行候選（{n} 個）", rm: "已從旅行候選移除", see: "看候選清單", see_n: "旅行候選清單（{n}）", max: "候選最多 {n} 個" },
-    "zh-Hans": { add: "＋ 加入旅行候选", added: "✓ 已在旅行候选", add_s: "＋ 候选", added_s: "✓ 候选", tip: "加入和同行的人用链接轮流发送、一起排行程草稿的清单（只保存在这台设备，无需注册）",
+    "zh-Hans": { add: "＋ 加入行程", added: "✓ 已在行程里", add_s: "＋ 加入行程", added_s: "✓ 已在行程里", tip: "加入和同行的人用链接轮流发送、一起排行程草稿的清单（只保存在这台设备，无需注册）",
       toast: "已加入旅行候选（{n} 个）", rm: "已从旅行候选移除", see: "看候选清单", see_n: "旅行候选清单（{n}）", max: "候选最多 {n} 个" },
   }[LANG];
   const K = "jj_cand_v1", MAXN = 30, MAXR = 8, MAXM = 60, MAXH = 40, MAXF = 20, MAXP = 20, MAXD = 14, MAXLEN = 6000, TLEN = 80, NLEN = 10;
   const LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-  const RE_KEY = /^(a\.[a-z0-9-]{1,40}|v\.[a-z0-9-]{1,40}|h\.[a-z0-9-]{1,40}\.[a-z0-9-]{1,24}|s\.[a-z0-9-]{1,40}\.\d{1,3})$/;
+  const RE_KEY = /^(a\.[a-z0-9-]{1,40}|v\.[a-z0-9-]{1,40}|h\.[a-z0-9-]{1,40}\.[a-z0-9-]{1,24}|s\.[a-z0-9-]{1,40}\.\d{1,3}|[ont]\.[a-z0-9-]{1,40}\.[a-z0-9-]{1,40})$/;
   const RE_RX = /^([A-Z][0-3]){1,8}$/, RE_ST = /^[A-Z]\d{1,7}$/, RE_ID = /^[A-Z]\d{1,7}$/;
   const f = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
   const sig = (k, v) => { try { if (typeof signal === "function") signal(k, v); } catch (e) {} };
@@ -127,7 +128,7 @@
     delete st.g[k];
     log(st, 1, k);
     save(st);
-    sig("cand_add", ({ a: "area", v: "venue", h: "sight", s: "sight" }[k[0]] || "x") + "-" + (where || "page"));
+    sig("cand_add", ({ a: "area", v: "venue", h: "sight", s: "sight", o: "shop", n: "nearby", t: "theme" }[k[0]] || "x") + "-" + (where || "page"));
     return { ok: true, n: st.items.length };
   }
   function remove(k) {
@@ -300,7 +301,7 @@
   window.JJC = { load, save, norm, blank, pack, encode, decode, merge, same, letters, lettersAll, freeLetter, ensureMe, has, add, remove, react, setPlan, comment, log, tick, stamp, cleanText, pList, pJoin,
     MAXN, MAXD, TLEN, NLEN, LETTERS, LIST_URL, ROOT, LANG, TX, RE_KEY };
 
-  // ---------- 「＋ 旅の候補に足す」のボタン ----------
+  // ---------- 「＋ 旅に足す」のボタン（2027-01-01 まで「＋ 旅の候補に足す」） ----------
   let toastT = 0;
   function toast(msg, withLink) {
     let el = document.getElementById("jjc-toast");
@@ -321,7 +322,20 @@
       if (!b.title) b.title = TX.tip;
       b.classList.add("cand-add");
     });
+    // 見どころの「回り方に入れる」（.pick）は、旅に足した見どころと同じにする（前は ☆保存 と同じにしていた。save.js）
+    document.querySelectorAll("article.hl button[data-cand]").forEach(b => {
+      const pk = b.closest("article.hl").querySelector(".pick input"), on = ks.has(b.dataset.cand);
+      if (pk && pk.checked !== on) { pk.checked = on; pk.dispatchEvent(new Event("change", { bubbles: true })); }
+    });
     document.querySelectorAll("a.cand-see").forEach(a => { a.hidden = !st.items.length; a.textContent = f(TX.see_n, { n: st.items.length }) + " →"; });
+  }
+  // 項目に「＋ 旅に足す」を1つ（「役に立った・情報が違う」〔save.js の .sv-act〕より前に）
+  function addBtn(el, host, k, cw) {
+    if (!host || el.querySelector("[data-cand]") || !RE_KEY.test(k)) return;
+    const b = document.createElement("button"); b.type = "button"; b.className = "cand-s";
+    b.dataset.cand = k; b.dataset.cw = cw;
+    const sv = host.querySelector(":scope > .sv-act");
+    if (sv) host.insertBefore(b, sv); else host.appendChild(b);
   }
   function mount() {
     if (document.getElementById("cand")) return;   // 候補リストのページは cand-page.js が描く
@@ -331,18 +345,19 @@
       if (head && !head.querySelector("[data-cand]")) {
         const p = document.createElement("p"); p.className = "cand-row";
         p.innerHTML = `<button type="button" data-cand="a.${main.dataset.areaId}" data-cw="area"></button> <a class="cand-see" href="${LIST_URL}" hidden></a>`;
+        const go = head.querySelector(".ahead-go");   // 「〇〇の宿を探す」の行があれば、その横に（build_trip.py の ahead_go）
         const anchor = [".expl", ".intro", ".sub", "h1"].map(q => head.querySelector(q)).find(Boolean);
-        if (anchor) anchor.insertAdjacentElement("afterend", p); else head.appendChild(p);
+        if (go) { p.classList.add("cand-in"); go.appendChild(p); }
+        else if (anchor) anchor.insertAdjacentElement("afterend", p); else head.appendChild(p);
       }
-      document.querySelectorAll("article.hl[data-id]").forEach(el => {
-        if (el.querySelector("[data-cand]") || !/^[a-z0-9-]{1,24}$/.test(el.dataset.id) || /^(dining|shopping|nightlife|food|stay|market)$/.test(el.dataset.k || "")) return;
-        const host = el.querySelector(".hl-act") || el.querySelector(".hl-b");
-        if (!host) return;
-        const b = document.createElement("button"); b.type = "button"; b.className = "cand-s";
-        b.dataset.cand = `h.${main.dataset.areaId}.${el.dataset.id}`; b.dataset.cw = "hl";
-        host.appendChild(b);
-      });
+      const aid = main.dataset.areaId;
+      // 見どころ（店の見どころも。2027-01-01 から）・店・周辺の場所
+      document.querySelectorAll("article.hl[data-id]").forEach(el => { if (/^[a-z0-9-]{1,24}$/.test(el.dataset.id)) addBtn(el, el.querySelector(".hl-act") || el.querySelector(".hl-b"), `h.${aid}.${el.dataset.id}`, "hl"); });
+      document.querySelectorAll("li.shop[data-id]").forEach(el => { if (/^[a-z0-9-]{1,40}$/.test(el.dataset.id)) addBtn(el, el, `o.${aid}.${el.dataset.id}`, "shop"); });
+      document.querySelectorAll("#nearby details.nb[id^='nb-']").forEach(el => { const i = el.id.slice(3); if (/^[a-z0-9-]{1,40}$/.test(i)) addBtn(el, el.querySelector(".nb-b"), `n.${aid}.${i}`, "nearby"); });
     }
+    const th = (location.pathname.match(/\/theme\/([a-z0-9-]{1,40})\.html$/) || [])[1];   // テーマのページのスポット
+    if (th) document.querySelectorAll("details.th-sp[id^='sp-']").forEach(el => { const i = el.id.slice(3); if (/^[a-z0-9-]{1,40}$/.test(i)) addBtn(el, el.querySelector(".nb-b"), `t.${th}.${i}`, "theme"); });
     sync();
   }
   document.addEventListener("click", e => {
@@ -358,6 +373,37 @@
   addEventListener("storage", e => { if (e.key === K) sync(); });
   let pend = false;
   const mo = new MutationObserver(() => { if (pend) return; pend = true; requestAnimationFrame(() => { pend = false; sync(); }); });
+  // 2027-01-01 オーナーの決定：「保存」と「＋ 旅の候補に足す」を「＋ 旅に足す」の1つに（足した所は候補リストへ）。
+  // 前に ☆保存 した所（jj_trip_v1）を、1回だけ候補にも入れる（旅のメモからは消さない。なくならない）。
+  // jj_cand_mig1：エリア・見どころ（その4）。jj_cand_mig2：店・周辺・テーマのスポット（その5。その4のあいだに旅のメモへ入ったものも）。
+  // その4を済ませた端末では、エリア・見どころをもう一度入れない（候補から外したものが戻らないように）
+  function candKeyOf(tk) {
+    const m = String(tk || "").match(/^(?:([a-z0-9-]{1,40})_(?:(a)|h-([a-z0-9-]{1,24})|s-([a-z0-9-]{1,40})|n-([a-z0-9-]{1,40}))|t-([a-z0-9-]{1,40})_p-([a-z0-9-]{1,40}))$/);
+    if (!m) return null;
+    const k = m[2] ? `a.${m[1]}` : m[3] ? `h.${m[1]}.${m[3]}` : m[4] ? `o.${m[1]}.${m[4]}` : m[5] ? `n.${m[1]}.${m[5]}` : `t.${m[6]}.${m[7]}`;
+    return RE_KEY.test(k) ? { k, old: !!(m[2] || m[3]) } : null;
+  }
+  function migrate() {
+    try {
+      const m1 = !!localStorage.getItem("jj_cand_mig1");
+      if (m1 && localStorage.getItem("jj_cand_mig2")) return;
+      const tv = JSON.parse(localStorage.getItem("jj_trip_v1") || "null");
+      const xs = Object.values((tv && tv.items) || {}).sort((a, b) => (a.at || 0) - (b.at || 0));
+      let st = null, n = 0;
+      for (const x of xs) {
+        const c = candKeyOf(x && x.k);
+        if (!c || (m1 && c.old)) continue;
+        st = st || load();
+        if (st.items.some(it => it.k === c.k) || st.items.length >= MAXN) continue;
+        const me = ensureMe(st);
+        st.items.push({ k: c.k, r: [[me, 0]], d: 0, o: 0, c: 0, tm: -1, s: "", p: "", a: tick(st) });
+        log(st, 1, c.k); n++;
+      }
+      if (n) save(st);
+      localStorage.setItem("jj_cand_mig1", "1"); localStorage.setItem("jj_cand_mig2", "1");
+    } catch (e) {}
+  }
+  migrate();
   const start = () => { mount(); mo.observe(document.body, { childList: true, subtree: true }); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();

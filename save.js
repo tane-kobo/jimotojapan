@@ -1,5 +1,6 @@
 const JJ_POP = {};
-// Jimoto Japan：☆保存（旅のメモ）・役に立った・情報が違う。docs/TRIP_UGC.md
+// Jimoto Japan：役に立った・情報が違う・旅のメモの数（ヘッダー）・入口の「旅のつづき」。docs/TRIP_UGC.md
+// 「＋ 旅に足す」は cand.js（いつも候補リストへ。2027-01-01 オーナーの決定）。ここの「＋ 旅に足す」（旅のメモへ直接）は、候補リストの id にできない項目（data-sv など）だけ。
 // scripts/trip_mytrip.py が data/sites/hotel-total/save.js に写す（先頭に「よく保存されている」の件数 JJ_POP を足す）。手で直すのはこのファイル。
 // 保存した内容はこの端末（localStorage の jj_trip_v1）にだけ置く。アカウントなし・外へ送らない。
 // 送るのは、決まった種類の印（save / unsave / helpful / wrong）と項目の id の件数だけ（GoatCounter・匿名）。文章・名前・位置は送らない。
@@ -15,25 +16,30 @@ const JJ_POP = {};
   const CJD = { ko: "ko", "zh-Hant": "zh-hant", "zh-Hans": "zh-hans" }[document.documentElement.lang];
   const MROOT = CJD ? ROOT + CJD + "/" : LROOT;   // 旅のメモ（mytrip.html）の場所：韓国語・中国語はその言語の版（項目のページは英語の版 LROOT）
   const TX = {
-    ja: { w_more: "詳しく書いて知らせる", save: "保存", saved: "保存済み", save_l: "{n}を旅のメモに保存", helpful: "役に立った", wrong: "情報が違う", thanks: "ありがとうございます",
-      toast: "旅のメモに保存しました", open: "旅のメモを見る", removed: "旅のメモから外しました", nav: "旅のメモ", pop: "よく保存されています",
+    ja: { w_more: "詳しく書いて知らせる", save: "＋ 旅に足す", saved: "✓ 旅のメモに入っています", save_l: "{n}を旅に足す", helpful: "役に立った", wrong: "情報が違う", thanks: "ありがとうございます",
+      toast: "旅のメモに入れました", open: "旅のメモを見る", removed: "旅のメモから外しました", nav: "旅のメモ", pop: "よく保存されています",
       w_q: "どこが違いましたか？（押したボタンだけを匿名で数えます）", w_closed: "閉店・休業", w_hours: "営業時間・定休日", w_price: "料金", w_place: "場所・行き方", w_other: "そのほか",
+      rs_h: "旅のつづき", rs_today: "今日の予定を見る", rs_open: "旅のメモを開く", rs_cand: "旅の候補リスト（{n}件）", rs_n: "保存 {n}件",
       area_save: "このエリアを保存" },
-    en: { w_more: "Tell us the details", save: "Save", saved: "Saved", save_l: "Save {n} to My trip", helpful: "Helpful", wrong: "Something's wrong", thanks: "Thank you",
-      toast: "Saved to My trip", open: "View My trip", removed: "Removed from My trip", nav: "My trip", pop: "Often saved",
+    en: { w_more: "Tell us the details", save: "+ Add to trip", saved: "✓ In My trip", save_l: "Add {n} to your trip", helpful: "Helpful", wrong: "Something's wrong", thanks: "Thank you",
+      toast: "Added to My trip", open: "View My trip", removed: "Removed from My trip", nav: "My trip", pop: "Often saved",
       w_q: "What was wrong? (Only the button you tap is counted, anonymously.)", w_closed: "Closed", w_hours: "Hours / closing days", w_price: "Price", w_place: "Location / access", w_other: "Other",
+      rs_h: "Continue your trip", rs_today: "See today's plan", rs_open: "Open My trip", rs_cand: "Trip shortlist ({n})", rs_n: "{n} saved",
       area_save: "Save this area" },
-    ko: { w_more: "자세히 적어 알리기", save: "저장", saved: "저장됨", save_l: "내 여행에 저장: {n}", helpful: "도움이 됐어요", wrong: "정보가 달라요", thanks: "감사합니다",
-      toast: "내 여행에 저장했습니다", open: "내 여행 보기", removed: "내 여행에서 뺐습니다", nav: "내 여행", pop: "많이 저장됨",
+    ko: { w_more: "자세히 적어 알리기", save: "＋ 여행에 더하기", saved: "✓ 내 여행에 있음", save_l: "여행에 더하기: {n}", helpful: "도움이 됐어요", wrong: "정보가 달라요", thanks: "감사합니다",
+      toast: "내 여행에 넣었습니다", open: "내 여행 보기", removed: "내 여행에서 뺐습니다", nav: "내 여행", pop: "많이 저장됨",
       w_q: "무엇이 달랐나요?（누른 버튼만 익명으로 셉니다）", w_closed: "폐점·휴업", w_hours: "영업시간·휴무일", w_price: "요금", w_place: "위치·가는 법", w_other: "기타",
+      rs_h: "여행 이어서", rs_today: "오늘 일정 보기", rs_open: "내 여행 열기", rs_cand: "여행 후보 리스트({n}개)", rs_n: "저장 {n}개",
       area_save: "이 지역 저장" },
-    "zh-Hant": { w_more: "寫下詳細告訴我們", save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的旅程", helpful: "有幫助", wrong: "資訊有誤", thanks: "謝謝",
-      toast: "已收藏到我的旅程", open: "查看我的旅程", removed: "已從我的旅程移除", nav: "我的旅程", pop: "很多人收藏",
+    "zh-Hant": { w_more: "寫下詳細告訴我們", save: "＋ 加入旅程", saved: "✓ 已在我的旅程", save_l: "把{n}加入旅程", helpful: "有幫助", wrong: "資訊有誤", thanks: "謝謝",
+      toast: "已放進我的旅程", open: "查看我的旅程", removed: "已從我的旅程移除", nav: "我的旅程", pop: "很多人收藏",
       w_q: "哪裡有誤？（只匿名計算你按的按鈕）", w_closed: "已關店・休業", w_hours: "營業時間・公休日", w_price: "價格", w_place: "地點・交通", w_other: "其他",
+      rs_h: "繼續你的旅程", rs_today: "看今天的行程", rs_open: "打開我的旅程", rs_cand: "旅行候選清單（{n} 個）", rs_n: "已收藏 {n} 個",
       area_save: "收藏這個地區" },
-    "zh-Hans": { w_more: "写下详细情况告诉我们", save: "收藏", saved: "已收藏", save_l: "把{n}收藏到我的行程", helpful: "有帮助", wrong: "信息有误", thanks: "谢谢",
-      toast: "已收藏到我的行程", open: "查看我的行程", removed: "已从我的行程移除", nav: "我的行程", pop: "很多人收藏",
+    "zh-Hans": { w_more: "写下详细情况告诉我们", save: "＋ 加入行程", saved: "✓ 已在我的行程", save_l: "把{n}加入行程", helpful: "有帮助", wrong: "信息有误", thanks: "谢谢",
+      toast: "已放进我的行程", open: "查看我的行程", removed: "已从我的行程移除", nav: "我的行程", pop: "很多人收藏",
       w_q: "哪里有误？（只匿名统计你点的按钮）", w_closed: "已关店・停业", w_hours: "营业时间・休息日", w_price: "价格", w_place: "地点・交通", w_other: "其他",
+      rs_h: "继续你的行程", rs_today: "看今天的行程", rs_open: "打开我的行程", rs_cand: "旅行候选清单（{n} 个）", rs_n: "已收藏 {n} 个",
       area_save: "收藏这个区域" },
   };
   const T = TX[document.documentElement.lang] || TX[JA ? "ja" : "en"];   // 中国語・韓国語のページ（scripts/trip_cjk.py）も、その言語で
@@ -89,6 +95,7 @@ const JJ_POP = {};
   const fbDone = (k, v) => { fb[k + "_" + v] = 1; try { localStorage.setItem(KF, JSON.stringify(fb)); } catch (e) {} };
 
   window.JJTrip = { load, store, merge, norm, keyOf, track, T, TX, JA, ROOT, LROOT, MROOT, okPath, okLL, clean };
+  resume();
   if (document.getElementById("mytrip")) { navLink(); return; }   // 旅のメモのページは mytrip.js が描く
 
   // ---------- ページの中の項目を見つける ----------
@@ -118,7 +125,7 @@ const JJ_POP = {};
   const its = items();
   function btn(x) {
     const on = !!st.items[x.k];
-    return `<button type="button" class="sv-b${on ? " on" : ""}" aria-pressed="${on}" aria-label="${esc(f(T.save_l, { n: x.n }))}">${STAR}<span>${esc(on ? T.saved : T.save)}</span></button>`;
+    return `<button type="button" class="sv-b${on ? " on" : ""}" aria-pressed="${on}" aria-label="${esc(f(T.save_l, { n: x.n }))}"><span>${esc(on ? T.saved : T.save)}</span></button>`;
   }
   function esc(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
   function paint() {
@@ -139,9 +146,13 @@ const JJ_POP = {};
     const box = document.createElement("div");
     box.className = "sv-act" + (x.t === "h" ? " sv-in" : "");
     const done = fb[x.k + "_helpful"];
-    box.innerHTML = btn(x) + `<button type="button" class="sv-h"${done ? " disabled" : ""}>${esc(done ? T.thanks : T.helpful)}</button>`
+    // 候補リストに入る項目（cand.js が「＋ 旅に足す」を付ける：見どころ・店・周辺・テーマのスポット）には、このボタンを出さない（2027-01-01 オーナーの決定：似たボタンを1つに・足した所はいつも候補リストへ）
+    const AID = /^[a-z0-9-]{1,40}$/.test(aid), ID = /^[a-z0-9-]{1,40}$/;
+    const candOk = (x.t === "h" && AID && /^[a-z0-9-]{1,24}$/.test(x.iid || "")) || (x.t === "s" && AID && ID.test((x.iid || "").slice(2)))
+      || (x.t === "n" && AID && ID.test((x.iid || "").slice(2))) || (x.t === "p" && ID.test(theme) && ID.test((x.iid || "").slice(2)));
+    box.innerHTML = (candOk ? "" : btn(x)) + `<button type="button" class="sv-h"${done ? " disabled" : ""}>${esc(done ? T.thanks : T.helpful)}</button>`
       + `<button type="button" class="sv-w">${esc(T.wrong)}</button>`;
-    box.querySelector(".sv-b").dataset.for = x.k;
+    if (!candOk) box.querySelector(".sv-b").dataset.for = x.k;
     if (x.t === "h") { const pk = x.host.querySelector(".pick"); if (pk) pk.hidden = true; }
     if (POP[x.k] >= 10) {
       const p = document.createElement("span"); p.className = "sv-pop"; p.textContent = T.pop;
@@ -149,17 +160,7 @@ const JJ_POP = {};
     }
     x.host.appendChild(box); x.box = box;
   }
-  // エリアそのもの
-  if (main && aid) {
-    const h1 = main.querySelector(".ahead h1, h1");
-    if (h1) {
-      const x = { k: `${aid}_a`, n: areaName(), ll: llOf(main), t: "a", a: aid, el: main };
-      const box = document.createElement("div"); box.className = "sv-act sv-area";
-      box.innerHTML = btn(x).replace(`<span>${esc(T.save)}</span>`, `<span>${esc(T.area_save)}</span>`);
-      box.querySelector(".sv-b").dataset.for = x.k;
-      h1.after(box); x.box = box; its.push(x);
-    }
-  }
+  // エリアそのもの：cand.js の「＋ 旅に足す」（候補リストへ）だけにした（2027-01-01。前はここで「このエリアを保存」も出していた）
   // 「よく保存されている」（10件以上だけ）：一覧の中で前に。条件に合う印（.you）の付いた見どころは、その順を先に保つ
   const byPop = (a, b) => (b.classList.contains("you") - a.classList.contains("you")) || ((POP[b.dataset.svk] || 0) - (POP[a.dataset.svk] || 0));
   if (Object.keys(POP).length) document.querySelectorAll(".hl-grid, ul.shops").forEach(g => {
@@ -242,6 +243,27 @@ const JJ_POP = {};
   }
   addEventListener("storage", e => { if (e.key === K) { st = load(); paint(); } });
   paint();
+
+  // 入口のページ（main.home）：途中の旅があれば、いちばん上に「旅のつづき」（戻ってきた人が1回で続きへ。docs/UX_PRINCIPLES.md 5）
+  function resume() {
+    const home = document.querySelector("main.home");
+    if (!home || document.querySelector(".sv-resume")) return;
+    const st = load(), n = Object.keys(st.items).length;
+    let cn = 0; try { const c = JSON.parse(localStorage.getItem("jj_cand_v1") || "null"); cn = c && Array.isArray(c.items) ? c.items.length : 0; } catch (e) {}
+    if (!n && !cn) return;
+    let dt = null; try { dt = JSON.parse(localStorage.getItem("jj_trip_dates_v1") || "null"); } catch (e) {}
+    const D0 = new Date(), today = D0.getFullYear() + "-" + String(D0.getMonth() + 1).padStart(2, "0") + "-" + String(D0.getDate()).padStart(2, "0"), ok = v => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+    const s0 = dt && ok(dt.s) ? dt.s : "", e0 = dt && ok(dt.e) ? dt.e : s0;
+    const live = n && s0 && s0 <= today && today <= e0;
+    const md = v => { try { return new Intl.DateTimeFormat(document.documentElement.lang || "en", { month: "short", day: "numeric" }).format(new Date(v + "T12:00:00")); } catch (e) { return v; } };
+    const sub = [s0 && e0 >= today ? md(s0) + (e0 !== s0 ? " – " + md(e0) : "") : "", n ? f(T.rs_n, { n }) : ""].filter(Boolean).join(" · ");
+    const mt = MROOT + "mytrip.html", cd = MROOT + "cand.html";
+    const go = n ? `<a class="btn sv-rs-go" href="${esc(mt)}">${esc(live ? T.rs_today : T.rs_open)} →</a>` : `<a class="btn sv-rs-go" href="${esc(cd)}">${esc(f(T.rs_cand, { n: cn }))} →</a>`;
+    const sec = document.createElement("section");
+    sec.className = "sv-resume"; sec.setAttribute("aria-label", T.rs_h);
+    sec.innerHTML = `<p class="sv-rs-t"><b>${esc(T.rs_h)}</b>${sub ? `<small>${esc(sub)}</small>` : ""}</p><p class="sv-rs-a">${go}${n && cn ? ` <a class="chip" href="${esc(cd)}">${esc(f(T.rs_cand, { n: cn }))}</a>` : ""}</p>`;
+    home.prepend(sec);
+  }
 
   function navLink() {
     const n = Object.keys(load().items).length;

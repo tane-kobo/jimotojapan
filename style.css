@@ -1042,9 +1042,79 @@ details.bk-notes li a{display:inline-flex;align-items:center;min-height:44px}
 /* 宿へ進む道（たたみの外）と「宿を決める」（2027-01-01 利用確認） */
 .cd-stay{margin:4px 0}
 .cd-stay a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+/* 日程の決まっている旅：候補のカードから1回で旅のメモへ（cand-page.js の「日程に入れる」。2027-01-01） */
+.cd-stay{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center}
+.cd-stay .cd-today{min-height:44px;font-size:15px}
+.cd-stay a.cd-today.on{color:var(--sub);font-weight:700;text-decoration:none}
 .cd-stayb{margin:18px 0}
 .cd-stayl{list-style:none;padding:0;margin:6px 0;display:flex;flex-wrap:wrap;gap:6px 14px}
 .cd-stayl a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+/* 2027-01-01 作り直し（docs/UX_PRINCIPLES.md）：写真が先・状態ごとに目立つ操作は1つ・説明を減らす */
+.cand.has-items .cd-how{display:none}
+.cd-lead{margin-bottom:8px}
+.cd-card{overflow:hidden}
+.cd-ph{display:block;margin:-10px -12px 8px;aspect-ratio:16/9;background:var(--soft,#f1f1f1);overflow:hidden}
+.cd-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.cd-card h3{font-size:19px}
+.cd-cr{margin:6px 0 0;font-size:11.5px;color:var(--sub);line-height:1.4}
+.cd-cr a{color:inherit}
+.cd-dnone{margin:6px 0}
+.cd-day0{padding:6px 0 2px;margin:8px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px}
+.cd-day0>h3{margin:0;font-size:16px}
+.cd-day0>h3 small{font-size:12.5px;color:var(--sub);font-weight:600;margin-left:6px}
+.cd-day0 .cd-fradd{margin:0}
+.cd-acts2{display:flex;flex-direction:column}
+.cand.is-decided #cd-mt{order:-1}
+.cd-mtb .cd-mtbtn{width:100%;max-width:420px;min-height:48px;justify-content:center}
+.cand:not(.is-decided) .cd-mtb .cd-mtbtn{background:var(--card);color:var(--ac);border:1px solid var(--ac)}
+.cand:not(.is-decided) #cd-mtp{display:none}
+.cand.is-decided .cd-share{border-width:1px;border-color:var(--line);background:var(--card)}
+.cd-share .cd-me{margin:0 0 10px}
+.cd-share .cd-warn{font-size:13px;color:var(--sub);margin:8px 0 4px}
+.cd-cald,.cd-priv{margin:12px 0;border-top:1px solid var(--line)}
+.cd-cald>summary,.cd-priv>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.cd-priv>summary{font-weight:600;color:var(--sub);font-size:14px}
+.cd-cald[hidden],.cd-cal[hidden]{display:none!important}
+@media print{.cd-ph,.cd-cr{display:none!important}}
+.cd-dlab{font-size:14px;font-weight:700;color:var(--sub);margin-right:6px}
+.cd-plan{margin:14px 0;border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:0 12px}
+.cd-plan>summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:800;font-size:16px}
+.cd-plan[open]>summary{border-bottom:1px solid var(--line)}
+.cd-flash{animation:cdflash 1.2s ease-out}
+@keyframes cdflash{0%{background:color-mix(in srgb,var(--ac) 30%,transparent)}100%{background:transparent}}
+@media print{.cd-plan{border:0;padding:0}.cd-plan>summary{display:none}}
+/* 2027-01-01 その3：「＋ 候補を足す」を見える所に（候補があるときは1つのボタン、押すと検索が開く）・日の決まった候補は小さな写真と名前の1行 */
+.cd-add{margin:12px 0 18px}
+.cd-addb{display:none}
+.cand.has-items .cd-addb{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:0 14px;border:2px dashed var(--ac);border-radius:var(--r);background:var(--card);color:var(--ac);font:inherit;font-size:16px;font-weight:800;cursor:pointer}
+.cand.has-items .cd-add.open .cd-addb{border-style:solid}
+.cand.has-items .cd-add:not(.open) .cd-addf{display:none}
+.cand.has-items .cd-addf>h2{display:none}
+.cand.has-items .cd-add.open .cd-addf{margin-top:10px}
+.cd-phw{margin:-10px -12px 8px;border-radius:var(--r) var(--r) 0 0;overflow:hidden}
+.cd-phw .cd-ph{margin:0}
+.cd-mini{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:12px;align-items:center;padding:10px 12px}
+.cd-mini>*{grid-column:1/-1}
+.cd-mini>.cd-kind,.cd-mini>.cd-stay{display:none}
+.cd-mini.cd-hasph>.cd-phw{grid-column:1;grid-row:1/span 2;margin:0;border-radius:8px;width:72px;height:72px}
+.cd-mini.cd-hasph>.cd-phw .cd-ph{width:72px;height:72px;aspect-ratio:auto}
+.cd-mini.cd-hasph>h3{grid-column:2;grid-row:1;align-self:end}
+.cd-mini.cd-hasph>.cd-pl{grid-column:2;grid-row:2;align-self:start}
+.cd-mini.cd-hasph>.cd-my{grid-row:3}
+.cd-mini h3{font-size:17px;margin:0 0 2px}
+.cd-mini .cd-my{margin:8px 0 0}
+.cd-mini .cd-pl{margin:0}
+.cd-mini .cd-more{margin-top:4px}
+.cd-day .cd-grid:has(>.cd-mini){gap:8px}
+.cand .ph-credits{padding:0}
+@media print{.cd-phw{display:none!important}}
+/* 入口の「旅の計画を始める」（cand.html?start=1）とよく選ばれる行き先のチップ（2027-01-01 その4） */
+.cd-poph{margin:10px 0 4px;font-size:14px;font-weight:700;color:var(--sub)}
+.cd-popl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.cd-popl .chip{min-height:44px;font-size:15px}
+.cand.has-items .cd-add.cd-start .cd-addf>h2,.cd-add.cd-start .cd-addf>h2{display:block;font-size:20px}
+.cd-add.cd-start{border:2px solid var(--ac);border-radius:var(--r);padding:12px;background:var(--card)}
+@media(min-width:861px){.home .doors:has(>.door:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* 中国語（繁體・简体）・韓国語のページ（scripts/trip_cjk.py）と、ページの中のその言語の部分。
    字は端末に入っている字体だけを使う（外から読み込まない。中国本土でも開ける・速い）。lang の付け方で字体が変わる */
@@ -1180,6 +1250,21 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .arr details.steps li{display:list-item;margin:2px 0}
 .arr .st-ph{margin:6px 0 4px;max-width:260px}.arr .st-ph img{width:100%;height:auto;max-height:320px;object-fit:contain;border-radius:6px;display:block;background:var(--soft)}.arr .st-ph figcaption{font-size:.72em;opacity:.75;line-height:1.35;margin-top:2px}
 
+/* 日本語のページの国内の旅の人向けの部品（scripts/trip_domestic.py・build_trip.py の「訪日客の方へ」。2027-01-01） */
+.fv-fold{margin:12px 0;border:1px solid var(--line,#ddd);border-radius:10px;padding:0 12px}
+.fv-fold>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600;color:var(--ink-2,#444)}
+.fv-fold[open]{padding-bottom:10px}
+.dm{margin:0 0 18px}
+.dm-l{padding-left:1.1em;margin:6px 0 12px}
+.dm-l li{margin:6px 0;line-height:1.6}
+.dm-s{color:var(--ink-2,#555);white-space:nowrap}
+.dm-s a{display:inline-block;min-height:24px}
+@media print{.fv-fold>summary{display:none}.fv-fold{border:0;padding:0}}
+.fv-fold>summary{list-style:none;gap:8px}
+.fv-fold>summary::-webkit-details-marker{display:none}
+.fv-fold>summary::before{content:"";width:0;height:0;border-left:6px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent;transition:transform .15s}
+.fv-fold[open]>summary::before{transform:rotate(90deg)}
+
 /* 催し：エリアのページの「この時期の催し」と events.html（scripts/trip_events.py） */
 .evb{margin:18px 0 6px;padding:14px 14px 6px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
 .evb h3{margin:0 0 2px;font-size:18px;line-height:1.4}
@@ -1227,6 +1312,7 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .evb .ev-o small{display:none}
 .evb .ev-s{font-size:13px}
 .evb .ev-ck{flex-basis:100%;margin-top:-4px}
+.ev-mk{min-height:44px;display:inline-flex;align-items:center}
 
 /* 体験の層（scripts/trip_exp.py） */
 .xp{margin:0 0 18px}
@@ -1547,6 +1633,87 @@ html:lang(zh-Hans) body,html:lang(zh-Hant) body,html:lang(ko) body{line-height:1
 .sf-ob small{font-size:.74rem;color:var(--sub)}
 .sf-okw{margin:4px 0 0;font-size:.8rem;color:var(--sub)}
 .sf-ocr a{display:inline-flex;align-items:center;min-height:44px}
+/* 宿のおすすめ3軒（2027-01-01）：役割・名前・理由・押すのは1つ（その宿のページ）。写真は楽天の規約を確かめてから（trip_finder.RAKUTEN_PHOTOS） */
+.sfp{list-style:none;margin:8px 0;padding:0;display:grid;gap:12px}
+.sfp-c{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.sfp-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--soft)}
+.sfp-b{padding:12px 14px 14px}
+.sfp-role{display:inline-block;align-self:flex-start;margin:0 0 4px;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--ac);font-size:.85rem;font-weight:700}
+.sfp-n{margin:0 0 6px;font-size:1.12rem;line-height:1.35;overflow-wrap:anywhere}
+.sfp-n small{display:block;font-size:.85rem;font-weight:400;color:var(--sub)}
+.sfp-why{margin:0 0 10px;padding:0;list-style:none;font-size:1rem}
+.sfp-why li{position:relative;margin:2px 0;padding-left:1.2em}
+.sfp-why li::before{content:"✓";position:absolute;left:0;color:var(--ac);font-weight:700}
+.sfp-go{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:52px;padding:8px 14px;border-radius:12px;background:var(--ac);color:#fff;text-decoration:none;box-sizing:border-box;overflow-wrap:anywhere}
+.sfp-go b,.sfp-go small{color:#fff}.sfp-go b{font-size:1.02rem}.sfp-go small{font-size:.85rem;opacity:.95}
+.sfp-go .ad-tag{background:#fff;color:var(--ac);border-color:#fff}
+.sf-h,.sfp-none{scroll-margin-top:72px}
+.sfp-go:hover{filter:brightness(1.08)}
+.sfp-alts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sfp-alt{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:10px;color:var(--ac);text-decoration:none;font-weight:700;font-size:.95rem;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere}
+.sfp-alt:hover{border-color:var(--ac)}
+.sfp-more,.sfp-fold{margin-top:8px}
+.sfp-more>summary,.sfp-fold>summary{display:flex;align-items:center;min-height:44px;font-weight:700;color:var(--ac);cursor:pointer}
+.sfp-none h4{margin:0 0 6px;font-size:1rem}
+.sfp-none+.sf-bk2{margin-top:0;padding-top:0;border-top:0}
+@media (min-width:900px){.sfp{grid-template-columns:repeat(3,1fr)}.sfp-b{display:flex;flex-direction:column;flex:1}.sfp-go{margin-top:auto}}
+/* ひとことで探す（scripts/trip_quick.py。2027-01-01） */
+.sfq h1{margin:.2em 0 .5em}
+.sfq-f{display:flex;gap:8px;position:sticky;top:0;z-index:5;background:var(--bg,#fff);padding:6px 0}
+.sfq-f input{flex:1;min-width:0;min-height:56px;padding:0 16px;border:2px solid var(--ac);border-radius:14px;font:inherit;font-size:1.05rem;background:var(--card);color:var(--ink)}
+.sfq-f input:focus{outline:3px solid color-mix(in srgb,var(--ac) 35%,transparent);outline-offset:1px}
+.sfq-go{min-height:56px;padding:0 20px;border:0;border-radius:14px;background:var(--ac);color:#fff;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}
+.sfq-ex{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.sfq-exb{min-height:44px;padding:0 14px;border:1px dashed var(--ac);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;text-align:left}
+.sfq-hint{margin-top:10px}
+.sfq-plans{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));margin:6px 0 12px}
+.sfq-plan{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:60px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.sfq-plan small{color:var(--mute,#666)}
+.sfq-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.sfq-c{min-height:40px;padding:0 12px;border:1.5px solid var(--ac);border-radius:999px;background:color-mix(in srgb,var(--ac) 8%,var(--card));color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.sfq-c.g{border-style:dashed;background:var(--card)}
+.sfq-c small{font-weight:400;font-size:.75em;color:var(--mute,#666);border:1px solid currentColor;border-radius:4px;padding:0 3px;margin-left:2px}
+.sfq-c.add{border-color:var(--line);font-weight:400}
+.sfq-ed{margin:8px 0;padding:12px 14px;border:2px solid var(--ac);border-radius:12px;background:var(--card)}
+.sfq-el{display:flex;flex-direction:column;gap:4px;font-weight:600}
+.sfq-el input{min-height:48px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--card);color:var(--ink)}
+.sfq-row{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}
+.sfq-sug{display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.sfq-sg{min-height:44px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.sfq-sg small{color:var(--mute,#666)}
+.sfq-edx{margin:10px 0 0;display:flex}
+.sfq-ref{margin:4px 0 10px}
+.sfq-ref .sf-chips{gap:6px}
+.sfq-ref .sf-chip{min-height:40px;padding:0 12px;font-weight:500}
+.sfq-res h2{margin:.6em 0 .4em}
+.sfq-note{padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--ac) 8%,var(--card))}
+.sfq-why{margin:.3em 0 .5em;padding-left:1.2em}
+.sfq-why li{margin:.15em 0}
+.sfq-k{font-size:.7em;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:1px 6px;vertical-align:middle}
+.sfq-trade{margin:10px 0;padding:10px 14px;border-left:4px solid #d08a00;background:color-mix(in srgb,#d08a00 8%,var(--card));border-radius:8px}
+.sfq-trade p{margin:.3em 0 0}
+.sfq-alt>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline;min-height:44px}
+.sfq-alt>summary small{flex-basis:100%;color:var(--mute,#666)}
+.sfq-alt>summary::-webkit-details-marker{display:none}
+.sfq-alt>summary::after{content:"▾";margin-left:auto}
+.sfq-prev{margin:10px 0;padding:12px 14px;border:2px solid var(--ac);border-radius:12px;background:var(--card)}
+.sfq-prevb{display:flex;flex-wrap:wrap;gap:8px}
+.sfq-cmp{margin:12px 0}
+.sfq-cmp summary{cursor:pointer;min-height:44px;font-weight:700}
+.sfq-cmp table{width:100%;border-collapse:collapse}
+.sfq-cmp th,.sfq-cmp td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.sfq-after{margin:16px 0;display:flex;flex-direction:column;gap:8px}
+.sfq-share{display:flex;flex-wrap:wrap;gap:8px}
+.sfq-share .sf-next,.sfq-share .sf-back,.sfq-after>.sf-back{flex:0 1 auto;padding:0 18px;min-height:46px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.sfq-qr svg{width:180px;height:180px;background:#fff;padding:8px;border-radius:8px}
+.sfq-sw{margin:14px 0}
+.sfq-nohotel{margin:.4em 0}
+.sfq-maps{display:flex;flex-wrap:wrap;gap:10px}
+.sf.q .sf-tags,.sf.q #sf-res{display:none}
+@media (min-width:900px){.sfq-f input{font-size:1.15rem}}
+/* くらべる表：390px で横にはみ出さない（英語の長い見出し） */
+.sfq-cmp table{display:block;overflow-x:auto;max-width:100%;font-size:.92rem}
+.sfq-cmp th,.sfq-cmp td{overflow-wrap:anywhere;min-width:5.5em}
 
 /* エリアの案内（scripts/area_guide.py）：概要・見どころ・遊ぶ・食べる・予算・アクセスの要点・向いている人・地元の人の一言 */
 .trip .ic{width:20px;height:20px;flex:none}
@@ -1715,6 +1882,10 @@ section.ag>h2{font-size:var(--fs-24);margin:0 0 var(--s4)}
 /* 2列の最後の1枚は横いっぱいに（取り残された1枚を作らない） */
 @media(min-width:601px){.hl-grid>.hl:last-child:nth-child(odd){grid-column:1/-1}.hl-grid>.hl:last-child:nth-child(odd) .hl-d{max-width:68ch}}
 .tb.bud td.n{white-space:normal;min-width:9em}
+/* エリアのページの最初の画面：「〇〇の宿を探す」と、その横の「＋ 旅の候補に足す」（build_trip.py の ahead_go・cand.js。2027-01-01） */
+.ahead-go{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:12px 0}
+.ahead-go .ahead-stay{min-height:48px;display:inline-flex;align-items:center;gap:8px;font-size:16px;padding:0 18px}
+.ahead-go .cand-in{margin:0}
 
 /* 外国からの旅行者へ（scripts/trip_intl.py）：話題のボタン・開閉の欄・調査の帯・都市の注意・外国語の案内の印・映画の作品 */
 .in-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:12px 0 18px}
@@ -2275,6 +2446,70 @@ body.has-slbar #sv-toast{bottom:calc(96px + env(safe-area-inset-bottom))}
 .sv-wp .sv-more{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .mt-stay{display:flex;flex-wrap:wrap;gap:4px 16px;margin:2px 0 0}
 .mt-stay a{font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+/* 旅のメモの「今日」（現地の画面。mytrip.js の todayHtml） */
+.mt-tabs{flex-wrap:wrap}
+@media (max-width:480px){.mt-tab{padding:0 10px;font-size:14px}}
+.td-lead{color:var(--ink-2,var(--ink));margin:4px 0 8px;font-size:16px}
+.td-day{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 12px}
+.td-day select{width:auto;min-height:44px;margin:0 0 0 6px;font-size:16px}
+.td-day small{color:var(--ink-3);font-size:13px}
+.td-next{border:2px solid var(--dc);border-radius:var(--r,14px);background:var(--card);padding:14px 16px;margin:0 0 14px}
+.td-next h2{font-size:14px;margin:0 0 4px;color:var(--ink-3);letter-spacing:.02em}
+.td-nm{font-size:22px;font-weight:800;line-height:1.3;margin:0 0 6px}
+.td-nm a{color:var(--ink);text-decoration:none}
+.td-nm small{display:block;font-size:13px;font-weight:600;color:var(--ink-3)}
+.td-leg,.td-memo{margin:0 0 6px;font-size:16px}
+.td-memo{background:var(--soft);border-radius:8px;padding:6px 10px}
+.td-go{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0 10px;font-size:13.5px}
+.td-arr{min-height:48px;font-size:17px;width:100%;max-width:360px}
+.td-done{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--soft);font-weight:700}
+.td-lh{font-size:16px;margin:16px 0 6px}
+.td-ol{margin:0 0 14px;padding-left:22px;display:grid;gap:6px}
+.td-it{font-size:16px}
+.td-it a{color:var(--ink);font-weight:700}
+.td-it.ok a{color:var(--ink-3);text-decoration:line-through;font-weight:600}
+.td-it.now{font-weight:800}
+.td-it small{color:var(--ink-3)}
+.td-ok{font-size:12.5px;color:var(--ok,#2e7d32);font-weight:700}
+.trip .td-it .chip{min-height:44px;padding:0 10px;font-size:13px;margin:0 0 0 4px;width:auto}
+.td-info{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 12px;background:var(--card)}
+.td-info h3{font-size:16px;margin:0 0 6px}
+.td-info h4{font-size:14px;margin:10px 0 4px}
+.td-info p{margin:0 0 4px;font-size:16px}
+.td-ex{margin:0;padding-left:20px;font-size:16px}
+.td-off{border-top:1px solid var(--line);margin:16px 0 0;padding:12px 0 0}
+.td-off h3{font-size:16px;margin:0 0 4px}
+.trip .td-off .chip,.trip .td-d1 .chip{min-height:44px}
+.td-d1{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px;margin:0 0 12px}
+.td-d1 label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:15px}
+.td-d1 input{min-height:44px;margin:0;font-size:16px;width:auto}
+.td-over{border:2px solid var(--brand,var(--ac));border-radius:var(--r,14px);background:var(--soft);padding:12px 16px;margin:0 0 14px}
+.td-over h2{font-size:18px;margin:0 0 4px}
+.td-over p{margin:0 0 8px;font-size:16px}
+.mt-fcp{background:var(--soft);border-radius:10px;padding:8px 12px;margin:6px 0;font-size:14.5px}
+.mt-fcp a{font-weight:700;white-space:nowrap}
+/* 旅の最中（mytrip.js の mt-live）：説明の2段を畳み、「今日」の次の行き先を1画面目に */
+.mt-live>.lead,.mt-live>.mt-local{display:none}
+.mt-live>h1{font-size:20px;margin-bottom:4px}
+.td-go .mini{min-height:44px;display:inline-flex;align-items:center;padding:0 14px}
+/* 入口の「旅のつづき」（save.js の resume。途中の旅があるときだけ、いちばん上に） */
+.sv-resume{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin:16px 0 4px;padding:14px 16px;border:2px solid var(--ac);border-radius:var(--r,12px);background:var(--card,#fff)}
+.sv-rs-t{margin:0;display:flex;flex-direction:column;gap:2px;font-size:17px}
+.sv-rs-t small{font-size:14px;color:var(--sub,#555);font-weight:600}
+.sv-rs-a{margin:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sv-rs-a .btn{min-height:48px;display:inline-flex;align-items:center;font-size:16px}
+.sv-rs-a .chip{min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:600px){.sv-rs-a,.sv-rs-a .btn{width:100%}.sv-rs-a .btn{justify-content:center}}
+.home>.sv-resume{position:relative;z-index:1;margin:calc(-1*var(--s5,24px)) 0 var(--s4,16px);box-shadow:0 2px 10px rgb(0 0 0/.08)}
+.home>.sv-resume+.doors{margin-top:0}
+@media(max-width:860px){.home>.sv-resume{margin-top:calc(-1*var(--s4,16px))}}
+/* 前回と同じ旅程で（日程が過ぎた旅。2027-01-01） */
+.mt-again{display:flex;flex-wrap:wrap;gap:.35rem .6rem;align-items:center;margin:0 0 .9rem;padding:.7rem .85rem;border:1px solid var(--line,#d9d4c7);border-radius:10px;background:var(--soft,#f6f3ea)}
+.mt-again .btn{margin-left:auto}
+/* 過去の旅（同期なしでも出す。jimoto-sync.css と同じ形） */
+.mt-past{margin-top:24px;border-top:1px solid var(--line,#d9d4c7);padding-top:12px}
+.mt-past .jj-plist{list-style:none;padding:0}.mt-past .jj-plist li{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:0 0 8px}
+.mt-past .jj-prow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.mt-past .jj-prow input{flex:1 1 14em;min-height:44px}
 
 /* サイト内検索（search.js・search.html）。docs/TRIP_UGC.md */
 .trip .bar nav.mainnav .jjs-b{width:auto;display:inline-flex;align-items:center;gap:5px;min-height:44px;margin:0;padding:0 var(--s3);border:0;border-radius:var(--r-s);background:none;color:var(--ink-2);font-size:15px;font-weight:600;cursor:pointer;box-shadow:none;white-space:nowrap}
@@ -2676,6 +2911,153 @@ td details.tk{min-inline-size:220px}
 .glance dl>div:has(details.tk[open]){grid-column:1/-1}
 .glance dl>div details.tk:not([open]) .tk-b{display:none}
 
+/* 気の利く一言「ここも気をつけて」（tips.js。scripts/trip_tips.py）。宿探しの結果・旅のメモの「今日」「日程」の下に出る */
+.jj-tips{margin:16px 0;padding:12px 14px 6px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);border-left:4px solid #d9a400}
+.jj-tips h3{margin:0 0 8px;font-size:1rem;display:flex;align-items:center;gap:6px}
+.jj-tips h3::before{content:"!";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#d9a400;color:#1b1600;font-weight:700;font-size:.85rem;flex:none}
+.jj-tips ul{list-style:none;margin:0;padding:0}
+.jj-tip{padding:8px 0;border-top:1px solid var(--line)}
+.jj-tips ul > .jj-tip:first-child{border-top:0;padding-top:0}
+.jj-tt{margin:0;font-size:1rem;line-height:1.55}
+.jj-tm{margin:4px 0 0;font-size:.82rem;line-height:1.9;color:var(--sub)}
+.jj-tm > *{margin-right:10px}
+.jj-tm a{color:var(--sub);text-decoration:underline}   /* 文の中のリンク（inline）。押す所の44pxの決まりは、文の中のリンクを除く */
+.jj-why{font-weight:600}
+.jj-k{padding:0 6px;border-radius:6px;background:var(--soft)}
+.jj-ta{margin:6px 0 0}
+.jj-ta a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.jj-more{margin:4px 0 6px}
+.jj-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-size:.92rem;color:var(--sub)}
+.jj-more ul > .jj-tip:first-child{border-top:1px solid var(--line);padding-top:8px}
+@media print{.jj-tips .jj-ta,.jj-more{display:none}}
+
+/* 旅帳（tripbook.html。scripts/trip_tripbook.py・data/design/hotel-total-tripbook.js） */
+.tb-sec{margin:22px 0 10px}
+.tb-sec>h2{font-size:20px;margin:0 0 6px}
+.tb-empty{border:1px dashed var(--line);border-radius:12px;padding:12px 14px;color:var(--ink-3)}
+.tb-when select,.tb-f select{width:auto;min-height:44px;margin:0 0 0 6px;font-size:16px}
+.tb-next{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}
+@media (min-width:760px){.tb-next{grid-template-columns:1fr 1fr}}
+.tb-next>li{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:10px 14px;overflow:hidden}
+.tb-phw{margin:-10px -14px 8px;overflow:hidden}
+.tb-ph{display:block;margin:0;aspect-ratio:16/9;background:var(--soft);overflow:hidden}
+.tb-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.tb .ph-credits{padding:0}
+.tb-start{border:1px dashed var(--line);border-radius:12px;padding:14px;background:var(--card)}
+.tb-start>p:first-child{margin:0 0 8px;font-size:16px}
+.tb-empty .chip{margin:6px 0 0;width:auto}
+.tb-nh a{font-size:19px;font-weight:800;color:var(--ink)}
+.tb-nh small{display:block;color:var(--ink-3);font-size:14px}
+.tb-why{margin:6px 0;padding-left:18px;font-size:15.5px}
+.tb-act{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 0}
+.tb-act .chip{width:auto;margin:0}
+.tb-form{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px;margin:8px 0}
+.tb-f{display:flex;flex-direction:column;gap:4px;font-size:13.5px;font-weight:700;margin:6px 0;min-width:0}
+.tb-f input{margin:0;min-height:42px;font-weight:400}
+.tb-form .tb-f{flex:1 1 220px}
+.tb-wide{width:100%}
+.tb-form .btn,.tb-form .chip{width:auto;margin:6px 0}
+.tb-saved{font-size:13.5px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tb-saved .chip{width:auto;margin:0}
+.tb-wg{border-top:1px solid var(--line);padding:8px 0 4px}
+.tb-wg h3{font-size:16px;margin:4px 0}
+.tb-wg h3 small{font-size:12px;background:var(--soft);border-radius:999px;padding:2px 8px;margin-left:6px;color:var(--ink-3)}
+.tb-feat{margin:0 0 6px}
+.tb-wl{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tb-wl>li{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tb-wl>li>a{font-weight:700}
+.tb-wl small{color:var(--ink-3)}
+.tb-wl select{width:auto;min-height:44px;margin:0;font-size:15px}
+.tb-wl .chip{width:auto;margin:0}
+.tb-ev{flex-basis:100%;margin:0 0 4px;font-size:13px;color:var(--ink-2,var(--ink))}
+.tb-svg{display:block;width:100%;max-width:560px;height:auto;margin:6px auto}
+.tb-svg path{fill:light-dark(#e7eaee,#2a3038);stroke:var(--card,#fff);stroke-width:1.2}
+.tb-svg path.w{fill:light-dark(#fde7c8,#5a4320)}
+.tb-svg path.v{fill:var(--ac)}
+.tb-svg .tb-ins{fill:none;stroke:var(--line);stroke-dasharray:4 4}
+.tb-svg circle.dv{fill:#fff;stroke:var(--ink);stroke-width:2}
+.tb-svg circle.dw{fill:none;stroke:#d08a1d;stroke-width:2.4}
+.tb-stat{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tb-lg{font-size:13px;color:var(--ink-3)}
+.tb-lg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 4px 0 8px;vertical-align:-1px}
+.tb-lg i.v{background:var(--ac)}
+.tb-lg i.w{background:light-dark(#fde7c8,#5a4320)}
+.tb-add{border:1px solid var(--line);border-radius:12px;padding:6px 14px;margin:8px 0 12px;background:var(--card)}
+.tb-add summary{font-weight:800;min-height:44px;display:flex;align-items:center;cursor:pointer}
+.tb-chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+.tb-chips .chip{width:auto;margin:0;gap:4px}
+.tb-x{width:28px;min-height:28px;margin:0 0 0 2px;padding:0;border:0;background:none;box-shadow:none;color:var(--ink-3);font-size:16px;cursor:pointer}
+.tb-trips{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tb-trips>li{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)}
+.tb-tip{margin:4px 0;font-size:14.5px;background:var(--soft);border-radius:8px;padding:6px 10px}
+.trip .tb .chip,.trip .tb .btn{min-height:44px}
+.tb-up{border:2px solid var(--ac);border-radius:12px;padding:10px 14px;margin:0 0 10px;background:var(--card)}
+.tb-up h3{margin:0 0 4px;font-size:16px}
+.tb-up p{margin:0 0 6px;font-size:16px}
+.tb-up .chip{width:auto;margin:0}
+
+/* 旅のメモの「本当に行けるか」・雨なら・出発前のカード（tripcheck.js。scripts/trip_check.py） */
+.tc-wrap,.tc-wrap-t{margin:0 0 10px}
+.tc-day{border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:10px;background:var(--card);padding:8px 10px;margin:4px 0 10px}
+.tc-day.tc-ng{border-left-color:var(--danger);background:var(--danger-soft)}
+.tc-day.tc-warn{border-left-color:var(--warn);background:var(--warn-soft)}
+.tc-day.tc-nd,.tc-day.tc-wait,.tc-day.tc-nodate{border-left-color:var(--line-strong)}
+.tc-head{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0}
+.tc-line{font:inherit;font-size:16px;font-weight:700;color:var(--ink);background:none;border:0;padding:8px 0;min-height:44px;text-align:left;cursor:pointer}
+p.tc-line{min-height:0;padding:4px 0;margin:0}
+.tc-ok .tc-line{color:var(--ok)}
+.tc-ng .tc-line{color:var(--danger)}
+.tc-warn .tc-line{color:var(--warn)}
+.tc-line::after{content:" ▾";font-weight:400}
+.tc-line[aria-expanded="true"]::after{content:" ▴"}
+p.tc-line::after{content:""}
+.tc-date{font-size:14px;color:var(--ink-2)}
+.tc-rainb{margin-left:auto;min-height:44px}
+.tc-list{list-style:none;margin:6px 0 0;padding:0}
+.tc-it{border-top:1px solid var(--line);padding:8px 0}
+.tc-it:first-child{border-top:0}
+.tc-nm{margin:0 0 2px;font-size:16px}
+.tc-is{margin:0 0 4px;padding:0 0 0 1.1em}
+.tc-is li{font-size:16px;line-height:1.45}
+.tc-is li.tc-ng{color:var(--danger);font-weight:700}
+.tc-is li.tc-warn{color:var(--warn)}
+.tc-fx{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.tc-fx .btn,.tc-fx .chip{min-height:44px}
+.tc-info,.tc-nd{margin:2px 0;font-size:15px;color:var(--ink-2)}
+.tc-src{margin:2px 0 0;font-size:13px;color:var(--ink-3);line-height:1.45}
+.tc-q{display:block}
+.tc-meta a,.tc-off{color:var(--ink-2)}
+.tc-morep{margin:2px 0 0}
+.tc-more{font:inherit;font-size:14px;background:none;border:0;color:var(--ink-2);text-decoration:underline;min-height:44px;padding:0;cursor:pointer}
+.tc-fest{margin:6px 0 0;padding:0 0 0 1.1em;font-size:14px;color:var(--ink-2)}
+.tc-d1{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0}
+.tc-d1 input{min-height:44px;font-size:16px;width:auto}
+.tc-rain{border-top:1px dashed var(--line-strong);margin:8px 0 0;padding:8px 0 0}
+.tc-rain h3{font-size:16px;margin:0 0 4px}
+.tc-rain h4{font-size:15px;margin:8px 0 4px}
+.tc-rout{margin:0;font-size:15px}
+.tc-alts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tc-alts li{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);display:flex;flex-direction:column;gap:3px}
+.tc-alts small{color:var(--ink-3)}
+.tc-ai{font-size:14px;color:var(--ink-2)}
+.tc-alts .chip{align-self:flex-start;min-height:44px}
+.tc-ropts,.tc-dec,.tc-wx,.tc-swp{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 0}
+.tc-ropts .chip,.tc-dec .chip,.tc-dec .btn,.tc-wx .chip,.tc-swp .chip{min-height:44px}
+.tc-wx .chip.on{background:var(--brand-soft,var(--soft));border-color:var(--brand,var(--line-strong))}
+.tc-decide{border:2px solid var(--ok);border-radius:var(--r,14px);background:var(--card);padding:12px 14px;margin:0 0 14px}
+.tc-decide.tc-warn{border-color:var(--warn)}
+.tc-decide.tc-ng{border-color:var(--danger)}
+.tc-decide h2{font-size:18px;margin:0 0 6px;line-height:1.35}
+.tc-decide.tc-ok h2 span{color:var(--ok)}
+.tc-decide.tc-warn h2 span{color:var(--warn)}
+.tc-decide.tc-ng h2 span{color:var(--danger)}
+.tc-flash{margin:8px 0 0}
+@media (min-width:900px){.tc-alts{grid-template-columns:repeat(3,1fr)}}
+@media print{.tc-rainb,.tc-fx,.tc-rain,.tc-more,.tc-flash{display:none!important}}
+.tc-kari{display:inline-block;font-size:13px;font-weight:700;border:1px solid var(--warn);color:var(--warn);border-radius:6px;padding:1px 6px}
+/* 旅のメモの下の「旅帳・旅の記録」の行：英語の長いボタン名が 390px で横にはみ出していた（16px）ので折り返す */
+.mt-rec .mt-tb a{white-space:normal;max-width:100%;height:auto;min-height:44px}
+
 /* 使いやすさの仕上げ（2026-12-30。tools/ux_check.py の「迷う・見づらい」をひな形でまとめて直す。docs/PRINCIPLES.md 6a）
    見た目の大きさは変えず、押せる範囲だけを padding と負の margin で 44px 以上（地図の印は 24px 以上）に広げる */
 
@@ -3059,6 +3441,11 @@ p.fine.cq-bad{margin:6px 0 0;color:#b3261e!important;font-weight:600}
 .cf-main .cf-actions a.cf-btn,.cf-main .cf-actions a.cf-btn:visited{color:var(--ac-ink,#fff);text-decoration:none}
 .cf-main .cf-actions a.cf-sub,.cf-main .cf-actions a.cf-sub:visited{color:var(--ink);text-decoration:none}
 .cf-privacy li a,.cf-mailrow a{display:inline-flex;align-items:center;min-height:44px}
+
+/* 写真が読めないとき（data/design/photo-fallback.js。scripts/build_pages.py が全サイトの style.css に足す）
+   壊れた画像の枠に代替テキストが字として出ないように（読み上げには今までどおり届く）。代わりの絵に替わった画像は切り抜きで全体を埋める */
+img{color:transparent}
+img.pfb{object-fit:cover;filter:none;background:none}
 
 /* 押す所は44px以上・薄すぎる文字をなくす（docs/PRINCIPLES.md 6a。全サイト共通。build_pages.py が style.css の最後に足す。
    tools/ux_check.py が測る）。見た目の大きさは変えず、押せる範囲だけを広げるものは padding と負の margin で */

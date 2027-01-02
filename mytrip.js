@@ -8,52 +8,52 @@
   if (!R || !J) return;
   const JA = J.JA;
   const TX = {
-    ja: { empty: "まだ保存した項目はありません。エリアやテーマのページで「☆ 保存」を押すと、ここに集まります。",
+    ja: { fc_ok: "候補リストの日程から {n} か所を旅のメモに入れました（新しく {a} か所）。日・必ず／行けたら・時刻は候補リストにそろえています。", fc_pend: "候補リストに、まだ旅のメモに入っていない候補が {n} 件あります。", fc_go: "候補リストで旅のメモに入れる", empty: "まだ何も入っていません。エリアやテーマのページで「＋ 旅に足す」を押して、候補リストで日を決めると、ここに並びます。",
       start: "行き先を探す", unplanned: "日にち未定", day: "{n}日目", add_day: "日を足す", rm_day: "最後の日を外す", note_ph: "メモ（予約番号などは書かないでください。この端末にだけ保存されます）",
       up: "上へ", down: "下へ", del: "外す", move: "日にち", route: "この日の経路を Google マップで",
       clear_q: "保存した項目とメモをすべて消します。よろしいですか？", imp_ok: "{n}件を読み込みました", imp_bad: "読み込めませんでした（Jimoto Japan で書き出したファイルを選んでください）",
       copy: "コピー", copied: "コピーしました", shared_h: "共有された旅のメモ（{n}件）", shared_add: "自分の旅のメモに加える", shared_close: "閉じる",
       shared_ok: "{n}件を加えました", map_h: "地図", map_none: "位置の分かる項目を保存すると、ここに地図が出ます。", count: "{n}件", other: "そのほか",
       kind_h: "見どころ", kind_s: "店", kind_n: "周辺", kind_p: "テーマのスポット", kind_a: "エリア", kind_x: "", stay: "このエリアで宿を探す", stay_cmp: "宿をくらべる",
-      ord: "回る順番に並べる", ord_done: "近い順に並べ替えました（直線距離の計算。元に戻すには「上へ・下へ」で動かします）", ord_need: "位置の分かる所が2か所以上あると、回る順番に並べられます。", leg: "次まで{d}・徒歩なら約{m}分（直線×1.3の目安）", leg_far: "次まで{d}（歩くと遠いので、電車・バスが便利）", km: "約{n} km", m: "約{n} m", ord_maps: "順番どおりに地図で開く", ord_leg: "{a}→{b}", ord_total: "合計 {d}", ord_nopos: "位置の分からない所（{n}か所）は最後に置きました",
+      again_h: "この旅の日程は終わりました", again_p: "同じ行き先・順番のまま、日付だけ次の同じ曜日にずらせます。", again_b: "前回と同じ旅程で", ord: "回る順番に並べる", ord_done: "近い順に並べ替えました（直線距離の計算。元に戻すには「上へ・下へ」で動かします）", ord_need: "位置の分かる所が2か所以上あると、回る順番に並べられます。", leg: "次まで{d}・徒歩なら約{m}分（直線×1.3の目安）", leg_far: "次まで{d}（歩くと遠いので、電車・バスが便利）", km: "約{n} km", m: "約{n} m", ord_maps: "順番どおりに地図で開く", ord_leg: "{a}→{b}", ord_total: "合計 {d}", ord_nopos: "位置の分からない所（{n}か所）は最後に置きました",
       off: "通信がなくても開けるようにする", off_ok: "この端末に {n} ページを控えました。電波がない所でも、旅のメモと☆保存したページが開けます（写真と地図の絵は除く。控えはこの端末の中だけ）。", off_up: "控えを新しくする", off_rm: "控えを消す", off_rmok: "控えを消しました", off_no: "このブラウザでは使えません（印刷するか、ファイルに書き出してください）", off_busy: "控えています…", off_on: "通信なしで開ける：{n} ページ" },
-    en: { empty: "Nothing saved yet. Tap \u201c\u2606 Save\u201d on an area, a sight or a shop and it will appear here.",
+    en: { fc_ok: "Added {n} places from your shortlist's plan to My trip ({a} new). Days, booked / if there's time and times now match the shortlist.", fc_pend: "Your trip shortlist has {n} option(s) that aren't in My trip yet.", fc_go: "Add them from the shortlist", empty: "Nothing here yet. Tap \u201c+ Add to trip\u201d on an area, a sight or a shop; once you give places a day in your shortlist, they appear here.",
       start: "Find a destination", unplanned: "Not scheduled", day: "Day {n}", add_day: "Add a day", rm_day: "Remove last day", note_ph: "Notes (don't add booking numbers \u2014 saved on this device only)",
       up: "Move up", down: "Move down", del: "Remove", move: "Day", route: "Route for this day in Google Maps",
       clear_q: "Delete all saved items and notes?", imp_ok: "Imported {n} items", imp_bad: "Couldn't read that file (choose a file exported from Jimoto Japan).",
       copy: "Copy", copied: "Copied", shared_h: "A shared trip ({n} items)", shared_add: "Add to my trip", shared_close: "Close",
       shared_ok: "Added {n} items", map_h: "Map", map_none: "Save places with a location and they will appear on this map.", count: "{n} items", other: "Other",
       kind_h: "Sight", kind_s: "Shop", kind_n: "Nearby", kind_p: "Theme spot", kind_a: "Area", kind_x: "", stay: "Find hotels in this area", stay_cmp: "Compare hotels",
-      ord: "Put in visiting order", ord_done: "Sorted by distance (straight-line calculation; use Move up / Move down to change it).", ord_need: "Save at least two places with a location to sort them into a route.", leg: "{d} to the next stop · ~{m} min on foot (straight line ×1.3)", leg_far: "{d} to the next stop (far to walk — a train or bus is easier)", km: "~{n} km", m: "~{n} m", ord_maps: "Open the stops in order in a map app", ord_leg: "{a} → {b}", ord_total: "Total {d}", ord_nopos: "{n} places without a location were put last",
+      again_h: "This trip's dates have passed", again_p: "Keep the same places and order and just move the dates to the next same weekday.", again_b: "Same itinerary again", ord: "Put in visiting order", ord_done: "Sorted by distance (straight-line calculation; use Move up / Move down to change it).", ord_need: "Save at least two places with a location to sort them into a route.", leg: "{d} to the next stop · ~{m} min on foot (straight line ×1.3)", leg_far: "{d} to the next stop (far to walk — a train or bus is easier)", km: "~{n} km", m: "~{n} m", ord_maps: "Open the stops in order in a map app", ord_leg: "{a} → {b}", ord_total: "Total {d}", ord_nopos: "{n} places without a location were put last",
       off: "Make it work offline", off_ok: "Saved {n} pages on this device. Your trip notes and ☆-saved pages open without a signal (photos and map tiles excluded; stored only on this device).", off_up: "Update the offline copy", off_rm: "Delete the offline copy", off_rmok: "Offline copy deleted", off_no: "This browser can't do this (print it or export a file instead)", off_busy: "Saving…", off_on: "Available offline: {n} pages" },
   };
   // 韓国語・中国語（繁體・简体）：旅のメモの文言（scripts/trip_mytrip.py の ko・zh-Hant・zh-Hans のページ）
-  TX.ko = { empty: "아직 저장한 항목이 없습니다. 지역이나 테마 페이지에서 「☆ 저장」을 누르면 여기에 모입니다.",
+  TX.ko = { fc_ok: "후보 리스트의 일정에서 {n}곳을 내 여행에 넣었습니다(새로 {a}곳). 날짜·꼭/시간 되면·시각은 후보 리스트에 맞췄습니다.", fc_pend: "여행 후보 리스트에 아직 내 여행에 없는 후보가 {n}개 있습니다.", fc_go: "후보 리스트에서 내 여행에 넣기", empty: "아직 아무것도 없습니다. 지역이나 테마 페이지에서 「＋ 여행에 더하기」를 누르고 후보 리스트에서 날짜를 정하면 여기에 나옵니다.",
     start: "여행지 찾기", unplanned: "날짜 미정", day: "{n}일째", add_day: "하루 추가", rm_day: "마지막 날 빼기", note_ph: "메모 (예약 번호는 적지 마세요. 이 기기에만 저장됩니다)",
     up: "위로", down: "아래로", del: "빼기", move: "날짜", route: "이날의 경로를 Google 지도에서",
     clear_q: "저장한 항목과 메모를 모두 지웁니다. 괜찮습니까?", imp_ok: "{n}건을 불러왔습니다", imp_bad: "불러오지 못했습니다 (Jimoto Japan에서 내보낸 파일을 선택하세요)",
     copy: "복사", copied: "복사했습니다", shared_h: "공유받은 여행 메모 ({n}건)", shared_add: "내 여행 메모에 추가", shared_close: "닫기",
     shared_ok: "{n}건을 추가했습니다", map_h: "지도", map_none: "위치가 있는 항목을 저장하면 여기에 지도가 나옵니다.", count: "{n}건", other: "기타",
     kind_h: "볼거리", kind_s: "가게", kind_n: "주변", kind_p: "테마 장소", kind_a: "지역", kind_x: "", stay: "이 지역에서 숙소 찾기", stay_cmp: "숙소 비교",
-    ord: "도는 순서로 정렬", ord_done: "가까운 순으로 정렬했습니다(직선거리 계산. 「위로·아래로」로 바꿀 수 있습니다).", ord_need: "위치가 있는 곳이 2곳 이상이면 도는 순서로 정렬할 수 있습니다.", leg: "다음까지 {d}·걸으면 약 {m}분(직선×1.3 기준)", leg_far: "다음까지 {d}(걷기엔 멀어서 전철·버스가 편리)", km: "약 {n}km", m: "약 {n}m", ord_maps: "순서대로 지도에서 열기", ord_leg: "{a} → {b}", ord_total: "합계 {d}", ord_nopos: "위치를 모르는 곳({n}곳)은 마지막에 두었습니다",
+    again_h: "이 여행 일정은 끝났습니다", again_p: "같은 장소·순서 그대로 날짜만 다음 같은 요일로 옮길 수 있습니다.", again_b: "지난번과 같은 일정으로", ord: "도는 순서로 정렬", ord_done: "가까운 순으로 정렬했습니다(직선거리 계산. 「위로·아래로」로 바꿀 수 있습니다).", ord_need: "위치가 있는 곳이 2곳 이상이면 도는 순서로 정렬할 수 있습니다.", leg: "다음까지 {d}·걸으면 약 {m}분(직선×1.3 기준)", leg_far: "다음까지 {d}(걷기엔 멀어서 전철·버스가 편리)", km: "약 {n}km", m: "약 {n}m", ord_maps: "순서대로 지도에서 열기", ord_leg: "{a} → {b}", ord_total: "합계 {d}", ord_nopos: "위치를 모르는 곳({n}곳)은 마지막에 두었습니다",
       off: "인터넷 없이도 열 수 있게 하기", off_ok: "이 기기에 {n}페이지를 저장했습니다. 전파가 없는 곳에서도 여행 메모와 ☆ 저장한 페이지를 열 수 있습니다(사진과 지도 그림 제외. 이 기기 안에만 저장).", off_up: "저장본 새로 고치기", off_rm: "저장본 지우기", off_rmok: "저장본을 지웠습니다", off_no: "이 브라우저에서는 쓸 수 없습니다(인쇄하거나 파일로 내보내세요)", off_busy: "저장하는 중…", off_on: "오프라인으로 열 수 있음: {n}페이지" };
-  TX["zh-Hant"] = { empty: "還沒有收藏的項目。在地區或主題頁按「☆ 收藏」，就會集中到這裡。",
+  TX["zh-Hant"] = { fc_ok: "已從候選清單的行程把 {n} 個地點放進我的旅程（新增 {a} 個）。日子、一定要去／有空再去與時間都和候選清單一致。", fc_pend: "旅行候選清單裡還有 {n} 個候選沒放進我的旅程。", fc_go: "在候選清單放進我的旅程", empty: "這裡還是空的。在地區或主題頁按「＋ 加入旅程」，在候選清單排好日子後，就會出現在這裡。",
     start: "尋找目的地", unplanned: "日期未定", day: "第{n}天", add_day: "增加一天", rm_day: "移除最後一天", note_ph: "備註（請勿寫預約編號。只存在這台裝置）",
     up: "往上", down: "往下", del: "移除", move: "日期", route: "用 Google 地圖看這天的路線",
     clear_q: "要刪除所有收藏的項目與備註嗎？", imp_ok: "已讀入 {n} 件", imp_bad: "無法讀入（請選擇從 Jimoto Japan 匯出的檔案）",
     copy: "複製", copied: "已複製", shared_h: "分享給你的旅程（{n} 件）", shared_add: "加入我的旅程", shared_close: "關閉",
     shared_ok: "已加入 {n} 件", map_h: "地圖", map_none: "收藏有位置的項目後，這裡會出現地圖。", count: "{n} 件", other: "其他",
     kind_h: "景點", kind_s: "店家", kind_n: "周邊", kind_p: "主題景點", kind_a: "地區", kind_x: "", stay: "在這個地區找住宿", stay_cmp: "比較住宿",
-    ord: "依參觀順序排列", ord_done: "已依距離由近到遠排列（直線距離計算。可用「往上・往下」調整）。", ord_need: "收藏2個以上有位置的地點，就能排出參觀順序。", leg: "到下一站{d}・步行約{m}分（直線×1.3估算）", leg_far: "到下一站{d}（步行較遠，搭電車・巴士較方便）", km: "約{n}公里", m: "約{n}公尺", ord_maps: "依順序在地圖開啟", ord_leg: "{a} → {b}", ord_total: "合計 {d}", ord_nopos: "沒有位置的地點（{n}處）放在最後",
+    again_h: "這趟旅行的日期已經過了", again_p: "地點和順序不變，只把日期移到下一個相同的星期幾。", again_b: "用和上次一樣的行程", ord: "依參觀順序排列", ord_done: "已依距離由近到遠排列（直線距離計算。可用「往上・往下」調整）。", ord_need: "收藏2個以上有位置的地點，就能排出參觀順序。", leg: "到下一站{d}・步行約{m}分（直線×1.3估算）", leg_far: "到下一站{d}（步行較遠，搭電車・巴士較方便）", km: "約{n}公里", m: "約{n}公尺", ord_maps: "依順序在地圖開啟", ord_leg: "{a} → {b}", ord_total: "合計 {d}", ord_nopos: "沒有位置的地點（{n}處）放在最後",
       off: "讓它在沒有網路時也能開啟", off_ok: "已在這台裝置存下 {n} 頁。沒有訊號的地方也能開啟旅程備註與收藏的頁面（不含照片與地圖圖塊。只存在這台裝置）。", off_up: "更新離線副本", off_rm: "刪除離線副本", off_rmok: "已刪除離線副本", off_no: "這個瀏覽器無法使用（請列印或匯出檔案）", off_busy: "儲存中…", off_on: "可離線開啟：{n} 頁" };
-  TX["zh-Hans"] = { empty: "还没有收藏的项目。在地区或主题页点「☆ 收藏」，就会集中到这里。",
+  TX["zh-Hans"] = { fc_ok: "已从候选清单的行程把 {n} 个地点放进我的行程（新增 {a} 个）。日期、一定要去／有空再去与时间都和候选清单一致。", fc_pend: "旅行候选清单里还有 {n} 个候选没放进我的行程。", fc_go: "在候选清单放进我的行程", empty: "这里还是空的。在地区或主题页点「＋ 加入行程」，在候选清单排好日期后，就会出现在这里。",
     start: "寻找目的地", unplanned: "日期未定", day: "第{n}天", add_day: "增加一天", rm_day: "移除最后一天", note_ph: "备注（请勿写预约编号。只保存在这台设备）",
     up: "上移", down: "下移", del: "移除", move: "日期", route: "用 Google 地图看这天的路线",
     clear_q: "要删除所有收藏的项目与备注吗？", imp_ok: "已读入 {n} 件", imp_bad: "无法读入（请选择从 Jimoto Japan 导出的文件）",
     copy: "复制", copied: "已复制", shared_h: "分享给你的行程（{n} 件）", shared_add: "加入我的行程", shared_close: "关闭",
     shared_ok: "已加入 {n} 件", map_h: "地图", map_none: "收藏有位置的项目后，这里会出现地图。", count: "{n} 件", other: "其他",
     kind_h: "景点", kind_s: "店铺", kind_n: "周边", kind_p: "主题景点", kind_a: "地区", kind_x: "", stay: "在这个区域找住宿", stay_cmp: "比较住宿",
-    ord: "按游览顺序排列", ord_done: "已按距离由近到远排列（直线距离计算。可用「上移・下移」调整）。", ord_need: "收藏2个以上有位置的地点，就能排出游览顺序。", leg: "到下一站{d}・步行约{m}分钟（直线×1.3估算）", leg_far: "到下一站{d}（步行较远，乘电车・巴士较方便）", km: "约{n}公里", m: "约{n}米", ord_maps: "按顺序在地图打开", ord_leg: "{a} → {b}", ord_total: "合计 {d}", ord_nopos: "没有位置的地点（{n}处）放在最后",
+    again_h: "这趟旅行的日期已经过了", again_p: "地点和顺序不变，只把日期移到下一个相同的星期几。", again_b: "用和上次一样的行程", ord: "按游览顺序排列", ord_done: "已按距离由近到远排列（直线距离计算。可用「上移・下移」调整）。", ord_need: "收藏2个以上有位置的地点，就能排出游览顺序。", leg: "到下一站{d}・步行约{m}分钟（直线×1.3估算）", leg_far: "到下一站{d}（步行较远，乘电车・巴士较方便）", km: "约{n}公里", m: "约{n}米", ord_maps: "按顺序在地图打开", ord_leg: "{a} → {b}", ord_total: "合计 {d}", ord_nopos: "没有位置的地点（{n}处）放在最后",
       off: "让它在没有网络时也能打开", off_ok: "已在这台设备存下 {n} 页。没有信号的地方也能打开行程备注与收藏的页面（不含照片与地图图块。只保存在这台设备）。", off_up: "更新离线副本", off_rm: "删除离线副本", off_rmok: "已删除离线副本", off_no: "这个浏览器无法使用（请打印或导出文件）", off_busy: "保存中…", off_on: "可离线打开：{n} 页" };
   // 余白のある計画（必ず・行けたら・自由時間）の文言。圧をかける言い方（「全部回る」「急いで」など）はしない
   const FX = {
@@ -302,6 +302,8 @@
       + (x.t === "a" && x.a ? `<p class="mt-stay noprint"><a href="${esc(J.MROOT + "stay.html?d=a:" + x.a + "&step=2")}">${esc(T.stay)} →</a><a href="${esc(J.MROOT + "compare.html?area=" + x.a)}">${esc(T.stay_cmp)} →</a></p>` : "")
       + `<p class="mt-pnote">${esc(x.m)}</p></li>`;
   }
+  // 简体（中国本土）：地図は 高德 → 百度 → Apple → Google（最後）。2027-01-01 オーナー「中国本土はGoogle普段使わない」
+  function cnOrder(out) { if (LG !== "zh-Hans") return out; const rk = h => /amap\.com/.test(h) ? 0 : /baidu/.test(h) ? 1 : /apple/.test(h) ? 2 : /google/.test(h) ? 4 : 3; out.sort((a, b) => rk(a) - rk(b)); return out; }
   function routeUrl(xs) {
     const pts = xs.filter(x => x.ll).map(x => x.ll.join(","));
     if (pts.length < 2) return "";
@@ -344,7 +346,163 @@
     out.push(...ap);
     if (LG === "zh-Hans") ps.slice(0, 10).forEach((x, i) => out.push(`<a class="mini" href="${esc(`https://uri.amap.com/marker?position=${x.ll[1]},${x.ll[0]}&name=${encodeURIComponent(x.n)}&coordinate=gaode&callnative=1&src=jimotojapan`)}" target="_blank" rel="noopener nofollow" data-goatcounter-click="/hotel-total/out/amap">高德 ${i + 1}</a>`));
     if (LG === "ko") ps.slice(0, 10).forEach((x, i) => out.push(`<a class="mini" href="${esc("https://search.naver.com/search.naver?query=" + encodeURIComponent(x.n))}" target="_blank" rel="noopener nofollow" data-goatcounter-click="/hotel-total/out/naver">NAVER ${i + 1}</a>`));
+    cnOrder(out);
     return `<div class="mt-maps"><b>${esc(T.ord_maps)}</b>${out.join("")}</div>`;
+  }
+  // ---------- 今日（現地の画面）：その日の予定だけを大きく・次の移動・駅と出口・帰りの目安・休みの注意（docs/ACCOUNT_CONCEPT.md 3-2 P1） ----------
+  // この端末の中だけ（localStorage の jj_today_v1：{d: 選んだ日, dt: 選んだ日付（その日だけ有効）, dn: {日: [済んだ項目の id]}}）。位置（GPS）は読まない。
+  // 事実は公開のデータだけ：帰りの目安は mytrip_late.json、駅と出口・休みの注意は mytrip_today.json（scripts/trip_mytrip.py の write_today）。確認日つき。
+  // 数えるのは件数だけ：trip_today/<auto|pick>（開いた）・trip_today/arrive（着いたを押した。1回の表示で1回）
+  const TDX = {
+    ja: { lead: "その日の予定だけを大きく出します。着いたら「着いた」を押すと、次の行き先に進みます。",
+      is_day: "今日は旅の{n}日目（{d}）です。", before: "旅の1日目（{d}）より前です。見たい日を選んでください。", after: "旅の日程は終わりました。見たい日を選んでください。",
+      nodate: "「カレンダーに入れる」で旅の1日目の日付を入れると、今日が何日目かを自動で選びます。", pick: "出す日", next_h: "次の行き先", done_all: "この日の予定はすべて済みました。おつかれさまでした。",
+      arrive: "着いた", undo: "戻す", from: "{a}から", go: "地図アプリで道順", list_h: "この日の予定（{n}か所）", done: "済み", empty: "この日には、まだ何も入っていません。「日程」で日を決めると、ここに出ます。",
+      ex_h: "駅と出口（泊まる区画の例）", cl_h: "休みの注意", ck: "確認日 {d}", info_h: "{a}で知っておくこと", info_none: "この日のエリアには、まだ駅・帰り・休みの情報がありません。",
+      off_h: "通信がなくても開けるようにする", off_p: "電波の弱い所へ行く前に、この端末に控えを作ってください。この画面と旅のメモ、☆保存したページが開けます（写真と地図の絵は除く）。",
+      end_go: "旅帳で行った所に印を付ける", d1_l: "旅の1日目", d1_set: "決める", go_day: "「日程」で日を決める", over_h: "旅はおわりました。おつかれさまでした。", over_p: "行った所に印を付けておくと、次の旅の候補に使えます。" },
+    en: { lead: "Only the chosen day's plan, in large type. Tap \u201cI'm here\u201d when you arrive and it moves on to the next stop.",
+      is_day: "Today is day {n} of your trip ({d}).", before: "Your trip starts on {d}. Choose the day you want to see.", after: "Your trip dates are over. Choose the day you want to see.",
+      nodate: "Enter your first day under \u201cAdd to calendar\u201d and today's day is picked automatically.", pick: "Day shown", next_h: "Next stop", done_all: "Everything for this day is done. Well travelled!",
+      arrive: "I'm here", undo: "Undo", from: "from {a}", go: "Directions in a map app", list_h: "This day's plan ({n} stops)", done: "Done", empty: "Nothing on this day yet. Give places a day under \u201cBy day\u201d and they appear here.",
+      ex_h: "Stations and exits (example stay zones)", cl_h: "Closed days", ck: "Checked {d}", info_h: "Good to know in {a}", info_none: "No station, last-train or closing-day notes yet for today's areas.",
+      off_h: "Make it work offline", off_p: "Before you head somewhere with a weak signal, save a copy on this device. This screen, your trip notes and \u2606-saved pages will open (photos and map tiles excluded).",
+      end_go: "Mark places in your trip book", d1_l: "First day of the trip", d1_set: "Set", go_day: "Give places a day under \u201cBy day\u201d", over_h: "Your trip is over. Welcome back!", over_p: "Mark where you went and it feeds your next-trip ideas." },
+    ko: { lead: "그날의 일정만 크게 보여 줍니다. 도착하면 「도착」을 누르면 다음 장소로 넘어갑니다.",
+      is_day: "오늘은 여행 {n}일째({d})입니다.", before: "여행 첫날({d}) 전입니다. 보고 싶은 날을 고르세요.", after: "여행 일정이 끝났습니다. 보고 싶은 날을 고르세요.",
+      nodate: "「캘린더에 넣기」에서 여행 첫날 날짜를 넣으면 오늘이 며칠째인지 자동으로 고릅니다.", pick: "보여 줄 날", next_h: "다음 장소", done_all: "이날 일정을 모두 마쳤습니다. 수고하셨습니다.",
+      arrive: "도착", undo: "되돌리기", from: "{a}에서", go: "지도 앱으로 길 찾기", list_h: "이날 일정({n}곳)", done: "완료", empty: "이날은 아직 아무것도 없습니다. 「일정」에서 날짜를 정하면 여기에 나옵니다.",
+      ex_h: "역과 출구(숙소 구역의 예)", cl_h: "휴무 주의", ck: "확인일 {d}", info_h: "{a}에서 알아 둘 것", info_none: "이날 지역에는 아직 역·막차·휴무 정보가 없습니다.",
+      off_h: "인터넷 없이도 열 수 있게 하기", off_p: "전파가 약한 곳에 가기 전에 이 기기에 사본을 만들어 두세요. 이 화면과 내 여행, ☆저장한 페이지가 열립니다(사진과 지도 그림 제외).",
+      end_go: "여행 수첩에서 간 곳 표시하기", d1_l: "여행 첫날", d1_set: "정하기", go_day: "「일정」에서 날짜 정하기", over_h: "여행이 끝났습니다. 수고하셨습니다.", over_p: "간 곳에 표시해 두면 다음 여행 후보에 쓰입니다." },
+    "zh-Hant": { lead: "只把當天的行程放大顯示。到了就按「到了」，會換到下一個地點。",
+      is_day: "今天是旅程第 {n} 天（{d}）。", before: "還沒到旅程第1天（{d}）。請選擇想看的日子。", after: "旅程日期已經結束。請選擇想看的日子。",
+      nodate: "在「加入行事曆」輸入旅程第1天的日期，就會自動選出今天是第幾天。", pick: "顯示的日子", next_h: "下一個地點", done_all: "這天的行程都完成了。辛苦了！",
+      arrive: "到了", undo: "復原", from: "從{a}", go: "用地圖 App 看路線", list_h: "這天的行程（{n} 個地點）", done: "完成", empty: "這天還沒有安排。在「日程」決定日期後就會出現在這裡。",
+      ex_h: "車站與出口（住宿區域的例子）", cl_h: "公休注意", ck: "確認日 {d}", info_h: "在{a}要知道的事", info_none: "這天的地區還沒有車站、末班車或公休的資訊。",
+      off_h: "讓它沒有網路也能開", off_p: "去訊號弱的地方之前，先在這台裝置存一份。這個畫面、我的旅程與☆收藏的頁面都能打開（照片與地圖圖磚除外）。",
+      end_go: "在旅行手帳標記去過的地方", d1_l: "旅程第1天", d1_set: "設定", go_day: "到「日程」決定日期", over_h: "旅程結束了，辛苦了！", over_p: "在去過的地方做記號，就能用在下一趟旅程的候選。" },
+    "zh-Hans": { lead: "只把当天的行程放大显示。到了就按「到了」，会换到下一个地点。",
+      is_day: "今天是旅程第 {n} 天（{d}）。", before: "还没到旅程第1天（{d}）。请选择想看的日子。", after: "旅程日期已经结束。请选择想看的日子。",
+      nodate: "在「加入日历」输入旅程第1天的日期，就会自动选出今天是第几天。", pick: "显示的日子", next_h: "下一个地点", done_all: "这天的行程都完成了。辛苦了！",
+      arrive: "到了", undo: "撤销", from: "从{a}", go: "用地图 App 看路线", list_h: "这天的行程（{n} 个地点）", done: "完成", empty: "这天还没有安排。在「日程」决定日期后就会出现在这里。",
+      ex_h: "车站与出口（住宿区域的例子）", cl_h: "休息日注意", ck: "确认日 {d}", info_h: "在{a}要知道的事", info_none: "这天的地区还没有车站、末班车或休息日的信息。",
+      off_h: "让它没有网络也能打开", off_p: "去信号弱的地方之前，先在这台设备存一份。这个画面、我的行程与☆收藏的页面都能打开（照片与地图图块除外）。",
+      end_go: "在旅行手账标记去过的地方", d1_l: "旅程第1天", d1_set: "设定", go_day: "到「日程」决定日期", over_h: "旅程结束了，辛苦了！", over_p: "在去过的地方做标记，就能用在下一趟旅程的候选。" },
+  };
+  const TD = TDX[LG] || TDX.en, TK = "jj_today_v1";
+  const todayStr = () => { const n = new Date(); return n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") + "-" + String(n.getDate()).padStart(2, "0"); };
+  function tdLoad() {
+    let v = null; try { v = JSON.parse(localStorage.getItem(TK)); } catch (e) {}
+    const o = { d: 0, dt: "", dn: {} };
+    if (v && typeof v === "object") {
+      const d = parseInt(v.d, 10); if (d >= 1 && d <= 14) o.d = d;
+      if (/^\d{4}-\d{2}-\d{2}$/.test(v.dt || "")) o.dt = v.dt;
+      for (const [k, a] of Object.entries(v.dn || {})) { const dd = parseInt(k, 10); if (dd >= 1 && dd <= 14 && Array.isArray(a)) o.dn[dd] = a.map(J.keyOf).filter(Boolean).slice(0, 80); }
+    }
+    return o;
+  }
+  let td = tdLoad(), tdSeen = false, tdArr = false;
+  const tdSave = () => { try { localStorage.setItem(TK, JSON.stringify(td)); } catch (e) {} };
+  function tripDay() {   // 旅の1日目（jj_trip_dates_v1 の s）から、今日が何日目か
+    let s = ""; try { s = (JSON.parse(localStorage.getItem("jj_trip_dates_v1")) || {}).s || ""; } catch (e) {}
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) return { state: "none" };
+    const now = new Date(), [y, m, d] = s.split("-").map(Number);
+    const n = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 864e5) + 1;
+    return { n, s, state: n < 1 ? "before" : n > st.days ? "after" : "in" };
+  }
+  const fmtDate = s => { try { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d).toLocaleDateString(HL, { month: "short", day: "numeric", weekday: "short" }); } catch (e) { return s; } };
+  function tdDay() {   // 出す日：今日選んだ日 → 旅の日程の今日 → 1日目
+    const tp = tripDay();
+    if (td.d && td.dt === todayStr() && td.d <= st.days) return { d: td.d, tp, pick: true };
+    return { d: tp.state === "in" ? tp.n : 1, tp, pick: false };
+  }
+  let TODAY = null, todayP = null;
+  function loadToday() {
+    if (todayP) return;
+    todayP = fetch(J.ROOT + "mytrip_today.json").then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(d => { TODAY = (d && d.a) || {}; if (view === "today") render(); });
+  }
+  const tx3 = o => o ? (o[LG] ? [o[LG], ""] : o.en ? [o.en, LG === "en" ? "" : "en"] : ["", ""]) : ["", ""];   // [文, 英語で出すときの lang]
+  const srcA = us => (us || []).slice(0, 2).map(u => ` <a class="fx-src" href="${esc(u)}" target="_blank" rel="noopener nofollow">${esc(FT.src)}</a>`).join("");
+  function goLinks(x) {
+    if (!x.ll) return "";
+    const p = x.ll.join(","), out = [`<a class="mini" href="${esc("https://www.google.com/maps/dir/?api=1&destination=" + p + "&travelmode=transit")}" target="_blank" rel="noopener" data-goatcounter-click="/hotel-total/out/gmaps-today">Google</a>`,
+      `<a class="mini" href="${esc("https://maps.apple.com/?daddr=" + p + "&dirflg=r")}" target="_blank" rel="noopener" data-goatcounter-click="/hotel-total/out/apple-maps">Apple</a>`];
+    if (LG === "zh-Hans") out.push(`<a class="mini" href="${esc(`https://uri.amap.com/marker?position=${x.ll[1]},${x.ll[0]}&name=${encodeURIComponent(x.n)}&coordinate=gaode&callnative=1&src=jimotojapan`)}" target="_blank" rel="noopener nofollow" data-goatcounter-click="/hotel-total/out/amap">高德</a>`);
+    if (LG === "ko") out.push(`<a class="mini" href="${esc("https://search.naver.com/search.naver?query=" + encodeURIComponent(x.n))}" target="_blank" rel="noopener nofollow" data-goatcounter-click="/hotel-total/out/naver">NAVER</a>`);
+    if (LG === "zh-Hans") out.push(`<a class="mini" href="${esc(`https://api.map.baidu.com/marker?location=${x.ll[0]},${x.ll[1]}&title=${encodeURIComponent(x.n)}&content=${encodeURIComponent(x.n)}&output=html&coord_type=wgs84&src=jimotojapan`)}" target="_blank" rel="noopener nofollow" data-goatcounter-click="/hotel-total/out/baidu-map">百度</a>`);
+    cnOrder(out);
+    return `<p class="td-go"><b>${esc(TD.go)}</b> ${out.join("")}</p>`;
+  }
+  function infoHtml(ys) {
+    if (!TODAY && !LATE) return "";
+    const seen = new Set(), out = [];
+    for (const x of ys) {
+      const a = x.a; if (!a || seen.has(a)) continue; seen.add(a);
+      const v = (TODAY || {})[a] || {}, lt = (LATE || {})[a];
+      let h = "";
+      const ex = (v.ex || []).map(z => { const own = z[LG], use = own || z.en; return use ? `<li${own || LG === "en" ? "" : ' lang="en"'}><b>${esc(use[0])}</b> ${esc(use[1])}</li>` : ""; }).filter(Boolean);
+      if (ex.length) h += `<h4>${esc(TD.ex_h)}</h4><ul class="td-ex">${ex.join("")}</ul>`;
+      if (lt) { const [s, en] = tx3(lt); if (s) h += `<h4>${esc(FT.late_h)}</h4><p${en ? ' lang="en"' : ""}>${en ? `<small>${esc(FT.late_en)}</small> ` : ""}${esc(s)}${srcA(lt.src)}</p>`; }
+      if (v.cl) { const [s, en] = tx3(v.cl); if (s) h += `<h4>${esc(TD.cl_h)}</h4><p${en ? ' lang="en"' : ""}>${en ? `<small>${esc(FT.late_en)}</small> ` : ""}${esc(s)}${srcA(v.cl.src)}</p>`; }
+      if (h) out.push(`<section class="td-info"><h3>${esc(f(TD.info_h, { a: x.an || a }))}</h3>${h}${v.ck ? `<p class="fine">${esc(f(TD.ck, { d: v.ck }))}</p>` : ""}</section>`);
+    }
+    return out.length ? out.join("") : (TODAY && LATE ? `<p class="fine">${esc(TD.info_none)}</p>` : "");
+  }
+  function todayHtml() {
+    loadLate(); loadToday();
+    const { d, tp, pick } = tdDay(), ys = dayItems(d), dn = new Set(td.dn[d] || []);
+    if (!tdSeen) { tdSeen = true; J.track("trip_today", pick ? "pick" : tp.state === "in" ? "auto" : "pick"); }
+    const note = tp.state === "in" && !pick ? f(TD.is_day, { n: tp.n, d: fmtDate(todayStr()) }) : tp.state === "before" ? f(TD.before, { d: fmtDate(tp.s) }) : tp.state === "after" ? TD.after : tp.state === "none" ? TD.nodate : "";
+    let h = `<div class="td" data-day="${d}" style="--dc:${DAYC[d % DAYC.length]}">`   // 前の説明の1文（TD.lead）は出さない：「✓ 着いた」のボタンだけで分かる形に（docs/UX_PRINCIPLES.md 1）
+      + `<p class="td-day"><label>${esc(TD.pick)} <select data-act="tdday">${Array.from({ length: st.days }, (_, i) => `<option value="${i + 1}"${i + 1 === d ? " selected" : ""}>${esc(f(T.day, { n: i + 1 }))}</option>`).join("")}</select></label>`
+      + (note && tp.state !== "none" && !(tp.state === "after" && !pick) ? ` <small>${esc(note)}</small>` : "") + "</p>";
+    // 日付が無いとき：ここで1日目を入れられるように（前は「カレンダーに入れる」へ行くよう文で案内していたが、その欄は「今日」の画面に無い）
+    if (tp.state === "none") h += `<p class="td-d1"><label>${esc(TD.d1_l)} <input type="date" data-act="tdd1" value="${todayStr()}"></label> <button type="button" class="chip" data-act="tdd1set">${esc(TD.d1_set)}</button></p>`;
+    // 旅が終わったあと：次にすることを一番上に（行った所に印 → 旅帳）
+    if (tp.state === "after" && !pick) h += `<section class="td-over"><h2>${esc(TD.over_h)}</h2><p>${esc(TD.over_p)}</p><p><a class="btn" href="${esc(J.MROOT + "tripbook.html?from=trip#visit")}">${esc(TD.end_go)} →</a></p></section>`;
+    if (!ys.length) h += `<p class="fx-empty">${esc(TD.empty)}</p><p><button type="button" class="btn" data-act="tdgoday">${esc(TD.go_day)} →</button></p>`;
+    else {
+      const ni = ys.findIndex(x => !dn.has(x.k)), nx = ni >= 0 ? ys[ni] : null;
+      if (nx) {
+        const pv = ni > 0 ? ys[ni - 1] : null, tm = clsOf(nx) === "m" ? fx.tm[nx.k] : "";
+        let leg = "";
+        if (pv && pv.ll && nx.ll) { const m = hav(pv.ll, nx.ll); leg = f(TD.from, { a: pv.n }) + " · " + (m * 1.3 <= 2500 ? f(T.leg, { d: distTxt(m), m: Math.max(1, Math.round(m * 1.3 / 80)) }) : f(T.leg_far, { d: distTxt(m) })); }
+        h += `<section class="td-next" aria-live="polite"><h2>${esc(TD.next_h)}</h2><p class="td-nm">${tm ? `<b class="fx-t">${esc(tm)}</b> ` : ""}<a href="${esc(href(nx))}">${esc(nx.n)}</a>${nx.an ? `<small>${esc(nx.an)}</small>` : ""}</p>`
+          + (leg ? `<p class="td-leg">${esc(leg)}</p>` : "") + (nx.m ? `<p class="td-memo">${esc(nx.m)}</p>` : "") + goLinks(nx)
+          + `<p><button type="button" class="btn td-arr" data-act="tdarr" data-k="${esc(nx.k)}">✓ ${esc(TD.arrive)}</button></p></section>`;
+      } else h += `<p class="td-done">${esc(TD.done_all)}</p>`;
+      h += `<h3 class="td-lh">${esc(f(TD.list_h, { n: ys.length }))}</h3><ol class="td-ol">` + ys.map(x => {
+        const ok = dn.has(x.k), tm = clsOf(x) === "m" ? fx.tm[x.k] : "";
+        return `<li class="td-it${ok ? " ok" : ""}${x === nx ? " now" : ""}" data-k="${esc(x.k)}">${tm ? `<b class="fx-t">${esc(tm)}</b> ` : ""}<a href="${esc(href(x))}">${esc(x.n)}</a>${x.an ? ` <small>${esc(x.an)}</small>` : ""}`
+          + (ok ? ` <span class="td-ok">${esc(TD.done)}</span> <button type="button" class="chip ghost" data-act="tdundo" data-k="${esc(x.k)}">${esc(TD.undo)}</button>` : "") + "</li>";
+      }).join("") + "</ol>";
+    }
+    h += infoHtml(ys);
+    h += `<section class="td-off noprint"><h3>${esc(TD.off_h)}</h3><p class="fine">${esc(TD.off_p)}</p><p><button type="button" class="chip" data-act="tdoff">${esc(TD.off_h)}</button></p><p id="td-msg" class="fine" role="status"></p></section>`;
+    // 「旅が終わったら → 旅帳」は、どの見方でも下に出る「旅を終えたら」（trip_mytrip.py の mt-rec）にまとめた（同じ意味の見出しが2つ並んでいた）
+    return h + "</div>";
+  }
+  function tdClick(b, a) {
+    const d = tdDay().d;
+    if (a === "tdarr" || a === "tdundo") {
+      const k = J.keyOf(b.dataset.k), s = new Set(td.dn[d] || []);
+      if (a === "tdarr") { s.add(k); if (!tdArr) { tdArr = true; J.track("trip_today", "arrive"); } } else s.delete(k);
+      td.dn[d] = [...s]; tdSave(); render();
+      const nb = list.querySelector('[data-act="tdarr"]'); if (nb) nb.focus();
+      return;
+    }
+    if (a === "tdoff") offSave();
+    if (a === "tdgoday") { const tb = R.querySelector('.mt-tab[data-v="day"]'); if (tb) { tb.click(); tb.focus(); } return; }
+    if (a === "tdd1set") {
+      const inp = list.querySelector('input[data-act="tdd1"]'), v = inp ? inp.value : "";
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) { if (inp) inp.focus(); return; }
+      let o = {}; try { o = JSON.parse(localStorage.getItem("jj_trip_dates_v1")) || {}; } catch (e) {}
+      const [y, m, dd] = v.split("-").map(Number), e2 = new Date(y, m - 1, dd + st.days - 1);
+      o.s = v; if (!/^\d{4}-\d{2}-\d{2}$/.test(o.e || "") || o.e < v) o.e = e2.getFullYear() + "-" + String(e2.getMonth() + 1).padStart(2, "0") + "-" + String(e2.getDate()).padStart(2, "0");
+      try { localStorage.setItem("jj_trip_dates_v1", JSON.stringify(o)); } catch (e) {}
+      td.d = 0; tdSave(); render(); return;
+    }
   }
   function orderDay(d) {
     renumber(d);
@@ -354,15 +512,77 @@
     save(); J.track("route_order", String(ps.length > 9 ? "10+" : ps.length));
     return no.length;
   }
+  // 前回と同じ旅程で（2027-01-01 オーナー「出張は何度も同じルート旅程もある」）：日程が過ぎた旅は、中身はそのまま日付だけ次の同じ曜日へ
+  const ymdL = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  function tripDates() { try { return JSON.parse(localStorage.getItem("jj_trip_dates_v1")) || {}; } catch (e) { return {}; } }
+  function againBox() {
+    const o = tripDates(), e = /^\d{4}-\d{2}-\d{2}$/.test(o.e || "") ? o.e : /^\d{4}-\d{2}-\d{2}$/.test(o.s || "") ? o.s : "";
+    if (!e || e >= ymdL(new Date())) return "";
+    return `<div class="mt-again noprint" role="status"><b>${esc(T.again_h)}</b> <span class="fine">${esc(T.again_p)}</span> <button type="button" class="btn" data-act="again">${esc(T.again_b)}</button></div>`;
+  }
+  function againGo() {
+    const nd = nextDates(tripDates());
+    try { localStorage.setItem("jj_trip_dates_v1", JSON.stringify(nd.d)); } catch (e) {}
+    try { if (typeof signal === "function") signal("trip_duplicate", LG); } catch (e) {}
+    location.reload();   // 行けるかの確認（tripcheck.js）を新しい日付でやり直す
+  }
+  // ---------- 過去の旅（2027-01-01：同期を使っていなくても、この端末の中だけで残す・同じ旅程でまた行く。同期の欄があればそちらが同じものを出す） ----------
+  const PK = "jj_past_v1", PX = {"ja": {"past_h": "過去の旅", "past_p": "終わった旅を、思い出として残せます（☆保存・日程・計画をそのまま）。残した旅は、あとで見返したり、旅のメモに戻したりできます。", "past_name": "旅の名前（例：2027年 春の京都）", "past_save": "いまの旅を「過去の旅」に残す", "past_row": "{n}（{d}・{c}か所）", "past_again_q": "「{n}」と同じ行き先・宿で、日付を {d} からにずらした旅を、旅のメモに作ります。いまの旅のメモは置きかわります。よろしいですか？", "past_again_ok": "「{n}」と同じ旅程を {d} からで作りました。行けるかの確認をこの日付でやり直します。", "past_restore": "旅のメモに戻す", "past_restore_q": "「{n}」の場所と計画を、いまの旅のメモに足しますか？", "past_restored": "「{n}」を旅のメモに足しました。", "past_del": "消す", "past_del_q": "「{n}」を過去の旅から消しますか？", "past_none": "まだ残した旅はありません。", "past_empty": "いまの旅のメモに、残すものがありません。", "past_saved": "「{n}」を過去の旅に残しました。", "past_again": "前回と同じ旅程で"}, "en": {"past_h": "Past trips", "past_p": "Keep a finished trip as a memory (saved places, dates and plan as they are). You can look back at it later or bring it back into My trip.", "past_name": "Trip name (e.g. Kyoto, spring 2027)", "past_save": "Keep the current trip as a past trip", "past_row": "{n} ({d} · {c} places)", "past_again_q": "Create My trip with the same places and stay as \"{n}\", moved to start on {d}? This replaces your current My trip.", "past_again_ok": "Copied \"{n}\" to start on {d}. The checks are being redone for the new dates.", "past_restore": "Bring back into My trip", "past_restore_q": "Add the places and plan from \"{n}\" to your current trip notes?", "past_restored": "Added \"{n}\" to My trip.", "past_del": "Delete", "past_del_q": "Delete \"{n}\" from past trips?", "past_none": "No past trips yet.", "past_empty": "There is nothing in your current trip notes to keep.", "past_saved": "Kept \"{n}\" in past trips.", "past_again": "Same itinerary again"}, "ko": {"past_h": "지난 여행", "past_p": "끝난 여행을 추억으로 남길 수 있습니다(☆저장·일정·계획을 그대로). 남긴 여행은 나중에 다시 보거나 여행 메모로 되돌릴 수 있습니다.", "past_name": "여행 이름(예: 2027년 봄 교토)", "past_save": "지금 여행을 '지난 여행'에 남기기", "past_row": "{n}({d}・{c}곳)", "past_again_q": "'{n}'과 같은 장소·숙소로, 날짜를 {d}부터로 옮긴 여행을 여행 메모에 만듭니다. 지금의 여행 메모는 바뀝니다. 괜찮을까요?", "past_again_ok": "'{n}'과 같은 일정을 {d}부터로 만들었습니다. 새 날짜로 확인을 다시 합니다.", "past_restore": "여행 메모로 되돌리기", "past_restore_q": "'{n}'의 장소와 계획을 지금 여행 메모에 더할까요?", "past_restored": "'{n}'을(를) 여행 메모에 더했습니다.", "past_del": "삭제", "past_del_q": "'{n}'을(를) 지난 여행에서 삭제할까요?", "past_none": "아직 남긴 여행이 없습니다.", "past_empty": "지금 여행 메모에 남길 것이 없습니다.", "past_saved": "'{n}'을(를) 지난 여행에 남겼습니다.", "past_again": "지난번과 같은 일정으로"}, "zh-Hant": {"past_h": "過去的旅行", "past_p": "可以把結束的旅行留作回憶（☆收藏・日程・計畫原封不動）。留下的旅行之後可以回顧，也能放回旅行筆記。", "past_name": "旅行名稱（例：2027年 春天的京都）", "past_save": "把目前的旅行留到「過去的旅行」", "past_row": "{n}（{d}・{c} 個地點）", "past_again_q": "要用和「{n}」一樣的地點和住宿，把日期改成從 {d} 開始，建立到旅行筆記嗎？目前的旅行筆記會被取代。", "past_again_ok": "已把「{n}」的行程改成從 {d} 開始。正在用新的日期重新確認。", "past_restore": "放回旅行筆記", "past_restore_q": "要把「{n}」的地點和計畫加到目前的旅行筆記嗎？", "past_restored": "已把「{n}」加到旅行筆記。", "past_del": "刪除", "past_del_q": "要從過去的旅行刪除「{n}」嗎？", "past_none": "還沒有留下的旅行。", "past_empty": "目前的旅行筆記裡沒有可以留下的內容。", "past_saved": "已把「{n}」留到過去的旅行。", "past_again": "用和上次一樣的行程"}, "zh-Hans": {"past_h": "过去的旅行", "past_p": "可以把结束的旅行留作回忆（☆收藏・日程・计划原封不动）。留下的旅行之后可以回顾，也能放回旅行笔记。", "past_name": "旅行名称（例：2027年 春天的京都）", "past_save": "把目前的旅行留到“过去的旅行”", "past_row": "{n}（{d}・{c} 个地点）", "past_again_q": "要用和「{n}」一样的地点和住宿，把日期改成从 {d} 开始，建立到旅行笔记吗？目前的旅行笔记会被替换。", "past_again_ok": "已把「{n}」的行程改成从 {d} 开始。正在用新的日期重新确认。", "past_restore": "放回旅行笔记", "past_restore_q": "要把“{n}”的地点和计划加到目前的旅行笔记吗？", "past_restored": "已把“{n}”加到旅行笔记。", "past_del": "删除", "past_del_q": "要从过去的旅行删除“{n}”吗？", "past_none": "还没有留下的旅行。", "past_empty": "目前的旅行笔记里没有可以留下的内容。", "past_saved": "已把“{n}”留到过去的旅行。", "past_again": "用和上次一样的行程"}}[LG];
+  const rdj = k => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } };
+  const wrj = (k, v) => { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+  const fillP = (t, o) => String(t).replace(/\{(\w+)\}/g, (m, k) => (k in o ? o[k] : m));
+  function nextDates(od) {   // 行き先・宿はそのまま、日付だけ次の同じ曜日へ
+    od = od || {}; const s0 = /^\d{4}-\d{2}-\d{2}$/.test(od.s || "") ? new Date(od.s + "T12:00:00") : null, t0 = new Date(); t0.setHours(12, 0, 0, 0);
+    const len = s0 && /^\d{4}-\d{2}-\d{2}$/.test(od.e || "") ? Math.max(0, Math.round((new Date(od.e + "T12:00:00") - s0) / 864e5)) : 0;
+    const ns = new Date(t0); ns.setDate(ns.getDate() + ((((s0 ? s0.getDay() : 6) - ns.getDay() + 7) % 7) || 7));
+    const ne = new Date(ns); ne.setDate(ne.getDate() + len);
+    return { d: Object.assign({}, od, { s: ymdL(ns), e: ymdL(ne) }), txt: ns.toLocaleDateString(document.documentElement.lang || "ja") };
+  }
+  function pastDraw() {
+    if (document.getElementById("jj-past")) return;
+    let box = document.getElementById("mt-past");
+    if (!box) { box = document.createElement("section"); box.id = "mt-past"; box.className = "jj-past mt-past noprint"; (list.parentNode || R).appendChild(box); box.addEventListener("click", pastClick); }
+    const ps = rdj(PK) || [], HL = document.documentElement.lang || "ja";
+    box.innerHTML = `<h3 class="mt-h2">${esc(PX.past_h)}</h3><p class="fine">${esc(PX.past_p)}</p>`
+      + `<p class="jj-prow"><input type="text" id="mt-pname" maxlength="60" placeholder="${esc(PX.past_name)}" aria-label="${esc(PX.past_name)}"> <button type="button" class="btn" data-jp="save">${esc(PX.past_save)}</button></p>`
+      + (ps.length ? `<ul class="jj-plist">` + ps.slice().reverse().map(p => `<li><b>${esc(fillP(PX.past_row, { n: p.name, d: new Date(p.at).toLocaleDateString(HL), c: Object.keys((p.v && p.v.trip && p.v.trip.items) || {}).length }))}</b> `
+        + `<button type="button" class="btn" data-jp="again" data-id="${esc(p.id)}">${esc(PX.past_again)}</button> <button type="button" class="btn ghost" data-jp="restore" data-id="${esc(p.id)}">${esc(PX.past_restore)}</button> <button type="button" class="btn ghost" data-jp="del" data-id="${esc(p.id)}">${esc(PX.past_del)}</button></li>`).join("") + `</ul>`
+        : `<p class="fine">${esc(PX.past_none)}</p>`) + `<p id="mt-pmsg" class="fine" role="status"></p>`;
+  }
+  function pastClick(e) {
+    const b = e.target.closest("[data-jp]"); if (!b) return;
+    const ps = rdj(PK) || [], msg = t => { const m = document.getElementById("mt-pmsg"); if (m) m.textContent = t; }, HL = document.documentElement.lang || "ja";
+    if (b.dataset.jp === "save") {
+      if (!st.items || !Object.keys(st.items).length) { msg(PX.past_empty); return; }
+      const name = (document.getElementById("mt-pname").value || "").replace(/[\u0000-\u001f]/g, " ").trim().slice(0, 60) || new Date().toLocaleDateString(HL);
+      ps.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, at: Date.now(), v: { trip: JSON.parse(JSON.stringify(st)), dates: rdj("jj_trip_dates_v1"), flex: rdj("jj_trip_flex_v1") } });
+      wrj(PK, ps.slice(-50)); pastDraw(); msg(fillP(PX.past_saved, { n: name })); return;
+    }
+    const p = ps.find(x => x.id === b.dataset.id); if (!p) return;
+    if (b.dataset.jp === "del") { if (!confirm(fillP(PX.past_del_q, { n: p.name }))) return; const rest = ps.filter(x => x !== p); wrj(PK, rest.length ? rest : null); pastDraw(); return; }
+    if (b.dataset.jp === "again") {
+      const nd = nextDates(p.v.dates);
+      if (!confirm(fillP(PX.past_again_q, { n: p.name, d: nd.txt }))) return;
+      wrj("jj_trip_v1", p.v.trip || { v: 1, days: 3, items: {} }); wrj("jj_trip_dates_v1", nd.d); if (p.v.flex) wrj("jj_trip_flex_v1", p.v.flex);
+      try { if (typeof signal === "function") signal("trip_duplicate", LG); } catch (x) {}
+      msg(fillP(PX.past_again_ok, { n: p.name, d: nd.txt })); setTimeout(() => location.reload(), 700); return;
+    }
+    if (!confirm(fillP(PX.past_restore_q, { n: p.name }))) return;
+    J.merge(st, Object.values((p.v.trip && p.v.trip.items) || {}), p.v.trip && p.v.trip.days); save();
+    if (p.v.dates && !rdj("jj_trip_dates_v1")) wrj("jj_trip_dates_v1", p.v.dates);
+    msg(fillP(PX.past_restored, { n: p.name })); render();
+  }
   function render() {
     const xs = all();
     R.classList.toggle("is-empty", !xs.length);
     $("#mt-count").textContent = xs.length ? f(T.count, { n: xs.length }) : "";
     R.querySelectorAll(".mt-tab").forEach(b => b.setAttribute("aria-selected", String(b.dataset.v === view)));
-    $(".mt-mapsec").hidden = view === "plan"; $(".mt-tools").hidden = view === "plan" && !!xs.length;
+    $(".mt-mapsec").hidden = view === "plan" || view === "today"; $(".mt-tools").hidden = (view === "plan" || view === "today") && !!xs.length;
     if (!xs.length) { list.innerHTML = `<div class="mt-empty"><p>${esc(T.empty)}</p><a class="btn" href="${esc(J.LROOT + "cities.html")}">${esc(T.start)} →</a></div>`; drawMap(); return; }
-    if (view === "plan") { list.innerHTML = planHtml(); calPanel(); return; }
-    let h = xs.some(x => x.d > 0) ? `<div class="fx-cal noprint" id="fx-cal"></div>` : "", n = 0;   // 日にちが決まった所があれば、どの見方でも一番上に「カレンダーに入れる」
+    const ag = againBox();
+    if (view === "plan") { list.innerHTML = ag + planHtml(); calPanel(); return; }
+    if (view === "today") { list.innerHTML = todayHtml(); return; }
+    let h = ag + (xs.some(x => x.d > 0) ? `<div class="fx-cal noprint" id="fx-cal"></div>` : ""), n = 0;   // 日にちが決まった所があれば、どの見方でも一番上に「カレンダーに入れる」
     if (view === "area") {
       const groups = {};
       for (const x of xs.sort((a, b) => a.at - b.at)) { const g = x.an || (x.t === "p" ? T.kind_p : T.other); (groups[g] = groups[g] || []).push(x); }
@@ -398,6 +618,8 @@
     const b = e.target.closest("[data-act]"); if (!b || b.tagName === "SELECT" || b.tagName === "TEXTAREA" || b.tagName === "INPUT") return;
     const a = b.dataset.act;
     if (a.startsWith("fx")) { fxClick(b, a); return; }
+    if (a === "again") { againGo(); return; }
+    if (a.startsWith("td")) { tdClick(b, a); return; }
     if (a === "addday") { st.days = Math.min(14, st.days + 1); save(); render(); return; }
     if (a === "rmday") { st.days = Math.max(1, st.days - 1); save(); render(); return; }
     if (a === "ord") { const d = parseInt(b.dataset.day, 10) || 0, no = orderDay(d); render();
@@ -442,6 +664,8 @@
       fxSave(); render(); const ni = list.querySelector(`.fx-it[data-k="${CSS.escape(x.k)}"] input[data-act="fxt"]`); if (ni) ni.focus(); return; }
     const lenS = e.target.closest('select[data-act="fxlen"]');
     if (lenS) { const fr = fx.fr.find(y => y.i === lenS.closest(".fx-fr").dataset.i); if (fr && LENS.includes(lenS.value)) { fr.len = lenS.value; fxSave(); render(); } return; }
+    const tdS = e.target.closest('select[data-act="tdday"]');
+    if (tdS) { const d = parseInt(tdS.value, 10); if (d >= 1 && d <= st.days) { td.d = d; td.dt = todayStr(); tdSave(); render(); const ns = list.querySelector('select[data-act="tdday"]'); if (ns) ns.focus(); } return; }
     const s = e.target.closest('select[data-act="day"]'); if (!s) return;
     const x = itemOf(s); if (!x) return;
     const d = parseInt(s.value, 10) || 0;
@@ -530,7 +754,7 @@
   const offBox = document.createElement("div"); offBox.className = "mt-off noprint";
   $(".mt-tb").after(offBox);
   function offUrls() {
-    const u = new Set([location.href.split("#")[0], J.MROOT + "mytrip.html", J.ROOT + "save.js", J.ROOT + "mytrip.js", J.ROOT + "style.css", J.ROOT + "signal.js", J.ROOT + "flight.js", J.ROOT + "cal.js",
+    const u = new Set([location.href.split("#")[0], J.MROOT + "mytrip.html", J.ROOT + "save.js", J.ROOT + "mytrip.js", J.ROOT + "style.css", J.ROOT + "signal.js", J.ROOT + "flight.js", J.ROOT + "cal.js", J.ROOT + "mytrip_late.json", J.ROOT + "mytrip_today.json",
       J.ROOT + "vendor/leaflet/leaflet.js", J.ROOT + "vendor/leaflet/leaflet.css"]);
     for (const x of all()) if (x.u && J.okPath(x.u)) u.add(J.LROOT + x.u);
     return [...u];
@@ -543,7 +767,7 @@
       : `<button type="button" class="chip" data-off="save">${esc(T.off)}</button>`;
   }
   async function offSave() {
-    const msg = $("#mt-msg"); msg.textContent = T.off_busy;
+    const msg = (view === "today" && $("#td-msg")) || $("#mt-msg"); msg.textContent = T.off_busy;
     try {
       await navigator.serviceWorker.register(SWU, { scope: J.ROOT });
       const c = await caches.open(OFFC); await c.keys().then(ks => Promise.all(ks.map(k => c.delete(k))));
@@ -633,6 +857,20 @@
   addEventListener("storage", e => { if (e.key === "jj_trip_v1") { st = J.load(); render(); } if (e.key === FK) { fx = fxLoad(); render(); } });
   addEventListener("hashchange", () => { flexIn().then(done => { if (!done) sharedIn(); }); });
   let rz = 0; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { if (map) drawMap(); }, 250); });
-  if (!["area", "day", "plan"].includes(view)) view = "area";
-  render(); flexIn().then(done => { if (!done) sharedIn(); });
+  if (!["area", "day", "plan", "today"].includes(view)) view = "area";
+  { const tp = tripDay(); if (tp.state === "in" && dayItems(tp.n).length) { view = "today"; R.classList.add("mt-live"); } }   // 旅の最中は「今日」を開き、上の説明の2段を畳む（次の行き先と道順が1画面目に。docs/UX_PRINCIPLES.md 5-2）   // 旅の日程の中なら、開いたときは「今日」（保存はしない）
+  // 候補リストから（cand-page.js の toTrip が入れたあと）：入れた件数を上に。まだ入っていない候補があれば、候補リストへの道を上に
+  const fcBox = document.createElement("div"); fcBox.className = "mt-fc noprint"; list.before(fcBox);
+  function fcDraw() {
+    let h = "";
+    try { const v = JSON.parse(sessionStorage.getItem("jj_from_cand") || "null"); if (v && v.n) { h += `<p class="mt-okmsg" role="status">${esc(f(T.fc_ok, { n: +v.n || 0, a: +v.a || 0 }))}</p>`; sessionStorage.removeItem("jj_from_cand"); } } catch (e) {}
+    let c = null; try { c = JSON.parse(localStorage.getItem("jj_cand_v1")); } catch (e) {}
+    const ks = ((c && Array.isArray(c.items)) ? c.items : []).map(it => { const p = String((it && it.k) || "").split(".");
+      return J.keyOf(p[0] === "a" ? p[1] + "_a" : p[0] === "h" ? p[1] + "_h-" + p[2] : p[0] === "s" ? p[1] + "_l-" + p[2] : p[0] === "v" ? "v-" + p[1] : ""); }).filter(Boolean);
+    const n = ks.filter(k => !st.items[k]).length;
+    if (n) h += `<p class="mt-fcp">${esc(f(T.fc_pend, { n }))} <a href="${esc(J.MROOT + "cand.html")}">${esc(T.fc_go)} →</a></p>`;
+    fcBox.innerHTML = h;
+  }
+  addEventListener("storage", e => { if (e.key === "jj_cand_v1" || e.key === "jj_trip_v1") fcDraw(); });
+  render(); pastDraw(); fcDraw(); flexIn().then(done => { if (!done) sharedIn(); });
 })();

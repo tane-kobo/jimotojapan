@@ -6,6 +6,7 @@
 (() => {
   "use strict";
   const U = typeof CAND_UI !== "undefined" ? CAND_UI : null, C = typeof CAND_CFG !== "undefined" ? CAND_CFG : null, J = window.JJC;
+  const START = /[?&]start=1\b/.test(location.search);   // 入口の「旅の計画を始める」から来た
   const $ = id => document.getElementById(id);
   if (!U || !C || !J || !$("cand")) return;
   const L = C.lang;
@@ -20,7 +21,8 @@
   const SYM = { 3: "◎", 2: "○", 1: "△" };
   const VIEW = { ja: "このリストを日本語で見る", en: "View this list in English", ko: "이 리스트를 한국어로 보기", "zh-Hant": "用繁體中文看這份清單", "zh-Hans": "用简体中文查看这份清单" };
   const KS = "jj_cand_sent", KC = "jj_cand_conf";   // 送った版（「送り返す」の帯を出すか）・まだ選んでいない食い違い（言語を変えても残す）
-  let D = null, BZ = null, X = null, A = {}, V = {}, pending = null, CONF = [], meAsk = "", picking = false, loaded = false, failed = false, propOpen = "", lastUrl = "", renderN = 0;
+  let planOpen = false, TS = null;   // TS：旅のメモに入っている id（日程の決まっている旅のときだけ。「日程に入れる」）   // 「決まった日程」を開いたか（描き直しても保つ）
+  let D = null, BZ = null, X = null, X2 = null, x2Req = false, A = {}, V = {}, pending = null, CONF = [], meAsk = "", picking = false, loaded = false, failed = false, propOpen = "", lastUrl = "", renderN = 0;
 
   // ---------- 表示用の情報 ----------
   const areaHref = i => (C.ah && !C.ah.includes(i) ? C.areaEn : C.area) + i + ".html";
@@ -28,8 +30,22 @@
     const p = k.split("."), t = p[0];
     if (t === "a") { const a = A[p[1]]; return a ? { t, n: a.n, la: a.la, lo: a.lo, a } : null; }
     if (t === "v") { const v = V[p[1]]; return v ? { t, n: v.n, la: v.la, lo: v.lo, v } : null; }
+    if (t === "o" || t === "n" || t === "t") {   // 店・周辺・テーマのスポット（finder/candx-<言語>.json。あるときだけ読む）
+      const y = X2 && X2[t] && X2[t][p[1]] && X2[t][p[1]][p[2]];
+      if (!y) return null;
+      return t === "t" ? { t, n: y[0], la: y[1], lo: y[2], area: y[3] || "", th: p[1], id: p[2] } : { t, n: y[0], la: y[1], lo: y[2], area: p[1], id: p[2] };
+    }
     const x = X && X[t] && X[t][p[1]] && X[t][p[1]][p[2]];
-    return x ? { t, n: x[0], la: x[1], lo: x[2], area: p[1] } : null;
+    return x ? { t, n: x[0], la: x[1], lo: x[2], area: p[1], id: p[2] } : null;
+  }
+  const needX2 = st => st.items.some(it => /^[ont]\./.test(it.k));
+  // 候補のページへ：エリア → エリアのページ・見どころ → その見どころ・店 / 周辺 → エリアのページのその所（韓国語・中国語は英語のページ）・テーマのスポット → テーマのページ・会場 → なし
+  function hrefOf(I) {
+    if (!I || I.t === "v") return "";
+    if (I.t === "a") return areaHref(I.a.i);
+    if (I.t === "t") return (C.theme || "theme/") + I.th + ".html#sp-" + I.id;
+    const base = (I.t === "o" || I.t === "n") && C.areaEn ? C.areaEn + I.area + ".html" : areaHref(I.area);
+    return base + (I.t === "h" ? "#hl-" + I.id : I.t === "o" ? "#sh-" + I.id : I.t === "n" ? "#nb-" + I.id : "");
   }
   const nameOf = k => { const I = info(k); return I ? I.n : (loaded ? fmt(U.unknown, { id: k }) : k); };
   const areaName = i => (A[i] ? A[i].n : i);
@@ -54,7 +70,9 @@
       st.items.forEach(it => { if (it.k[0] !== "a") return; const ai = it.k.slice(2), r = BZ && BZ.t && BZ.t[I.v.i] && BZ.t[I.v.i][ai]; if (r && A[ai]) out.push(fmt(U.v_from, { a: A[ai].n, min: r[1] })); });
       return out;
     }
-    out.push(fmt(U.s_in, { a: areaName(I.area) }));
+    if (I.t === "t" && X2 && X2.tn && X2.tn[I.th]) out.push(fmt(U.th_in, { t: X2.tn[I.th] }));
+    if (I.area) out.push(fmt(U.s_in, { a: areaName(I.area) }));
+    if (I.la == null) return out;
     st.items.forEach(it => { if (it.k[0] !== "a") return; const a = A[it.k.slice(2)]; if (a && a.i !== I.area && km(a.la, a.lo, I.la, I.lo) <= 60) out.push(fmt(U.s_km, { a: a.n, km: km(a.la, a.lo, I.la, I.lo).toFixed(1) })); });
     return out;
   }
@@ -64,8 +82,18 @@
   function stayBox(st) {
     const as = st.items.map(it => info(it.k)).filter(I => I && I.t === "a");
     if (!as.length) return "";
-    return `<p class="fine">${esc(U.stay_p)}</p><ul class="cd-stayl">` + as.slice(0, 6).map(I => `<li><a href="${esc(stayHref(I))}">${esc(fmt(U.stay_in, { n: I.n }))} →</a></li>`).join("") + "</ul>"
+    return `<ul class="cd-stayl">` + as.slice(0, 6).map(I => `<li><a href="${esc(stayHref(I))}">${esc(fmt(U.stay_in, { n: I.n }))} →</a></li>`).join("") + "</ul>"
       + (C.cmp ? `<p><a class="chip" href="${esc(C.cmp)}?area=${esc(as[0].a.i)}">${esc(U.stay_cmp)} →</a></p>` : "");
+  }
+  // 候補のカードの写真（finder/cand-<言語>.json の p。エリアは a、見どころは h の "<エリア>/<id>"。名所・会場は写真なし）
+  const photoOf = k => { const p = k.split("."), P = X && X.p; if (!P) return null; return p[0] === "a" ? (P.a || {})[p[1]] : p[0] === "h" ? (P.h || {})[p[1] + "/" + p[2]] : null; };
+  // 写真のクレジット（docs/DEVELOPMENT.md「写真のクレジット」）：大きなカードは写真の角の「i」、小さな写真（日の決まった行）は印なしで、ページの下の「写真について」の一覧に
+  const PCT = (C && C.pc) || { btn: "Photo credit", h: "Photo credits", note: "", link: "Photo credits" };
+  const crBadge = h => `<div class="ph-cr-w"><details class="ph-cr"><summary aria-label="${esc(PCT.btn)}" title="${esc(PCT.btn)}">i</summary><span class="ph-cr-t">${h}</span></details></div>`;
+  function credits(st) {
+    const seen = new Set(), li = [];
+    st.items.forEach(it => { const ph = photoOf(it.k); if (ph && !seen.has(ph[1])) { seen.add(ph[1]); li.push(`<li>${ph[1]}</li>`); } });
+    return li.length ? `<section class="ph-credits" aria-labelledby="phcr-h"><h2 id="phcr-h">${esc(PCT.h)}</h2><p>${esc(PCT.note)}</p><ol>${li.join("")}</ol></section>` : "";
   }
   const tally = it => { const c = { 3: 0, 2: 0, 1: 0 }; it.r.forEach(x => { if (x[1]) c[x[1]]++; }); return c; };
 
@@ -88,16 +116,19 @@
     const rxs = it.r.filter(x => x[1]).map(x => `<span class="cd-rx r${x[1]}" title="${esc(U.rx[x[1]])}">${esc(who(st, x[0]))}${SYM[x[1]]}</span>`).join("");
     const by = it.r.length ? it.r[0][0] : "", ncm = st.m.filter(x => x.k === it.k).length, c = tally(it);
     const tl = [3, 2, 1].filter(v => c[v]).map(v => SYM[v] + c[v]).join(" ");
-    let o = `<article class="cd-card${I ? " cd-" + I.t : " cd-unk"}${it.d ? " cd-in" : ""}" data-k="${esc(it.k)}">`
-      + `<p class="cd-kind">${esc(I ? U.k[I.t] : "—")}</p>`
-      + `<h3>${I && I.t !== "v" ? `<a href="${esc(areaHref(I.t === "a" ? I.a.i : I.area))}">${esc(nm)}</a>` : esc(nm)}${it.d && it.c ? ` <span class="cd-must">${esc(U.must)}${it.tm >= 0 ? " " + hhmm(it.tm) : ""}</span>` : ""}</h3>`;
-    o += `<div class="cd-pl cd-noprint"><select data-day="${esc(it.k)}" aria-label="${esc(U.day_l + "：" + nm)}">${dayOpts(it.d, st.days)}</select>`;
-    if (it.d) o += `<span class="cd-seg" role="group" aria-label="${esc(U.must + " / " + U.maybe)}"><button type="button" data-cls="1" data-k="${esc(it.k)}" aria-pressed="${it.c === 1}">${esc(U.must)}</button><button type="button" data-cls="0" data-k="${esc(it.k)}" aria-pressed="${it.c !== 1}">${esc(U.maybe)}</button></span>`;
-    o += "</div>";
+    const ph = photoOf(it.k), href0 = hrefOf(I);
+    // 日の決まった候補は小さな写真と名前の1行（cd-mini。計画中にページが長くならないように）。まだ決まっていない候補は大きな写真のカード
+    let o = `<article class="cd-card${I ? " cd-" + I.t : " cd-unk"}${it.d ? " cd-in cd-mini" : ""}${ph ? " cd-hasph" : ""}" data-k="${esc(it.k)}">`
+      + (ph ? `<div class="cd-phw"><a class="cd-ph" href="${esc(href0)}" tabindex="-1" aria-hidden="true"><img src="${esc(ph[0])}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="640" height="360"></a>${it.d ? "" : crBadge(ph[1])}</div>` : "")
+      + `<p class="cd-kind">${esc(I ? [U.k[I.t], I.t !== "a" && I.t !== "v" && I.area ? areaName(I.area) : ""].filter(Boolean).join(" · ") : "—")}</p>`
+      + `<h3>${href0 ? `<a href="${esc(href0)}">${esc(nm)}</a>` : esc(nm)}${it.d && it.c ? ` <span class="cd-must">${esc(U.must)}${it.tm >= 0 ? " " + hhmm(it.tm) : ""}</span>` : ""}</h3>`;
     // ◎○△と宿へ進む道は、たたみの外（2027-01-01 利用確認の観察：「くわしく・ひとこと」を開かないと見えなかった。D-20270101-01）
     o += `<div class="cd-my cd-noprint" role="group" aria-label="${esc(U.rx_h)}">` + [3, 2, 1].map(v => `<button type="button" class="cd-rb r${v}" data-rx="${v}" data-k="${esc(it.k)}" aria-pressed="${mine === v}">${SYM[v]} ${esc(U.rx[v])}</button>`).join("") + "</div>";
-    const stayA = stayHref(I);
-    if (stayA) o += `<p class="cd-stay cd-noprint"><a href="${esc(stayA)}">${esc(I.t === "v" ? U.stay_v : U.stay)} →</a></p>`;
+    o += `<div class="cd-pl cd-noprint"><span class="cd-dlab" aria-hidden="true">${esc(U.day_l)}</span><select data-day="${esc(it.k)}" aria-label="${esc(U.day_l + "：" + nm)}">${dayOpts(it.d, st.days)}</select>`;
+    if (it.d) o += `<span class="cd-seg" role="group" aria-label="${esc(U.must + " / " + U.maybe)}"><button type="button" data-cls="1" data-k="${esc(it.k)}" aria-pressed="${it.c === 1}">${esc(U.must)}</button><button type="button" data-cls="0" data-k="${esc(it.k)}" aria-pressed="${it.c !== 1}">${esc(U.maybe)}</button></span>`;
+    o += "</div>";
+    const stayA = stayHref(I), td = I ? toDayBtn(it, TS) : "";
+    if (stayA || td) o += `<p class="cd-stay cd-noprint">${stayA ? `<a href="${esc(stayA)}">${esc(I.t === "v" ? U.stay_v : U.stay)} →</a>` : ""}${td}</p>`;
     o += `<details class="cd-more"><summary>${esc(fmt(U.more, { n: ncm }))}${tl ? ` <span class="cd-tl0">${esc(tl)}</span>` : ""}</summary>`;
     if (it.d && (it.c || n > 1)) {
       o += `<div class="cd-pl2 cd-noprint">`;
@@ -117,7 +148,7 @@
     }
     const own = by === st.me || !by;
     o += `<p class="cd-acts cd-noprint">`
-      + (I && I.t !== "a" && I.t !== "v" ? `<a href="${esc(areaHref(I.area))}">${esc(U.guide)} →</a>` : "<span></span>")
+      + (I && I.t !== "a" && I.t !== "v" && I.area ? `<a href="${esc(areaHref(I.area))}">${esc(U.guide)} →</a>` : "<span></span>")
       + `<span class="cd-actb"><button type="button" class="chip ghost" data-prop="${esc(it.k)}" aria-expanded="${propOpen === it.k}">${esc(U.pr_btn)}</button>`
       + `<button type="button" class="chip ghost" data-rm="${esc(it.k)}" aria-label="${esc(fmt(own ? U.rm_l : U.rm_prop_l, { n: nm }))}">${esc(own ? U.rm : U.rm_prop)}</button></span></p>`;
     if (propOpen === it.k) o += `<div class="cd-propf cd-noprint"><label>${esc(U.pr_move_l)} <select id="cd-prd">${dayOpts(it.d === 1 ? 2 : 1, st.days)}</select></label> <button type="button" class="chip" data-prsend="move" data-k="${esc(it.k)}">${esc(U.pr_send)}</button> <button type="button" class="chip" data-prsend="rm" data-k="${esc(it.k)}">${esc(U.pr_rm_btn)}</button></div>`;
@@ -128,18 +159,29 @@
   }
   function plan(st) {
     let o = `<div class="cd-days cd-noprint"><span class="pl">${esc(U.days_l)}</span><button type="button" class="sf-pm" data-days="-1" aria-label="${esc(U.days_minus)}">−</button><output>${st.days}</output><button type="button" class="sf-pm" data-days="1" aria-label="${esc(U.days_plus)}">＋</button></div>`;
+    // まだどの候補にも日が無いとき（相談のはじめ・受け取ったとき）は、候補の写真のカードを先に。日程は1行だけ
+    const un = st.items.filter(it => !it.d), anyDay = st.items.some(it => it.d) || st.f.some(x => !x.x);
+    const unSec = un.length ? `<section class="cd-day cd-und"><h3>${esc(anyDay ? U.undec : U.cands)}</h3><div class="cd-grid">${un.map(it => card(it, st, 0, 1)).join("")}</div></section>` : "";
+    const slot = `<div id="cd-addslot"></div>`;   // 「＋ 候補を足す」（#cd-add）を、決まっていない候補のすぐ下に置く所（render が移す）
+    if (!anyDay) return unSec + slot + o.replace('<div class="cd-days', `<p class="cd-dnone fine">${esc(U.days_none)}</p><div class="cd-days`) + cmAll(st);
+    // 決まっていない候補を上に、日の決まった分は「決まった日程」にまとめて畳む（docs/UX_PRINCIPLES.md 5-2「相談・投票」）。全部決まったら開いて見せる
+    const nDec = st.items.filter(it => it.d).length;
+    o = unSec + (un.length ? slot : "") + `<details class="cd-plan" id="cd-plan"${!un.length || planOpen ? " open" : ""}><summary>${esc(fmt(U.plan_h, { n: nDec, d: st.days }))}</summary>` + o;
     for (let d = 1; d <= st.days; d++) {
       const its = st.items.filter(it => it.d === d).sort((a, b) => a.o - b.o || a.k.localeCompare(b.k));
       const frs = st.f.filter(x => x.d === d && !x.x);
+      if (!its.length && !frs.length) {   // 空いている日は1行（「＋ 自由時間」だけ）
+        o += `<section class="cd-day cd-day0" data-d="${d}"><h3>${esc(fmt(U.dayn, { n: d }))} <small>${esc(U.free_day)}</small></h3><p class="cd-noprint cd-fradd"><button type="button" class="chip ghost" data-fradd="${d}">${esc(U.free_add)}</button></p></section>`;
+        continue;
+      }
       o += `<section class="cd-day" data-d="${d}"><h3>${esc(fmt(U.dayn, { n: d }))}</h3>`
-        + (its.length || frs.length ? `<div class="cd-grid">${its.map((it, i) => card(it, st, i, its.length)).join("")}</div>${frs.map(freeRow).join("")}` : `<p class="cd-empty-s cd-noprint">${esc(U.day_e)}</p>`)
+        + `<div class="cd-grid">${its.map((it, i) => card(it, st, i, its.length)).join("")}</div>${frs.map(freeRow).join("")}`
         + `<p class="cd-noprint cd-fradd"><button type="button" class="chip ghost" data-fradd="${d}">${esc(U.free_add)}</button></p></section>`;
     }
-    const un = st.items.filter(it => !it.d);
-    if (un.length) o += `<section class="cd-day cd-und"><h3>${esc(U.undec)}</h3><p class="fine">${esc(U.undec_e)}</p><div class="cd-grid">${un.map(it => card(it, st, 0, 1)).join("")}</div></section>`;
-    o += `<section class="cd-allcm${st.m.some(x => !x.k) ? "" : " cd-noprint"}"><h3>${esc(U.cm_all)}</h3>${cmBox(st, "")}</section>`;
-    return o;
+    const miniPh = st.items.some(it => it.d && photoOf(it.k));
+    return o + (miniPh ? `<p class="ph-cr-l"><a href="#phcr-h">${esc(PCT.link)}</a></p>` : "") + "</details>" + (un.length ? "" : slot) + cmAll(st);
   }
+  const cmAll = st => `<section class="cd-allcm${st.m.some(x => !x.k) ? "" : " cd-noprint"}"><h3>${esc(U.cm_all)}</h3>${cmBox(st, "")}</section>`;
   // くらべる表が実際に画面に入ったら1回だけ数える（少人数の利用確認の「くらべた」の段。D-20270101-01）。数えるのは候補の数の区分だけ
   let cmpIO = null;
   function watchCmp(st) {
@@ -221,22 +263,35 @@
   }
   const sentKey = () => { try { return localStorage.getItem(KS) || ""; } catch (e) { return ""; } };
   const markSent = st => { try { localStorage.setItem(KS, JSON.stringify(J.pack(st))); } catch (e) {} };
+  function loadX2() {
+    if (x2Req || !C.candx) return;
+    x2Req = true;
+    fetch(C.candx).then(r => (r.ok ? r.json() : null)).catch(() => null).then(x => { X2 = x || { o: {}, n: {}, t: {}, tn: {} }; render(); });
+  }
   function render() {
     const st = J.load(), my = ++renderN;
+    if (loaded && !X2 && needX2(st)) loadX2();
+    TS = loaded ? tripState() : null;
     if ((st.items.length || st.m.length) && !st.me) { J.ensureMe(st); J.save(st); }
     $("cd-count").textContent = st.items.length ? fmt(U.count, { n: st.items.length }) : "";
     $("cd-me").innerHTML = st.items.length || picking ? meRow(st) : "";
     $("cd-pd").textContent = new Date().toISOString().slice(0, 10);
     $("cd-conf").innerHTML = confBox(st);
     $("cd-prop").innerHTML = props(st);
-    const list = $("cd-list");
+    const list = $("cd-list"), addBox = $("cd-add");
+    if (addBox.parentNode !== list.parentNode) list.after(addBox);   // 描き直す前に、候補の一覧の外へ戻す（一覧の中身を入れ替えると消えるため）
     if (!loaded) { if (failed) list.innerHTML = `<p class="cd-msg warn">${esc(U.in_bad)}</p>`; }
     else if (!st.items.length) list.innerHTML = `<p class="cd-empty">${esc(U.empty)}</p>`;
     else {
       let top = null, tv = [0, 0];
       st.items.forEach(it => { const c = tally(it); if (info(it.k) && (c[3] > tv[0] || (c[3] === tv[0] && c[2] > tv[1]))) { top = it; tv = [c[3], c[2]]; } });
       list.innerHTML = (top && tv[0] + tv[1] ? `<p class="cd-top">${esc(fmt(U.top, { n: info(top.k).n, a: tv[0], b: tv[1] }))}</p>` : "") + plan(st);
+      const sl = $("cd-addslot"); if (sl) sl.replaceWith(addBox);
     }
+    $("cd-phcr").innerHTML = loaded ? credits(st) : "";
+    // 入口の「旅の計画を始める」（?start=1）・まだ候補が無いとき：よく選ばれる行き先を、押すだけで入るチップで
+    const popK = loaded && (START || !st.items.length) ? (C.pop || []).map(i => "a." + i).filter(k => info(k) && !st.items.some(it => it.k === k)) : [];
+    $("cd-pop").innerHTML = popK.length ? `<p class="cd-poph">${esc(U.pop_h)}</p><p class="cd-popl">${popK.map(k => `<button type="button" class="chip" data-add="${esc(k)}">＋ ${esc(info(k).n)}</button>`).join("")}</p>` : "";
     const sb = loaded ? stayBox(st) : "";
     $("cd-stay").hidden = !sb; $("cd-stayb").innerHTML = sb;
     const cmp = loaded ? compare(st) : "";
@@ -249,11 +304,14 @@
     sh.hidden = !st.items.length;
     calPanel(st);
     const mt = mtLink(st);
-    $("cd-mt").hidden = !mt.u;
-    if (mt.u) { $("cd-mta").setAttribute("href", mt.u); $("cd-mts").textContent = mt.skip ? fmt(U.mt_skip, { n: mt.skip }) : ""; }
-    const oth = $("cd-other"); if (!oth.dataset.t) { if (!st.items.length) oth.open = true; else { oth.open = false; oth.dataset.t = "1"; } }
+    $("cd-mt").hidden = !mt.u && !(window.JJTrip && st.items.some(it => info(it.k)));
+    if (mt.u) { $("cd-mta").setAttribute("href", mt.u); $("cd-mts").textContent = ""; }
     const unsent = st.items.length && sentKey() !== JSON.stringify(J.pack(st));
-    $("cd-bar").hidden = !unsent;
+    // 状態ごとに目立つ操作は1つ：相談中は「送る」、全部の候補に日が決まって送り終えたら「旅のメモに入れる」
+    const decided = loaded && st.items.length > 0 && !unsent && st.items.every(it => it.d || !info(it.k));
+    $("cand").classList.toggle("has-items", !!st.items.length);
+    $("cand").classList.toggle("is-decided", decided);
+    $("cd-bar").hidden = !(unsent || decided);
     requestAnimationFrame(barCheck);
     $("cd-sendst").textContent = st.items.length ? (unsent ? U.unsent : U.sent_ok) : "";
     $("cd-sendst").className = "cd-sendst " + (unsent ? "warn" : "ok");
@@ -274,8 +332,13 @@
           qr: c => `<button type="button" class="${c}" data-sh="qr">${esc(U.sh_qr)}</button>`,
         };
         let first = true;
-        $("cd-shb").innerHTML = (U.sh_order || ["dev", "copy", "qr"]).map(k => { const h = B[k](first ? "sf-next cd-sh1" : "chip"); if (h) first = false; return h; }).join("");
+        const dec = $("cand").classList.contains("is-decided");   // 決まったあとは、送るボタンを控えめに（目立つのは「旅のメモに入れる」）
+        $("cd-shb").innerHTML = (U.sh_order || ["dev", "copy", "qr"]).map(k => { const h = B[k](first && !dec ? "sf-next cd-sh1" : "chip"); if (h) first = false; return h; }).join("");
         $("cd-long").textContent = u.length > 2000 ? fmt(U.long, { n: u.length }) : "";
+        // 下の帯（親指の届く所）：相談中は、押すとそのまま送る（前は送る欄へ移るだけで、もう1回押す必要があった）。決まったら「旅のメモに入れる」
+        const k1 = (U.sh_order || ["dev", "copy"]).find(k => B[k]("x")), bar = $("cd-bar");
+        if (dec) bar.innerHTML = `<span>${esc(U.mt_bar)}</span><a href="${esc(C.mytrip)}" id="cd-barb" class="sf-next" data-mtgo="1">${esc(U.mt_short)} →</a>`;
+        else if (k1) bar.innerHTML = `<span>${esc(U.bar)}</span>` + B[k1]("sf-next").replace(/^<(a|button) /, '<$1 id="cd-barb" ');
         try { if (location.hash.slice(1) !== h) history.replaceState(null, "", "#" + h); } catch (e) {}
       } else { try { if (location.hash && !pending) history.replaceState(null, "", location.pathname + location.search); } catch (e) {} }
       const hs = st.items.length ? "#" + h : "";
@@ -289,6 +352,7 @@
     const Cl = window.JJCal, el = $("cd-cal");
     if (!Cl || !el) return;
     el.hidden = !loaded || !st.items.some(it => it.d);
+    const cd = $("cd-cald"); if (cd) cd.hidden = el.hidden;   // カレンダーは「くわしく」の中（目立つ操作は送る・旅のメモ）
     if (el.hidden) return;
     Cl.panel(el, { sig: "cand", more: Cl.readyUrl(), file: "jimoto-plan", name: document.title.split("|")[0].trim(), toggles: ["maybe", "flights"], events: (start, o) => {
       const t = Cl.T(), evs = [];
@@ -318,6 +382,58 @@
     const json = new TextEncoder().encode(JSON.stringify({ v: 1, d: st.days, i: rows, f: fr }));
     let b = ""; json.forEach(c => { b += String.fromCharCode(c); });
     return { u: C.mytrip + "#p=" + btoa(b).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""), skip };
+  }
+  // 候補リストの日程を、この端末の旅のメモ（jj_trip_v1・余白のある計画 jj_trip_flex_v1）にそのまま入れる（リンクを通さない。名前・位置は候補リストが読んだ公開のデータから）。
+  // 同じ所は、候補リストで決めた日・順・必ず／行けたら・時刻にそろえる（メモはそのまま）。自由時間は候補リストの番号ごとに1つ（入れ直しても増えない）。
+  // id は旅のメモの書き方：エリア <エリア>_a・見どころ <エリア>_h-<id>・名所 <エリア>_l-<番号>・会場 v-<id>（名所・会場は種類 x）
+  // 店 <エリア>_s-<id>（種類 s）・周辺 <エリア>_n-<id>（n）・テーマのスポット t-<テーマ>_p-<id>（p。2027-01-01 から。前に save.js が旅のメモへ直接入れていたのと同じ id）
+  function tripItem(it) {
+    const I = info(it.k); if (!I) return null;
+    const p = it.k.split("."), t = p[0];
+    const k = t === "a" ? p[1] + "_a" : t === "h" ? p[1] + "_h-" + p[2] : t === "s" ? p[1] + "_l-" + p[2] : t === "v" ? "v-" + p[1]
+      : t === "o" ? p[1] + "_s-" + p[2] : t === "n" ? p[1] + "_n-" + p[2] : t === "t" ? "t-" + p[1] + "_p-" + p[2] : "";
+    if (!k) return null;
+    const area = t === "v" ? "" : t === "t" ? I.area : p[1];
+    return { k, n: I.n, a: area, an: area ? areaName(area) : "", ll: I.la != null ? [I.la, I.lo] : null, u: t === "v" ? "biz.html" : t === "t" ? "theme/" + p[1] + ".html" : "area/" + area + ".html",
+      t: t === "a" ? "a" : t === "h" ? "h" : t === "o" ? "s" : t === "n" ? "n" : t === "t" ? "p" : "x", d: it.d || 0, o: it.o || 0, c: it.d && it.c ? "m" : "y", tm: it.d && it.c && it.tm >= 0 ? it.tm : -1 };
+  }
+  function toTrip(st, only) {
+    const T0 = window.JJTrip; if (!T0) return -1;
+    const tr = T0.load(), its = [];
+    st.items.forEach(it => { if (only && it.k !== only) return; const x = tripItem(it); if (x) its.push(x); });
+    if (!its.length) return 0;
+    let fx = {}; try { fx = JSON.parse(localStorage.getItem("jj_trip_flex_v1")) || {}; } catch (e) {}
+    fx = { c: fx.c || {}, tm: fx.tm || {}, fr: Array.isArray(fx.fr) ? fx.fr : [] };
+    let added = 0;
+    for (const x of its) {
+      const cur = tr.items[T0.keyOf(x.k)];
+      if (cur) { if (x.d) { cur.d = x.d; cur.o = x.o; } }
+      else if (T0.merge(tr, [x])) added++;
+      const kk = T0.keyOf(x.k);
+      if (x.d) { fx.c[kk] = x.c; if (x.tm >= 0) fx.tm[kk] = String(Math.floor(x.tm / 60)).padStart(2, "0") + ":" + String(x.tm % 60).padStart(2, "0"); else delete fx.tm[kk]; }
+    }
+    tr.days = Math.max(tr.days, Math.min(14, st.days || 1));
+    const LN = ["1h", "2h", "half", "open"];
+    st.f.forEach(x => { const id = ("c" + x.id).replace(/[^a-z0-9]/gi, "").slice(0, 12), o = fx.fr.find(y => y.i === id);
+      if (x.x) { if (o) fx.fr = fx.fr.filter(y => y !== o); return; }
+      if (x.d >= 1 && x.d <= 14) { if (o) { o.d = x.d; o.len = LN[x.len] || "2h"; } else fx.fr.push({ i: id, d: x.d, len: LN[x.len] || "2h" }); } });
+    T0.store(tr);
+    try { localStorage.setItem("jj_trip_flex_v1", JSON.stringify(fx)); if (!only) { localStorage.setItem("jj_trip_view", "day"); sessionStorage.setItem("jj_from_cand", JSON.stringify({ n: its.length, a: added })); } } catch (e) {}
+    return its.length;
+  }
+  // 日程の決まっている旅（旅のメモに日付か、日を入れた所がある）：候補のカードから1つずつ、1回で旅のメモへ（候補リストにも残す）
+  function tripState() {
+    const T0 = window.JJTrip; if (!T0) return null;
+    let dt = null; try { dt = JSON.parse(localStorage.getItem("jj_trip_dates_v1") || "null"); } catch (e) {}
+    const tr = T0.load(), its = Object.values(tr.items);
+    if (!(dt && /^\d{4}-\d{2}-\d{2}$/.test(dt.s || "")) && !its.some(x => x.d)) return null;
+    return new Set(its.map(x => x.k));
+  }
+  function toDayBtn(it, TS) {
+    if (!TS) return "";
+    const x = tripItem(it); if (!x) return "";
+    return TS.has(window.JJTrip.keyOf(x.k)) ? `<a class="cd-today on" href="${esc(C.mytrip)}">${esc(U.to_day_on)}</a>`
+      : `<button type="button" class="chip cd-today" data-today="${esc(it.k)}">${esc(U.to_day)}</button>`;
   }
   function browserLang() {
     const ls = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""]).map(x => String(x).toLowerCase());
@@ -357,7 +473,8 @@
       const ns = P.st; ns.me = me && !J.lettersAll(ns).has(me) ? me : (me || J.freeLetter(ns)); if (meAsk) ns.me = me;
       if (nk && !ns.nk[ns.me]) ns.nk[ns.me] = nk;
       J.save(ns); markSent(ns);
-      msg(esc(fmt(U.in_opened, { n: ns.items.length })) + nt, "ok");
+      const hs0 = P.st.h || [], by0 = hs0.length ? hs0[hs0.length - 1].id[0] : ((P.st.items[0] && P.st.items[0].r[0]) || [])[0];
+      msg(esc(by0 && U.in_from ? fmt(U.in_from, { who: P.st.nk[by0] || by0, n: ns.items.length }) : fmt(U.in_opened, { n: ns.items.length })) + nt, "ok");
     } else if (st.items.every(it => P.st.items.some(x => x.k === it.k)) || P.st.h.some(x => st.h.some(y => y.id === x.id))) {   // 送ったものに足して返ってきた（同じ記録を持っている）
       const m = J.merge(st, P.st);
       msg(applyMerge(m, "auto") + nt, m.conflicts.length ? "warn" : "ok");
@@ -487,7 +604,9 @@
       return;
     }
     const sh = t.closest("[data-sh]"); if (sh) { if (!/^(line|wa)$/.test(sh.dataset.sh)) e.preventDefault(); share(sh.dataset.sh); return; }
-    if (t.closest("#cd-mta")) { sig("cand_plan_edit", "to_mytrip"); return; }
+    const td = t.closest("[data-today]");
+    if (td) { const st = J.load(), it = st.items.find(x => x.k === td.dataset.today); if (it && toTrip(st, it.k) > 0) { sig("cand_plan_edit", "to_day"); msg(`${esc(fmt(U.to_day_ok, { n: nameOf(it.k) }))} <a href="${esc(C.mytrip)}">${esc(U.mt_see)} →</a>`, "ok"); keepOpen(render); } return; }
+    if (t.closest("#cd-mta, [data-mtgo]")) { sig("cand_plan_edit", "to_mytrip"); if (toTrip(J.load()) > 0) { e.preventDefault(); location.href = C.mytrip; } return; }   // 入れられなければ、前からのリンク（#p=。開いた先で選ぶ）
     if (t.closest("#cd-barb")) { e.preventDefault(); $("cd-share").scrollIntoView({ behavior: "smooth", block: "start" }); return; }
     if (t.closest("#cd-qrx")) { $("cd-qr").hidden = true; return; }
     const me = t.closest("[data-me]"); if (me) { setMe(me.dataset.me); render(); return; }
@@ -512,7 +631,9 @@
   });
   document.addEventListener("change", e => {
     const t = e.target;
-    if (t.matches("select[data-day]")) { const d = +t.value; keepOpen(() => edit("day", st => J.setPlan(st, t.dataset.day, { d, o: nextO(st, d) }, true))); return; }
+    if (t.matches("select[data-day]")) { const d = +t.value; keepOpen(() => edit("day", st => J.setPlan(st, t.dataset.day, { d, o: nextO(st, d) }, true)));
+      const pl = $("cd-plan"); if (d && pl && !pl.open) { const sm = pl.querySelector("summary"); sm.classList.remove("cd-flash"); void sm.offsetWidth; sm.classList.add("cd-flash"); }   // 畳んだ「決まった日程」に入ったことを見せる
+      return; }
     if (t.matches("input[data-tm]")) { const v = /^(\d\d):(\d\d)$/.exec(t.value); keepOpen(() => edit("time", st => J.setPlan(st, t.dataset.tm, { tm: v ? +v[1] * 60 + +v[2] : -1 }, true))); return; }
     if (t.matches("select[data-frlen]")) { edit("free", st => { const y = st.f.find(z => z.id === t.dataset.frlen); if (y) y.len = +t.value; }); return; }
     if (t.id === "cd-nick") { const st = J.load(); J.ensureMe(st); const c = J.cleanText(t.value, J.NLEN); if (c.t) st.nk[st.me] = c.t; else delete st.nk[st.me]; J.save(st); render(); }
@@ -545,33 +666,56 @@
     if (!hits.length) $("cd-addmsg").textContent = U.add_none;
   }
   function addKey(k) {
-    const I = info(k), r = J.add(k, "list");
+    const I = info(k), r = J.add(k, "list"), box = $("cd-add");
     $("cd-addmsg").textContent = r.max ? fmt(U.max, { n: J.MAXN }) : r.had ? fmt(U.add_have, { n: I ? I.n : k }) : r.ok ? fmt(U.add_ok, { n: I ? I.n : k }) : "";
     $("cd-q").value = ""; $("cd-sug").innerHTML = "";
+    // 入口から来たとき（?start=1）：1つ選んだら「どこへ行きますか？」を畳んで、入った候補と「＋ もう1つ足す」を見せる（次にすること＝送る・旅のメモが見えるように）
+    const fold = START && r.ok && !r.had && box.classList.contains("cd-start");
+    if (fold) {
+      box.classList.remove("open", "cd-start"); $("cd-addb").setAttribute("aria-expanded", "false"); $("cd-addb").textContent = U.more1;
+      msg(esc(fmt(U.added1, { n: I ? I.n : k })), "ok");
+    }
     render();
+    if (fold) { const c = document.querySelector(`.cd-card[data-k="${k}"]`); if (c) c.scrollIntoView({ block: "center" }); }
   }
   $("cd-q").addEventListener("input", () => { if (loaded) suggest(); });
+  // 入口の「旅の計画を始める」から来たとき（cand.html?start=1）：行き先を選ぶ欄を開いて、見出しを「どこへ行きますか？」に
+  if (START) {
+    const box = $("cd-add"); box.classList.add("open", "cd-start"); $("cd-addb").setAttribute("aria-expanded", "true");
+    const h2 = box.querySelector(".cd-addf>h2"); if (h2) h2.textContent = U.start_h;
+    setTimeout(() => { box.scrollIntoView({ block: "start" }); try { $("cd-q").focus({ preventScroll: true }); } catch (e) {} }, 50);
+  }
+  // 「＋ 候補を足す」：押すと検索が開いて、そのまま文字を入れられる（もう一度押すと閉じる）
+  $("cd-addb").addEventListener("click", () => {
+    const box = $("cd-add"), open = !box.classList.contains("open");
+    box.classList.toggle("open", open); $("cd-addb").setAttribute("aria-expanded", String(open));
+    if (open) $("cd-q").focus();
+  });
   $("cd-q").addEventListener("keydown", e => { if (e.key === "Enter") { const b = $("cd-sug").querySelector("button"); if (b) { e.preventDefault(); addKey(b.dataset.add); } } });
   addEventListener("storage", e => { if (e.key === "jj_cand_v1") render(); });
+  document.addEventListener("toggle", e => { if (e.target && e.target.id === "cd-plan") planOpen = e.target.open; }, true);
   addEventListener("hashchange", () => { msg(""); incoming().then(render); });
 
-  addEventListener("beforeprint", () => document.querySelectorAll("details.cd-more, #cd-other").forEach(d => { d.open = true; }));   // 印刷：ひとことも紙に出す
+  addEventListener("beforeprint", () => document.querySelectorAll("details.cd-more, #cd-other, #cd-plan").forEach(d => { d.open = true; }));   // 印刷：ひとことも紙に出す
   // 「送る」の欄が画面に見えているあいだは、下の帯を出さない（重ならないように）
   // 送る欄・食い違い・提案（押すものがあるとき）が画面に見えているあいだは、下の帯を出さない（押すものに重ならないように）
   function barCheck() {
     const vh = innerHeight;
-    const busy = ["cd-share", "cd-conf", "cd-prop"].some(id => { const el = $(id); if (!el || el.hidden || !el.querySelector("button, a, input")) return false; const r = el.getBoundingClientRect(); return r.height > 0 && r.top < vh && r.bottom > 0; });
+    const busy = ["cd-share", "cd-mt", "cd-conf", "cd-prop"].some(id => { const el = $(id); if (!el || el.hidden || !el.querySelector("button, a, input")) return false; const r = el.getBoundingClientRect(); return r.height > 0 && r.top < vh && r.bottom > 0; });
     document.body.classList.toggle("cd-shv", busy);
   }
   let bcT = 0;
   addEventListener("scroll", () => { if (!bcT) bcT = requestAnimationFrame(() => { bcT = 0; barCheck(); }); }, { passive: true });
   addEventListener("resize", barCheck);
   // ---------- 始める ----------
-  incoming().then(render);
+  const inc = incoming();
+  inc.then(render);
   const get = u => (u ? fetch(u).then(r => (r.ok ? r.json() : null)).catch(() => null) : Promise.resolve(null));
-  Promise.all([get(C.finder), get(C.biz), get(C.cand)]).then(([d, b, x]) => {
+  // 店・周辺・テーマのスポットの名前（candx）は、候補にあるときだけ一緒に読む（ないときは読まない。あとから届いたら render が読む）
+  Promise.all([get(C.finder), get(C.biz), get(C.cand), inc.catch(() => null).then(() => (needX2(J.load()) ? (x2Req = true, get(C.candx)) : null))]).then(([d, b, x, x2]) => {
     if (!d) { failed = true; render(); return; }
     D = d; BZ = b; X = x || { a: {}, h: {}, s: {} };
+    if (x2Req) X2 = x2 || { o: {}, n: {}, t: {}, tn: {} };
     (D.areas || []).forEach(a => { A[a.i] = a; });
     ((BZ && BZ.v) || []).forEach(v => { V[v.i] = v; });
     loaded = true; buildIdx(); render();
